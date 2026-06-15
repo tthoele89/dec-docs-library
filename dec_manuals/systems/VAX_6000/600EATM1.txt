@@ -1,0 +1,5328 @@
+bit<21>
+
+bit<20>
+
+bit<19>
+
+bit<18>
+
+bit<17>
+
+DWMBB/A Module Registers
+Interrupt Mask Register (AIMR)
+
+Name: Interrupt on Read/IDENT NO ACK
+Mnemonic: INTR RIDNAK
+Type: R/W, 0
+
+When Interrupt on Read/IDENT NO ACK is set, the DWMBB
+generates an interrupt if Read/DENT NO ACK (XBER<21>) sets.
+
+Name: Interrupt on Write Data NO ACK
+Mnemonic: INTR WDNAK
+Type: R/W, 0
+
+When Interrupt on Write Data NO ACK is set, the DWMBB generates
+an interrupt if Write Data NO ACK (XBER<20>) sets.
+
+Name: Interrupt on Corrected Read Data
+Mnemonic: INTR CRD
+Type: R/W, 0
+
+When Interrupt on Corrected Read Data is set, the DWMBB generates
+an interrupt if Corrected Read Data (XBER<19>) sets.
+
+Name: Interrupt on No Read Response
+Mnemonic: INTR NRR
+Type: R/W, 0
+
+When Interrupt on No Read Response is set, the DWMBB generates
+an interrupt if No Read Response (XBER<18>) sets.
+
+Name: Interrupt on Read Sequence Error
+Mnemonic: INTR RSE
+Type: R/W, 0
+
+When Interrupt on Read Sequence Error is set, the DWMBB generates
+an interrupt if Read Sequence Error (XBER<17>) sets.
+
+3-67
+DWMBB/A Module Registers
+Interrupt Mask Register (AIMR)
+
+bit<16>
+
+bit<15>
+
+bit<14>
+
+bit<13>
+
+bit<12>
+
+bit<11>
+
+3-68
+
+Name: Interrupt on Read Error Response
+Mnemonic: INTR RER
+Type: R/W, 0
+
+When Interrupt on Read Error Response is set, the DWMBB generates
+an interrupt if Read Error Response (XBER<16>) sets.
+
+Name: Interrupt on Command NO ACK
+Mnemonic: INTR CNAK
+Type: R/W, 0
+
+When Interrupt on Command NO ACK is set, the DWMBB generates
+an interrupt if Command NO ACK (XBER<15>) sets.
+
+Name: Reserved
+Mnemonic: None
+Type: RO, 0
+
+Reserved; must be zero.
+
+Name: Interrupt on Transaction Timeout
+Mnemonic: INTR TTO
+Type: R/W, 0
+
+When Interrupt on Transaction Timout is set, the DWMBB generates
+an interrupt if Transaction Timeout (XBER<13>) sets.
+
+Name: Reserved
+Mnemonic: None
+Type: RO, 0
+
+Reserved; must be zero.
+
+Name: Interrupt on Invalid PFN
+Mnemonic: INTR IPFN
+Type: R/W, 0
+
+When Interrupt on Invalid PFN is set, the DWMBB generates an
+interrupt if Invalid PFN (AESR<11>) sets.
+bit<10>
+
+bit<9>
+
+bit<8>
+
+bit<7>
+
+bit<6>
+
+DWMBB/A Module Registers
+Interrupt Mask Register (AIMR)
+
+Name: Interrupt on Correctable ECC Error
+Mnemonic: INTR CORR ECC ERR
+Type: R/W, 0
+
+When Interrupt on Correctable ECC Error is set, the DWMBB
+generates an interrupt if Correctable PMR ECC Error (AESR<13>)
+or Correctable DMA ECC Error (AESR<10>) sets.
+
+Name: Interrupt on Uncorrectable ECC Error
+Mnemonic: INTR UNCORR ECC ERR
+Type: R/W, 0
+
+When Interrupt on Uncorrectable ECC Error is set, the DWMBB
+generates an interrupt if Uncorrectable PMR ECC Error (AESR<12>)
+or Uncorrectable DMA ECC Error (AESR<9>) sets.
+
+Name: Interrupt on Invalid VAXBI Address
+Mnemonic: INTR INV BIADR
+Type: R/W, 0
+
+When Interrupt on Invalid VAXBI Address is set, the DWMBB
+generates an interrupt if Invalid VAXBI Address (AESR<8>) sets.
+
+Name: Interrupt on Internal Error
+Mnemonic: INTR IE
+Type: R/W, 0
+
+When Interrupt on Internal Error is set, the DWMBB generates an
+interrupt if Internal Error (AESR</>) sets.
+
+Name: Interrupt on I/O Write Failure
+Mnemonic: INTR IO WRT FAIL
+Type: R/W, 0
+
+When Interrupt on I/O Write Failure is set, the DWMBB generates an
+interrupt if 1/O Write Failure (AESR<6>) sets.
+
+3-69
+DWMBB/A Module Registers
+Interrupt Mask Register (AIMR)
+
+bit<5>
+
+bit<4>
+
+bit<3>
+
+bit<2>
+
+bit<1>
+
+3-70
+
+Name: Interrupt on BCI AC LO
+Mnemonic: INTR BCI AC LO
+Type: R/W, 0
+
+When Interrupt on BCI AC LO is set, the DWMBB generates an
+interrupt if BC] AC LO (AESR<5>) sets.
+
+Name: Interrupt on DMA-A Data Parity Error
+Mnemonic: INTR DMA-A DATA PE
+Type: R/W, 0
+
+When the Interrupt on DMA-A Data Parity Error bit is set, the
+DWMBB generates an interrupt if |BUS DMA-A Data Parity Error
+(AESR<4>) sets.
+
+Name: Interrupt on IBUS DMA-A C/A Parity Error
+Mnemonic: INTR DMA-A CA PE
+Type: R/W, 0
+
+When the Interrupt on IBUS DMA-A C/A Parity Error bit is set, the
+DWMBB generates an interrupt if |IBUS DMA-A C/A Parity Error
+(AESR<3>) sets.
+
+Name: Interrupt on DMA-B Data Parity Error
+Mnemonic: INTR DMA-B DATA PE
+Type: R/W, 0
+
+When the Interrupt on DMA-B Data Parity Error bit is set, the
+DWMBB generates an interrupt if |BUS DMA-B Data Parity Error
+(AESR<2>) sets.
+
+Name: Interrupt on IBUS DMA-B C/A Parity Error
+Mnemonic: INTR DMA-B CA PE
+Type: R/W, 0
+
+When the Interrupt on IBUS DMA-B C/A Parity Error bit is set, the
+DWMBB generates an interrupt if |IBUS DMA-B C/A Parity Error
+(AESR<1>) sets.
+bit<0>
+
+DWMBB/A Module Registers
+Interrupt Mask Register (AIMR)
+
+Name: Interrupt on IBUS I/O Read Data Parity Error
+Mnemonic: INTR I/O RD PE
+Type: R/W, 0
+
+When the Interrupt on IBUS I/O Read Data Parity Error bit is set, the
+DWMBB generates an interrupt if |BUS I/O Read Data Parity Error
+(AESR<O>) sets.
+
+3-71
+DWMBB/A Module Registers
+Implied Vector Interrupt Destination/Diagnostic Register (AIVINTR)
+
+Implied Vector Interrupt Destination/Diagnostic
+Register (AIVINTR)
+
+The AIVINTR is used during DWMBB-initiated IVINTR transactions and
+diagnostics.
+
+ADDRESS XM! nodespace base address +0000 0018
+
+AIVINTR, when used during DWMBB-initiated IVINTR
+transactions:
+
+3
+1
+
+Or
+Oe
+[o)
+
+MUST BE ZERO IVINTR Destination
+
+msb-p081-89
+
+bits <31:16>
+
+Name: Reserved
+Mnemonic: None
+Type: R/W
+
+Reserved; must be zero.
+
+bits <15:0>
+Name: IVINTR Destination
+
+Mnemonic: None
+Type: R/W, 0
+
+The IVINTR Destination field determines which nodes on the XMI will
+be targeted by the DWMBB when it issues an Implied Vector Interrupt
+transaction. Each of the 16 bits corresponds to one of the 16 XMI
+nodes (only 14 nodes are used in the VAX 6000 platform). When a bit
+is set, the selected node will be the target. For example, if bit <12>
+becomes set, then XMI node 12 is the node that the DWMBB selects to
+participate in the I1VINTR transaction. Any number of bits can be set.
+
+3-72
+DWMBB/A Module Registers
+
+Implied Vector Interrupt Destination/Diagnostic Register (AIVINTR)
+
+bits <31:0>
+
+AIVINTR, when used during diagnostics:
+
+Diagnostic Read or Write
+
+msb-p080-89
+
+Name: Diagnostic Read or Write
+Mnemonic: None
+Type: R/W
+
+The Diagnostic Read or Write field is used by diagnostic routines
+
+to verify the integrity of the DWMBB/A module's main data path
+inside the DWMBB/A module gate array. When used in this manner,
+diagnostics need to raise the processor’s IPL level above IPL 30 so
+that, should an error occur causing the DWMBB to issue an IVINTR
+transaction, an unexpected interrupt will not occur.
+
+3-73
+DWMBB/A Module Registers
+Diagnostic 1 Register (ADG1)
+
+Diagnostic 1 Register (ADG1)
+
+Diagnostics use ADG1 to test parity and other features in the DWMBB/A
+module and the IBUS.
+
+ADDRESS XMI nodespace base address +0000 001C
+
+3322222 11111
+1098765 432109876543210
+
+TIT] ] iasnoseic ece | || TTT I I
+
+|b Force Illegal Command
+
+Force Data NO ACK
+Error Summary Test
+Transmit Lockout Status
+
+Receive Lockout Status
+Auto Retry Disable
+
+Substitute ECC
+
+Latch Check Bits
+
+Force ECC Error
+
+Force TLOCKOUT
+
+DWMBB/A Flip FADDR Bit<1>
+
+DWMBB/A Flip ADDR Bit<29>
+DWMBB Loopback Enable
+
+Force Octaword Transfers
+Force DMA-A Buffer Busy
+
+Force DMA-B Buffer Busy
+
+Force Bad IBUS Receive Parity
+
+Force Bad IBUS Transmit Parity
+Interrupt Sent Status
+
+ECC Disable
+
+——
+
+msb-p107-89
+
+bit<31>
+Name: Auto Retry Disable
+Mnemonic: ARD
+Type: R/W, 0
+
+Setting Auto Retry Disable disables the reattempts of failed XMI
+commander transactions. XMI error indications are immediately
+logged in the Bus Error Register, and the appropriate action is taken.
+
+CAUTION: ARD is only used for diagnostic purposes and is not set for
+normal operation.
+
+3-74
+bit<30>
+
+bit<29>
+
+bit<28>
+
+bit<27>
+
+DWMBB/A Module Registers
+Diagnostic 1 Register (ADG1)
+
+Name: Receive Lockout Status
+Mnemonic: RCV LOCKOUT STATUS
+Type: R/W1C, 0
+
+Receive Lockout Status sets on the first assertion of the XCI RECEIVE
+LOCKOUT L signal. It can be cleared only after Force Transmit
+Lockout (ADG1<10> is cleared.
+
+Name: Transmit Lockout Status
+Mnemonic: XMIT LOCKOUT STATUS
+Type: R/W1C, 0
+
+Transmit Lockout Status sets on the first assertion of the XCl
+TRANSMIT LOCKOUT L signal.
+
+Name: Error Summary Test
+Mnemonic: ERR SUM TEST
+Type: R/W, 0
+
+Error Summary Test, when set, disables Self-Test Fail (XBER<LO>)
+from setting the Error Summary bit (XBER<31>), allowing diagnostic
+software to test the Error Summary bit.
+
+Name: Force Data NO ACK
+Mnemonic: None
+Type: R/W, 0
+
+Force Data NO ACK, when set, forces the DWMBB to receive a NO
+ACK confirmation instead of an ACK for DMA write data and I/O
+read data cycles and also forces the DWMBB to time out waiting
+for return DMA read data. These actions allow diagnostic software
+to test RIDNACK (XBER<21>), WDONACK (XBER<20>), and NRR
+(XBER<18>).
+
+If Force Data NO ACK is set and either an |/O read command or
+IDENT is received by the DWMBB, it is executed normally except
+that the DWMBB receives a NO ACK confirmation on its data cycle,
+causing RIDNAK to set.
+
+If Force Data NO ACK is set and a DMA write is received by the
+DWMBB, the DMA write is executed normally except that the
+DWMBB receives a NO ACK confirmation on the last write data
+cycle, causing WDNACK to set.
+
+3-75
+DWMBB/A Module Registers
+Diagnostic 1 Register (ADG1)
+
+bit<26>
+
+bits <25:14>
+
+bit<13>
+
+bit<12>
+
+3-76
+
+If Force Data NO ACK is set and a DMA read is received by the
+DWMBB, the DWMBB times out after the DMA read command has
+been issued on the XMI and before the DMA read data is returned,
+causing NRR to set.
+
+Name: Force Illegal Command
+Mnemonic: FOR ILL CMD
+Type: R/W, 0
+
+Force I|legal Command, when set, forces an illegal (reserved) function
+code of zero to be issued on the IBUS with a command/address cycle
+that the DWMBB/A module accepts from the XMI and sends to the
+DWMBB/B module, allowing diagnostic software to test Illegal CPU
+Command (BESR<3>).
+
+Name: Diagnostic ECC
+Mnemonic: DIAG ECC
+Type: R/W, 0
+
+The contents of Diagnostic ECC, when Substitute ECC (ADG1<13>) is
+set, is written to the PMR in place of the generated ECC. Diagnostic
+ECC and Substitute ECC are used by diagnostic software to test the
+ECC logic.
+
+Name: Substitute ECC
+Mnemonic: None
+Type: R/W, 0
+
+Substitute ECC, when set, causes the contents of Diagnostic ECC
+(ADG1<25:14>) to be substituted for the ECC check bits when writing
+to the ECC RAM.
+
+Name: Latch Check Bits
+Mnemonic: None
+Type: R/W, 0
+
+Latch Check Bits, when set, causes the Control and Status Register,
+the ACSR, to log the ECC check bits stored in the RAMs, instead of
+the syndrome bits, when an error is detected.
+bit<11>
+
+bit<10>
+
+bit<9>
+
+DWMBB/A Module Registers
+Diagnostic 1 Register (ADG1)
+
+Name: Force ECC Error
+
+Mnemonic: None
+
+Type: R/W, 0
+
+Force ECC Error, when set, forces an ECC error to occur on any
+transaction that reads the contents of a PMR. The error could be
+
+either correctable or uncorrectable, depending on the data and check
+bits stored in the selected PMR location.
+
+Name: Force Transmit Lockout
+Mnemonic: FORCE TLOCKOUT
+Type: R/W, 0
+
+Force Transmit Lockout, when set, forces the DWMBB/A module
+
+to assert XMI TRANSMIT LOCKOUT L on the XMI, which is then
+looped back into the DWMBB/A module as XMI RECEIVE LOCKOUT
+L to test, with diagnostic software, the DWMBB/A module's response
+to XMI LOCKOUT L.
+
+Name: DWMBBY/A Flip Failing Address Bit<1>
+Mnemonic: DWMBB/A FLIP FADDR BIT<l1>
+Type: R/W, 0
+
+DWMBBY/A Flip Failing Address Bit<1>, used together with I/O
+Command/Address Bit <2> and Force Octaword Transfers (ADG1
+<6>), enables diagnostic software to test all transmit and receive
+registers in the DWMBB/A module gate array transaction register file.
+This bit only affects accesses made to data buffers in the transmit
+registers and not the receive registers. DMA read data is stored in the
+receive register in the order it comes off the XMI. This bit also has no
+effect when accessing the C/A buffers in the transmit registers, but
+only controls which data buffers are used in loopback mode.
+
+Buffer access using DWMBB/A Flip Failing Address Bit<l> and I/O
+Address Bit<2> is as follows:
+
+DWMBB/A Flip Failing
+
+Address Bit<1> ADR Bit<2> DMA Buffer Selected
+0 0 LW1
+0 1 LW2
+1 0 LW3
+1 1 LW4
+
+NOTE: In DWMBB/A module loopback mode, ADR <2> = FADDR <0>.
+
+3-77
+DWMBB/A Module Registers
+Diagnostic 1 Register (ADG1)
+
+bit<8>
+
+bit<7>
+
+bit<6>
+
+3-78
+
+When DWMBB/A Flip Failing Address Bit<1> is used with Force
+DMA-A Buffer Busy (ADG1<5>) and Force DMA-B Buffer Busy
+(ADG1<4>), both DMA data buffers can be thoroughly tested.
+
+Name: DWMBBY/A Flip Address Bit<29>
+Mnemonic: DWMBB/A FLIP ADDR BIT<29>
+Type: RO
+
+DWMBBY/A Flip Address Bit<29> causes I/O C/A bit<29> and the
+C/A parity bit to be flipped for 1/O transactions sent to the DWMBB
+/B module. The transaction loops back to the DWMBB, where it is
+processed as a DMA command.
+
+Name: DWMBB/A Loopback Enable
+Mnemonic: None
+Type: R/W, 0
+
+DWMBB/A Loopback Enable, when set, places the DWMBB/A module
+into DWMBB/A module loopback mode. When this bit is used with
+DWMBBY/A Flip Address Bit<29> (ADG1<8>), |/O commands targeted
+for the DWMBB/B module are converted into DMA commands for the
+XMI.
+
+When DWMBBYA Loopback Enable is set, the DWMBB/A module does
+the following:
+
+e Ignores the DWMBB/B module control signals
+
+e Asserts its buffer full signals, preventing the DWMBB/B module
+from sending DMA commands to the DWMBB/A module
+
+¢ Disables its 1/O buffer loaded signal, disabling any |/O commands
+from being sent to the DWMBB/B module
+
+¢ Disables interrupts
+
+CAUTION:
+
+Name: Force Octaword Transfers
+Mnemonic: FORCE OCTAWORD XFER
+Type: R/W, 0
+
+When Force Octaword Transfers is set, the DWMBB/A module
+generates octaword DMA transactions regardless of the length code of
+the original DMA transaction issued to the DWMBB. Force Octaword
+Transfers is independent of operating modes.
+
+Force Octaword Transfers is only used for diagnostic purposes.
+If set during normal operation, undefined results occur.
+bit<5>
+
+bit<4>
+
+bit<3>
+
+bit<2>
+
+DWMBB/A Module Registers
+Diagnostic 1 Register (ADG1)
+
+CAUTION:
+
+Name: Force DMA-A Buffer Busy
+Mnemonic: FORCE DMA-A BUSY
+Type: R/W, 0
+
+When set, the Force DMA-A Buffer Busy bit forces the DMA buffer
+control logic to place the DMA-A buffer into the busy state, forcing all
+DMA traffic through the DMA-B buffer.
+
+If both ADG1<5> and ADG1<4> are set, all legal DMA
+transactions stall.
+
+CAUTION:
+
+Name: Force DMA-B Buffer Busy
+Mnemonic: FORCE DMA-B BUSY
+Type: R/W, 0
+
+When set, the Force DMA-B Buffer Busy bit forces the DMA buffer
+control logic to place the DMA-B buffer into the BUSY state, forcing
+all DMA traffic through the DMA-A buffer.
+
+If both ADG1<5> and ADG1<4> are set, all legal DMA
+transactions stall.
+
+Name: Force Bad IBUS Receive Parity
+Mnemonic: FOR BAD IBUS RCV PAR
+Type: R/W, 0
+
+Force Bad IBUS Receive Parity, when set, causes the received IBUS
+parity bit to be a one, regardless of the data. Diagnostics use this bit
+along with specific data patterns to force |BUS parity errors on the
+DWMBB/A module when the DWMBB/B module loads the IBUS data
+into the DWMBB/A module gate array.
+
+Name: Force Bad IBUS Transmit P arity
+Mnemonic: FOR BAD IBUS XMIT PAR
+Type: R/W, 0
+
+Force Bad IBUS Transmit Parity, when set, causes the parity bit sent
+to the DWMBB/B module for IBUS parity to be a one, regardless of the
+data that resides in the buffer. Diagnostic routines use this bit and
+specific data patterns to force |BUS parity errors when the DWMBB/B
+module fetches DMA read data or I/O transactions from the DWMBB/A
+module.
+
+3-79
+DWMBB/A Module Registers
+Diagnostic 1 Register (ADG1)
+
+bit<1>
+
+bit<0>
+
+3-80
+
+Name: Interrupt Sent Status
+Mnemonic: INTR SENT
+Type: R/W1C, 0
+
+Interrupt Sent Status reflects the status of the XMI Error Bit Sent
+signal, which is issued to the DWMBB/B module to generate an INTR.
+Interrupt Sent Status is used by diagnostics in DWMBB/A module
+loopback mode to ensure that the AIMR interrupt enable bits are
+working properly. If an error condition occurs and its associated
+interrupt enable bit is set in AIMR, Interrupt Sent Status sets.
+Diagnostics then reads this bit to check that the interrupt would have
+been sent to the DWMBB/B module because interrupts are disabled
+during DWMBB/A module loopback mode.
+
+Interrupt Sent Status is zero when not in DWMBB/A module loopback
+mode. The DWMBB/A Multiple Errors (AESR<14>) bit is not affected
+by the Self-Test Fail bit (XBER<1O>).
+
+NOTE:
+
+Name: ECC Disable
+Mnemonic: None
+Type: R/W, 0
+
+ECC Disable, when set, disables ECC detection and correction. The
+four ECC status bits are forced to zero and no INTRs or IVINTRs are
+generated. However, Force ECC Error (ADG1<11>) overrides ECC
+Disable, so that if Force ECC Error is set, ECC errors are logged and
+INTRs or IVINTRs are generated, regardless of the status of ECC
+Disable.
+
+ECC Disable is for diagnostic purposes only and is not set
+during normal operations. If ECC Disable is set during
+normal operation, the integrity of DMA address translation
+is compromised.
+DWMBB/A Module Registers
+Utility Register (AUTLR)
+
+Utility Register (AUTLR)
+
+The Utility Register contains fields for the software programmable selection of
+timeout values and for moving the VAXBI Window Address Space to an I/O
+address range other than the power-up or reset default value.
+
+ADDRESS
+
+bits <31:28>
+
+XMI nodespace base address +0000 0020
+
+22 22 2111 11
+8 7 4 3 0987 4 3 0
+| | | | MBZ | VAXBI Window Space |
+[| Mapping Register Mode Enable (MR MD)
+Timeout Limit (TLIM)
+Lockout Deassertion (LDEASRT)
+Lockout Limit (LLIM)
+msb-—p108-89
+Name: Lockout Limit
+
+Mnemonic: LLIM
+Type: R/W, 4 (hex)
+
+Lockout Limit determines the maximum number of consecutive
+IREADs that the DWMBB retries before it asserts the XMI LOCKOUT
+L signal. The default value loaded into this field at power-up and at
+node reset is 4 (hex). Software can load the field with a value between
+0 and F (hex) at system initialization. The values for this field are as
+follows:
+
+LLIM (hex) IREAD Attempts
+0 1
+
+1 1
+
+2 2
+
+3 3
+
+4 4 (default)
+5 5
+
+6 6
+
+7 7
+
+8 8
+
+9 9
+
+A 10
+
+3-81
+DWMBB/A Module Registers
+Utility Register (AUTLR)
+
+bits <27:24>
+
+3-82
+
+LLIM (hex) IREAD Attempts
+
+B 11
+
+C 12
+
+D 13
+
+E 14
+
+F 15
+
+Name: Lockout Deassertion
+
+Mnemonic: LDEASRT
+
+Type: R/W, 3 (hex), which corresponds to 2-3 ms
+
+Lockout Deassertion determines the maximum time that the DWMBB
+asserts the XMI LOCKOUT L signal. When the DWMBB equals
+
+or exceeds this time, the DWMBB deasserts XMI LOCKOUT L
+regardless of whether or not a successful I|READ was completed.
+Lockout Deassertion enables the time to vary between 1 to 15 ms. At
+power-up and at node reset the default value is 2 to 3 ms. The values
+for this field are as follows:
+
+LDEASRT (hex) Timeout (ms)
+
+0 O- 1
+1 0- tI
+2 1- 2
+3 2 - 3 (default)
+4 3- 4
+5 4- 5
+6 5- 6
+7 6- 7
+8 7- 8
+9 8- 9
+A 9 - 10
+B 10 - 11
+C 11 - 12
+D 12 - 13
+E 13 - 14
+F 14 - 15
+
+bits <23:20>
+
+DWMBB/A Module Registers
+Utility Register (AUTLR)
+
+Name: Timeout Limit
+Mnemonic: TLIM
+Type: R/W, F (hex), which corresponds to 14-15 ms
+
+Timeout Limit determines the time that the DWMBB retries a
+transaction on the XMI or waits for returning read data in response
+to a successful XMI read command. When the value is exceeded, the
+transaction aborts and Transaction Timeout (XBER<13>) sets.
+
+The DWMBB has two timeout limits, a normal timeout limit that
+ranges from 0 to 15 ms, and a short timeout limit that ranges from 0
+to 960 us. The value of 14 to 15 ms is the default value at power-up
+and at node reset. The value of Short Timeout Enable (ACSR<9>)
+determines whether the DWMBB uses the normal or short timeout.
+
+The programmable values of timeout follow:
+
+ACSR<9>=0 ACSR<9>=1
+
+Normal Timeout Short Timeout
+TLIM Value (ms) Value (us)
+0 O- 1 O0- 64
+1 0- 1 O0- 64
+2 1- 2 64 - 128
+3 2- 3 128 - 192
+4 3- 4 192 - 256
+5 4- 5 256 - 320
+6 5 - 6 320 - 384
+7 6- 7 384 - 448
+8 7- 8 448 - 512
+9 8- 9 512 - 576
+A 9 - 10 576 - 640
+B 10 - 11 640 - 704
+C 11 - 12 704 - 768
+D 12 - 13 768 - 832
+E 13 - 14 832 - 896
+F 14 - 15 (default) 896 - 960
+
+3-83
+DWMBB/A Module Registers
+Utility Register (AUTLR)
+
+bits <19:18>
+
+bits <17:14>
+
+3-84
+
+Name: Mapping Register Mode Enable
+Mnemonic: MR MD
+Type: R/W, 0
+
+The Mapping Register Mode Enable field determines the operating
+mode of the DWMBB as follows:
+
+MR MD
+
+(hex) Operating Mode
+
+0 DWMBA compatibility mode (default)
+
+1 40-bit VAX address translation using 512-byte page sizes
+2 40-bit address translation using 4-Kbyte page sizes
+
+3 40-bit address translation using 8-Kbyte page sizes
+Name: Reserved
+
+Mnemonic: None
+Type: RO, 0
+
+Reserved; must be zero.
+bits <13:0>
+
+DWMBB/A Module Registers
+Utility Register (AUTLR)
+
+Name: VAXBI Window Space
+Mnemonic: BIWIN
+Type: R/W, 0
+
+VAXBI Window Space enables software to reconfigure the VAXBI 1/O
+address space to any 32-Mbyte address range within the 512-Mbyte
+1/O address space.
+
+The base address of this window space normally depends on the XMI
+node 1D and the VAXBI node |ID. With VAXBI Window Space Enable
+(ACSR<5>>) clear, the DWMBB defaults to the following equation to
+determine if an 1/O request is within its VAXBI I/O window space:
+
+For 32-bit addressing:
+bb =E00 000 + (200 000 * XMI Node ID) +(2000 * VAXBI Node 1D)
+
+For 30-bit addressing:
+bb =200 000 + (200 000 * XMI Node ID) + (2000 * VAXBI Node ID)
+
+When VAXBI Window Space Enable is set, the DWMBB uses the value
+loaded in the VAXBI Window Space field to calculate the new location
+for the VAXBI I/O window space, using the following equation:
+
+For 32-bit addressing:
+bb =E000 000 + (200 000 * AUTLR<13:0>) + (2000 * VAXBI Node ID)
+
+For 30-bit addressing:
+bb =2000 000 + (200 000 * AUTLR<13:0>) + (2000 * VAXBI Node !D)
+
+Since the use of node 0 in VAXBI window space is illegal, the value of
+AUTLR<13:0> cannot be zero. Therefore, VAXBI Window Space must
+be loaded before asserting VAXBI Window Space Enable
+
+An I/O command will be NO ACKed by the DWMBB under the
+following conditions:
+
+« The command is not targeted ata DWMBB CSR
+
+¢ VAXBI Window Space Enable is asserted and VAXBI Window
+Space equals zero
+
+3-85
+DWMBB/A Module Registers
+Control and Status Register (ACSR)
+
+Control and Status Register (ACSR)
+
+The Control and Status Register contains DWMBB/A module operational
+
+information.
+ADDRESS XMI nodespace base address +0000 0024
+3322 11 1
+1098 76 09876543210
+|9| | | ECC Syndrome | MUST BE ZERO | | | || | | || |e]
+
+L_ PMR Ready
+Control Reset (CTL RESET)
+)
+
+Short Timeout Enable (SHORT TMO ENA
+
+Lockout Response Enable
+Lockout Assert Enable
+
+VAXBI Window Space Enable (BIWIN ENA)
+Responder Request Enable (RES REQ ENA)
+Multiple Interrupt Enable (ME ENA)
+
+Return Vector Disable (RETURN VECTOR DIS)
+msb-p109-89
+
+bit<31>
+
+Name: Reserved
+Mnemonic: None
+Type: RO, 0
+
+Reserved; must be zero.
+
+3-86
+bit<30>
+
+bit<29>
+
+bits <28:17>
+
+DWMBB/A Module Registers
+Control and Status Register (ACSR)
+
+Name: Control Reset
+Mnemonic: CTL RESET
+Type: wo, 0
+
+Control Reset, when set, causes the DWMBB to execute a control reset
+even if it is in a hung state or busy processing another transaction. A
+control reset does the following:
+
+¢ Resets all logic on the DWMBB/A module except the I/O registers
+(including the PMRs) to an initialized (power-up) state. This
+allows XMI operation to not be affected by the DWMBB/A module's
+reset.
+
+e Resets the DWMBB/B module and the VAXBI.
+¢ Disables IVINTRs by resetting IVINTR Enable (AIMR<31>).
+Control Reset is only used for diagnostic purposes.
+
+Name: PMR Ready
+Mnemonic: None
+Type: RO, 0
+
+PMR Ready, when set, allows access of the PMRs from the XMI and
+VAXBI for address translation. PMR control logic requires an 8.4-
+ms period for the PMRs to initialize after power-up and node reset.
+During this time, PMR Ready clears to prevent access of the PMRs
+from the XMI and the VAXBI, disabling address translation. All 1/O
+references to the PMRs are NO ACKed when PMR Ready is clear.
+System software sets PMR Ready and ensures that the PMRs are
+properly set up before address translation is enabled.
+
+Name: ECC Syndrome
+Mnemonic: None
+Type: RO, 0
+
+The ECC Syndrome field is loaded and locked with the ECC syndrome
+bits when an ECC error is detected. The field remains locked until
+the error conditions are deared. The ECC Syndrome field is valid if at
+least one of the following bits is set:
+
+¢ Correctable PMR ECC Error, AESR<13>
+
+e Uncorrectable PMR ECC Error, AESR<12>
+¢ Correctable DMA ECC Error, AESR<10>
+
+e Uncorrectable DMA ECC Error, AESR<9>
+
+3-87
+DWMBB/A Module Registers
+Control and Status Register (ACSR)
+
+bits <16:10>
+
+bit<9>
+
+bit<8>
+
+bit<7>
+
+bit<6>
+
+3-88
+
+Name: Reserved
+Mnemonic: None
+Type: RO, 0
+
+Reserved; must be zero.
+
+Name: Short Timeout Enable
+Mnemonic: SHORT TMO ENA
+Type: R/W, 0
+
+Short Timeout Enable, when set, enables the DWMBB to use the
+smaller timeout range of from 0 to 960 us instead of the normal
+timeout range of from 0 to 15 ms.
+
+Name: Lockout Response Enable
+
+Mnemonic: None
+
+Type: R/W, 1
+
+Lockout Response Enable, when set, enables the DWMBB to respond
+
+to the XMI LOCKOUT L signal. The DWMBB defaults to the Full
+XMI Lockout Mode after a power-up or XMI node reset.
+
+Name: Lockout Assert Enable
+
+Mnemonic: None
+
+Type: R/W, 1
+
+Lockout Assert Enable, when set, enables the DWMBB to assert
+
+the XMI LOCKOUT L signal. The DWMBB defauts to the full XMI
+Lockout Mode after a power-up or a node reset.
+
+Name: Reserved
+Mnemonic: None
+Type: RO, 0
+
+Reserved; must be zero.
+bit<5>
+
+bit<4>
+
+bit<3>
+
+bit<2>
+
+DWMBB/A Module Registers
+Control and Status Register (ACSR)
+
+Name: VAXBI Window Space Enable
+Mnemonic: BIWIN ENA
+Type: R/W, 0
+
+VAXBI Window Space Enable, when set, enables the VAXBI Window
+Space field (AUTLR<13:0>), allowing software to reconfigure the
+VAXBI I/O address space into any 32-Mbyte address of the 512-Mbyte
+1/O address space.
+
+Name: Responder Request Enable
+Mnemonic: RES REQ ENA
+Type: R/W, 0
+
+Responder Request Enable, when set, causes the DWMBB to arbitrate
+for the XMI as a commander using the XMI RESPONDER REQUEST
+L signal instead of the XMI COMMANDER REQUEST L signal. If
+the XMI SUP L signal is asserted when the DWMBB wins the XMI, it
+aborts the transaction and retries again when the XMI SUP L signal
+is deasserted, allowing the DWMBB a higher priority than other XMI
+commander nodes.
+
+Name: Multiple Interrupt Enable
+Mnemonic: ME ENA
+Type: R/W, 0
+
+Multiple Interrupt Enable, when set, allows INTRs to be issued, if
+enabled, upon the logging of every error detected by the DWMBB
+regardless of the current state of Error Summary (XBER<31>). Self-
+Test Fail (XBER<10>) does not affect Multiple Interrupt Enable.
+
+The default for Multiple Interrupt Enable is not set, allowing one
+interrupt to be issued, if enabled, upon detection of an error if Error
+Summary (XBER<31>) is currently clear. If a subsequent error occurs,
+a second interrupt is not issued while the first error is outstanding.
+Software reads XBER after servicing the interrupt to ensure that all
+errors have been detected.
+
+Name: Reserved
+Mnemonic: None
+Type: RO, 0
+
+Reserved; must be zero.
+
+3-89
+DWMBB/A Module Registers
+Control and Status Register (ACSR)
+
+bit<1>
+Name: Return Vector Disable
+Mnemonic: RETURN VECTOR DIS
+Type: R/W, 0
+Return Vector Disable, when set, prevents the DWMBB from returning
+the contents of the Return Vector Register in response to an unsolicited
+or failed IDENT. Instead, the DWMBB issues a Read Error Response
+to the XMI.
+
+bit<0>
+Name: Reserved
+
+Mnemonic: None
+Type: RO, 0
+
+Reserved; must be zero.
+
+3-90
+DWMBB/A Module Registers
+Return Vector Register (ARVR)
+
+Return Vector Register (ARVR)
+
+The DWMBB returns the vector in ARVR<15:2> when the module either
+receives an unsolicited IDENT or receives an IDENT that fails on the VAXBI.
+This feature of the DWMBB is controlled by the Return Vector Disable bit in
+the Control and Status Register (ACSR <1>). When the Return Vector Disable
+bit is set, the DWMBB responds with an RER.
+
+ADDRESS XM! nodespace base address +0000 0028
+3 11
+1 65 210
+| MUST BE ZERO | DWMBB Vector 4
+msb-p110-89
+bits <31:16>
+Name: Reserved
+
+Mnemonic: None
+Type: RO, 0
+
+Reserved; must be zero.
+
+bits <15:2>
+Name: DWMBB Vector
+
+Mnemonic: None
+Type: R/W, 0
+DWMBB Vector is loaded by software at system initialization. The
+
+same value should be placed in the Vector Register (BVR) on the
+DWMBB/B module.
+
+bits <1:0>
+
+Name: Reserved
+Mnemonic: None
+Type: RO, 0
+
+Reserved; must be zero.
+
+3-91
+DWMBB/A Module Registers
+Failing Address Extension Register (XFAER)
+
+Failing Address Extension Register (XFAER)
+
+XFAER logs the address extension, command, and mask information
+associated with a failed XMI commander transaction. The DWMBB locks
+XFAER only if the transaction fails. The error bits that lock this register and
+XFADR follow:
+
+¢ Write Data NO ACK (WDNAK), XBER<20>
+¢ No Read Response (NRR), XBER<18>
+
+* Read Sequence Error (RSE), XBER<17>
+
+* Command NO ACK (CNAK), XBER<16>
+
+¢ Transaction Timeout (TTO), XBER<13>
+
+e Internal Error, AESR<7>
+
+ADDRESS
+
+bits <31:28>
+
+bits <27:26>
+
+3-92
+
+XMI nodespace base address +0000 002C
+
+3 2222 11
+1 8765 65 0
+| FCMD |mBz| | Failing Mask
+
+7 L Failing Address Extension
+
+Failing Command
+msb-—p103-89
+
+Name: Failing Command
+
+Mnemonic: FCMD
+
+Type: RO, 0
+
+FCMD logs XMI D<63:60> during the C/A cycle of a failed XMI
+commander transaction. FCMD is loaded on every C/A cycle issued by
+the DWMBB, but locks only if the transaction fails and unlocks when
+the error that caused the lock is cleared.
+
+Name: Reserved
+Mnemonic: None
+Type: RO, 0
+
+Reserved; must be zero.
+bits <25:16>
+
+bits <15:0>
+
+DWMBB/A Module Registers
+Failing Address Extension Register (XFAER)
+
+Name: Failing Address Extension
+
+Mnemonic: None
+
+Type: RO, 0
+
+Failing Address Extension logs XMI D<57:48> during the C/A cyde
+
+of a failed XMI commander transaction or bits<38:29> of the address
+specified in the transaction for DMA reads and DMA writes.
+
+Failing Address Extension is loaded on every C/A cycle issued by the
+DWMBB, but locks only if the transaction fails and unlocks when the
+error that caused the lock is cleared.
+
+Name: Failing Mask
+
+Mnemonic: None
+
+Type: RO, 0
+
+Failing Mask logs XMI D<47:32> during the C/A cycle of a failed XMI
+
+commander transaction or the write mask for DMA writes. The field is
+undefined for other transactions.
+
+Failing Mask is loaded on every C/A cycle issued by the DWMBB, but
+locks only if the transaction fails and unlocks when the error that
+caused the lock is cleared.
+
+3-93
+DWMBB/A Module Registers
+VAXBI Error Address Register (ABEAR)
+
+VAXBI Error Address Register (ABEAR)
+
+ABEAR logs address and length information of failed IBUS DMA and interrupt
+transactions that are detected by the DWMBB/A module. The logged
+addresses are in VAXBI format. The invalid VAXBI command/address is
+logged on the first occurrence of one of the following errors:
+
+Invalid PFN, AESR<11>
+
+Correctable DMA ECC Error, AESR<10>
+Uncorrectable DMA ECC Error, AESR<9>
+Invalid VAXBI Address, AESR<8>
+Internal Error, AESR</>
+
+IBUS DMA-A Data Parity Error, AESR<4>
+IBUS DMA-A C/A Parity Error, AESR<3>
+IBUS DMA-B Data Parity Error, AESR<2>
+IBUS DMA-B C/A Parity Error, AESR<1>
+
+ABEAR locks the VAXBI address until the error status bit is cleared by
+software. Once the error status bit is cleared, another VAXBI error causes the
+overwrite of the previous error address.
+
+ADDRESS
+
+bits <31:30>
+
+3-94
+
+XMI nodespace base address +0000 0030
+
+3
+1
+
+3 2
+09 0
+
+| Failing VAXBI Address
+
+[_ VAXBI Failing Address Length (BI FLN)
+msb-p111-89
+
+Name: VAXBI Failing Address Length
+Mnemonic: BI FLN
+Type: RO, 0
+
+The VAXBI Failing Address Length field logs IBUS D<31:30> during a
+failed IBUS DMA or interrupt transaction.
+DWMBB/A Module Registers
+VAXBI Error Address Register (ABEAR)
+
+bits <29:0>
+Name: Failing VAXBI Address
+
+Mnemonic: None
+Type: RO, 0
+
+The Failing VAXBI Address field logs |BUS D<29:0> during a failed
+IBUS DMA or interrupt transaction.
+
+3-95
+DWMBB/A Module Registers
+Page Map Registers (PMRs)
+
+Page Map Registers (PMRs)
+
+The DWMBB/A module contains 64K page map registers which are used
+to store page frame numbers (PFNs) for extended address translation. The
+format of the PMRs is identical.
+
+ADDRESS XM! nodespace address BB +0000 0200 to BB +0004
+O1FC
+332 2 2
+109 65 0
+| E * * * Page Frame Number
+
+z MSB for 40-bit Address Translation - 8-Kbyte pages
+MSB for 40-bit Address Translation - 4-Kbyte pages
+
+MSB for 40-bit Address Translation - 512-Kbyte pages
+Page Map Register Entry Bit 30
+Valid (PMR V)
+
+msb-p391-91
+
+bit<31>
+Name: Valid
+Mnemonic: PMR V
+Type: R/W, 0
+System software sets this bit when it loads a valid PFN into the PFN
+field of the PMR. The bit is used by the DWMBB during address
+translation to determine the validity of the PFN stored in the PMR.
+bit<30>
+Name: Page Map Register Entry Bit 30
+Mnemonic: PMRE_30
+Type: R/W, 0
+
+PMRE_30 is a read/write bit that is undefined in normal operation.
+Diagnostics use this bit to write an entire 32-bit page map register
+entry.
+
+3-96
+bits <29:0>
+
+DWMBB/A Module Registers
+Page Map Registers (PMRs)
+
+Name: Page Frame Number
+Mnemonic: PFN
+Type: R/W, 0
+
+This field stores a page frame number for address translation for
+mapping between the XMI and the VAXBI. When the DWMBB is in
+any of the address translation modes, system software must load a
+valid PFN entry into this field for the associated PMR of every VAXBI
+page it queues for transfer.
+
+How the VAXBI bits concatenate with the appropriate PFN bits to
+generate the required XMI address is shown in Table 3-13. Note that
+XMI A<39> (the I/O select bit) is always forced to zero.
+
+Table 3-13 Address Translation Bit Mapping (40-bit)
+
+Page Size XMI Address
+
+512 Bytes PFN<29:0> + VAXBI A<8:0> = XMI A<38:0> XMI A<29>=0
+4 Kbytes PFN<26:0> + VAXBI A<11:0> = XMI A<38:0> XMI A<29>=0
+8 Kbytes PFN<25:0> + VAXBI A<12:0> = XMI A<38:0> XMI A<29>=0
+
+3-97
+DWMBB/B Module Registers
+Control and Status Register (BCSR)
+
+Control and Status Register (BCSR)
+
+BCSR contains DWMBB/B module operational control and status bits.
+
+ADDRESS XMI nodespace base address +0000 0040
+
+33
+10
+
+543210
+
+MUST BE ZERO | || | | |
+
+VAXBI BAD —_
+VAXBI Interlock Read Failed Mask
+
+VAXBI Power-Up LED
+IBUS Parity Error Interrupt Mask
+Enable DWMBB Interrupts on the XMI
+
+msb-p113-89
+
+bit<31>
+
+Name: Enable DWMBB Interrupts
+Mnemonic: None
+Type: R/W, 0
+
+Enable DWMBB Interrupts, when set, enables the DWMBB to
+generate XMI interrupt requests in response to DWMBB-generated
+or VAXBI-generated interrupts. The appropriate interrupt mask bits
+must also be set for interrupts to be generated.
+
+bits <30:5>
+
+Name: Reserved
+Mnemonic: None
+Type: RO, 0
+
+Reserved; must be zero.
+
+bit<4>
+
+3-98
+
+Name: VAXBI BAD
+Mnemonic: Bl BAD
+Type: RO
+
+VAXBI BAD at power-up and node reset reflects the state of the
+
+BI BAD L line on the VAXBI. It is used by console initialization
+software and error-handling software to detect faulty VAXBI nodes.
+The assertion of BI BAD L on a VAXBI node results in the assertion of
+the XMI BAD line.
+bit<3>
+
+bit<2>
+
+bit<1>
+
+bit<0>
+
+DWMBB/B Module Registers
+Control and Status Register (BCSR)
+
+VAXBI BAD sets when BI BAD L deasserts to indicate that all VAXBI
+nodes have passed self-test, except for the DWMBB/B module, where it
+means that the BIIC passed its internal self-test.
+
+Name: Reserved
+Mnemonic: None
+Type: RO, 0
+
+Reserved; must be zero.
+
+Name: VAXBI Interlock Read Failed Mask
+Mnemonic: None
+Type: R/W, 0
+
+VAXBI Interlock Read Failed Mask, when set, causes the DWMBB to
+generate an error interrupt request if VAXBI Interlock Read Failed
+(BESR<2>) is set.
+
+Name: VAXBI Power-Up LED
+Mnemonic: None
+Type: R/W, 0
+
+VAXBI Power-Up LED is set by the XMI boot processor executing
+power-up code when the DWMBB power-up completes without error.
+When the VAXBI Power-Up LED bit sets, the self-test LED lights on
+the DWMBB/B module.
+
+The VAXBI Power-Up LED bit has no effect on the operation of the
+self-test LED on the DWMBB/A module.
+
+Name: IBUS Parity Error Interrupt Mask
+Mnemonic: None
+Type: R/W, 0
+
+IBUS Parity Error Interrupt Mask, when set, causes the DWMBB
+to generate an error interrupt request if DWMBB/B-Detected IBUS
+Parity Error (BESR<O>) is set.
+
+3-99
+DWMBB/B Module Registers
+Error Summary Register (BESR)
+
+Error Summary Register (BESR)
+
+The BESR contains status bits for errors detected by the DWMBB/B module.
+
+ADDRESS XMI nodespace base address +0000 0044
+3 11 111
+1 7 6 ; ; 1 ; 7 ; ; ; ; 210
+
+| MUST BE ZERO | || | |
+
+Interrupt Sent Status _
+DWMBB Interrupt—Pending Status
+VAXBI Interrupt-Pending =
+Multiple CPU a
+Command/Address Fetch 1
+Slave Sequencer Transaction Failed
+Master Sequencer Transaction Failed
+Illegal CPU Command
+VAXBI Interlock Read Failed —
+IDENT Error —
+DWMBB/B-Detected IBUS Parity Error —
+
+msb-p114-89
+
+bits <31:17>
+Name: Reserved
+Mnemonic: None
+Type: RO, 0
+Reserved; must be zero.
+bits <16:13>
+Name: Interrupt Sent Status
+Mnemonic: Sent
+Type: RO, 0
+
+The Interrupt Sent Status field corresponds to the 4-bit interrupt
+sent flops internal to the gate array, with BESR<16> corresponding
+to |PL<17>, BESR<15> corresponding to |PL<16>, and so on. The
+interrupt sent status flops and BSER<12:8> determine the current
+interrupt-pending status.
+
+3-100
+bit<12>
+
+bits <11:8>
+
+bit<7>
+
+bit<6>
+
+DWMBB/B Module Registers
+Error Summary Register (BESR)
+
+Name: DW MBB Interrupt-P ending Status
+Mnemonic: XBI INT PEND
+Type: RO, 0
+
+DWMBB Interrupt-Pending Status, when set, indicates that a
+DWMBB interrupt is pending.
+
+Name: VAXBI Interrupt-P ending Status
+Mnemonic: BR7-BR4
+Type: RO, 0
+
+The VAXBI I nterrupt-Pending Status field sets to indicate that one or
+more of the VAXBI interrupt-pending flip-flops is set. When asserted,
+they indicate that a VAXBI-generated interrupt targeting the DWMBB
+was successfully received and that an IDENT at the correct IPL on the
+XMI has not yet been received. This field is a direct read of the VAXBI
+interrupt-pending flip-flops, with BESR<11> corresponding to |PL<17>
+and BESR<8> corresponding to |PL<14>.
+
+Name: Multiple CPU Errors
+Mnemonic: MULT CPU ERR
+Type: R/W1C, 0
+
+Multiple CPU Errors sets when BESR<3> and BESR<0> were set
+during a previous fetch from the DWMBB/B module and a parity
+error is detected on the current fetch. Multiple CPU Errors does not
+set when both C/A and write data parity errors are detected. Such a
+condition is considered the same transaction.
+
+Name: Command/Address Fetch Failed
+Mnemonic: CAFF
+Type: RO, 0
+
+When both Command/Address F etch Failed and BESR<O>are set, the
+DWMBB/B module detected an IBUS parity error on the C/A fetch
+from the CPU C/A buffer.
+
+3-101
+DWMBB/B Module Registers
+Error Summary Register (BESR)
+
+bit<5>
+Name: Slave Sequencer Transaction Failed
+Mnemonic: None
+Type: RO, 0
+Slave Sequencer Transaction Failed, when set with BESR<0>,
+indicates that an IBUS parity error occurred while the slave sequencer
+had control of the |BUS during a read data fetch from the DWMBB/A
+module.
+
+bit<4>
+Name: Master Sequencer Transaction Failed
+Mnemonic: None
+Type: RO, 1
+Master Sequencer Transaction Failed sets with BESR<O> to indicate
+that an IBUS parity error occurred while the master sequencer had
+control of the |BUS and a C/A or write data fetch is executing.
+Master Sequencer Transaction Failed sets with every I/O transaction.
+It is NOT VALID unless BESR<O> is also set. The transactions that
+cause this error are l/O writes (C/A cycles only), |/O reads, and XMI
+IDENTs.
+
+bit<3>
+Name: Illegal CPU Command
+
+Mnemonic: None
+Type: R/W1C, 0
+
+I1legal CPU Command sets to indicate that an illegal CPU command
+was decoded by the DWMBB/B module. The error results in the
+master sequencer terminating the transaction and signaling the
+DWMBB/A module that the transaction failed. The DWMBB/A
+module then generates the appropriate error response on the XMI.
+The transactions that cause this error are|/O writes (C/A cycles only),
+1/O reads, and XMI IDENTs.
+
+3-102
+bit<2>
+
+bit<1>
+
+DWMBB/B Module Registers
+Error Summary Register (BESR)
+
+Name: VAXBI Interlock Read Failed
+Mnemonic: None
+Type: R/W1C, 0
+
+VAXBI Interlock Read Failed sets to indicate that a VAXBI-to-XMI
+memory Interlock Read operation failed to successfully complete on
+the VAXBI. When this error occurs, it is probable that the lock set in
+XMI memory will not be unlocked by the VAXBI device that issued
+the Interlock Read. Timeout Address Register data is used by the
+operating system to determine the locked address in XMI memory. The
+operating system can then clear the lock. Clearing VAXBI Interlock
+Read Failed also unlocks the Timeout Address Register.
+
+VAXBI Interlock Read Failed sets whenever a VAXBI Interlock Read
+command has been decoded and the summary EV code, Illegal CNF
+Received for Slave Data (ICRSD) is decoded during a VAXBI Interlock
+Read transaction. Setting BI Interlock Read Failed locks the contents
+of the Timeout Address Register. Writing a one to VAXBI Interlock
+Read Failed clears both the bit and its lock on the register.
+
+When VAXBI Interlock Read Failed is set with its corresponding mask
+bit, an error interrupt request is generated.
+
+Name: IDENT Error
+Mnemonic: IDENT ERR
+Type: R/W1C, 0
+
+IDENT Error sets to indicate that the DWMBB received an XMI
+IDENT transaction and no VAXBI nor DWMBB interrupt requests
+were pending at the IDENT transaction’s IPL. A set IDENT Error
+indicates an error condition on the XMI bus with multiple |IDENTs
+being issued on the XMI for the same interrupt transaction. (Only
+one XMI IDENT is issued on the XMI if a single interrupt targets
+multiple CPUs.) All other CPUs that are waiting for an XMI bus grant
+to issue their XMI IDENTs will cancel their IDENT transactions if
+they see an IDENT transaction that matches the node !ID and IPL
+of the IDENT that they are waiting toissue This error causes the
+DWMBB/B module to notifiy the DWMBB/A module that the |DENT
+failed. The DWMBB/A module then generates the appropriate error
+response. IDENT Error does not set on a passive release from the
+VAXBI.
+
+3-103
+DWMBB/B Module Registers
+Error Summary Register (BESR)
+
+bit<0>
+Name: DWMBB/B-Detected IBUS Parity Error
+Mnemonic: B IBUS PE
+Type: R/W1C, 0
+
+DWM BB/B-Detected IBUS Parity Error sets if the DWMBB/B module
+detects an IBUS parity error while fetching information from the
+DWMBB/A module. The setting of DWMBB/B-Detected IBUS Parity
+Error locks BESR<6:4> and, if the fetch was for DMA read return
+data, the Timeout Address Register is also locked. When this bit is
+cleared, BESR<6:4> and the Timeout Address Register are unlocked.
+If IBUS Parity Error Interrupt Mask (BCSR<O>) is set, an error
+interrupt is generated.
+
+3-104
+DWMBB/B Module Registers
+Interrupt Destination Register (BIDR)
+
+Interrupt Destination Register (BIDR)
+
+The Interrupt Destination Register is used in two ways: First the DWMBB
+uses the lower sixteen bits to identify which node is to receive an error/status
+interrupt. Second, diagnostics use the entire register to verify the data path
+integrity of the DWMBB/B module.
+
+ADDRESS XM! nodespace base address +0000 0048
+3 11
+1 65 0
+| Diagnostic Read/Write | Interrupt Destination
+msb-p115-89
+bits <31:0>
+Name: Diagnostic Read/Write
+
+Mnemonic: None
+Type: R/W, undefined
+
+The Diagnostic Read/Write field is used by diagnostics to verify much
+of the data path integrity of the DWMBB/B module gate array. The
+entire register is RW so the diagnostics can use the full 32-bit register
+for testing purposes.
+
+bits <15:0>
+
+Name: Interrupt Destination
+Mnemonic: None
+Type: R/W, 0
+
+The Interrupt Destination field determines the nodes on the XMI that
+are targeted by the DWMBB when it issues an interrupt transaction.
+Each bit in the 16-bit field corresponds to one of the 16 XMI nodes
+(only 14 nodes are used in VAX 6000 systems). When a bit is set to
+one, the selected node is the targeted node that the DWMBB will
+interrupt. Multiple bits can be set to interrupt as many XMI nodes as
+the user desires.
+
+3-105
+DWMBB/B Module Registers
+Timeout Address Register (BTIM)
+
+Timeout Address Register (BTIM)
+
+The Timeout Address Register is loaded each time a DMA command/address
+is latched off the VAXBI. BTIM locks when (1) a VAXBI-to-XMI memory
+Interlock Read fails, causing the VAXBI Interlock Read Failed bit (BESR <2>)
+to set, or (2) a VAXBI-to-XMI memory read-type fails, causing the IBUS Parity
+Error bit (BESR<O>) to be set by the DWMBB/B.
+
+ADDRESS
+
+bits <31:30>
+
+bits <29:0>
+
+3-106
+
+XMI nodespace base address +0000 004C
+
+3 2
+09 0
+
+| VAXBI DMA Failing Address
+
+L VAXBI DMA Failing Address Length
+msb-p116-89
+
+Name: VAXBI DMA Failing Address Length
+Mnemonic: None
+Type: RO
+
+VAXBI DMA Failing Address length contains the length of the
+received VAXBI-to-XMI transaction. The field is loaded on every
+DMA command/address cycle received by the DWMBB/B module from
+the IBUS. It locks if a failure is detected by the DWMBB/B module.
+
+Name: VAXBI DMA Failing Address
+Mnemonic: None
+Type: RO
+
+The VAXBI DMA Failing Address contains the longword physical
+address of the received VAXBI-to-XMI transaction. If no errors are
+detected, the register reads back the last VAXBI transaction. The
+register logically locks upon error and unlocks when that error clears.
+DWMBB/B Module Registers
+Vector Offset Register (BVOR)
+
+Vector Offset Register (BVOR)
+
+The Vector Offset Register contains a value that is concatenated with the
+VAXBI device-supplied vector, if bits<13:9> of the VAXBlI-supplied vector are
+equal to zero.
+
+ADDRESS XMI nodespace base address +0000 0050
+3 11
+1 65 9 8 0
+| MUST BE ZERO | | MUST BE ZERO
+
+DWMBB/B Vector Offset Register (VOR) _
+msb-p117-89
+
+bits <31:16>
+
+Name: Reserved
+Mnemonic: None
+Type: RO, 0
+
+Reserved; must be zero.
+
+bits <15:9>
+Name: DWMBB/B Vector Offset R egister
+
+Mnemonic: VOR
+Type: R/W, 0
+
+The Vector Offset Register field is a 7-bit register loaded by software
+upon system initialization. The BVOR contains a value that is
+concatenated with the VAXBI device-supplied vector, providing that
+bits <13:9> of the VAXBI-supplied vector are equal to zero, ensuring
+that multiple DWMBB/VAXBIs with the same devices on each bus will
+have a unique entry point into the SCB.
+
+bits <8:0>
+
+Name: Reserved
+Mnemonic: None
+Type: RO, 0
+
+Reserved; must be zero.
+
+3-107
+DWMBB/B Module Registers
+Vector Register (BVR)
+
+Vector Register (BVR)
+
+System software loads the BVR with the vector to be transmitted to the node
+responding to the DWMBB’'s interrupt request.
+
+ADDRESS XMI nodespace base address +0000 0054
+3 11
+1 65 210
+| MUST BE ZERO | DWMBB Vector | m8z
+msb-p118-89
+bits <31:16>
+Name: Reserved
+
+Mnemonic: None
+Type: RO, 0
+
+Reserved; must be zero.
+
+bits <15:2>
+Name: DWMBB Vector
+Mnemonic: None
+Type: R/W, 0
+The DWMBB Vector is transmitted to the XMI node that issued
+an IDENT when the DWMBB has a pending interrupt request
+that matches the interrupt source and IPL sent during the XMI
+IDENT transaction. This vector is NOT sent for any VAXBI-generated
+interrupts or BIIC interrupts due to error conditions.
+bits <1:0>
+
+Name: Reserved
+Mnemonic: None
+Type: RO, 0
+
+Reserved; must be zero.
+
+3-108
+DWMBB/B Module Registers
+Diagnostic Control Register 1 (BDCR1)
+
+Diagnostic Control Register 1 (BDCR1)
+
+BDCR1 is used by diagnostics to perform various diagnostic functions on the
+DWMBB/B module, ensuring that its hardware operates properly.
+
+ADDRESS XM! nodespace base address +0000 0058
+i 76543210
+| MUST BE ZERO | [o| | | [mez]
+
+DWMBB Flip Bit<29>
+
+Force BIIC Loopback Mode
+Force BCI Bad Parity
+
+DWMBB Flip Address FADDR Bit<1> —! | | |
+
+msb-p119-89
+
+bits <31:7>
+Name: Reserved
+Mnemonic: None
+Type: RO, 0
+Reserved; must be zero.
+bit<6>
+Name: DWMBB/B Flip Failing Address Bit<1>
+Mnemonic: B Flip FADDR 1
+Type: R/W, 0
+
+DWMBB/B Flip Failing Address Bit<1>, used with I/O Address Bit<2>,
+enables diagnostics to access and test all the data buffers in the
+DWMBB/A module's transaction register file. Combinations of these
+two bits allow the DWMBB/B module to send DMA loopback mode
+DMA write data to any one of the write data buffers, or to allow the
+DWMBB/B module to read any one of the read data buffers.
+
+3-109
+DWMBB/B Module Registers
+Diagnostic Control Register 1 (BDCR1)
+
+bit<5>
+Name: Reserved
+Mnemonic: None
+Type: RO, 0
+Reserved; must be zero.
+
+bit<4>
+Name: DWMBB/B Flip Address Bit<29>
+Mnemonic: B Flip A29
+Type: R/W, 0
+Setting DWMBB/B Flip Address Bit<29> inverts the state of
+Address<29> and BCI parity after the |/O C/A has been fetched
+and decoded by the DWMBB/B module. The new address, which
+now points to XMI memory space, is issued to the VAXBI. The
+DWMBB processes this transaction like any other VAXBI-initiated
+DMA longword transaction, allowing diagnostic programs executing
+on the XMI to issue an I/O transaction to the DWMBB, which then
+converts it into a DMA transaction.
+
+bit<3>
+Name: Force BIIC Loopback Mode
+Mnemonic: None
+Type: R/W, 0
+All requests to the master port of the BIIC become loopback requests
+whenever BIIC loopback mode is set. Thus the master sequencer can
+make loopback requests to access BIIC registers. The loopback mode
+prevents the BIIC from initiating VAXBI cycles to access the BIIC
+registers. When the BIIC is in BIIC loopback mode, it ignores the node
+1D portion of the address presented to it.
+
+bit<2>
+Name: Force BCI Bad Parity
+Mnemonic: None
+Type: R/W, 0
+When Force BCI Bad Parity is set, bad parity is forced onto the VAXBI
+during CPU C/A, CPU data cycles, and DMA read data cycles.
+
+bits <1:0>
+
+Name: Reserved
+Mnemonic: None
+Type: RO, 0
+
+Reserved; must be zero.
+
+3-110
+DWMBB/B Module Registers
+Reserved Register (BRSVD)
+
+Reserved Register (BRSVD)
+
+The Reserved Register is an undefined register that is reserved for future use.
+Reads to this register return UNDEFINED data with correct parity. Writes to
+this register appear to complete successfully.
+
+ADDRESS XMI nodespace base address +0000 005C
+3
+1 0
+| RESERVED
+msb-p120-89
+bits <31:0>
+Name: Reserved Register
+Mnemonic: BRSVD
+Type: Undefined
+
+The reserved register bits are reserved for future use.
+
+3-111
+VAXBI Registers
+Device Register (DTYPE)
+
+Device Register (DTYPE)
+
+The VAXBI Device Register is loaded during self-test by console code with the
+DWMBB VAXBI device type and by the revision select logic with the revision
+
+level.
+ADDRESS VAXBI nodespace base address +0000 0000
+3 11
+1 65 )
+| Device Revision | Device Type (210F)
+msb-p121-89
+bits <31:16>
+Name: Device Revision
+Mnemonic: DREV
+Type: R/W, 0
+Identifies the revision level of the device. The revision level is loaded
+by hardware during BCI DC LO. For revision H, the DREV field
+contains 7 (hex). There is no revision |. Starting with revision J, the
+DREV field reflects the letter revision of the module as follows:
+DWMBA/B Revision DREV (decimal) DREV (hex)
+J0 10 000A
+jl 10 000A
+KO 11 000B
+Kl 11 000B
+Z0 26 001A
+bits <15:0>
+Name: Device Type
+Mnemonic: DTYPE
+Type: R/W, 0
+
+Identifies the type of VAXBI node. The processor’s console code loads
+DTYPE with 210F (hex) after successful completion of self-test.
+
+3-112
+3.12
+
+DWMBB Adapter
+
+Error Handling
+
+The DWMBB detects errors on the XMI, the VAXBI, the IBUS, and
+in the page map register RAMs.
+
+DWMBB error handling accomplishes the following:
+e Captures error information for error analysis
+
+¢ Prevents errors from propagating by aborting error-causing
+transactions
+
+¢ Facilitates software recovery
+
+Error generation and checking is performed on the DWMBB, on both ports
+of the CPU, on DMA-A and DMA-B register files, and on the IBUS data
+path between the modules.
+
+A specific error is flagged in one of the two Error Summary Registers
+(AESR and BESR) so that errors can be traced by software and
+diagnostics. When an error occurs, the DWMBB locks its error and
+address registers to ensure that a subsequent transaction will not change
+any states in the DWMBB until software services the error condition(s).
+
+Even though an error causes the DWMBB/A module to issue a write error
+IVINTR, any pending DMA or CPU transactions that are error free are
+processed to completion, even if a previous transaction was halted due to
+an error.
+
+The DWMBB/B module can nullify the following transactions on the |BUS
+if it detects an error and if it is unable to prevent the transfer of that
+transaction on the |BUS:
+
+¢ DMA transactions
+¢ |/O read data
+e |DENT vectors
+
+The DWMBB/B module does not prevent the transfer on the IBUS but
+informs the DWMBB/A module that the transaction is "nullified." The
+DWMBB/A module then aborts the transaction and returns to an idle state
+ready to receive a new transaction. When this happens, the DWMBB/B
+module issues the necessary interrupts and logs the error.
+
+If the DWMBB/A module detects an error in a DMA cycle and the
+transaction is not nullified by the DWMBB/B module, the DWMBB/A
+module logs the error, initiates the appropriate error response, aborts
+the transaction, and returns to an idle state ready to receive a new
+transaction.
+
+3-113
+DWMBB Adapter
+
+3.12.1 Error Interrupts
+
+The DWMBB generates either Interrupts (INTRs) or Implied Vector
+Interrupts (I VINTRs) in response to detected errors. An INTR is generated
+at IPL 17 when INTRs are enabled. These INTRs are serviced before | PL
+17 interrupts originating from the VAXBI.
+
+The DWMBB/B module generates all INTRs. If the DWMBB/A module
+detects an error condition requiring an INTR and the appropriate
+interrupt enable bit is set, it asserts an interrupt error status flag on
+the IBUS. When the DWMBB/B module sees the assertion of this flag, it
+generates an INTR.
+
+The DWMBB/A module generates IVINTRs, if 1VINTRs are enabled,
+when it detects errors that have the potential to lose data, such as write
+transactions. These |VINTRs have the WRT ERROR INT bit set in the
+Type field and the target node specified in the Destination field.
+
+3.12.2. Error Command and Address Logging
+
+Table 3-14 lists the registers that log the command and address of
+transactions that fail and other error information needed for error
+analysis. The registers are unlocked when associated error bits are
+cleared.
+
+Table 3-14 Registers That Log Failing Address and Command
+
+Information
+
+Register Field Logged Bits Locked
+XFADR XMI Failing Address and Length <31:0>
+XFAER XMI Failing Address Extension, Command, and Mask <31:0>
+AREAR Responder Failing Address and Length <31:0>
+AESR Responder Failing Node ID and Command <25:16>
+ABEAR VAXBI Failing Address and Length <31:0>
+BTIM VAXBI DMA Failing Address and Length <31:0>
+
+3-114
+DWMBB Adapter
+
+3.12.3 Multiple Errors
+
+When an error is detected, the registers listed in Table 3-14 are locked and
+cannot be updated until the corresponding error bits have been cleared by
+an XMI commander node. If another error occurs before the first error is
+processed, a status bit is set to indicate the occurrence of multiple errors.
+The multiple error flags are Multiple Errors (AESR<14>) and Multiple
+CPU Errors (BESR</>).
+
+On power-up or node reset, the DWMBB defaults to generating only one
+
+outstanding DWMBB interrupt at a time even though multiple error bits
+may be set in its CSRs. Further INTRs are disabled until software clears
+all error bits in the CSRs.
+
+If Multiple Interrupt Enable (ACSR<3>) is set, the DWMBB issues an
+INTR for every error detected, regardless of the number of previous errors
+still logged in the CSRs.
+
+3.12.4 Address Translation Mode Errors
+
+When any address translation mode is enabled, the DWMBB checks for
+the following:
+
+¢ A valid VAXBI address
+¢ No detected uncorrectable ECC errors on the page map register data
+
+e A valid page frame number
+
+If any of these error conditions are detected and the DWMBB/B module
+does not nullify the DMA request on the IBUS, then the DWMBB/A
+
+module aborts the DMA request, sets the appropriate error bit(s) in the
+AESR, and logs the VAXBI address of the transaction that had the error.
+
+If the error is an uncorrectable ECC error, the ECC syndrome is logged.
+If the failed DMA transaction is a read, the DWMBB NO ACKs the
+transaction and generates an INTR if interrupts are enabled. If the
+failed DMA transaction is a write, the DWMBB generates an IVINTR
+if the Enable IVINTR Transactions bit (AIMR<31>) is set. No status
+information is transmitted back to the VAXBI node when a DMA write
+fails, since writes are performed as disconnected writes.
+
+A correctable ECC error detected during address translation is not a fatal
+error. That is, the PMR data in error is corrected, and the transaction
+completes. The DWMBB logs the error, the syndrome, and the VAXBI
+address of the node generating the transaction. If the appropriate
+interrupt enable bit is set in the AIMR, an INTR is also generated.
+
+3-115
+DWMBB Adapter
+
+3.12.4.1 Invalid VAXBI Address
+An invalid VAXBI address error can occur at any time (while the DWMBB
+
+is in DWMBA compatibility mode as well as in the address translation
+modes).
+
+The DWMBB/A module checks the appropriate VAXBI address bits (as
+shown in Table 3-15) to determine the validity of the address during a
+DMA read or write transaction. These address bits must be zero to be
+valid. The following occurs:
+
+« The DWMBB/A module:
+- Sets Invalid VAXBI Address (AESR<8>)
+- Aborts the DMA request
+- Logs the invalid VAXBI address in ABEAR
+
+- Generates an INTR if Interrupt on Invalid VAXBI Address
+(AIMR<8>) is set
+
+- Generates an IVINTR if the failed DMA transaction is a write and
+Enable |VINTR Transactions (AIMR<31>) is set
+
+Table 3-15 VAXBI Valid Address Check
+
+Address Bit(s)
+
+Operating Mode (MBZ)
+
+DWMBA compatibility (30-bit VAX address) VAXBI A<29>
+
+40-bit VAX address translation VAXBI A<29:25>
+
+40-bit address translation using 4-Kbyte pages VAXBI A<29:28>
+
+40-bit address translation using 8-Kbyte pages VAXBI A<29>
+3.12.4.2 Invalid PFN
+
+The valid bit of the desired page frame number is checked during address
+translation of the DMA command. If the valid bit is not set, meaning that
+the PFN is not valid, then:
+
+« The DWMBB/A module does the following if Invalid PFN (AESR<11>)
+is set:
+
+- Aborts the DMA request
+- Logs the VAXBI address in ABEAR
+
+- Generates an INTR if Interrupt on Invalid PFN (AIMR<11>) is
+set
+
+- Generates an IVINTR if the DMA transaction was a write and
+Enable |VINTR Transactions (AIMR<31>) is set
+
+3-116
+DWMBB Adapter
+
+ECC Errors on PMR Data During DMA Address Translation
+The DWMBB/A module uses ECC to determine if there is an error on the
+data being read from the PMR. These ECC errors can be correctable or
+
+If an uncorrectable ECC error is detected and the DWMBB/B module does
+not nullify the DMA transaction on the |BUS, the DMA Uncorrectable
+ECC Error bit (AESR<9>) is set and the DWMBB:
+
+e Aborts the DMA transaction
+e« Logs the ECC syndrome in ACSR<28:17>
+e Logs the VAXBI address in ABEAR
+
+¢ Generates an INTR if Interrupt on Uncorrectable ECC Error
+
+¢ Generates an IVINTR if the DMA transaction was a write and Enable
+IVINTR Transactions (AIMR<31>) is set
+
+If the uncorrectable ECC error is detected while translating a DMA read
+address, the DWMBB NO ACKs the transaction.
+
+3.12.4.3
+uncorrectable.
+3.12.4.3.1 Uncorrectable ECC Errors
+(AIMR<Q9>) is set
+3.12.4.3.2 Correctable ECC Errors
+
+If a correctable ECC error is detected on the PMR data during a DMA
+address translation, the corrected PMR data is used to complete the DMA
+transaction and the DWMBB performs the following:
+
+e Sets DMA Correctable ECC Error (AESR<10>)
+e« Logs the ECC syndrome in ACSR<28:17>
+e Logs the VAXBI address in ABEAR
+
+* Generates an INTR if Interrupt on Correctable ECC Error (AlIMR<LO>)
+is set
+
+3-117
+DWMBB Adapter
+
+3.12.4.4 ECC Errors on PMR Data During I/O Reads to PMR
+The DWMBB/A module uses ECC to determine if there is an error on the
+data being read from the PMR. These ECC errors can be correctable or
+uncorrectable.
+
+3.12.4,4.1 Uncorrectable ECC Errors
+If an uncorrectable ECC error is found, the DWMBB does the following:
+
+¢ Returns an RER and the corrupted read data with good parity to the
+requesting XMI commander
+
+¢ Sets PMR Uncorrectable ECC Error (AESR<12>)
+e« Logs the ECC syndrome in ACSR<28:17>
+e Logs the address of the |/O command in AREAR
+
+¢ Generates an INTR if Interrupt on Uncorrectable ECC Error
+(AIMR<Q9>) is set
+
+3.12.4.4.2 Correctable ECC Errors
+If a correctable ECC error is detected on the PMR data during an I/O read,
+the DWMBB does the following:
+
+e Returns the corrected data with a CRD function code to the requesting
+XMI commander
+
+e Sets PMR Correctable ECC Error (AESR<13>)
+e« Logs the ECC syndrome in ACSR<28:17>
+e Logs the 1/O command address in AREAR
+
+* Generates an INTR if Interrupt on Correctable ECC Error (AlIMR<LO>)
+is set
+
+3-118
+DWMBB Adapter
+
+3.12.5 IBUS Parity Errors
+
+The DWMBB detects IBUS parity errors on all cycles.
+
+The DWMBB/A module detects |IBUS parity errors on the following cycles:
+¢ DMA write C/A or INTR C/A
+
+« DMA write data
+
+« DMA read C/A
+
+e 1/O read data or IDENT vector
+
+The DWMBB/B module detects |BUS parity errors on the following cycles:
+« DMA read data
+
+e« 1/0 write C/A
+
+e 1/0 write data
+
+e 1/O read or IDENT C/A
+
+3.12.5.1
+
+DMA Write C/A or INTR C/A IBUS Parity Error
+
+If an IBUS parity error is detected during a DMA write cycle or anINTR
+C/A cycle and the DWMBB/B module does not nullify the transaction, the
+DWMBB/A module does the following:
+
+¢« Sets either |IBUS DMA-A C/A Parity Error (AESR<3>) or IBUS DMA-B
+C/A Parity Error (AESR<1>), as appropriate
+
+e« Logs the VAXBI address of the DMA transaction in ABEAR<29:0>
+e Aborts the transaction
+
+¢ Generates an IVINTR if Enable |VINTR Transactions (AIMR<31>) is
+set
+
+¢ Generates an INTR if either INTR DMA-A C/A Parity Error
+(AIMR<3>) or INTR DMA-B C/A Parity Error (AIMR<1>), as
+appropriate, is set
+
+3.12.5.2
+
+DMA Write Data IBUS Parity Error
+
+If an IBUS parity error is detected on DMA write data during a DMA write
+data cycle and the DWMBB/B module does not nullify the transaction, the
+DWMBB/A module does the following:
+
+e« Sets either IBUS DMA-A Data Parity Error (AESR<4>) or IBUS
+DMA-B Data Parity Error (AESR<2>), as appropriate
+
+e« Logs the VAXBI address of the DMA transaction in ABEAR<29:0>
+e Aborts the transaction
+
+¢ Generates an IVINTR if Enable |VINTR Transactions (AIMR<31>) is
+set
+
+3-119
+DWMBB Adapter
+
+¢« Generates an INTR if either INTR DMA-A Data Parity Error
+(AlIMR<4>) or INTR DMA-B Data Parity Error (AIMR<2>), as
+appropriate, is set
+
+3.12.5.3 DMA Read C/A IBUS Parity Error
+If an IBUS parity error is detected on the Command/Address during
+a DMA read cycle and the DWMBB/B module does not nullify the
+transaction, the DWMBB/A module does the following:
+
+¢« Sets either |IBUS DMA-A C/A Parity Error (AESR<3>) or IBUS DMA-B
+C/A Parity Error (AESR<1>), as appropriate
+
+e« Logs the VAXBI address of the DMA transaction in ABEAR<29:0>
+e Aborts the transaction
+e Returns a NO ACK to the VAXBI
+
+¢ Generates an INTR if either INTR DMA-A C/A Parity Error
+(AIMR<3>) or INTR DMA-B C/A Parity Error (AIMR<1>), as
+appropriate, is set
+
+¢ Generates an IVINTR if Enable |VINTR Transactions (AIMR<31>) is
+set
+
+3.12.5.4 1/0 Read Data or IDENT Vector IBUS Parity Error
+If an IBUS parity error is detected when I/O read data or an IDENT vector
+is transferred over the IBUS and the DWMBB/B module does not nullify
+the transaction, the DWMBB/A module does the following:
+
+« Sets |IBUS I/O Read Data Parity Error (AESR<0>)
+e Logs the address of the 1/O command in AREAR<29:0>
+
+¢ Returns an RER and the corrupted I/O read data, with good parity, on
+the XMI for an I/O read data parity error
+
+¢ Returns a GRDO and the contents of the Return Vector Register
+(ARVR) to the requesting XMI commander node for a parity error on
+an IDENT vector, unless Return Vector Disable (ACSR<1>) is set
+
+e Returns an RER to the requesting XMI commander node for a parity
+error on an IDENT vector if Return Vector Disable (ACSR<1>) is set
+
+¢« Generates an INTR if Interrupt on IBUS I/O Read Data Parity Error
+(AIMR<O>) is set
+
+3.12.5.5 DMA Read Data IBUS Parity Error
+If an IBUS parity error is detected on the read data during a DMA read
+cycle, the DWMBB/B module does the following:
+
+« Sets DWMBB/B-Detected IBUS Parity Error (BESR<O>)
+« Sets Slave Sequencer Transaction Failed (BESR<5>)
+
+¢ Sets VAXBI Interlock Read Failed (BESR<2>) for DMA Interlock
+Reads only
+
+* Generates an INTR if Enable DWMBB Interrupts (BCSR<31>) is set
+
+3-120
+DWMBB Adapter
+
+¢ Generates an IVINTR if Enable |VINTR Transactions (AIMR<31>) is
+
+/O Write C/A IBUS Parity Error
+If an IBUS parity error is detected by the DWMBB/B module during an
+1/O write C/A cycle, the DWMBB/B module does the following:
+
+« Sets DWMBB/B-Detected IBUS Parity Error (BESR<O>)
+¢ Sets Command/Address F etch Failed (BESR<6>)
+« Sets Master Sequencer Transaction Failed (BESR<4>)
+
+¢ Informs the DWMBB/A module that the |/O transaction failed
+
+The DWMBB/A module then does the following:
+
+e Sets I/O Write Failure (AESR<6>)
+
+e Logs the address of the |/O command in AREAR<29:0>
+
+¢ Generates an IVINTR if Enable |VINTR Transactions (AIMR<31>) is
+
+/O Write Data IBUS Parity Error
+If an IBUS parity error is detected on I/O write data during an I/O write
+data cycle by the DWMBB/B module, the DWMBB/B module does the
+
+« Sets DWMBB/B-Detected IBUS Parity Error (BESR<O>)
+« Sets Master Sequencer Transaction Failed (BESR<4>)
+
+¢ Informs the DWMBB/A module that the |/O transaction failed
+
+The DWMBB/A module then does the following:
+
+e Sets I/O Write Failure (AESR<6>)
+
+e Logs the address of the |/O command in AREAR<29:0>
+
+¢ Generates an IVINTR if Enable |VINTR Transactions (AIMR<31>) is
+
+set
+3.12.5.6
+¢ Aborts the transaction
+set
+3.12.5.7
+following:
+¢ Aborts the transaction
+set
+3.12.5.8
+
+I/O Read C/A IBUS Parity Error
+If an IBUS parity error is detected by the DWMBB/B module during an
+1/0 read C/A cycle, the DWMBB/B module does the following:
+
+« Sets DWMBB/B-Detected IBUS Parity Error (BESR<O>)
+
+e Sets Command/Address F etch Failed (BESR<6>)
+
+« Sets Master Sequencer Transaction Failed (BESR<4>)
+
+e Aborts the transaction
+
+e Informs the DWMBB/A module that the I/O transaction failed
+
+The DWMBB/A module then returns an RER to the requesting XMI node.
+
+3-121
+DWMBB Adapter
+
+3.12.5.9 IDENT IBUS Parity Error
+If the DWMBB/B module detects an IBUS parity error during an IDENT
+cycle, then it does the following:
+
+« Sets DWMBB/B-Detected IBUS Parity Error (BESR<O>)
+
+e Sets Command/Address F etch Failed (BESR<6>)
+
+« Sets Master Sequencer Transaction Failed (BESR<4>)
+
+e Aborts the transaction
+
+e Informs the DWMBB/A module that the I/O transaction failed
+
+The DWMBB/A module then returns the contents of ARVR to the
+requesting XMI node, unless Return Vector Disable (ACSR<1>) is set.
+If Return Vector Disable is set and the DWMBB/B module had detected
+the IBUS parity error on an IDENT C/A cycle, the DWMBB/A module
+returns an RER to the requesting node.
+
+3.12.5.10 Undecodable I/O C/A with no IBUS Parity Error Detected
+If a reserved or illegal command is decoded and DWMBB/B-Detected
+IBUS Parity Error (BESR<O>) is not set, the DWMBB/B module does the
+following:
+
+¢ Sets Illegal 1/O Command (BESR<3>)
+¢ Aborts the transaction
+¢ Informs the DWMBB/A module that the |/O transaction failed
+
+The DWMBB/A module then does the following if its "I/O Read Flag" is not
+Set:
+
+e Sets I/O Write Failure (AESR<6>)
+e Logs the address of the 1/O command in AREAR<29:0>
+
+¢ Generates an IVINTR if Enable |VINTR Transactions (AIMR<31>) is
+set
+
+The DWMBB/A module returns an RER to the requesting XMI commander
+node, if its "I/O Read Flag" is set.
+
+3-122
+DWMBB Adapter
+
+3.12.5.11
+
+Undecodable DMA C/A with no IBUS Parity Error Detected
+If all the following occur,
+
+« A DMA CAA cycle is loaded into the DWMBB/A module.
+
+¢« The command field is undecodable.
+
+¢ No parity error is detected.
+
+« The DWMBB/B module does not nullify the DMA transaction.
+
+The DWMBB/A module sets Internal Error (AESR</>), causing an
+IVINTR to be issued, if 1VINTRs are enabled, and the DMA address is
+logged in ABEAR<29:0>.
+
+If the DWMBB/B module nullifies the transaction, the appropriate error
+bits are set in the DWMBB/B module's control and status registers and
+the DWMBB/B module generates an INTR, if INTRs are enabled.
+
+3.12.5,12
+
+Undecodable DMA C/A with an IBUS Parity Error Detected
+If all the following occur,
+
+« A DMA CAA cycle is loaded into the DWMBB/A module.
+¢« The command field is undecodable.
+
+¢ A parity error is detected.
+
+« The DWMBB/B module does not nullify the transaction.
+
+The DWMBB/A module sets either |BUS DMA-A C/A Parity Error
+(AESR<3>) or IBUS DMA-B C/A Parity Error (AESR<1>), as appropriate,
+logs the VAXBI address in ABEAR<29:0>, and issues an IVINTR, if
+IVINTRs are enabled.
+
+If the DWMBB/B module nullifies the transaction, the appropriate error
+bits are set in the DWMBB/B module's control and status registers and
+the DWMBB/B module generates an INTR, if INTRs are enabled.
+
+3-123
+3.12.6
+
+DWMBB Adapter
+
+XMI Errors
+
+Table 3-16 lists the error bits and their descriptions for XMI-detected
+errors that the DWMBB sets when the error occurs.
+
+Table 3-16 XMI Error Bits
+
+Bit Location Description
+
+Transaction Timeout (TTO) XBER<13> Sets when a DWMBB-initiated DMA transaction times out
+waiting for a response from a responder node, waiting to get an
+XMI grant, or until the retry limit is reached. Once TTO sets, the
+DMA transaction aborts and XMI error bits latch.
+
+Command NO ACK (CNAK) XBER<15> Sets if the DMA transaction times out during an attempted
+XMI C/A cycle. Examples of cases that cause CNAK to set
+include the DWMBB trying to access nonexistent memory or the
+responder node finding a parity error in the C/A cycle.
+
+Read Error Response (RER) XBER<16> Sets if the DWMBB receives an RER from the responding XMI
+memory node.
+
+Read Sequence Error (RSE) XBER<17> Sets when the read data received by the DWMBB has data
+cycles missing, if the data cycles are notin the proper sequence,
+or if the DWMBB detects a parity error in a read data cycle.
+
+Write Data NO ACK XBER<19> Sets if the write data is NO ACKed by the XMI memory node,
+
+(WDNAK) which could be caused by a parity error on the XMI. The
+DWMBB continues to retry the DMA write until it completes
+successfully or TTO sets.
+
+Read/IDENT Data NO ACK XBER<21> Sets if the read data of an I/O read or IDENT transaction is NO
+
+(RIDNAK) ACKed by the XMI commander node.
+
+Write Sequence Error(WSE) XBER<22> Sets if write data is missing or the DWMBB detects an XMI
+parity error on the write data cycle.
+
+Parity Error (PE) XBER<23> Sets if a parity error is detected during any XMI cycle, including
+null cycles, for any node on the XMI, not just this DWMBB.
+
+Inconsistent Parity Error (IPE) XBER<24> Sets if a parity error is detected during an XMI cycle that is
+ACKed.
+
+Corrected Confirmation (CC) XBER<27> Sets if a single-bit error is detected and corrected on XMI
+CNF<2:0>. CC is used as a performance monitor for the system
+but does not affect DWMBB performance.
+
+Error Summary (ES) XBER<31> Sets if any of the above error bits set.
+
+3-124
+DWMBB Adapter
+
+The DWMBB operates as an XMI commander during a DMA write
+transaction. It starts a retry counter as it begins executing the DMA
+write by arbitrating for the XMI. Errors encountered while transmitting
+the DMA write cause retries until it completes successfully or the retry
+counter times out, which causes the DMA write to be considered a failure.
+
+If an error is detected during the C/A cycle of the DMA write transaction,
+TTO and CNAK set as appropriate for that error. An IVINTR transaction
+is generated if Enable |VINTR Transactions (AlIMR<31>) is set. An INTR
+transaction is generated if the corresponding interrupt enable bits are set
+
+The DWMBB operates as an XMI commander during a DMA read
+transaction. It starts a retry counter as it begins executing the DMA
+read by arbitrating for the XMI. Errors encountered while transmitting
+the DMA read cause retries until it completes successfully or the retry
+counter times out, which causes the DMA read to be considered a failure.
+
+If an error is detected during the C/A cycle of the DMA read transaction,
+TTO and CNAK set as appropriate for that error. The DWMBB/A module
+informs the DWMBB/B module that the DMA read failed, and the VAXBI
+node is NO ACKed. An INTR transaction is generated if the corresponding
+interrupt enable bits are set in AIMR.
+
+The DWMBB operates as an XMI commander during a DMA write
+transaction. It starts a retry counter as it begins executing the DMA
+write by arbitrating for the XMI. Errors encountered while transmitting
+the DMA write data cause retries until it completes successfully or the
+retry counter times out, which causes the DMA write to be considered a
+
+If an error is detected during a data cycle of the DMA write transaction,
+TTO and WDNAK set as appropriate for that error. An IVINTR
+transaction is generated if Enable |VINTR Transactions (AIMR<31>)
+
+is set. An INTR transaction is generated if the corresponding interrupt
+enable bits are set in AIMR.
+
+3.12.6.1 DMA Write C/A XMI Error
+in AIMR.
+
+3.12.6.2 DMA Read C/A XMI Error
+
+3.12.6.3 DMA Write Data XMI Error
+failure.
+
+3.12.6.4 DMA Read Data XMI Error
+
+The DWMBB operates as an XMI commander during a DMA read
+transaction. It starts a retry counter as it begins executing the DMA
+read by arbitrating for the XMI.
+
+If an error is detected while receiving a data cycle for the DMA read
+transaction, PE, NRR, RER, RSE, and TTO set as appropriate for that
+error. The DWMBB/A module does not retry the DMA read transaction
+when errors are detected in the read data cycle. The DMA read is
+considered a failure if the read data is in error or is not returned within
+the timeout window. The DWMBB/A module informs the DWMBB/B
+module that the DMA read failed, and the VAXBI node is NO ACKed. An
+INTR transaction is generated if the corresponding interrupt enable bits
+are set in AIMR.
+
+3-125
+DWMBB Adapter
+
+3.12.6.5 Parity Errors on the XMI
+The DWMBB sets PE whenever it detects a parity error on an XMI cycle
+and sets IPE whenever it detects a parity error on an XMI cycle that is
+ACKed. If a parity error is detected on the XMI during an I/O write C/A,
+1/O read C/A, I/O write data, or an IDENT cycle, the transaction is NO
+ACKed and PE set. An INTR is generated if Interrupt on Parity Error
+(AIMR<23>) is set.
+
+If a parity error is detected on returning DMA quadword read data, the
+read is NO ACKed and the DMA quadword read eventually fails by timing
+out. TTO, NRR, and PE set and an INTR is generated if the appropriate
+AIMR bits are enabled.
+
+If a parity error is detected on the first quadword of a DMA octaword
+read request and the second read data quadword has no errors, the first
+quadword is NO ACKed, the second quadword is ACKed, RSE and PE set,
+and the read fails. An INTR is generated if the appropriate AlIMR bits are
+enabled.
+
+If a parity error is detected on the second quadword, or both quadwords, of
+a DMA octaword read request, the quadwords with parity errors are NO
+ACKed and the DMA transaction times out. TTO, NRR, and PE set and
+an INTR is generated if the appropriate AIMR bits are enabled.
+
+3.12.6.6 1/0 Read Data and IDENT Vector Errors on the XMI
+The DWMBB is an XMI responder during data cycles of |/O read and
+IDENT transactions. If an error is detected at the XMI commander node
+during a read data cycle of either of these transactions, the commander
+NO ACKs the data, setting RIDNAK and causing the address of the I/O
+transaction to be logged in AREAR<29:0>. An INTR is generated if INTR
+RIDNAK (AIMR<21>) is set.
+
+3.12.6.7 /O Write Data Error on the XMI
+The DWMBB is an XMI responder during data cycles of I/O write
+transactions. If an error is detected during a write data cycle, the
+following happen:
+
+¢ WSE sets for a write sequence error or PE sets for a parity error.
+¢« The write data cycleis NO ACKed by the DWMBB.
+e Thel/O address is logged in AREAR<29:0>if WSE is set.
+
+e An INTR is generated if the interrupt enable bits for either of these
+errors are set in AIMR.
+
+3.12.6.8 LOC Response on DMA Read Data
+When the DWMBB receives a LOC response in reply to either an
+Interlock Read or a Read transaction, it returns a retry to the VAXBI.
+The transaction is assumed to be successful. No error bits are set, and no
+interrupts are generated.
+
+3-126
+DWMBB Adapter
+
+3.12.7 VAXBIErrors
+
+VAXBI errors originate on either a VAXBI device or the VAXBI bus. These
+errors are detected by the DWMBB/B module's BIIC and by other VAXBI
+devices. Error status bits are set in the BIIC’s Bus Error Register (BER).
+
+If a failure is detected during an I/O write transaction on the VAXBI, it
+is considered a disconnected write The DWMBB/B module informs the
+DWMBB/A module that the I/O write failed, causing |/O Write Failure
+(AESR<6>) to set, the I/O address to be logged in AREAR<29:0>, and an
+IVINTR to be generated if enabled in AIMR.
+
+If a failure is detected during an I/O read transaction on the VAXBI, the
+DWMBB/B module informs the DWMBB/A module that the I/O read failed
+and an INTR is generated if enabled.
+
+If a VAXBI failure during a DMA write transaction is detected by the BIIC
+in time for it to NO ACK the issuing VAXBI node, the DMA write is not
+considered a disconnected write and no IVINTR is generated but an INTR
+is generated if Interrupt on I/O Write Fail (AIMR<6>) is set. If the BIIC
+does not detect the failure in time to NO ACK the transmitting node, the
+DMA write is considered a disconnected write, and an |VINTR is issued by
+the DWMBB/A module if |!VINTRs are enabled.
+
+If the BIIC detects a VAXBI failure during a DMA read transaction, an
+INTR is generated by the DWMBB/B module and the transmitting VAXBI
+node is NO ACKed.
+
+Other VAXBI errors are handled conventionally.
+
+3-127
+DWMBB Adapter
+
+3.12.8 Miscellaneous Errors
+
+3-128
+
+These errors originate on the control logic and during DWMBB operation
+but do not pertain to the data paths.
+
+The BCI AC LO L signal asserts to warn of an impending power fail on the
+VAXBI. This sets BCI AC LO (AESR<5>), causing the DWMBB to generate
+an IVINTR on the XMI if Enable |VINTR Transactions (AlIMR<31>) is set.
+The DWMBB completes any current transaction in progress and stops
+processing further transactions.
+
+Internal Error (AESR</>) sets if the DWMBB/A module's gate array
+control logic reaches an illogical state. When Internal Error sets, the
+DWMBB generates an IVINTR on the XMI if Enable |VINTR Transactions
+(AlIMR<31>) is set, aborts any transaction in progress, and returns to an
+idle state to receive further requests.
+
+The following conditions set Internal Error:
+
+¢« A state machine in the DWMBB/A module's gate array reaches an
+
+¢ A parity error is detected internal to the gate array on the transfer of
+PMR write data for a PMR write request. This means that the PMR
+location's data is corrupt and I/O Write Fail (AESR<6>) also sets.
+
+¢ A parity error is detected on the transfer of write data for a loopback
+write command. This also causes the loopback write transaction to
+abort and |/O Write Fail (AESR<6>) to set.
+
+e A parity error is detected on the return of DMA read data that is
+looped back as CPU read data during loopback mode. This also causes
+the loopback read transaction to abort.
+
+3.12.8.1 Impending Power Fail
+3.12.8.2 Internal Errors
+
+illogical state.
+3.12.8.3
+
+PMR Initialization Inhibit Error
+
+PMR control logic requires an 8.4-ms period for the PMRs to initialize
+after a power-up or an XMI node reset. During this time, PMR Ready
+(ACSR<29>) clears to prevent access of the PMRs from the XMI and the
+VAXBI, disabling address translation. All 1/O references to the PMRs are
+NO ACKed while PMR Ready is clear.
+
+System software must ensure that hardware has set PMR Ready and
+that the PMRs are properly set up before address translation is enabled.
+Otherwise, Invalid PFN Entry (AESR<11>) and/or either Uncorrectable
+PMR ECC Error (AESR<1L2>) or Correctable PMR ECC Error (AESR<13>)
+are set if address translation is enabled and a DMA request is received
+from the DWMBB/B module.
+DWMBB Adapter
+
+3.12.8.4
+
+DMA Read Data Parity Error during DWMBB/A Module Loopback
+
+If an XMI parity error is detected on DMA read data during a loopback
+mode, PE and either RSE, NRR, or TTO set. An RER is returned to the
+originating XMI node and INTRs are generated if the appropriate enable
+bits in AIMR are set.
+
+3.12.8.5
+
+Cable OK Error
+
+Cable OK (AESR<31>) sets to indicate that all four cables connecting the
+DWMBB/A module to the DWMBB/B module are correctly installed and
+that the DWMBB/B module is receiving DC power. Otherwise, the bit does
+not set.
+
+When Cable OK is not set, the DWMBB/A module NO ACKs all I/O
+references to either the DWMBB/B module registers or VAXBI |/O space.
+1/O references to DWMBB/A module register space are not affected by the
+state of Cable OK.
+
+3-129
+3.13
+
+DWMBB Adapter
+
+DWMBB Initialization
+
+3-130
+
+This section discusses the DWMBB initialization.
+
+The four ways to reset the DWMBB are:
+
+¢ Normal Power-Up—When the system is powered up, XMI AC LOL
+and XMI DC LO L are sequenced so that all XMI nodes are reset.
+
+e System Reset—The XMI emulates a power-up sequence by asserting
+the XMI RESET L line, causing the power supply to sequence XMI AC
+LOL and XMI DC LOL asin a "real" power-up. The XMI does not
+differentiate between a "real" power-up and a system reset.
+
+¢ Console INITIALIZE command—The console INITIALIZE command
+generates a system reset if no argument is supplied to the command.
+
+¢ Node Reset—A DWMBB is "node reset" by setting its Node Reset
+(XBER<30>) bit. The differences between the node reset and a system
+reset are as follows:
+
+— XMI AC LOL is not sequenced during node reset.
+— VAXBI "self-test" is not run during node reset.
+
+When initialized, the DWMBB performs as follows:
+
+e Any transaction currently in progress is aborted.
+
+e« All DWMBB logic resets to a Known state.
+
+¢ The page map registers are cleared.
+
+« The DWMBB/B module sequences the BI AC LO and BI DC LO
+signals, causing each VAXBI node to reset its logic.
+
+A reset originating on the VAXBI by some node other than the DWMBB/B
+module causes an XMI reset, allowing various VAXBI devices to remotely
+boot the system.
+
+If the DWMBB/B module and the VAXBI subsystem are powered down,
+the DWMBB/A module and the XMI are unaffected. However, operations
+involving the DWMBB/B module will not complete. Any attempted |/O
+write transaction sets I/O Write Failure (ASER<6>), causing |VINTRs, if
+enabled.
+
+After initialization the DWMBB default operating mode is the DWMBA
+compatibility mode. The following occurs during this mode:
+
+¢« XMI timeouts are enabled with a default of 14-15 ms.
+¢ DWMBB window space is determined by the node ID.
+
+e Address translation is disabled.
+DWMBB Adapter
+
+Software, once in DWMBA compatibility mode, loads the appropriate
+registers for enabling interrupts and DMA transfers to/from memory.
+Software can also change the operating mode to one of the address
+
+translation modes.
+
+3.13.1 DWMBB/A Module Initialization Sequence
+
+When the DWMBB/A module detects a reset condition, it does the
+
+following:
+
+¢ Aborts any transaction in progress.
+
+e Sequences a total initialization of the PMRs by writing all 32 bits of
+the 64 K PMRs to zero and NO ACKs any I/O address targeting a
+PMR while the initialization is in progress. This takes approximately
+
+8.4 ms.
+
+e Resets all control logic and registers to their default values, as shown
+in Table 3-17.
+
+Table 3-17 DWMBB/A Register Default Values
+
+Location Name Status Value
+
+XBER<2> XMI Timeout Enabled 0
+
+AUTLR <23:20> XMI Timeout Limit - 14 - 15 ms
+
+ACSR<8> XMI Lockout Response Enabled 1
+
+ACSR</7> XMI Lockout Assert Enabled 1
+
+AUTLR <31:28> XMI Lockout Limit - 4 IREADs
+
+AUTLR <27:24> Lockout Deassertion Timer - 2 - 3ms
+
+ACSR<4> Responder Arbitration Disabled 0
+Request
+
+ACSR<1> Return Vector Disable Disabled 0
+
+ACSR<5> VAXBI Window Space Enable Disabled 0
+
+ACSR<9> Short Timeout Enable Disabled 0
+
+ADG1<31:0> Diagnostic Options Disabled 0
+
+AIMR<31:0> DWMBB/A-Detected Error Disabled 0
+Interrupts
+
+AUTLR<19:18> Address Translation Disabled 0
+
+3.13.2 DWMBB/A Module Gate Array Control Reset
+
+When the Control Reset (ACSR<30>) bit is set, a partial node reset is
+initiated, allowing the DWMBB/A module's CSRs and PMRs to remain
+unchanged while all control logic in the gate array and all logic on the
+DWMBB/B module, including the VAXBI, initialize to the power-up state.
+Any pending XMI I/O requests, VAXBI DMA writes, or INTR requests
+
+3-131
+DWMBB Adapter
+
+are lost, permitting the reading of CSRs, which might help determine the
+cause of an error. Control Reset is a diagnostic feature that is not to be
+used in normal operation.
+
+3.13.3 DWMBB/B Module Initialization Sequence
+
+When the DWMBB/B module detects a reset condition, it does the
+following:
+
+e Aborts any transactions in progress
+e Sets all DWMBB/B module control logic and registers to their default
+values, as shown in Table 3-18
+
+Table 3-18 DWMBB/B Module Register Default Values
+
+Location Option Status Value
+
+BCSR<31:0> DWMBB/B-Detected Error Disabled 0
+Interrupts
+
+BDCR1<31:0> Diagnostic Options Disabled 0
+
+3-132
+3.14
+
+DWMBB Adapter
+
+Diagnostic Features
+
+The DWMBB diagnostic features provide the capability to observe,
+test, and verify logic without the use of test equipment, such as
+external loopback connectors. The following sections describe and
+explain these features.
+
+Figure 3-14 DWMBB Loopbacks
+
+DWMBB/A MODULE DWMBB/B MODULE
+Z\ IBUS VAXBI Ln
+J CORNER
+X Xia MODULE MASTER (BIIC) V
+| SEQUENCERS A x
+y y B
+«>| ¢ |
+B ie) Y v v
+U R
+S N PMRs MODULE LOGIC B
+E U
+\/ R \9/
+
+DWMBB/A MODULE LOOPBACK
+
+Z\ IBUS wana TaN
+RNER
+X X ft MODULE MASTER (BIIC) I V
+| SEQUENCERS ry X
+y A B
+<—_ > C |
+B 2 Y v v
+8 N PMRs MODULE LOGIC | B
+E U
+\/J R \S/
+BIIC LOOPBACK
+VN IBUS VAXBI AN
+MASTER conc.
+P (BIIC)
+‘ i mooute AND SLAVE x
+SEQUENCERS A X
+4 4 B
+<—_ > Cc |
+B 2 Y v v
+N PMRs MODULE LOGIC 8
+E U
+\/ R \8/
+DMA LOOPBACK msb-0732-91
+
+3-133
+3.14.1
+
+DWMBB Adapter
+
+Internal Loopback Modes
+
+3-134
+
+Loopback modes help isolate a fault to an area of logic by enabling
+software to test segments of the main data path. The three types of
+DWMBB loopbacks are:
+
+« DWMBB/A module loopback — Data path to the DWMBB/A module
+
+¢« BIIC loopback — Data path includes DWMBB/A module and
+DWMBB/B module
+
+« DMA loopback — Data path includes DWMBB/A module, DWMBB/B
+module, and the VAXBI
+
+The three DWMBB loopbacks are illustrated in Figure 3-14.
+
+All loopback transactions originate as longword I/O transactions on the
+XMI. DWMBB/A module and DMA loopbacks allow diagnostic programs
+executing on the XMI to have I/O transactions to the VAXBI converted
+into DMA transactions that access XMI memory. BIIC loopback allows
+transactions to be made to BIIC registers without use of the VAXBI data
+lines.
+
+When a loopback mode is enabled and an XMI I/O read transaction
+directed to a VAXBI node is accepted by the DWMBB, the DWMBB
+converts the I/O read into a DMA read. The 1/O command is converted
+to a quadword (or octaword, if the proper diagnostic bit is enabled) DMA
+read. The XMI returns the full quadword (or octaword) of data to the
+DWMBB.
+
+During loopback modes, the DWMBB/A module gate array uses a longword
+of that returned DMA read data as return read data for the original XMI
+1/O read command. The returned longword depends on the value of the
+original |/O address and the setting of diagnostic bits, as detailed in
+Section 3.14.2.
+
+When either DWMBB/A module or DMA loopback mode is enabled and
+an XMI I/O write transaction directed to a VAXBI node is accepted by the
+DWMBB, the DWMBB converts the 1/O write to a quadword (or octaword,
+if the proper diagnostic bit is enabled) DMA write. The longword of write
+data from the original I/O write C/A and the contents of the DMA data
+buffers of the transmit registers form the quadword (or octaword) of data
+that is issued on the XMI.
+
+3.14.11
+
+DWMBB/A Module Loopback
+
+During DWMBB/A module loopback, the main data path does not use
+the IBUS or the DWMBB/B module. Diagnostic software can then isolate
+a failure to the DWMBB/A module and test DWMBB/A module error
+conditions faster than if the DWMBB/B module was tested simultaneously.
+
+DWMBB/A module loopback mode requires setting both DWMBB/A
+Loopback Enable (ADG1</7>) and DWMBB/A Flip Address Bit<29>
+(ADG1<8>). DWMBB/A Flip Address Bit<29> causes address bit<29> and
+the parity on the C/A cycle to be flipped so that the address is pointing to
+memory space instead of I/O space.
+DWMBB Adapter
+
+While in DWMBB/A module loopback mode, the |BUS drivers are turned
+off and 1/O commands from the XMI are looped back to the |BUS DMA
+input command/address latches in the DWMBB/A module gate array. If a
+parity error or PFN error is found during the C/A cycle, the appropriate
+bits set in AESR.
+
+1/O write data does not loop back through the gate array transceivers but
+is transferred internally in the gate array, taking the same path that the
+PMR write data takes. Parity is checked on this internal transfer and, if
+a parity error is found, Internal Error (AESR<5>) and I/O Write Failure
+
+(AESR<3>) set.
+
+When I/O read data is returned, it is looped back through the gate array
+transceivers. If a parity error occurs on the read data cycle, IBUS I/O
+Read Data Parity Error (AESR<O>) sets.
+
+Once the looped back C/A cycle is latched off the IBUS, the address
+
+is decoded and, if DWMBB/A Flip Address Bit<29> was not set with
+DWMBB/A Loopback Enable, an illegal address error occurs because the
+address is pointing to |/O space instead of XMI memory space. Invalid
+VAXBI Address (AESR<8>) sets to verify the logic that detects illegal
+VAXBI addresses.
+
+During normal operation the DWMBB/A module clears bits <28:25>
+
+of the |/O command/address when transferring an I/O C/A cycle to the
+DWMBB/B module as the DWMBB has only 32 Mbytes of addressable | /O
+adapter space. These bits should always be zero during DWMBB/A module
+loopback mode because the C/A cycle targeted for the DWMBB/B module
+is looped back.
+
+DWMBB/A loopback mode prevents normal DMA transactions and
+interrupts. However, Interrupt Sent Status (ADG1<1>) indicates that the
+interrupt flag would set if enabled. Examining this bit while forcing error
+conditions allows diagnostic software to verify the DWMBB/A module's
+error logic without generating interrupts.
+
+3.14.1.2
+
+BIIC Loopback
+
+When the BIIC is in loopback mode, the main data path includes the
+DWMBB/A module, the IBUS, and the DWMBB/B module, but not the
+VAXBI. The mode is entered by setting Force BIIC Loopback Mode
+(BDCR1<3>). In this mode, longword read and write transactions
+targeting the BIIC registers are made without the use of the VAXBI
+data lines because the drivers to the VAXBI are turned off. The BIIC
+registers are located in the first 256 bytes of the DWMBB/B module's
+VAXBI nodespace.
+
+BIIC loopback mode allows a node to access its nodespace registers without
+reference to its node |D because D<29:13> of the address, which select the
+node address space, are ignored by the BIIC’s address selection logic except
+for parity checking. The BIIC completes the transfer as though D<29:13>
+were set to 10 0000 0000 000n nnn, where n nnn is the appropriate node
+1D of this node. Loopback mode can then be used during power-up, when
+the node’s ID is unknown.
+
+3-135
+DWMBB Adapter
+
+D<12:8> are all zeros to indicate that one of the BIIC internal registers
+is selected. D</:0> specify the register, the same as during a VAXBI
+transaction.
+
+3.14,1.3 DMA Loopback
+During DMA loopback mode, the main data path includes the DWMBB/A
+module, the |BUS, the DWMBB/B module, and the VAXBI. The mode is
+entered by setting DWMBB/A Flip Address Bit<29> (BDCR1<4>).
+
+In this mode, I/O C/A cycles from the XMI, directed to the DWMBB
+
+1/O window space, have XMI Address Bit<29> and the BCI parity bit
+inverted by the master sequencer, so that the transaction looks like a
+DMA transaction originating from the VAXBI. The DWMBB is the selected
+slave for the transaction and processes the transaction like any other
+VAXBI-initiated DMA transaction.
+
+The DWMBB/A module clears |/O command/address bits <28:25> when
+transferring an I/O C/A cyde to the DWMBB/B module as the DWMBB
+has only 32 Mbytes of addressable 1/O adapter space. Therefore, these bits
+are zero during DMA loopback mode.
+
+Normal DMA transactions should not be done in DMA loopback mode as
+the results are undefined.
+
+3-136
+DWMBB Adapter
+
+3.14.2 DWMBB/A Module Gate Array Transaction Register Files Testing
+
+The DWMBB/A module gate array transaction register files (TRF) contain
+1/O buffers and DMA buffers. The transaction register files have two
+sections: the transmit registers and the receive registers. Both files
+represent a total of 17 buffers, as shown in Figure 3-15 and Figure 3-16.
+
+The DWMBB/A module is nonoperational if the |1/O buffers fail. DMA
+buffer failures are not fatal since there are two sets, the DMA-A buffer and
+the DMA-B buffer. The DMA buffers are tested in either DMA loopback
+mode or DWMBB/A module loopback mode. The diagnostic bits described
+in Table 3-19 are used to test these buffers.
+
+Figure 3-15 DWMBB/A Module Transmit Registers
+
+IM
+
+IM
+IM
+IM
+IM
+IM
+
+IM
+IM
+IM
+IM
+IM
+
+ADDRESS
+
+FADDR<3:
+
+FADDR<3:
+FADDR<3:
+FADDR<3:
+FADDR<3:
+FADDR<3:
+
+FADDR<3:
+FADDR<3:
+FADDR<3:
+FADDR<3:
+FADDR<3:
+
+Q>
+
+>
+>
+>
+>
+>
+
+>
+>
+>
+>
+>
+
+nN oO WwW BB W
+
+nm mo YD DW
+
+BUFFERS
+
+I/0 DATA BUFFER
+
+DMA-A_ C/A BUFFER
+
+DMA-A LONGWORD DATA
+
+DMA-A LONGWORD DATA
+
+DMA-A LONGWORD DATA
+
+Bl WIN] re
+
+DMA-A LONGWORD DATA
+
+DMA-B_ C/A BUFFER
+
+DMA-B LONGWORD DATA
+
+DMA-B LONGWORD DATA
+
+DMA-B LONGWORD DATA
+
+Bl WIN] re
+
+DMA-B LONGWORD DATA
+
+msb-p096-89
+
+3-137
+DWMBB Adapter
+
+Figure 3-16 DWMBB/A Module Receive Registers
+
+IM
+
+IM
+
+IM
+IM
+IM
+IM
+
+ADDRESS
+
+FADDR<3:
+
+FADDR<3:
+
+FADDR<3:
+
+FADDR<3:
+
+FADDR<3:
+FADDR<3:
+
+BUFFERS
+O0> = 0 I/0 C/A BUFFER
+O> = 1 I/0 DATA BUFFER
+O> = 4 DMA-A LONGWORD DATA 1
+O> =5 DMA-A LONGWORD DATA 2
+O> = 6 DMA-A LONGWORD DATA 3
+0> = 7 DMA-A LONGWORD DATA 4
+
+msb-p097-89
+
+Table 3-19 Diagnostic Bits That Test DMA Buffers in Loopback Mode
+
+Diagnostic Bit Location Description
+DWMBB/A Loopback ADG1<7> When set, places the DWMBB/A module in DWMBB/A module
+Enable loopback mode and disables the IBUS drivers. This bit, when set,
+
+DWMBBY/A Flip Address ADG1<8>
+
+Bit<29>
+
+3-138
+
+results in an illegal address error unless DWMBB/A Flip Address
+Bit<29> is also set. See below.
+
+When set, converts I/O transactions targeted for the DWMBB/B
+module into DWMBB/A module loopback DMA transactions targeted
+for XMI memory. This bit must be set with DWMBB/A Loopback
+Enable so the transaction looks like a DMA transaction originating
+from the VAXBI, preventing an illegal address error.
+DWMBB Adapter
+
+Table 3-19 (Cont.) Diagnostic Bits That Test DMA Buffers in Loopback Mode
+
+Diagnostic Bit
+
+Location
+
+Description
+
+DWMBBY/A Flip Failing
+Address Bit<l>
+
+Force Octaword Transfers
+
+ADG1<9>
+
+ADG1<6>
+
+DWMBB/A Flip Failing Address Bit<1>is used with Force Octaword
+Transfer and XMI I/O Command/Address Bit<2> to allow diagnostics
+to access and test all the transmit register files and receive register
+files. DWMBB/A Flip Failing Address Bit<1> permits the use of the
+data buffers that are used for transfers greater than a quadword. This
+bit only affects DWMBB/A Failing Address Bit<1> when accesses
+are made to data buffers in the transmit registers and not the receive
+registers. DMA read data is stored in the receive register in the order
+it comes off the XMI. This bit also has no effect when accessing the
+C/A buffers in the transmit registers, but only controls which data
+buffers are used in loopback mode. Buffer access using DWMBB/A
+Flip Failing Address Bit<1> and XMI I/O Address Bit<2> is as follows:
+
+DWMBB/A Flip Failing XMI 1/0
+Address Bit<1> Address <2> DMA Buffer Selected
+0 0 LW1
+0 1 LW2
+1 0 LW3
+1 1 LW4
+
+NOTE: In DWMBB/A module loopback mode, XMI I/O Address<2> =
+FADDR <0>.
+
+When set, forces the length field of DMA transactions to have an
+octaword status, allowing the testing of the upper two longwords of the
+DMA buffers. When this bit is set, the four DMA buffer locations are
+sent to the XMI, forming an octaword write, but only the one longword
+selected by the setting of DWMBB/A Flip FADDR Bit<l> and XMI I/O
+Address Bit<2> gets written. The mask of the octaword command
+
+is zero for the other three longwords. Setting this bit during normal
+operations causes undefined results.
+
+3-139
+DWMBB Adapter
+
+Table 3-19 (Cont.) Diagnostic Bits That Test DMA Buffers in Loopback Mode
+
+Diagnostic Bit
+
+Location
+
+Description
+
+Force DMA-A Buffer Busy
+Force DMA-B Buffer Busy
+
+DWMBB/B Flip Address
+Bit<29>
+
+DWMBB/B Flip Failing
+Address Bit<l>
+
+ADG1<5>
+ADG1<4>
+
+BDCR1<4>
+
+BDCR1<6>
+
+When set, forces the DMA buffer control logic to place either the
+DMA-A buffer or the DMA-B buffer into the busy state, forcing all DMA
+traffic through the other buffer. Force DMA-A Buffer Busy and Force
+DMA-B Buffer Busy ensure that both sets of DMA buffers get tested.
+
+Setting both bits causes no DMA buffer to be available. The DWMBB
+NO ACKs all VAXBI DMA transactions directed to itand NO ACKs any
+further I/O transactions to it by "hanging." This verifies that a revision
+J, or later, version of the DWMBB/B module contains a revision 5B,
+or later, version BIIC since the DWMBB should hang after a DMA
+loopback transaction with both DMA-A and DMA-B buffers busy.
+
+The various settings follow:
+
+ADG1
+<5:4> DMA Buffer Busy DMA Buffer Selected
+
+00 None DMA-A
+01 DMA-B DMA-A
+10 DMA-A DMA-B
+11 DMA-A and DMA-B None
+
+Places the DWMBB in DMA loopback mode and converts |/O
+transactions into DMA loopback transactions pointing to XMI memory
+space.
+
+Used with Address Bit<2> of an I/O command to enable diagnostic
+software to test all transmit and receive registers in the DWMBB/A
+module gate array transaction register file. DWMBB/B Flip Failing
+
+Address Bit<1> permits use of data buffers that would normally be
+used only for transfers greater than a quadword.
+
+This bit only affects DWMBB/B Failing Address Bit<1> when the
+DWMBB/B module accesses data buffers in the transmit registers;
+
+it does not affect the receive registers. DMA read data is stored in
+the receive registers in the order it comes off the XMI. The bit has
+no effect when accessing the C/A buffers in the transmit registers. It
+controls which data buffers are used in loopback. Buffer access using
+DWMBB/B Flip Failing Address Bit<1> and XMI I/O Address Bit<2> is
+as follows:
+
+DWMBB/B Flip XMI I/O
+
+Failing Address Address
+
+Bit<1> Bit<2> DMA Buffer Selected
+0 0 LW1
+
+0 1 LW2
+
+1 0 LW3
+
+1 1 LW4
+
+NOTE: In DMA loopback mode, ADR <2> = FADDR<0>
+
+3-140
+DWMBB Adapter
+
+3.14.2.1 Executing DMA Writes and Reads in Loopback Mode
+Diagnostic software tests all the DMA data and C/A buffers in the
+transaction register file by using DMA loopback mode or DWMBB/A
+module loopback mode to send DMA write data to any one of the longwora-
+length locations in either of the DMA data buffers. The data is then
+written to XMI memory, where it is checked for accuracy. DMA read
+commands are used to verify the data that was sent to XMI memory.
+
+The following are used to test the DMA buffers in the transaction register
+file:
+
+¢ DMA loopback write/read commands
+« Force DMA-A Buffer Busy and Force DMA-B Buffer Busy (ADG1<5:4>)
+
+« DWMBBAA Flip Failing Address Bit<1>(ADG1<9>) or DWMBB/B Flip
+Failing Address Bit<1>(BDCR1<6>)
+
+e« 1/0 C/A Address Bit<2>to convert the original |/O command toa DMA
+loopback command
+
+Table 3-20 lists the diagnostic bits required to test the transaction register
+file in various loopback modes.
+Table 3-20 Diagnostic Bits That Test the Transaction Register File in Loopbacks
+
+DWMBB/A
+Loopback Mode DMA Loopback Mode
+
+Transmit Buffer Tested
+
+Diagnostic Bits Used DMA-A DMA-B DMA-A DMA-B
+Force Octaword Transfers 1 1 1
+DWMBB/A Loopback Enable 1 1 0 0
+DWMBBY/A Flip Address Bit<29> 1 1 Xx X
+DWMBBY/A Flip Failing Address Bit<1> 1/0 1/0 X X
+Force DMA-A Buffer Busy 0 1 0 1
+Force DMA-B Buffer Busy 1 0 1 0
+DWMBB/B Flip Address Bit<29> X X 1 0
+DWMBB/B Flip Failing Address Bit<1> X X 1/0 1/0
+
+The DMA-A and DMA-B transaction buffers can be tested in either
+DWMBB/A module loopback mode or DMA loopback mode using loopback
+DMA writes and reads. The DMA loopback mode cannot be used while
+DWMBB/A module loopback mode is enabled because the DWMBB/A
+module gate array does not pass any I/O transactions to the DWMBB/B
+module while the DWMBB/A module is in loopback mode.
+
+An example of a loopback DMA write followed by a loopback DMA read
+follows:
+
+1 Set Force Octaword Transfers to force octaword DMA transactions on
+the XMI
+
+3-141
+DWMBB Adapter
+
+3-142
+
+Either
+
+a. Set DWMBB/A Loopback Enable and Flip Address Bit<29> to put
+the DWMBB in DWMBB/A module loopback mode and to convert
+1/O transactions targeted for the DWMBB/B module or a VAXBI
+node into a DMA transaction targeted for XMI memory.
+
+Or
+
+b. Set DWMBB/B Flip Address Bit<29>to put the DWMBB into a
+DMA loopback mode and to convert I/O transactions targeted for a
+VAXBI node into a DMA transaction targeted for XMI memory.
+
+Set either Force DMA-A Buffer Busy or Force DMA-B Buffer Busy to
+select the DMA-A or DMA-B buffer by forcing the other buffer busy.
+
+Set DWMBB/A Flip Address Bit<1> or DWMBB/B Flip ADDR Bit<1l>
+to access the desired quadword of the selected octaword DMA buffer of
+the transmit registers.
+
+Perform an I/O write transaction with the appropriately selected
+address bit<2>, so that the looped back DMA transaction uses the
+desired longword in the DMA buffer.
+
+Perform an I/O read transaction with the same selected address
+settings. The looped back DMA command returns the appropriate
+data to the DWMBB through the receive registers. The DWMBB then
+returns this data back to the XMI as the read data for the original
+1/O command that started the looped back DMA read command. The
+returning I/O read data should match the data used for the 1/O write
+command that was converted to the looped back DMA write command.
+
+Use the following procedure to test both the DMA-A and DMA-B
+buffers:
+
+a. Repeat steps 1 through 6 four times with the DMA-A buffer forced
+busy and with the four possible combinations of either DWMBB/A
+Flip Failing Address Bit<l> or DWMBB/B Flip Failing Address
+Bit<l>and XMI I/O Address Bit<2>.
+
+b. Repeat steps 1 through 6 four times with the DMA-B buffer forced
+busy and with the four combinations of ether DWMBB/A Flip
+Failing Address Bit<1>or DWMBB/B Flip Failing Address Bit<1>
+and XMI I/O Address Bit<2>.
+DWMBB Adapter
+
+3.14.2.2 Transaction Register File in Loopback Mode Using DMA Writes and
+Reads
+Figure 3-17 shows a way diagnostic software can use the diagnostic bits
+and DMA loopback write/read pairs to test the DMA transmit and receive
+registers as well as most of the control and data path of the DWMBB.
+
+Figure 3-17 Testing the DMA Transmit and Receive Registers
+
+1. Do an I/0 write to ADG1 to put DWMBB in DWMBB/A loopback mode:
+I/O write - I/0 data = 0000 0180#16
+2. Do a DMA loopback write/read pair with I/0 Address Bit<2> set to zero:
+
+I/0 write - I/O address
+- I/O data
+
+XX XX0O0 0000#16 *
+5555 5555#16
+
+I/0 read - same address as I/0 write
+* The X's in the address represent the node ID of the DWMBB.
+
+LOCATIONS TESTED:
+
+TRANSMIT RECEIVE
+DMAA C/A <41:0> 00 0000 0000 DMA LWO 5555 5555
+DMAA LWQ <31:0> 5555 5555
+
+3. Do a DMA loopback write/read pair with I/O Address Bit<2> set to one:
+
+I/O write - I/O address XX XXFF FFF7#16
+
+- I/0 data AAAA AAAA#16
+I/O read - Same address as I/0 write
+LOCATIONS TESTED:
+TRANSMIT RECEIVE
+DMAA C/A <41:0> 00 OOFF FFF7 DMA LW1 AAAA AAAA
+DMAA LW1 <31:0> AAAA AAAA
+
+4. Do an I/0 write to ADG1 to set DWMBB/A Flip FADDR<1> and Force Octaword Transfers:
+I/0 write - I/0 data = 0000 03C0#16
+msb-p098-89
+
+Figure 3-17 Cont'd on next page
+
+3-143
+DWMBB Adapter
+
+Figure 3-17 (Cont.) Testing the DMA Transmit and Receive Registers
+
+5. Do a DMA loopback write/read pair with I/0 Address Bit<2> set to zero:
+
+I/0 write - I/O address = XX XXDE FEDO#16
+- I/O data = 1111 1111#16
+
+I/0 read - Same address as I/O write
+LOCATIONS TESTED:
+TRANSMIT RECEIVE
+DMAA C/A <41:0> 00 OODE FEDO DMA LW2 1111 1111
+DMAA LW2 <31:0> 1111 1111
+
+6. Do a DMA loopback write/read pair with I/O Address Bit<2> set to one:
+
+I/0 write - I/O address XX XX56 1234#16
+
+- I/0 data EEEE EEEE#16
+I/O read - Same address as I/0 write
+LOCATIONS TESTED:
+TRANSMIT RECEIVE
+DMAA C/A <41:0> 00 0056 1234 DMA LW3 EEEE EEEE
+DMAA LW3 <31:0> EEEE EEEE
+
+7. Do an I/O write to ADG1 to deassert DWMBB/A Flip FADDR<1> and
+Force Octaword Transfers and to set Force DMAA Buffer Busy:
+
+I/0 write —- I/0 data = 0000 01A0#16
+
+8. Repeat steps 2 through 6. Use different address patterns but
+Maintain the needed status of I/O Address Bit<2> for each step.
+Use I/0 write data = 0000 03E0#16 when repeating step 4, to
+keep Force DMAB Buffer Busy set while also setting DWMBA/A
+Flip FADDR<1> and Force Octaword Transfers.
+
+msb-p099-89
+
+3-144
+DWMBB Adapter
+
+3.14.3 Forcing Bad Parity
+
+Forcing bad parity is used by diagnostic software to check the integrity
+of the data paths by verifying the proper operation of the DWMBB parity
+logic.
+
+All data paths in the DWMBB use odd parity except for the XMI, which
+uses even parity, and the PMR data path, which has ECC protection.
+Parity is propagated on all data cyles and on all C/A cycles except DMA
+C/A cycles during address translation, where parity is checked and then
+regenerated.
+
+3.14.3.1
+
+Forcing Bad Parity on the IBUS
+
+Forcing bad parity on the |BUS, by using Force Bad IBUS Receive Parity
+(ADG1<3>) and Force Bad IBUS Transmit Parity (ADG1<2>), allows
+diagnostics to verify the data path between the DWMBB/A module and the
+DWMBB/B module.
+
+Force Bad IBUS Receive Parity, when set, causes the IBUS parity bit in
+the DWMBB/A module gate array to a one, regardless of the data passing
+through the gate array. Bad parity is detected when the DWMBB/B
+module loads |BUS bit patterns with an odd number of ones into the gate
+array, verifying the parity checker on the IBUS side of the DWMBB/A
+module gate array.
+
+Force Bad IBUS Transmit Parity, when set, causes the IBUS parity bit
+that is sent to the DWMBB/B module gate array to always be a one,
+regardless of the data in the receive registers of the DWMBB/A module
+gate array. Bad parity is detected when the DWMBB/B module fetches
+either the contents of the receive registers in the DWMBB/A module
+gate array or the contents of the I/O buffers in the same gate array and
+the IBUS bit patterns have an odd number of ones, verifying the parity
+checker on the IBUS side of the DWMBB/B module gate array.
+
+The length field codes that the DWMBB/A module drives on the IBUS
+are chosen to reduce the DWMBB/B module's work. Since the DWMBB/A
+has to decode the XMI address and it knows where an |/O is targeted
+(PMR, DWMBB/A module CSR, DWMBB/B module CSR, or VAXBI node
+CSR), it uses the length code to give this information to the DWMBB/B
+module. The DWMBB/B module does not have to do address decoding on
+an incoming I/O command from the DWMBB/A module.
+
+An I/O command that gets driven onto the |BUS goes to either a VAXBI
+node CSR or a DWMBB/B CSR. An I/O command that is targeted for a
+DWMBB/B module CSR has an IBUS length field code of 00 (binary). An
+1/O command targeted for a VAXBI node has an IBUS length field code
+of 01 (binary), the normal VAXBI or XMI length field code for a longword
+command.
+
+3-145
+DWMBB Adapter
+
+3.14.3.2
+
+Forcing Bad Parity on the BCI
+
+Forcing bad parity on the BCI, by using Force BCI Bad Parity
+(BDCR1<2>), allows diagnostics to verify the BCI data path. When Force
+BCI Bad Parity is set, bad parity is forced on the BCI by the DWMBB/B
+module gate array. The BIIC logs the error and, if BIIC loopback mode is
+disabled, transmits the bad parity to the VAXBI, where it results in a bus
+error. This allows diagnostics to verify the BIIC parity checker and the
+BCI data path, but does not allow isolation of a parity problem to either
+the DWMBB/B module gate array or the BIIC because the DWMBB/B
+module gate array does not check parity on the BCI.
+
+3.14.4 ECC and the ECC RAMs Testing
+
+Testing the ECC error detection and correction of the PMR data path uses
+the 16 diagnostic bits listed in Table 3-21.
+
+Substitute ECC, Force ECC Error, and Latch Check Bits allow diagnostics
+to write test patterns to the ECC RAMs and then verify that the RAMs
+contain the correct pattern. The bits also allow diagnostics to write
+
+good ECC with bad data to the RAMs, verifying the ECC detection and
+correction logic.
+
+Substitute ECC, Force ECC Error, Latch Check Bits, and ECC Disable
+allow diagnostics to verify the RAM even if the ECC logic has failed.
+
+Table 3-21 ECC Diagnostic Bits
+
+Name Location Description
+Diagnostic ECC <11:0> ADG1<25:14> Used as a diagnostic ECC field.
+Substitute ECC ADG1<13> Enables Diagnostic ECC <11:0> to be written out to the PMRs
+
+Force ECC Error
+
+Latch Check Bits
+
+ECC Disable
+
+instead of the normally generated check bits. This allows
+diagnostic software to write any pattern into the ECC RAMs,
+thereby forcing correctable and uncorrectable errors to occur,
+verifying the ECC logic.
+
+ADG1<11> Forces an ECC error on any transaction that reads good data.
+If the data read out of the PMR is good and Force ECC Error is
+set, the "ECC Correctable Error" signal is asserted.
+
+ADG1<12> Forces the ECC bits to be logged in ACSR instead of the
+syndrome bits when an ECC error is detected, giving diagnostics
+a window into the ECC RAMs.
+
+ADG1<0> Disables the detection and correction functions of the ECC logic.
+With this bit set, no Interrupts or Implied Vector Interrupts due to
+ECC errors can be generated. Force ECC Error overrides ECC
+Disable. If both bits are set, errors are forced on accesses to
+the PMRs.
+
+3-146
+DWMBB Adapter
+
+3.14.5 XMI Lockout Testing
+
+The DWMBB uses a software programmable limit of failed IREAD
+attempts before the XMI LOCKOUT L signal is asserted. Lockout Limit
+(AUTLR<31:28>), when set to zero, causes the DWMBB to assert the XMI
+LOCKOUT L signal after the first failed IREAD attempt.
+
+Table 3-22 lists the bits in ADG1 used to test the four lockout modes. It is
+necessary to clear ADG1<10> before clearing ADG1<30>.
+
+Table 3-22 Lockout Diagnostic Bits
+
+Name
+
+Location Description
+
+Receive Lockout Status
+
+Transmit Lockout Status
+
+Force Transmit Lockout
+
+ADG1<30> Sets when the XMI LOCKOUT L signal asserts. Used with
+Lockout Response Enable (ACSR<5>) to test the DWMBB’s
+response to the assertion of lockout by another node.
+
+ADG1<29> Sets when the DWMBB asserts the XMI LOCKOUT L signal.
+Used with Lockout Assert Enable (ACSR<4>) to test the
+DWMBB's assertion of lockout after the lockout limit is exceeded.
+
+ADG1<10> Forces the DWMBB to assert the XMI LOCKOUT L signal and
+a loopback of the signal back into the DWMBB. This allows
+diagnostic software to test the DWMBB’s response to the
+assertion of the XMI LOCKOUT L signal.
+
+3.14.6 Timeout Testing
+
+Section 3.8 describes the programmable timeout feature of the DWMBB.
+Retry timeout can be tested by reducing the timeout limit value to the
+smallest time, 64 us, and attempting an access of nonexistent memory.
+
+3.14.7. Control Reset
+
+It is possible to do a reset without losing status information. When
+Control Reset (ACSR<30>) is set, a partial node reset is initiated, allowing
+the DWMBB/A module's CSRs and PMRs to remain unchanged while the
+control logic in the DWMBB/A module gate array and the DWMBB/B
+module reinitialize to their power-up state. The DWMBB/A module CSRs
+can then be read to determine the cause of an error.
+
+If Control Reset is set while the DWMBB is performing DMA transactions
+and a DMA transaction is interrupted as it is about to be issued or is being
+issued on the XMI, the results are undefined.
+
+If the DWMBB detects a write from the XMI to the ACSR with Control
+Reset set, it executes the command even if it is currently busy or "hung."
+
+3-147
+DWMBB Adapter
+
+3.14.8 Diagnostic Read/Write Registers
+
+The DWMBB has two registers that act as temporary storage registers
+for diagnostics routines. They are readable/writable and can be used
+
+in loopback mode to verify the integrity of the main data paths. These
+registers follow:
+
+AIVINTR<31:0> - Used to verify the IBUS
+BIDR<31:0> - Used to verify the IBUS and VAXBI
+
+3.14.9 Miscellaneous Diagnostic Bits
+
+3-148
+
+Three bits aid in testing the Error Summary, RIDNAK, WDNAK, NRR,
+and Illegal CPU Command bits in XBER and BESR. The bits are as
+follows:
+
+Error Summary Test (ADG1<28>) - Allows diagnostics to test Error
+Summary (XBER<31>). When set, Error Summary Test disables
+Self-Test Fail (XBER<LO>) from setting Error Summary.
+
+Force Data NO ACK (ADG1<27>) - Allows diagnostics to test
+RIDNAK (XBER<21>) and NRR (XBER<18>). When set, Force Data
+NO ACK forces the following:
+
+- The DWMBB to receive a NO ACK instead of an ACK for DMA
+write data and I/O read data cycles
+
+- The DWMBB totime out waiting for return of DMA read data
+
+Force Illegal Command (ADG1<26>) - Allows diagnostics to test
+Illegal CPU Command (BESR<3>). When set, this bit forces an illegal
+(reserved) function code of zero to be issued on the IBUS in a C/A cycle
+that the DWMBB accepts from the XMI and sends to the DWMBB/B
+module.
+DWMBB Adapter
+
+3.14.10 Error Conditions in Diagnostic Modes
+
+When diagnostics are being performed, error conditions, such as parity
+errors, ECC errors, and illegal DMA address errors, cause the DWMBB to
+fail.
+
+While the DWMBB is in BIIC or DMA loopback modes, the DWMBB
+handles forced and unforced errors the same as in normal mode. The
+error, failing command, and address information, if appropriate, are
+logged, and the appropriate error response is taken, if enabled.
+
+Errors that occur in DWMBB/A module loopback mode do not cause the
+DWMBB/B madule to generate interrupts because the link between the
+DWMBB/A module and DWMBB/B module is disabled. However, errors,
+failing address, and failing command information are logged and the
+interrupt status information is available with Interrupt Sent (ADG1<1>)
+even though no interrupt is issued.
+
+3-149
+4
+
+4.1
+
+Power and Cooling Systems
+
+The power system for the VAX 6000 platform consists of an AC power
+controller, the power and logic unit, three DC-to-DC power regulators
+(plus two optional power regulators for a VAXBI subsystem), an optional
+uninterruptible power supply, and a temperature sensor. The cooling
+system consists of two blower units and an airflow sensor, with the airflow
+path through the XMI and optional VAXBI card cages. See the VAX 6000
+service manuals for more on power components.
+
+Power System
+
+The power system contains the following components:
+
+An H405-E AC power controller for 60 Hz systems; for 50 Hz, an
+H405-F and a high-voltage autotransformer
+
+An H7206-B power and logic unit (PAL)
+
+Two H7215 DC-to-DC power regulators, one for the XMI card cage and
+one for the VAXBI card cages
+
+Two H7214 DC-to-DC power regulators, one for the XMI card cage and
+one for the VAXBI card cages
+
+One H7242 DC-to-DC power regulator for the XMI card cage
+An XTC power sequencer
+A temperature sensor and an airflow sensor
+
+An optional H7236-A battery backup/uninterruptible power supply
+(BBU)
+Power and Cooling Systems
+
+4.1.1 Input Power
+
+The input power is five-wire (three-phase AC, neutral, and ground).
+208V 60 Hz AC enters the H405-E AC power controller. 380V 50 Hz AC
+inputs the H405-F AC power controller and then enters the high-voltage
+autotransformer, which reduces the voltage to 208.
+
+The H405 AC power controllers suppress conducted emissions. The AC
+power controller has a contactor that closes when the control panel upper
+key switch is in any position except "0," allowing AC power to the H7206-
+B, and opens if the cabinet’s temperature sensor detects an excessive
+temperature.
+
+4.1.2 H7206-B Power and Logic Unit
+
+The H7206-B:
+e Rectifies the three-phase power into 300V DC for the DC-to-DC power
+regulators
+
+¢ Develops regulated +14V DC for both internal use and the DC-to-DC
+power regulators
+
+¢ Develops 110 watts of 24V DC for the cooling system blowers and its
+own internal fan
+
+¢« Controls the interface between power regulators
+
+¢ Controls the interface between the power regulators and the rest of
+the system
+
+The nine LEDs in the upper right corner of the H7206-B are explained
+in Table 4-1. The green +14V bias LED lights to indicate when the bias
+supply on the fan/power module is working.
+
+Table 4-1 H7206-B LEDs
+
+LED Color Meaning
+
+9 Red Fault (airflow, interlock, overtemperature)
+8 Red XMI-1 module in XMI-2 card cage
+
+7 Red H7214 or H7242 installed incorrectly
+
+6 Red VAXBI—H7214 fault
+
+5 Red VAXBI—H7215 fault
+
+4 Red XMI—H7242 fault
+
+3 Red XMI—H7214 fault
+
+2 Red XMI—H7215 fault
+
+1 Green +14V logic bias is okay
+
+4.1.3
+
+4.1.4
+
+4.1.5
+
+4.1.6
+
+Power and Cooling Systems
+
+H7214 Power Regulator
+
+The H7214 inputs 300V DC and +14V bias. A 30 kHz clock synchronizes
+this to all other power components. Outputs are 130 A of +5V DC and 0.5
+A of +13.5V DC for Ethernet transceivers. A green LED on the regulator
+lights to indicate that the +5V output is present.
+
+H7215 Power Regulator
+
+The H7215 inputs 300V DC and outputs 20 A of -5V DC, 7 A of -2V DC, 4
+A of +12V DC, and 2.5 A of -12V DC. A green LED on the regulator lights
+to indicate that the outputs are present. An internal overtemperature
+switch asserts the OVERTEMP signal when necessary, which causes an
+orderly system shutdown.
+
+H7242 Power Regulator
+
+The H7242 inputs 300V DC and outputs 80 A of +3.3V DC and 0.5 A of
++13.5V DC for Ethernet transceivers. A green LED on the regulator lights
+to indicate that the outputs are present.
+
+XTC Power Sequencer
+
+The XTC power sequencer contains:
+
+¢ XMI reset timing control logic
+
+¢ Time-of-year (TOY) clock power circuits
+
+« EIA RS-232/RS-423-compatible console line driver and receiver
+
+4.1.6.1
+
+XMI Reset Timing Control Logic
+The XMI reset timing control logic handles these sequences:
+
+¢ Cold start power-up
+
+e Warm start power-up
+
+¢ Loss of AC power followed by a cold start power-up
+
+¢« Reset, which mimics a power-down and then a cold start power-up
+
+4.1.6.2
+
+TOY Circuits
+
+The TOY circuits consist of a battery charger circuit that trickle charges
+the TOY clock battery and a voltage-level detection circuit that monitors
+the TOY BBU battery voltage.
+Power and Cooling Systems
+
+4.1.6.3 Console Line Driver and Receiver
+The XTC power sequencer contains the system console line driver and
+receiver, which are EIA RS-232/RS-423 compatible.
+4.1.7
+
+Power System Signals
+
+Power and Cooling Systems
+
+Power system signals are partitioned so that a failure of one power supply
+shuts down only the XMI side and a failure of another power supply shuts
+down only the VAXBI side.
+
+The power system signals are described in Table 4-2.
+
+Table 4-2 Power System Signals
+
+Name Origin Destination Description
+
+PNL RESET L Control panel XTC Asserts when the control panel Restart button
+is pressed. Causes the XTC to start the reset
+sequence.
+
+STANDBY CMD L Control panel H7206-B Asserts when the control panel upper key switch
+is in any position except "0."
+
+ON CMD L Control panel H7206-B Asserts when the control panel upper key switch
+is in either the Enable or Secure position. Applies
+DC power to entire system.
+
+PB REQL Control panel H7206-B, then Asserts when STANDBY CMD L asserts to close
+
+DEC Power Bus
+
+DC OKH
+
+AC OKH
+
+BBU STATUS
+
+MODULE ENABLE L
+
+BATTERY BACKUP
+ENABLE H (BBUE H)
+
+BATTERY BACKUP
+AVAILABLE L (BBUA L)
+
+Control panel
+
+H7206-B
+
+H7206-B
+
+BBU
+BBU
+
+H7206-B
+
+BBU
+
+from H7206-
+B to DEC
+power bus
+and AC power
+controller
+
+H405
+
+XTC
+
+XTC
+
+Control panel
+H7206-B
+
+BBU
+
+H7206-B
+
+a contactor in the AC power controller, applying
+AC power to H7206-B and DC power to cooling
+system and memory. Controls all peripherals tied
+to the DEC power bus.
+
+Safety Extra Low Voltage (SELV) circuit that
+allows the system to turn other equipment on and
+off.
+
+Asserts to indicate that the DC outputs from
+
+the power regulators are OK. The XTC power
+sequencer uses this signal to start the power-up,
+power-down sequence.
+
+Asserts to indicate that the AC input voltage is
+adequate. It deasserts when the H7206-B's 300V
+DC output level reaches a level that guarantees
+4.2 milliseconds of acceptable 300V DC prior to
+the deassertion of DC OK H. The XTC power
+sequencer uses this signal during the power-up,
+power-down sequence.
+
+Controls the green Battery LED indicating
+condition of the BBU.
+
+Asserts to indicate that the BBU is supplying
+power.
+
+Asserts before the BBUR H pulse indicating the
+need for battery power. Deassertion of this signal
+causes the BBU to stop supplying power.
+
+Asserts to indicate that battery backup is
+available to system with a minimum of a 40%
+charge level.
+Power and Cooling Systems
+
+Table 4-2 (Cont.) Power System Signals
+
+Name Origin Destination Description
+BBU Fail Safe Enable H405/H7206-B BBU When asserted, the BBU may provide power
+(BBU FSE L) to the system. When deasserted, the BBU is
+
+prevented from providing power. The signal
+is used during maintenance to prevent the
+application of BBU power.
+
+BATTERY BACKUP H7206-B BBU Pulses and is asserted when AC OK deasserts,
+
+REQUEST H (BBUR H) thus requesting the BBU to start supplying 300V
+DC. BBUA L, BBUE H, and BBU FSE L must
+all be asserted for the BBU to respond to the
+request pulse.
+
+CHANNEL n OK (CH n Power reg- H7206-B Asserts to tell the H7206-B that the power
+OK) ulator n regulator specified by the number n is OK.
+OVER TEMPERATURE n H7215 H7206-B Asserts to tell the H7206-B that the H7215
+
+temperature is above specification, causing an
+orderly system shutdown followed by a latched
+inhibit of the appropriate outputs.
+
+INTERLOCK n INHIBIT H Cabinet H7206-B Asserts to tell the H7206-B that an interlock
+interlock Switch has been thrown, causing an orderly
+switch system shutdown followed by a latched inhibit of
+
+the appropriate outputs.
+
+BLOWER FAULT H Cooling H7206-B Asserts to indicate that the airflow sensor has
+system detected a loss of airflow. When asserted
+
+for more than 30 seconds, an orderly system
+shutdown occurs followed by a latched inhibit of
+the outputs.
+
+CHANNEL n INHIBIT H7206-B Power reg- Asserts to command the respective power
+ulator n regulator to turn off and reset to a ready state
+so that output power restores as the signal
+deasserts.
+SYNC H7206-B Power A pulse train used to synchronize dependent
+regulator power regulators.
+
+4.1.8. H7236-A Battery Backup Unit
+
+When the system detects a power failure, it signals the H 7236-A battery
+backup unit (BBU). If the power failure lasts less than one second, the
+BBU'’s ride-through capability enables the system to function as if nothing
+has happened. (Disk drives located in the bottom of the cabinet, however,
+are shut down upon detection of the power failure.)
+
+If the power failure lasts longer than one second, Power Fail Interrupt is
+signaled and the following actions are initiated:
+
+¢ The H7236-A supplies full power to the XMI card cage for at least
+500 milliseconds while the processors write their cache data back to
+memory.
+4.2
+
+Power and Cooling Systems
+
+e 1|f the system has a VAXBI bus, the operating system stores all current
+VAXBI processes during the same 500 millisecond period. Power to the
+VAXBI card cage is then disabled.
+
+¢« The operating system stops.
+
+¢ The H7236-A continues to power the XMI card cage so memory is
+refreshed and data is held.
+
+If system power returns within 10 minutes, a warm restart is performed.
+
+The operating system continues from the point at which it stopped.
+
+If the power outage is longer than 10 minutes, the H7236-A shuts off to
+prevent the battery from draining. Memory data is lost, since memory is
+cleared when power is restored.
+
+Cooling System
+
+The cooling system consists of two identical blowers, one for the front of
+the cabinet, the other for the back. An airflow sensor signals a loss of
+airflow.
+
+The H7206-B unit has an internal fan.
+Index
+
+A
+
+ABEAR register «3-94
+See also VAXBI Error Address Register
+AC OK H signal 4-5
+AC power controller «4-2
+ACSR register
+See Control and Status Register (DWMBB/A
+module)
+Address Extension field «2-73
+Addressing °1-2
+Address translation
+DWMBB °3-4 to 3-15
+Address Translation field * 3-131
+ADG1 register
+See Diagnostic 1 Register
+AESR register * 3-56
+See also Error Summary Register
+AIMR register
+See Interrupt Mask Register * 3-64
+Airflow sensor «1-14
+AIVINTR register
+See Implied Vector Interrupt Destination
+/Diagnostic Register
+Arbitration * 2-11, 2-20
+commander ¢ 3-33
+ARD bit
+See Auto Retry Disable bit
+AREAR register * 3-54
+See also Responder Error Address Register
+ARVR register
+See Return Vector Register
+AUTLR register
+See Utility Register
+Auto Retry Disable bit +3-74
+
+Bandwidth * 2-3
+
+Battery Backup Available
+See BBUA L signal
+
+Battery Backup Enable H
+See BBUE H signal
+
+Battery Backup Fail Safe Enable
+
+See BBU FSE L signal
+Battery Backup Request H
+See BBUR H signal
+Battery backup unit «1-13, 1-15
+BBUE H signal «4-5
+BBUE L signal *4-5
+BBU FSE L signal «4-6
+BBUR H signal °4-6
+BBU STATUS signal *4-5
+BCI AC LO bit *3-61, 3-128
+BCI AC LO L signal *3-128
+BCSR register
+See Control and Status Register (DWMBB/B
+module)
+BDCR1 register
+See Diagnostic Control Register 1
+BESR register
+See Error Summary Register
+B Flip A29
+See DWMBB/B Flip Address Bit<29> bit
+B Flip FADDR 1 bit
+See DWMBB/B Flip Failing Address Bit<1> bit
+BI AC LO signal * 3-130
+BI BAD bit
+See VAXBI BAD bit
+BI BAD L signal * 3-98
+B IBUS PE bit
+See DWMBB/B-Detected IBUS Parity Error bit
+BI DC LO signal * 3-130
+BIDR register
+See Interrupt Destination R egister
+BI FLN field
+See VAXBI Failing Address Length field
+BIIC loopback mode » 3-134
+BI INTLCK RD FAIL bit
+See VAXBI Interlock Read Failed bit
+BI INTLCK RD FAIL MASK bit
+See VAXBI Interlock Read Failed Mask bit
+BIWIN ENA bit
+See VAXBI Window Space Enable bit
+BIWIN field
+See VAXBI Window Space field
+BLOWER FAULT H signal «4-6
+BR7-BR4 field
+See VAXBI Interrupt-P ending Status field
+
+Index- 1
+Index
+
+BRSVD register * 3-111
+BTIM register * 3-106
+
+See also Timeout Address Register
+Bus Error Extension Register *2-74
+Bus Error Register 2-58, 3-45
+BVOR register
+
+See Vector Offset Register
+BVR register
+
+See Vector Register
+
+C
+
+Cable OK bit *3-56, 3-129
+Cache coherency ¢2-52
+Cacheing °1-2
+C/A Fetch Failed bit *3-121, 3-122
+CAFF bit
+
+See Command/Address Fetch Failed bit
+CC bit
+
+See Corrected Confirmation bit
+CCID bit
+
+See Corrected Confirmation Interrupt Disable bit
+CHANNEL n INHIBIT signal *4-6
+CHANNEL nOK
+
+See CH n OK signal
+CH n OK signal °4-6
+CMD field
+
+See Command field
+CNAK bit
+
+See Command NO ACK bit
+Command/Address Fetch Failed bit «3-101
+Command cycle * 2-23
+Commander arbitration * 3-33
+Command field * 2-73
+Command NO ACK bit «2-63, 3-50, 3-124
+Console load device *1-9
+Control and Status Register (DWMBB/A module) ¢
+
+3-86
+Control and Status Register (DWMBB/B module) »
+3-98
+
+Control Reset bit 3-87, 3-132, 3-147
+Cooling system «1-3, 1-14
+CORR DMA ECC ERR bit
+
+See Correctable DMA ECC Error bit
+Correctable DMA ECC Error bit * 3-59
+Correctable PMR ECC Error bit» 3-58, 3-128
+Corrected Confirmation bit *2-60, 3-47, 3-124
+Corrected Confirmation Interrupt Disable bit »2-70
+Corrected Read Data bit «2-62, 3-30, 3-49
+
+Index- 2
+
+Corrected Read Data Interrupt Disable bit *2-71
+CORR PRM ECC ERR bit
+
+See Correctable PMR ECC Error bit
+CRD bit
+
+See Corrected Read Data bit
+CRDID bit
+
+See Corrected Read Data Interrupt Disable bit
+CTL RESET bit
+
+See Control Reset bit
+Cycle types *2-20 to 2-30
+
+D
+
+DC OK H signal *4-5
+DEC Power Bus signal «4-5
+Device Register *2-57, 3-43
+Device Revision field *2-57, 3-43, 3-112
+Device Type field * 2-57, 3-44, 3-112
+DIAG ECC bit
+
+See Diagnostic ECC bit
+Diagnostic 1 Register *3-74
+Diagnostic Control Register 1 «3-109
+Diagnostic ECC <11:0> field » 3-146
+Diagnostic ECC bit * 3-76
+Diagnostic Options field *3-131, 3-132
+Diagnostic Read or Write field *3-73
+Diagnostic Read/Write field «3-105
+DIAGNOSTIC R/W field
+
+See Diagnostic Read/Write field
+Disable XMI Timeout bit * 2-65, 3-52
+Disks, in-cabinet *1-15
+Disown Write Mask transaction «2-41
+DMA Correctable ECC Error bit 3-117
+DMA loopback mode *3-134
+DMA Uncorrectable ECC Error bit «3-117
+DREV field
+
+See Device Revision field
+DTYPE field
+
+Device Type field
+
+See Device Type field
+DTYPE register * 3-112
+DWMASK °2-41
+DWMBA compatibility mode «3-8
+DWMBB adapter «1-10
+DWMBB address translation *3-4 to 3-15
+40-bit address translation mode using a 4-Kbyte
+page size *3-11
+40-bit address translation mode using an 8-Kbyte
+page size *3-13
+DWMBB address translation (Cont)
+40-bit extended VAX address translation mode »
+3-10
+DWMBA compatibility mode *3-8
+extended address translation modes *3-15
+DWMBB/A-Detected Error Interrupts field «3-131
+DWMBBY/A Flip Address Bit<1> bit * 3-142
+DWMBB/A Flip Address Bit<29> bit » 3-78, 3-134,
+3-136, 3-138, 3-141, 3-142
+DWMBB/A FLIP FADDR BIT<1> bit
+See DWMBBSA Flip Failing Address Bit<1> bit
+DWMBBY/A Flip Failing Address Bit<1> bit *3-77,
+3-139, 3-141, 3-142
+DWMBBY/A Interrupt Mask Register * 3-64
+DWMBB/A Loopback Enable bit *3-78, 3-134,
+3-138, 3-141, 3-142
+DWMBB/A module loopback mode *3-134
+DWMBB/A Multiple Errors bit 3-57
+DWMBBY/A Vector Offset Register field * 3-107
+DWMBB/B-Detected Error Interrupts field * 3-132
+DWMBB/B-Detected IBUS Parity Error bit »3-104,
+3-121, 3-122, 3-123
+DWMBB/B Flip Address Bit<1> bit 3-142
+DWMBB/B Flip Address Bit<29> bit «3-110, 3-140,
+3-141, 3-142
+DWMBB/B Flip Failing Address Bit<1> bit » 3-109,
+3-140, 3-141, 3-142
+DWMBB Cable OK bit «3-56
+DWMBB Interrupt-P ending Status bit «3-101
+DWMBB Interrupts *3-18 to 3-27
+DWMBB lockout modes *3-28 to 3-32
+DWMBB loopback modes *3-134 to 3-136
+DWMBB registers *3-39 to 3-113
+DWMBB Vector field «3-91, 3-108
+DXTO bit
+See Disable XMI Timeout bit
+
+Index
+
+Enable IVINTR Transactions bit *3-65, 3-115, 3-116,
+3-117, 3-119, 3-120, 3-121, 3-122, 3-123,
+3-125, 3-128
+
+Environmental characteristics * 1-3
+
+Error correction code *3-37
+
+Error handling *3-113 to 3-129
+
+Errors
+
+handling «2-78
+inconsistent parity «2-76
+parity «2-76
+
+recovery *2-79
+reporting * 2-80
+sequence ¢2-77
+timeout * 2-77
+
+Error Summary bit *2-59, 3-46, 3-124, 3-148
+
+Error Summary Register * 3-56, 3-100
+
+Error Summary Test bit *3-75, 3-148
+
+ERR SUM TEST bit
+
+See Error Summary Test bit
+
+ES bit
+
+See Error Summary bit
+ETF bit
+See Extended Test Fail bit
+
+Ethernet-based compact disk server «1-9
+
+Ethernet port *1-11
+
+Extended address translation modes *3-15
+
+Extended Test Fail bit * 2-63, 3-51
+
+F
+
+ECC
+See Error correction code
+ECC Disable bit «3-80, 3-146
+ECC Syndrome field *3-87
+EHWW
+See Enable Hexword Write bit
+Electrical specifications 1-3
+ENABLE DWMBB INT
+See Enable DWMBB Interrupts bit
+Enable DWMBB Interrupts bit » 3-98, 3-120
+Enable Hexword Write bit *2-39, 2-40, 2-65
+
+Failing Address Extension field * 3-93
+Failing Address Extension Register «2-72, 3-92
+Failing Address field * 2-67, 3-53
+Failing Address Register * 2-66, 3-53
+Failing Commander ID field *2-64, 3-52
+Failing Command field «3-92
+Failing Length field 2-67, 3-53
+Failing Mask field «3-93
+FCID field
+
+See Failing Commander ID field
+FCMD field
+
+See Failing Command field
+FLN field
+
+See Failing Length field
+FOR BAD IBUS RCV PAR bit
+
+See Force Bad IBUS Receiver Parity bit
+FOR BAD IBUS XMIT PAR bit
+
+See Force Bad IBUS Transmit Parity bit
+Force Bad IBUS Receive Parity bit »3-145
+
+Index- 3
+Index
+
+Force Bad IBUS Receiver Parity bit »3-79
+
+Force Bad IBUS Transmit Parity bit »3-79, 3-145
+Force BCI Bad Parity bit *3-110, 3-146
+
+Force BIIC Loopback Mode bit *3-110, 3-135
+Force Data NO ACK bit *3-75, 3-148
+
+Force DMA-A Buffer Busy bit «3-79, 3-140, 3-141,
+
+3-142
+FORCE DMA-A BUSY bit
+See Force DMA-A Buffer Busy bit
+
+Force DMA-B Buffer Busy bit «3-79, 3-140, 3-141,
+
+3-142
+
+FORCE DMA-B BUSY bit
+
+See Force DMA-B Buffer Busy bit
+Force ECC Error bit *3-77, 3-146
+Force Illegal Command bit * 3-76, 3-148
+Force Octaword Transfers bit «3-78, 3-139, 3-141
+FORCE OCTAWORD XFER bit
+
+See Force Octaword Transfers bit
+Force Tlockout bit * 3-147
+Force Transmit lockout bit * 3-77
+FOR ILL CMD bit
+
+See Force Illegal Command bit
+
+G
+
+Good Read Data bit » 3-30
+
+H
+
+H405 AC power controller * 4-2
+
+H7206-B power and logic unit * 4-2
+
+H7236-A battery backup unit «4-6
+operation * 4-6
+
+I/O connections *1-11
+
+I/O space *2-13, 2-14
+
+I/O transactions *3-16 to 3-17
+
+/O Write Failure bit *3-60, 3-121, 3-122, 3-127,
+3-128, 3-130, 3-135
+
+IBUS «1-10, 3-2
+
+IBUS DMA-A C/A Parity Error bit *3-62, 3-119,
+3-120, 3-123
+
+IBUS DMA-A CA PE bit
+
+See IBUS DMA-A C/A Parity Error bit
+
+Index- 4
+
+IBUS DMA-A Data Parity Error bit »3-61, 3-119
+IBUS DMA-A DATA PE bit
+
+See IBUS DMA-A Data Parity Error bit
+IBUS DMA-B C/A Parity Error bit *3-62, 3-119,
+
+3-120, 3-123
+
+IBUS DMA-B CA PE bit
+
+See IBUS DMA-B C/A Parity Error bit
+IBUS DMA-B Data Parity Error bit » 3-62, 3-119
+IBUS DMA-B DATA PE bit
+
+See IBUS DMA-B Data Parity Error bit
+IBUS I/O RD PE bit
+
+See IBUS I/O Read Data Parity Error bit
+IBUS I/O Read Data Parity Error bit *3-63, 3-120,
+
+3-135
+
+IBUS Parity Error bit 3-120
+IBUS Parity Error Interrupt Mask bit »3-99
+IBUS PE INTR MASK
+
+See IBUS Parity Error Interrupt Mask bit
+IDENT ERR bit
+
+See IDENT Error bit
+IDENT Error bit *3-103
+Identify transactions
+
+See IDENT
+IDENT transactions *2-43
+IL 1/0 CMD bit
+See Illegal CPU Command bit
+Illegal CPU Command bit ©3-102, 3-148
+Illegal 1/0 Command bit «3-122
+Implied Vector Interrupt Destination/Diagnostic
+Register * 3-72
+Implied vector interrupts * 3-114
+Implied Vector Interrupt transaction
+
+See IVINTR
+Inconsistent Parity Error bit »2-61, 3-48, 3-124
+Inconsistent parity errors *2-76
+InfoServer 100 «1-9
+Initialization *2-53 to 2-55, 3-130 to 3-132
+INTERLOCK n signal *4-6
+Interlock Read transactions * 2-35
+Internal Error bit *3-60, 3-123, 3-128, 3-135
+Interrupt Destination field «3-105
+Interrupt Destination Register » 3-105
+Interrupt Mask Register * 3-64
+Interrupt on BCI AC LO bit «3-70
+Interrupt on Command NO ACK bit «3-68
+Interrupt on Correctable ECC Error bit «3-69, 3-117,
+
+3-118
+
+Interrupt on Corrected Confirmation bit * 3-66
+Interrupt on Corrected Read Data bit «3-67
+Interrupt on DMA-A Data Parity Error bit »3-70
+Interrupt on DMA-B Data Parity Error bit »3-70
+Interrupt on I/O Write Fail bit *3-127
+Interrupt on I/O Write Failure bit * 3-69
+Interrupt on IBUS DMA-A C/A Parity Error bit «3-70
+Interrupt on IBUS DMA-B C/A Parity Error bit «3-70
+Interrupt on IBUS I/O Read Data Parity Error bit «
+3-71
+Interrupt on Inconsistent Parity Error bit «3-66
+Interrupt on Internal Error bit » 3-69
+Interrupt on Invalid PFN bit *3-68, 3-116
+Interrupt on Invalid VAXBI Address bit «3-69, 3-116
+Interrupt on No Read Response bit «3-67
+Interrupt on Parity Error bit» 3-66, 3-126
+Interrupt on Read Error Response bit *3-68
+Interrupt on Read/IDENT Data NO ACK bit *3-126
+Interrupt on Read/IDENT NO ACK bit «3-67
+Interrupt on Read Sequence Error bit * 3-67
+Interrupt on Transaction Timeout bit * 3-68
+Interrupt on Uncorrectable ECC Error bit * 3-69,
+3-117, 3-118
+
+Interrupt on Write Data NO ACK bit * 3-67
+Interrupt on Write Sequence Error bit * 3-66
+Interrupt Priority Level field «2-27
+Interrupts *3-18 to 3-27, 3-114
+
+interprocessor *2-45
+
+types *2-10
+
+write error *2-45, 2-80
+Interrupt Sent bit 3-149
+Interrupt Sent Status bit » 3-80, 3-135
+Interrupt Sent Status field *3-100
+Interrupt transaction
+
+See INTR
+INTR *2-43
+INTR BCI AC LO bit
+
+See Interrupt on BCI AC LO bit
+INTR CC bit
+
+See Interrupt on Corrected Confirmation bit
+INTR CNAK bit
+
+See Interrupt on Command NO ACK bit
+INTR COR ECC ERR bit
+
+See Interrupt on Correctable ECC Error bit
+INTR CRD bit
+
+See Interrupt on Corrected Read Data bit
+INTR DESTINATION field
+
+See Interrupt Destination field
+INTR DMA-A C/A Parity Error bit «3-119
+INTR DMA-A Data Parity Error bit »3-120
+INTR DMA-A DATA PE
+
+See Interrupt on DMA-A Data Parity Error bit
+INTR DMA-B C/A Parity Error bit «3-119
+INTR DMA-B Data Parity Error bit *3-120
+INTR DMA-B DATA PE
+
+Index
+
+INTR DMA-B DATA PE (Cont.)
+
+See Interrupt on DMA-B Data Parity Error bit
+INTR I/O RD PE
+
+See Interrupt on IBUS I/O Read Data Parity Error
+
+bit
+
+INTR IE bit
+
+See Interrupt on Internal Error bit
+INTR INV BI ADR bit
+
+See Interrupt on Invalid VAXBI Address bit
+INTR 1O WRT FAIL bit
+
+See Interrupt on I/O Write Failure bit
+INTR IPE bit
+
+See Interrupt on Inconsistent Parity Error bit
+INTR IPFN bit
+
+See Interrupt on Invalid PFN bit
+INTR NRR bit
+
+See Interrupt on No Read Response bit
+INTR PE bit
+
+See Interrupt on Parity Error bit
+INTR RER bit
+
+See Interrupt on Read Error Response bit
+INTR RIDNAK bit
+
+See Interrupt on Read/IDENT NO ACK bit
+INTR RSE bit
+
+See Interrupt on Read Sequence Error bit
+INTR SENT bit
+
+See Interrupt Sent Status bit
+INTR TTO bit
+
+See Interrupt on Transaction Timeout bit
+INTR UNCOR ECC ERR bit
+
+See Interrupt on Uncorrectable ECC Error bit
+INTR WDNAK bit
+
+See Interrupt on Write Data NO ACK bit
+INTR WSE bit
+
+See Interrupt on Write Sequence Error bit
+Invalid PFN bit*3-58, 3-116
+Invalid PFN Entry bit «3-128
+Invalid VAXBI Address bit * 3-59, 3-116
+INV BI ADR bit
+
+See Invalid VAXBI Address bit
+INVINTR *2-76
+IPE bit
+
+See Inconsistent Parity Error bit
+IPFN bit
+
+See Invalid PFN bit
+IREAD ¢2-35
+IVINTR *2-45
+
+write error «2-80
+IVINTR Destination field * 3-72
+IVINTR Enable bit * 3-87
+
+Index-5
+Index
+
+L
+
+Latch Check Bits bit *3-76, 3-146
+LDEASRT field
+
+See Lockout Deassertion field
+LLIM
+
+See Lockout Limit field
+LOCKOUT ASSERT ENA bit
+
+See Lockout Assert Enable bit
+Lockout Assert Enable bit *3-28, 3-88
+Lockout Deassertion field * 3-30, 3-32, 3-82
+Lockout Deassertion Timer field * 3-131
+Lockout Limit field * 3-29, 3-81
+Lockout Mode field 2-71
+Lockout modes *3-28 to 3-32
+LOCKOUT RESPONSE ENA bit
+
+See Lockout Response Enable bit
+Lockout Response Enable bit «3-28, 3-88
+LOCMOD field
+
+See Lockout Mode field
+Loopback modes *3-134 to 3-136
+
+M
+
+Mapping Register Mode Enable field «3-84
+Mapping Register Mode field *3-5
+Mask field * 2-73
+Master Sequencer Transaction Failed bit *3-102,
+3-121, 3-122
+ME bit
+See DWMBB/A Multiple Errors bit
+ME ENA bit
+See Multiple Interrupt Enable bit
+Microcode passive release * 2-10, 2-43
+MODULE ENABLE L signal «4-5
+MR MD
+See Mapping Register Mode Enable field
+MS XACT FAIL bit
+See Master Sequencer Transaction Failed bit
+MULT CPU ERR bit
+See Multiple CPU Errors bit
+Multiple CPU Errors bit *3-101, 3-115
+Multiple Errors bit *3-57, 3-115
+Multiple Interrupt Enable bit *3-89, 3-115
+
+Index- 6
+
+NHALT bit
+
+See Node Halt bit
+Node Halt bit *2-60, 3-47
+Node Reset
+
+See NRST bit
+Node Reset bit 2-59, 3-46, 3-130
+Nodespace *2-15
+Node-Specific Control and Status Register «2-69
+Node-S pecific Error Summary bit *2-63, 3-51
+Node Specifier field «2-28
+Nonexistent memory locations
+
+See NXM
+No Read Response bit *2-62, 3-49, 3-148
+NRR bit
+
+See No Read Response bit
+NRST bit *2-53 to 2-55
+
+See Node Reset bit
+NSCSR register
+
+See Node-Specific Control and Status Register
+NSES bit
+
+See Node-Specific Error Summary bit
+NXM #2-79
+
+O
+
+OLR bit
+
+See Only LOC Response bit
+ON CMD L signal «4-5
+Only LOC Response bit *2-75
+OREAD ¢2-37
+OVER TEMPERATURE n signal 4-6
+Overtemperature switch, H7215 *4-3
+Ownership Read transaction *2-37
+
+p
+
+Page frame number 3-5, 3-10, 3-11, 3-13
+Page Map Register (PMR) *3-96
+
+Page map register entry *3-10, 3-11, 3-13
+
+Page map registers *3-5, 3-10, 3-11, 3-13, 3-37
+Parity Error bit* 2-61, 3-48, 3-124
+
+Parity errors «2-76
+
+Passive release * 2-10
+
+PB REQ L signal «4-5
+PE bit
+See Parity Error bit
+PFN
+See Page frame number
+Platform differences *1-2
+PMR Correctable ECC Error bit «3-118
+PMRE
+See Page map register entry «3-10
+PMR Ready bit 3-87, 3-128
+PMR register
+See Page Map Register
+PMR Uncorrectable ECC Error bit «3-118
+PMR Valid bit *3-96
+PNL RESET L signal *4-5
+Power failure * 4-7
+Power sequencer
+See XTC
+Programmable timeout «3-34
+
+R
+
+RCV LOCKOUT STATUS bit
+See Receive Lockout Status bit
+READ ¢2-34
+
+3-148
+
+Read Sequence Error bit *2-62, 3-49, 3-124
+Read transactions *2-34, 2-46 to 2-50
+Receive Lockout Status bite 3-75, 3-147
+Registers
+
+finding in VAXBI address space *2-17
+
+VAXBI ¢2-19
+RER bit
+
+See Read Error Response bit
+Reserved Register * 3-111
+Responder Arbitration Request bit «3-131
+Responder Error Address Register * 3-54
+Responder Failing Address field *3-55
+Responder Failing Command field * 3-57
+Responder Failing ID field *3-57
+Responder Failing Length field » 3-54
+Responder Request Enable bit «3-89
+Response timeouts *2-77, 3-35
+RES REQ ENA bit
+
+See Responder Request Enable bit
+Retry timeouts 2-77, 3-35
+Return Vector Disable bit «3-24, 3-90, 3-120, 3-122,
+
+3-131
+
+Index
+
+RETURN VECTOR DIS bit
+
+See Return Vector Disable bit
+Return Vector Register * 3-24, 3-91, 3-120
+RFCMD field
+
+See Responder Failing Command field
+RFID field
+
+See Responder Failing ID field
+RFLN field
+
+See Responder Failing Length field
+RIDNAK bit
+
+See Read/IDENT Data NO ACK bit
+RSE bit
+
+See Read Sequence Error bit
+
+S
+
+Safety Extra Low Voltage circuit
+
+See SELV circuit
+Second Error Occurred bit *2-75
+Self-Test Fail bit» 2-64, 3-52
+SELV circuit *4-5
+Sent field
+
+See Interrupt Sent Status field
+SEO bit
+
+See Second Error Occurred bit
+Sequence errors *2-77
+Short Timeout Enable bit «3-88, 3-131
+SHORT TMO ENA bit
+
+See Short Timeout Enable bit
+Slave Sequencer Transaction Failed bit 3-102,
+
+3-120
+
+SS XACT FAIL bit
+
+See Slave Sequencer Transaction Failed bit
+STANDBY CMD L signal *4-5
+STF *2-53 to 2-55
+STF bit
+
+See Self-Test Fail bit
+Substitute ECC bit *3-76, 3-146
+SYNC signal * 4-6
+System
+
+airflow sensor °1-14
+
+thermostat «1-14
+System components
+
+location *1-4 to1-5
+System physical description «1-3
+
+Index- 7
+Index
+
+UNCORR DMA ECC ERR bit (Cont.)
+
+T See Uncorrectable DMA ECC Error bit
+Uncorrectable DMA ECC Error bit » 3-59
+
+Uncorrectable PMR ECC Error bit» 3-58, 3-128
+
+Tag Bad Data transaction * 2-42 UNCORR PRM ECC ERR bit
+TBDATA *2-42 . See Uncorrectable PMR ECC Error bit
+Temperature sensor, cabinet *4-2 Unexpected Read Response bit *2-74
+Terminal port «1-11 Unlock Write Mask transaction *2-40
+Terms defined * 2-7 URR bit
+Timeout Address Register «3-106 See Unexpected Read Response bit
+Timeout Disable bit »3-35 Utility Register * 3-81
+Timeout Limit field »3-35, 3-83 UWMASK «2-40
+Timeouts
+DWMBB °3-131
+response *2-77, 3-35
+retry *2-77, 3-35 V
+TLIM field
+See Timeout Limit field VAXBI BAD bit «3-98
+TOY °4-3 VAXBI card cages *1-15
+Transaction errors *2-77 VAXBI Device Register
+Transaction register files *3-137 See DTYPE register
+Transactions *2-31 to 2-51 VAXBI DMA Failing Address field «3-106
+Disown Write Mask *2-41 VAXBI DMA Failing Address Length field * 3-106
+Identify 2-43 VAXBI Error Address Register * 3-94
+Implied Vector Interrupt *2-45, 2-76 VAXBI Failing Address field «3-95
+Interlock Read *2-35 VAXBI Failing Address Length field »3-94
+Interrupt *2-43 VAXBI I/O window space *3-36
+Ownership Read * 2-37 VAXBI Interlock Read Failed bit *3-103, 3-120
+Read *2-34, 2-46 to 2-50 VAXBI Interlock Read Failed Mask bit © 3-99
+Tag Bad Data *2-42 VAXBI Interrupt-P ending Status field «3-101
+terms defined * 2-7 VAXBI nodespace and window space address
+Unlock Write Mask * 2-40 assignments *2-18
+Write Mask * 2-38 VAXBI Power-Up LED bit * 3-99
+Writes *2-50 to 2-51 VAXBI registers «2-19
+Transaction Timeout bit *2-63, 3-50, 3-124 VAXBI Window Space Enable bit °3-36, 3-89, 3-131
+Transmit Lockout Status bit*3-75, 3-147 VAXBI Window Space field 3-36, 3-85
+TRF VAXBI wrapped read transactions * 3-26
+See Transaction register files Vector Offset Register »3-107
+TRIGC field Vector Register * 3-108
+See Trigger Control field Voltage 1-12
+Trigger bit VOR field
+See XMI Trigger bit See DWMBB/B Vector Offset Register field
+Trigger Control field 2-71
+TTO bit
+See Transactions Timeout bit W
+See Transaction Timeout bit
+WDNAK bit
+U See Write Data NO ACK bit
+WEI bit
+See Write Error Interrupt bit
+UNCORR DMA ECC ERR bit WMASK °¢2-38
+
+Index- 8
+Write Data NO ACK bit «2-62, 3-48, 3-124
+Write error interrupt * 2-80
+Write Error Interrupt bit * 2-60, 3-47
+Write Error IVINTR *2-80
+Write Mask transaction «2-38
+Write Sequence Error bit *2-61, 3-48, 3-124
+Write transactions *2-50 to 2-51
+WSE bit
+See Write Sequence Error bit
+
+X
+
+XBAD bit
+
+See XMI BAD bit
+XBADD bit
+
+See XMI BAD Drive bit
+XBEER register
+
+See Bus Error Extension Register
+XBER register
+See Bus Error Register
+XBI INT PEND bit
+See DWMBB Interrupt-P ending Status bit
+XBI Power-Up LED bit
+XCI AC LO L signal 2-53 to 2-55
+XCI DC LO L signal *2-53 to 2-55
+XCR register
+See XMI Control Register
+XDEV register
+See Device Register
+XFADR register
+See Failing Address Register
+XFAER register
+See Failing Address Extension Register
+XGPR register
+See XMI General Purpose Register
+XMI-1 platform «1-2
+XMI-2 platform «1-2
+XMI AC LO L signal *2-53 to 2-55, 3-130
+XMI BAD bit «2-60, 3-47
+XMI BAD Drive bit * 2-71
+XMI BAD L signal *2-53 to 2-55, 3-98
+XMI card cage 1-8
+XMI CMD REQ L signal «2-11, 2-21
+XMI CNF signal *2-76
+XMI Control Register * 2-70
+XMI Corner * 2-4
+XMI D<63:0>L signals *2-76
+XMI DC LO L signal *2-53 to 2-55, 3-130
+
+XMI F<3:0>L signals *2-76
+
+Index
+
+XMI Failing Address Extension Register «3-92
+
+XMI Failing Address Register * 3-53
+XMI General Purpose Register * 2-68
+XMI GRANT{[n] L signals *2-11, 2-21
+XMI HOLD L signal «2-21
+XMIID<5:0>L signals *2-76
+
+XML initialization «2-53 to 2-55
+
+XMI Lockout Assert bit *3-131
+
+XMI Lockout Limit field «3-131
+
+XMI LOCKOUT L signal *3-28, 3-147
+XMI Lockout Response bit * 3-131
+XMI NODE ID<3:0>H signals * 2-21
+XMI P<2:0>L signals *2-76
+
+XMI RESET L signal *2-53 to 2-55
+XMI Reset Timing Control Logic * 4-3
+
+XMI RESPONDER REQUEST L signal *2-21, 3-33
+
+XMIRES REQ L signal * 2-11
+XMI SUP L signal «2-21, 3-33
+XMI Timeout bit * 3-131
+XMI Timeout Limit field * 3-131
+XMIT LOCKOUT STATUS bit
+
+See Transmit Lockout Status bit
+XMI Trigger bit * 2-60, 3-47
+XTC #2-54, 4-3
+XTC power sequencer
+
+See XTC
+
+Index-9

@@ -1,0 +1,2500 @@
+EK—KDB50—UG—001
+KDB50
+DISK CONTROLLER
+
+USER GUIDE
+
+SOS0020
+
+|
+
+| KDB5O
+| DISK CONTROLLER
+} USER GUIDE
+:
+
+First Edition, October 1985
+Copyright © Digital Equipment Corporation 1985
+All Rights Reserved
+Printed in USA
+Digital Equipment Corporation makes no representation that use of its products with those of other manufac-
+turers will not infringe existing or future patent rights. The descriptions contained herein do not imply the
+granting of a license to make use or sell equipment or software as described in this manual.
+Digital Equipment Corporation assumes no responsibility or liability for the proper performance of other
+manufacturers’ products used with its products.
+Digital Equipment Corporation believes that information in this publication is accurate as of its publication
+date. Such information is subject to change without notice. Digital Equipment Corporation is not responsible
+for any inadvertent errors.
+e Class A Computing Devices:
+
+NOTICE: This equipment generates, uses, and may emit radio frequency energy. It has been tested and
+found to comply with the limits for a Class A computing device pursuant to Subpart J of Part 15 of FCC
+tules for operation in a commercial environment. This equipment, when operated in a residential area, may
+cause interference to radio/TV communication. In such event the user (owner), at his own expense, may
+be required to take corrective measures.
+The following are trademarks of Digital Equipment Corporation, Maynard, Massachusetts.
+
+DEC DECnet UDASO
+
+DECUS DECsystem-10 HSCSO
+
+DIGITAL DECSYSTEM-20 MASSBUS
+
+S050080 DECwriter RSTS
+
+PDP RSX RA80
+
+UNIBUS VMS RA81
+
+VAX VT KDAS0-Q
+
+RC25 RQDX
+
+ii
+|
+
+CONTENTS ‘
+
+Page
+CHAPTER 1 GENERAL INFORMATION
+1.1 KDB50 DISK CONTROLLER INTRODUCTION .-......--.0.0+-0eeeeeeee el
+1.1.2, MASS STORAGE CONTROL PROTOCOL.........---+2eeeeeeecteeees 12
+1.1.3 SDI Bus Interface... 6.66... cee e cee eee cnet e eet eee eeeeeeee 13
+1.1.4 VAXBI Bus Interface ......0. 0.0.6. c eee e cece eee e eee e rete cece eeeeees 14
+1.2.1 SDI Module... 2.0.00... cc cece eee ete ete ete e eee e tees eeteeeteeenee LS
+1.2.2 Processor Module ........... 000 ee cee eee e cece nese eee eceeeeececeee 18
+1.3 KDBS0 FUNCTIONAL MICROCODE .........-.000-00eeeeeeeeeeeeeee 1-10
+1.3.1 BI Control Stream. ...... 000... cece cece eee eee rece ee teeeeeeeeee Ded
+1.3.2 Drive Control Stream ........ 000000 c cece cece cet e eee teen eee eeeeeees T12
+1.4 KDBS0 SPECIFICATIONS .......... 0000 c cece cece eee ee eee eeee eee eeeee D3
+1.5 DIGITAL CUSTOMER SERVICE CONTRACT OPTIONS ..............-. 1-13
+1.5.1 Hardware Services .......... 00 cece eee e eee cece teen ee eeeeeecceee L13
+1.5.2 Software Services ....... 0.0. ccc cece e ence tenet nent et eect eeeeeeee D4
+1.6 RELATED DOCUMENTATION ..........-00 eee eee eee eens ee eeeeeeeeee Dl4
+CHAPTER 2 = INSTALLATION
+2.1 BEFORE INSTALLING THE KDB50..........2--- 00 eeeeeeeeeeeee cece Qel
+2.2 INSTALLING THE KDBSO .......... 0000-00 e eee e cece eee eee eeeeeeeee Qed
+2.3 FIELD ACCEPTANCE TEST PROCEDURE..........---00seeeeeeeeerees 2-8
+2.3.1 KDBS0 Disk Controller Self Test .......... 00. .ccceeeee eee e cece cece ree 28
+2.3.2 KDBSO Subsystem Diagnostics ..........00000ceee sees eee eeeee ee enes 2-10
+2.4 S' ‘STEM AND SOFTWARE CONSIDERATIONS .......------0000e0e00+ 2-12
+2.4.1 System Clock or Timer .......0 00.000 cece eee cece nett eee cence eres 212
+2.4.2 Error Logs... 0.0.00 ec ceeee eee e eee e eee sees eee eettteeeeeeeseeenes 212
+2.4.3 Drive Numbering ........ 2.000000 cece cece cece ete cette eenneneees 213
+CHAPTER 3. KDB50 PROGRAMMER INFORMATION
+3.1 KDB50-SPECIFIC PROGRAMMING INFORMATION ..........--00000205 Sel
+3.2.1 VAXBI Required Registers 00.2.0... 20000 c cece ee eeee tenet eneeenes BD
+3.2.2 BIIC Control Registers... 20.2... 00: cece e eee ee eee seer eeeeenes BS
+3.2.3 KDBS0O Specific Registers 0.0.2.0... 0c ecceeeeeeeeeeseeeeeee ree enees 36
+APPENDIX A GLOSSARY
+
+Page
+| FIGURES
+|
+| 1-1 KDBSO Subsystem Configuration .... 0.0.0.0. 6 66 cece cece eee cece eee 12
+| 1-2 Configuration A... 0.6.6 e eee e ee 14
+1-3 Configuration Be... 6... cece cece teeter etet eee e te eeee ee 1S
+1-4 SDI To DBUS <15:00> Datapath ............0... 0.20 e cee eee cence 16
+1-5 ECC Generation .... 0.0.60 c cece cent tence eee eveees 1-7
+i 1-6 ECC Checking. 0.2.0... 6 50.00 c eee eee cece ence cece eeeeee 17
+i 1-7 BIIC And BCAI Configuration on the KDB50
+Processor Module .... 2.066.006 ccc eect eee cease 18
+1-8 KDBSO Dual Microprocessor Scheme... ....... 0-0-0 e cette cece cence eee 1-10
+1-9 VAXBI And SDI Control Stream Functional Division .....................  I-ll
+2-1 Inserting KDB50 Modules ........... 2.60.0. 006 c ccc ee cece eee e cece ees 22
+2-2 Attaching the KDBSO Backplane I/O Assembly .................0.0.00.02.. 2-3
+2-3 Internal SDI Cable Installation... 2.0.0.0. 0 00.0 cee cece eee eee eee 245
+2-4 External SDI Cable Installation ...... 20.0.0 0.0. c cee cece eet e eens 2-6
+2-5 KDB50 Module LEDs and Revision Level Jumpers ....................-... 2-7
+| 3-1 KDB50 DTYPE Register Format .......... 0.000 cceeeee cece ee veeeeeeeees 32
+3-2 KDBSO BICSR Register Format .............. 000000 e cece cece eee eens 33
+3-3 Bus Error Register Format...........0.000 0000 cc cece eee e cece e cece eee 33
+3-4 Error Interrupt Control Register Format..................0.00 00000 ee sees 34
+3-5 Interrupt Destination Register Format .............. 00.00 c cece cece cece e eee 34
+3-6 BCI Control And Status Register Format .................0.20.--00-00--2. 3-5
+3-7 User Interface Interrupt Control Register .............-.2 002020 e eee eeeeee 3-6
+| 3-8 KDBSO IP Register Format ............ 20.00 e cece cece eee eect teen eens 3-6
+3-9 KDBSO General SA Register Format ............6 0.020.000 eee seeeeeeeees 3-7
+TABLES
+i 1-1 KDBSO Specifications .... 2.0.0... 00 0c e cece cece eee cence cece eee e ees 1-13
+2-1 LED Error and Symptom Codes ........ 0.0.0.0 cece eee cece cence cee ee eee 28
+iv
+
+PREFACE :
+This guide describes how to install, check out, and operate the KDBSO disk controller. It is intended for
+the equipment user. Chapter One contains detailed equipment specifications.
+This guide does not cover maintenance and service. Information on these subjects is provided separately
+in the KDB50 Disk Controller Service Manual. For further information, refer to the Related Documentation
+section in Chapter One.
+v
+
+
+CHAPTER 1 .
+GENERAL INFORMATION
+1.1 KDBS50 DISK CONTROLLER INTRODUCTION
+The KDB50 is part of the Digital Storage Architecture (DSA) family of intelligent disk controllers. It inter-
+faces any combination of up to four DSA disk drives to a host CPU operating on a VAXBI bus. Since the
+KDBSO is a DSA controller, the KDB50:
+q 1. Handles most of the I/O management traditionally performed by the host.
+2. Allows the host to view the disk subsystem as one contiguous string of error-free sectors known
+as logical blocks.
+
+3. Takes over the traditional host concern of disk geometry (cylinder, track, and block).
+
+4. Communicates with the host via the host bus (VAXBI) and Mass Storage Control Protocol (MSCP).
+
+5. | Communicates with the disk drives via the SDI bus and SDI protocol.
+1.1.1 KDB50 SUBSYSTEM
+The KDB50 communicates with the disk drives using the SDI bus and SDI protocol. It communicates with
+the host using the VAXBI bus and MSCP. Figure 1-1 shows the basic KDB50 subsystem configuration.
+
+1-1
+
+i DRIVE CABINET
+!
+I RAnn
+DISK
+DRIVE
+KDB50
+|
+PROCESSOR
+MODULE
+(71002) DRIVE
+INTERNAL
+it S01 CABLE
+! SDI
+q MODULE
+(T1003)
+EXTERNAL
+a SD! CABLES
+ONLY ONE SHOWN)
+INTERNAL
+SDI CABLES
+| 1/0 BULKHEAD.
+CX-712C
+Figure 1-1 KDB50O Subsystem Configuration
+1.1.2 MASS STORAGE CONTROL PROTOCOL
+MSCP is a set of rules that defines how DSA hosts and controllers communicate. MSCP communications
+are packet oriented; that is, the host sends a command packet (containing a command message) to the con-
+| troller which performs the command and then sends a response packet (containing a response message) to
+the host.
+\
+| One significant advantage of MSCP is that it hides device-dependent requirements, such as disk geometry
+| and error recovery strategies, from the host. Because these requirements are invisible to the host, one class
+driver can replace several different device drivers. For example, instead of supplying a device driver for
+each type of disk drive in a subsystem, MSCP supplies a disk class driver that is able to communicate with
+all the possible SDI disk drives.
+|
+!
+1H
+|
+|
+| 1-2
+
+The following description further illustrates the flow of an MSCP command/response sequence:
+
+To request an I/O operation, the host constructs an MSCP message and sends it.
+to the controller. The MSCP message contains the drive address, the function to
+
+be performed, the starting logical block number, and the amount of data requested.
+When the controller receives the request, it independently performs all drive
+management and data mevement, as well as any necessary error recovery. Upon
+command completion, the subsystem gives status information by sending the host
+an MSCP response message.
+
+1.1.3 SDI Bus Interface
+
+The SDI bus interface consists of:
+
+1. Cable(s).
+
+2. | Communications protocol.
+
+A separate SDI cable is supplied for each disk drive (up to four). The cable contains eight wires that carry
+the four SDI bus signals: two wires (plus and minus) for each bus signal. Together, these four signals make
+up the SDI bus. The following is a list of the four SDI bus signals plus a brief description of each:
+q 1. Real-Time Drive State (RTDS) — RTDS is a signal from the drive to the controller containing
+drive state information such as sector pulse or read/write ready.
+
+2. Real-Time Controller State (RTCS) — RTCS is a signal from the controller to the drive contain-
+ing controller state information such as receiver ready or initialize.
+
+3. Read/Response Data (RRD) — RRD is a signal from the drive to the controller containing read
+data or command response information.
+
+4. Write/Command Data (WCD) — WCD is a signal from the controller to the drive containing write
+data or command information relating to an SDI level one or a level two command.
+
+SDI protocol defines the rules the controller and disk drive use when communicating via the SDI bus. It
+allows for real-time and packet oriented information transfers as well as different types of error detection,
+depending on the type of transfer. The following is a list of these error detection schemes:
+
+1. For data transfers (other than formatting operations), the SDI controller must verify the correct
+read/write head has reached the correct disk address before attempting the transfer.
+
+2. For data writes to the disk, the SDI controller must generate an Error Correction Code (ECC)
+and an Error Detection Code (EDC) based on the data written to the disk drive. It then appends
+these « odes to the data.
+
+3. For data reads from the disk, the SDI controller must recalculate the ECC and EDC codes and
+compare these values to that read with the data from the disk. If there is no error, the recalculated
+codes aie the same as those just read from the disk.
+
+4. For all SDI transmissions (regardless of type), the receiving SDI device constantly monitors the
+transmission for format errors.
+
+1-3
+
+j
+] 1.1.4 VAXBI Bus Interface
+| The VAXBI bus is a synchronous and interlocked connection between the KDB50 and the host system (pro-
+' cessor, memory, and I/O). The VAXBI contains two system clocks (distributed to all VAXBI nodes) which
+provide synchronous operation for all transactions. The VAXBI is interlocked because one transaction must
+] complete before the next transaction may start. In addition, the VAXBI features:
+|
+° 13.3 Mbytes/second bus bandwidth maximum.
+| ° Bus arbitration, address, and data transmissions that are time multiplexed over 32 data lines.
+H © High degree of data integrity.
+| ° Bus error detection and reporting for all VAXBI nodes.
+| ¢ Distributed arbitration — no central arbitrator required.
+! ° Slot interchangeability.
+I ° Standardized interface for all designs.
+e One gigabyte address capability.
+| ° Up to 16 full master-slave-interrupt type nodes.
+| e Powerup and requested selftest on all nodes.
+| 1.1.4.1 VAXBI System Configurations — The VAXBI system may be configured in many different ways,
+\ depending on customer needs. Figures 1-2. and 1-3 show the KDBS0 in two possible configurations.
+|
+i
+NETWORK
+| INTERCONNECT
+(ETHERNET)
+BI/NI
+| ADAPTER
+]
+HOST BACKPLANE INTERCONNECT (VAXBI)
+PROCESSOR
+: VAXBI
+KDB50 MEMORY COMM
+! ADAPTER
+(sd!)
+iz
+| TERMINALS
+| DISK DISK DISK oIsk
+DRIVE DRIVE DRIVE DRIVE
+| CX-714A
+| Figure 1-2 Configuration A
+| 1-4
+|
+\
+
+| rrocesson | MEMORY INTERCONNECT (MI)
+PROCESSOR -
+ADAPTER .
+(VAXBI)
+VAXBI
+TERMINALS
+UP TO FOUR ADAPTER
+SDI DISK KDB50
+DRIVES (sp!) int
+BI/NI NET
+ADAPTER Twetwork WORK
+INTERCONNECT
+(ETHERNET)
+(Ct)
+BIC COMPUTERS
+ADAPTER | COMPUTER
+INTERCONNECT
+. CX-715A
+Figure 1-3 Configuration B
+1.2 KDBS50 BI MODULES
+Two BI modules make up the KDBS50: the Standard Disk Interface (SDI) module (T1003) and the processor
+module (T1002). These BI modules are sized according to European standards.
+Using circuitry on these two modules as well as microprogrammed control, the KDB50 interfaces with the
+VAXBI bus and the SDI bus. The following sections describe the hardware on both the SDI and processor
+modules.
+1.2.1 SDI Module
+The Standard Disk Interface (SDI) module (T1003) is the communication interface between the KDBS50 pro-
+cessor module and the disk drives. Some of the characteristics of the SDI module are that it:
+e Contains a 16-Kword, high-speed buffer (RAM data buffer).
+° Generates parity for the RAM data buffer.
+° Det cts RAM data buffer parity errors.
+. Converts data between the parallel format of the KDBS0 internal bus (DBUS <15:00>) and the
+serial format of the SDI bus.
+. Generates the Reed-Solomon Error Correction Code (ECC) for disk write data.
+° Checks the ECC for disk read data.
+. Provides the electrical interface to the SDI bus.
+° Detects pulse errors on the SDI bus.
+1-5
+
+j 1.2.1.1 RAM Data Buffer — The 16-Kword, high-speed RAM data buffer increases system performance
+i by supplying temporary data storage during data transfers between the disk drive, the KDBSO, and the host.
+i Because this buffer can store up to 41 blocks of data, the possibility of a buffer-full condition is reduced.
+This, in turn, lessens the possibility that data will be missed due to insufficient temporary storage. By reduc-
+] ing the possibility of missed data due to a buffer-full condition, the 16-Kword, high-speed buffer increases
+| system performance. (When data is missed, the disk must make another full revolution to retrieve it. This
+| extra revolution decreases system performance.)
+i 1.2.1.2. RAM Parity Generation and Parity Error Detection — The SDI module contains circuitry that
+generates and checks parity for the RAM data buffer. This ensures that the parity of the data read from the
+] RAM buffer has not changed since it was written. In turn, this ensures that single bit and massive data errors
+| are detected, thus providing data integrity.
+1
+| 1.2.1.3 Data Conversion — Data is converted between DBUS <15:00> and the SDI bus in the follow-
+ing two stages:
+1 1. Between parallel format and serial Non-Return-to-Zero (NRZ) format.
+q 2. Between serial NRZ format and serial SDI format.
+I Both the parallel format and the serial NRZ format use TTL (+5.0 volt and 0.0 volt) levels to represent
+data. However, parallel format transfers data 16 bits ata time while serial format transfers data one bit at a time.
+|
+| The serial SDI format is designed so that any NRZ data pattern can be represented as alternating positive
+and negative puses. Because any data on the SDI must consist of alternating pulses, the receiving device
+| (disk drive on one end, KDBS0 on the other) detects transmission errors when it observes two adjacent pulses
+/ with the same polarity.
+| Figure 1-4 shows the various stages of data conversion between the SDI bus and DBUS <15:00>. Notice
+| that DBUS <15:00> is common to both the KDBSO SDI module and the KDBSO processor module. For
+i] simplicity, Figure 1-4 shows only one port to the SDI bus. However, there may be up to four ports.
+i
+|
+| —S-  e O O O
+a 7
+) | $D1 MODULE |
+| sy |
+| RO : \
+| o oD SERIAL TO NRZ
+| cou 16 BITS. | PARALLEL To sol S01 BUS ois
+K——) AND K SK
+| Ss cE PARALLEL SDI TO - ORIVE
+| s§ TO SERIAL NRZ (ONLY ONE
+i} PORT SHOWN)
+: |
+|
+| |
+L 4 _
+| — a CX-716A
+Figure 1-4 SDI To DBUS <15:00> Datapath
+|
+|
+1-6
+
+1.2.1.4 Reed-Solomon Error Correction Code (ECC) — Error correction codes are used to correct errors
+in data. By performing certain mathematical calculations, they make it possible to correct portions of a data
+block that have been altered. (Altered data occurs when media problems or circuit problems are experienced.)
+The ECC consists of 17 ten-bit symbols representing the 512 data bytes as well as the EDC word contained
+within the block.
+The ECE code is generated and checked by a custom DIGITAL component known as the R-S GEN. This
+is done for each sector (block) of data sent and received from the disk drive. For example, before data goes
+to the disk drive, it passes through the R-S GEN. The R-S GEN generates a unique ECC for that block
+of data and stores it with the block of data. When the data is subsequently read from the disk, it again passes
+though the R-S GEN. However, this time, the R-S GEN recalculates the ECC and compares it to the ECC
+tead from the disk. The R-S GEN detects an error if the recalculated ECC does not compare with the actual
+ECC read from the disk. (Figure 1-5 illustrates ECC generation and Figure 1-6 illustrates ECC checking.)
+SDI MODULE
+bay eek oo oe ee oe 71
+|
+|
+|
+l
+| DATA FROM THE KDB50 DATA FOLLOWED, | sD!
+ee) Ga
+1 ORIVE
+|. DBUS<15:00> BY ECC | BUS
+| |
+| THE R—S GENERATES AN ECC |
+FOR THE DATA WHICH IS GOING
+| TO THE DISK DRIVE. I
+Ce i ee lie, eed CX-717A
+Figure 1-5 ECC Generation
+SDI MODULE
+a a ee Se er ee a |
+! \
+| |
+sD! lpaTA FOLLOWED DATA TO THE KDB50 |
+i > |
+DRIVE
+BUS ;  BYEcc DBUS <15:00>
+| |
+| THE R — S GEN CALCULATES AN !
+| ECC AND THEN COMPARES THIS. 1
+CALCULATED VALUE WITH THE
+| ECC FROM THE DISK DRIVE. |
+Celera a
+CX-718A
+Figure 1-6 ECC Checking
+1-7
+
+| If the R-S‘GEN detects an ECC error, it notifies the KDB50 processor module of the error. Using a microcode
+i algorithm, the processor module corrects the data, if possible, before sending it to the host. If the error can-
+| not be corrected, the data is not sent to the host, and the KDBS0 notifies the host of an uncorrectable ECC
+i error. The correction capability of this algorithm is up to eight error bursts, each with up to ten bits in error.
+| 1.2.2 Processor Module
+The processor module (T1002) is the control portion of the KDBSO. It:
+| ° Performs all KDB50 interaction with the VAXBI bus via two custom DIGITAL chips: the Backplane
+| Interconnect Interface Chip (BIC) and the VAXBI Chip Interface Adapter Interface (BCAI).
+' e Contains a dual microprocessor consisting of two 12-bit sequencers and a shared 16-bit ALU.
+i © Contains the Control Store Read Only Memory (CROM) for the microprocessor.
+| © Provides parity checking for the CROM.
+| e Preserves parity on data from RAM to the VAXBI bus and from the VAXBI bus back to RAM.
+1.2.2.1. BIIC And BCAI — The following section describes the interface between the VAXBI and
+DBUS <15:00>. The acronyms used are:
+. BIIC — Backplane Interconnect Interface Chip.
+. BCI — Backplane Interconnect Chip Interface.
+
+° BCAI — Backolane Interconnect Chip Interface Adapter Interface. .
+The BIIC and the BCAI provide an interface between the VAXBI bus, the BCI bus, and the KDB50 DBUS
+and control lines. The BIIC provides the interface between the VAXBI bus and the BCI bus, while the BCAI
+! provides the interface between the BCI bus, the KDB50 DBUS and control lines. Figure 1-7 shows the BIIC
+| and BCAI configuration on the KDBSO processor module.
+/ CONTROL
+
+KDB50
+| =]
+
+CONTROL
+
+LOGIC
+i BCI VAXBI BUS
+! Bus a Ca
+|
+KDB50
+i) < 1B:
+| | DATAPATH
+
+a
+
+CX-719A
+|
+| Figure 1-7 BIIC And BCAI Configuration on the KDB50 Processor Module
+i
+|
+|
+1-8
+
+1.2.2.1.1 BIIC Features — The following list describes some of the BIIC features. The BIIC:
+
+° Handles all aspects of the VAXBI arbitration protocol.
+
+. Implements all VAXBI command types.
+
+. Provides a flexible and convenient interrupt system. °
+
+. Provides address decoding and matching.
+
+. Provides the five required VAXBI registers, two BIIC control registers, and three KDB50-specific
+
+registers.
+
+. Provides all connections for the VAXBI bus (except two clock signals and three control signals).
+
+° Provides all the necessary signals for the BCI bus at TTL levels.
+
+. Allows the KDBS0 to read or write BIIC registers via loopback mode which does not use the VAXBI
+
+bus datapath.
+
+. Provides extensive error checking (examples are data parity, data compare, protocol).
+
+° Performs a self-test on powerup and on request.
+
+° Permits node retries on most transient VAXBI errors.
+
+. Operates on a single +5.0 volt source.
+
+° Does not affect the VAXBI bus when the BIIC is powered down.
+1.2.2.1.2. BCAI Features — The BCAI is a DIGITAL custom IC containing a dual-ported register file
+which acts as a buffer file between the BIIC and the KDBSO0 internal data bus. In addition, the BCAI contains
+a DMA Master Port which the KDBSO uses when performing DMA operations. The DMA Master Port con-
+sists of two octaword DMA data buffers, a command/address register with increment capability, and a next-
+page frame register. (The DMA data buffers are protucted via byte parity.)
+1.2.2.2. Dual Microprocessor — The dual 16-bit microprocessor consists of several bit-slice components.
+By itself, each bit-slice component has a limited function and a narrow data path (4 bits). However, when
+connected in parallel, they create two 12-bit sequencers and a 16-bit ALU. Each sequencer provides a pro-
+gram counter, stack, and stack pointer, while the ALU provides the arithmetic and logic capabilities.
+The two sequencers, known as the BI processor (BPROC) and the drive processor (DPROC), operate alter-
+nately and execute individual microprograms from CROM (refer to Section 1.2.2.3). For example, while
+the BPROC is using the ALU to perform an operation, the DPROC is fetching its next instruction from CROM.
+Similarly, while the DPROC is using the ALU to perform an operation, the BPROC is fetching its next in-
+struction from CROM. Figure 1-8 shows a simplified block diagram of this dual microprocessor scheme.
+
+1-9
+
+i DRIVE
+i PROCESSOR
+| (DPPoC)
+
+i}
+
+| 12 BITS ADDRESSING
+
+| TO OTHER
+
+i SECTIONS SHARED DBUS< 15:00 >
+
+i OF THE | | cROM ae BIT KS
+i KDB50 8K X 48 BITS 7 iti
+
+|
+
+} 12 BITS ADDRESSING
+
+a
+
+i PROCESSOR
+
+Ht (BPROC)
+
+| CX-720A
+
+| :
+
+Figure 1-8 KDB50 Dual Microprocessor Scheme
+
+1.2.2.3. Control Store Read Only Memory (CROM) — The CROM is an 8K x 48-bit Read Only Memory
+i (ROM) containing microcode for both the BPROC and the DPROC. One half of the CROM is dedicated
+d to the BPROC, and the other half is dedicated to the DPROC.
+i]
+| A CROM parity circuit constantly monitors the CROM data for odd parity. If parity is not odd, the parity
+i] circuit assumes a corrupted microword has been accessed and halts all KDB50 operation. The KDBSO then
+i] flags the host of an error and stays in a wait state until re-initialized by the host. Before initialization can
+| complete, the KDB5O will examine the entire contents on the CROM for parity errors.
+
+|)
+
+| 1.3. KDB50 FUNCTIONAL MICROCODE
+
+q The KDBSO microcode is divided into two functional streams: The BI control stream which manages the
+] controller to host interface, and the drive control stream which manages the controller to disk drive inter-
+face. Figure 1-9 illustrates the basic functional division of the two control streams in a system.
+
+|
+
+|
+
+|
+
+i)
+
+|
+|
+
+|
+
+|
+
+|
+
+| 1410
+
+HOST
+| RING |
+KDB50 mscP
+| comm PORT CLASS | ;
+AREA DRIVER DRIVER
+VAXBI BUS
+KDB50
+-—_— a neon pn eC SO 7
+RAM DATA |
+| BI BUFFER DRIVE
+CONTROL CONTROL
+STREAM © 41SECTOR STREAM
+° BUFFERS
+© mscP © 20COMMAND | SDI
+© DATA BUFFERS © DATA
+| TRANSFER © 1 IMMEDATE- TRANSFER
+TO/FROM ONLY COMMAND] = To/FROM
+| HOST BUFFER DRIVES |
+DRIVE 1
+DRIVE 2
+DRIVE 3
+CX-721A
+Figure 1-9 VAXBI And SDI Control Stream Functional Division
+1.3.1 BI Control Stream
+The BI cor..rol stream:
+. Handles the transfer of commands frorn the host and responses to the host.
+. Exchanges information packets with the host in memory.
+° Validates each packet from the host.
+° Executes MSCP immediate commands.
+° Generates the KDBSO response packets for transmission to the host.
+1-11
+
+| Analyzes the drive packets and performs the following functions:
+
+| —  Decodes the logical block number (LBN) to cylinder, group, track, and sector (block)
+i information.
+
+| — Optimizes seek selection from the outstanding commands.
+
+| —  Allocates data buffer space.
+
+— Computes and stores parameters for each block transfer.
+
+— Performs packet error detection.
+
+i — Performs memory mapping for mapped requests.
+
+1 — Transfers data between the host and the KDBSO internal RAM data buffer.
+
+| ¢ Performs ECC error correction.
+
+. Polls the command queue at the completion of each command.
+| ° Performs initialization.
+
+e Initiates drive control stream packet executions.
+
+| ° Monitors host activity.
+
+i ° Performs attention and log message transmission to the host.
+
+i | ° Performs the appropriate error handling for VAXBI bus errors.
+
+| 1.3.2. Drive Control Stream
+i The drive control stream:
+
+| . Monitors ATTENTION from the drives. When drive attention has been detected, the drive con-
+i trol stream gets the drive status, compares it with the previous status, and takes appropriate action.
+i ° Constructs and sends packets to the disk drives. The packets may be the result of a host request
+| or in response to a drive-attention condition.
+| e Receives and validates packets from the drives.
+
+j e Monitors the drive status flags from the BI control stream. The drive status flags are used for
+} communication between the BI control stream and the drive control stream.
+
+| ° Performs the following tasks as required by the drive status flags:
+
+| — Initiates read, write, seek, and head select packets to the drive.
+
+| — Reads and verifies the block header.
+
+— Performs data transfers between the internal RAM and the disk drive.
+
+i — Updates drive status and buffer-use flags.
+
+| — Performs bad block revectoring.
+
+i
+
+il
+
+|
+
+1-12
+
+1.4 KDB50 SPECIFICATIONS
+The KDBSO Disk Controller Specifications are described in Table 1-1.
+Table 1-1 KDBS50 Specifications
+eo SSSSSSssSSsSSSsSSsSsSssSssSSSSsSSSSSSSSSSSSSS
+Characteristics Specifications
+—sSssssssssSsssSsSssSsSSsssssSsSSsse
+Physical components KDBSO processor module (T1002)
+KDBS50 SDI module (T1003)
+KDB50 backplane I/O assembly (70-22492-05 (8 ft.),
+70-22492-06 (12 ft.))
+KDBSO I/O bulkhead (74-31369-01)
+Power consumption 73.6 watts nominal
+Heat dissipation Approximately 268.8 BTU/hour
+Electrical voltage and current 10.4 amps at +5.0 volts, 20 milliamps at + 12.0 volts, 300
+requirements milliamps at —2.0 volts, 3.1 amps at —5.2 volts
+Operating temperature range . 5 degrees C to 50 degrees C (41 degrees F to 122 degrees
+F), with a temperature gradient of 20 degrees C/hour (36
+degrees F/hour)
+Operating relative humidity range 10% or less to 95%, with a maximum wet bulb
+temperature of 32 degrees C (90 degrees F) and a
+minimum dew point of 2 degrees C (36 degrees F)
+Operating altitude range Sea level to 2400 meters (8000 ft). Reduce the maximum
+allowable operating temperature by 1.8 degrees C/1000
+meters (1 degree F/1000 feet) for operation above sea level
+Mounting restrictions Mounts in two BI module slots in BI cage box H9400-AA
+Sa a pe Nn Oi heeded ent
+1.5 | DIGITAL CUSTOMER SERVICE CONTRACT OPTIONS
+You can upgrade your CPU system smoothly and efficiently and maintain optimum performance by taking
+advantage of one of the following service options.
+1.5.1 Hardw ire Services
+Add-on and upgrade services get you started. We strongly recommend that your new CPU upgrade be in-
+stalled by qualified DIGITAL field service technicians. Installation includes:
+1. Pre-installation evaluation to ensure a suitable site environment, including power, temperature,
+and humidity.
+2. Physical connection of equipment and verification of full system functionality.
+1-13
+
+i
+il Maintenance services keep you going. Once your upgrade has been installed by DIGITAL field service, the
+! entire upgraded system will be eligible for coverage by one of the following DIGITAL comprehensive ser-
+| vice contracts:
+,
+1. DECservice — A comprehensive on-site service providing a program of preventive maintenance,
+| committed response times, continuous effort until the problem is solved, installation of the latest
+| engineering changes, and automatic escalation for complex problems.
+i) 2. Basic Service — An economical full-service coverage providing priority status second only to
+| DECservice calls, as well as the preventive maintenance on-site services described for DECservice.
+| For less comprehensive but equally reliable service, you can choose Per Call Service, Carry-In Service,
+| or DECmailer Service.
+i 1.5.2 Software Services
+| If your need is to analyze or upgrade your current system, or develop or implement software, DIGITAL
+i), offers a service to meet your needs. The following services will be of particular interest to you as you plan
+i) to add-on or upgrade:
+| 1. Computer Performance Service — Helps you develop growth plans by identifying add-on or upgrade
+| options before problems begin.
+, 2. System Start-up Service Packages — Provides fixed-cost training for your staff, as well as one
+| year of support services.
+3. Consulting Services — Provides software programming or project manager expertise on a resi-
+q dent, per-call, or fixed-price basis. Your choice.
+i Any DIGITAL service option you select will provide you with high quality, reliable service from one of
+| the largest service organizations in the industry. For more information, call your local DIGITAL field ser-
+| vice office.
+1.6 RELATED DOCUMENTATION
+i DIGITAL customers may order the following KDBSO related manuals:
+|
+| . KDBS5O0 Disk Controller User Guide (EK-KDB50-UG)
+. KDBSO Disk Controller Service Manual (EK-KDBS0-SV)
+i
+| External DIGITAL Customers: The user guide and service manual may be ordered directly from Digital
+l/ Equipment Corporation, P.O. Box CS2008, Nashua, New Hampshire
+i 03061, or by calling, toll free, (800) 258-1710.
+| Internal DIGITAL Customers: The user guide and service manual may be ordered directly from Publica-
+| tion and Circulation Services, 10 Forbes Road, Northboro,
+| Massachusetts 01532 (RCS Code: NR12, Mail Code: NR03/W3).
+|
+|
+Outside the United States, consult local DIGITAL offices.
+|
+|
+i
+| 1-14
+|
+U!
+
+CHAPTER 2
+INSTALLATION
+2.1 BEFORE INSTALLING THE KDB50
+A certain amount of planning and preparation is necessary before installing the KDBSO. This section outlines
+some items that should be considered.
+In addition to the required BI-based system + 12.0 and +5.0 voltages, ensure that the BI cage also has —2.0
+and —5.2 available voltages. These voltages are required to power the ECL logic on the SDI module.
+WARNING
+Before installing the KDB50, make sure that the system
+power is off. Also, to ensure electrostatic protection,
+wear either an anti-static wriststrap or heelstrap.
+2.2 INSTALLING THE KDB50
+To install the KDBS0:
+
+1. Gain access to the BI cage.
+
+2. Insert the two KDBSO modules into adjacent slots in the same BI cage (Figure 2-1). The KDB50
+SDI module should be placed in the higher numbered (or left) slot because of the configuration
+of the KDBSO backplane I/O assembly. However, the location of the two modules can be reversed
+if you interchange the section C transition segment with the internal SDI cables in the transition
+header assembly (Figure 2-2).
+
+2-1 |
+/
+
+| 20
+i J
+i g REMOTE
+: SDI MODULE os é P) ACTUATOR
+| (T1003) HANDLE
+: (T1002) | YP”. 0
+| SLOT 6 og end, 5 L, 7 0
+\ ° 9 So
+tins
+I SLOT 1 | I
+el
+imnge
+Sen BI CAGE
+1 y >
+i ZERO INSERTION
+i FORCE CONNECTORS
+| NOTE: MODULE POSITIONS ARE FOR DEMONSTRATION PURPOSES ONLY.
+i CX-722A
+| Figure 2-1 Inserting KDB50 Modules
+|
+|
+
+2 iJ
+<Z 2 °
+Za
+LESLIE
+KLE> LEZ d
+a, KD <0
+“Typ pea ea
+~~ SEP OAKS o
+a AW Wy Al E
+paar a: Libel
+| Fy ys BI CAGE
+| <lil | (| © sections
+— a . SD) ac Oe Ul u y
+ae >. ® anes ane
+oH ase Sea] Pe,
+a 3 Qaellb
+aS), Peg Bled °
+“A Sag ee | oa
+Olin, 2a p,
+INTERNAL _ 2 Sa 2 | 7
+SDI CABLES << | Ls BI CAGE
+KDB50 BACKPLANE NODE 1D PLUG en A
+1/0 ASSEMBLY LOCATION
+4] > TRANSITION
+HEADER
+2 SEMBLY
+AEA
+<o 2
+INTERNAL L a
+SDI CABLES 3
+WA
+RA |
+V \
+MODULE TRANSITION TRANSITION SEGMENT
+CONNECTORS SEGMENTS RETAINING CLIPS
+(30-CONDUCTOR)
+NOTE: KDBS50 I/O BULKHEAD ASSEMBLY POSITION IS FOR DEMONSTRATION
+PURPOSES ONLY.
+Cx-7238
+Figure 2-2 Attaching the KDBSO Backplane I/O Assembly
+2-3
+
+| 3. Secure the modules in the BI cage by closing the remote actuator handle for each KDBS0 module
+i slot (Figure 2-1). Ensure that the handle closes all the way, signifying that the modules are pro-
+il perly inserted. The ZIF (Zero Insertion Force) connectors provide the electrical connection bet-
+q ween the KDBSO backplane I/O assembly and the KDB50 modules.
+
+Wi
+
+7 4. — Attach the KDBSO backplane I/O assembly to the backplane of the BI cage using the following
+
+procedure (Figure 2-2):
+
+i
+
+q
+i NOTE
+| | Later versions of the KDB50 backplane I/O assembly
+| will have molded cables.
+
+| a. Gain access to the BI backplane.
+
+|
+
+i NOTE
+
+| Choose a unique node ID plug from your system set
+
+' of plugs. Insert this node ID plug in the area that cor-
+
+| | responds to the KDB50 processor module slot. Refer
+
+| to Figure 2-2 for node ID plug locations.
+
+fH
+|] b. Remove the dust covers from the BI backplane.
+I c. Attach the keyed KDB5O backplane I/O assembly to the backplane sections that correspond
+I to the KDB50 module slots.
+
+| CAUTION
+
+| | To ensure that all screws are tightened evenly, only use
+
+| | the torque screwdriver (29-27381-00) provided with the
+
+| system. Tighten each screw only half-way, initially.
+
+| d. Return the BI cage to its original position.
+
+I e. Refer to your CPU user guide or installation manual to determine the proper internal SDI
+Hh routing.
+
+| NOTE
+
+| To eliminate any possible power-related noise sources
+
+iz from the SDI bus, route the internal: SDI cables
+
+| physically away from the power cables.
+
+| 5. Attach the I/O bulkhead on the VAXBI-based system cabinet using the following procedure:
+i
+
+t a. Bring the internal SDI cables through the opening of one of the available option bulkhead
+| panels of the VAXBI-based system backframe (Figure 2-3).
+
+|
+
+[|
+
+|
+
+i]
+
+||
+
+I
+
+i
+
+i
+
+| 24
+
+OPTIONAL
+| BULKHEAD
+CAPTIVE PANEL
+1/0 BULKHEAD — scREWS ‘
+MOUNTING
+SCREWS oo
+6G =
+S29 —
+Bs <\
+Bo <=
+ky HPF —
+<o Seo? ®
+- eo. |p
+g® © ag |
+oe INTERNAL
+SDI CABLES
+INTERNAL SDI .
+MOUNTING
+SCREWS CX-724A
+Figure 2-3 Internal SDI Cable Installation
+b. Screw the internal SDI cables (J1 through J4) into the small holes on either side of each
+port on the I/O bulkhead. These connections are keyed so they will only attach one way.
+c. Mount the I/O bulkhead on the option bulkhead panel.
+6. Attach the keyed, external SDI cables to the VAXBI cabinet I/O bulkhead (Figure 2-4).
+2-5
+
+i
+
+i
+
+a
+
+i
+| 1/0 BULKHEAD
+Wl
+|
+i
+4
+q Ke
+
+i yY 1/0 BULKHEAD
+i an PORT
+
+' ™~ “A > “ SS (>
+
+| ~ Lo ° eo ®
+
+i Y LP <<
+
+i EXTERNAL & é 3 &> S
+
+i SDI CABLES oop 1
+
+CAPTIVE
+eral OPTIONAL
+
+i BULKHEAD
+
+| PANEL
+Hi CX-735A
+] Figure 2-4 External SDI Cable Installation
+
+i
+
+i 7. Power up the system: The self test on the KDB50 module set is activated upon powerup. At this
+i p the system: ’ pon po
+i time, two single yellow LED indicators show the current state of the KDB5O. Each yellow LED
+| has the same function to enable viewing from different locations. Refer to Figure 2-5 for the loca-
+
+tion of these LEDs.
+Check that the yellow LEDs on each KDB50 module turn on after about ten seconds.
+
+i If the yellow LEDs do not turn on, see Section 2.3.1.
+
+!
+
+|
+
+i
+
+i
+1
+
+|
+
+il
+
+|
+
+i!
+
+f
+
+i
+
+| 26
+
+ti)
+
+4RED
+Leos
+——.
+YELLOW
+LED
+el iid 4 RED
+LEDS
+PROCESSOR MODULE (T1002)
+po<<<- BI CORNER
+' reco REVISION
+' | | kK LEVEL
+' | O 0 O 7 | JUMPERS
+y
+ap
+YELLOW LED
+G2 (BAI) £999 (BIIC)
+4RED
+LEDS |
+= YELLOW LED
+OF r
+SD! MODULE (T1003)
+gna = LEDS
+REVISION Now
+LEVEL YEL
+JUMPERS, O OO LEO
+CX-725B
+Figure 2-5 KDBS0 Module LEDs and Revision Level Jumpers
+2-7
+
+A
+
+I
+
+| 2.3. FIELD ACCEPTANCE TEST PROCEDURE
+| The field acceptance and test procedure for the KDB50 disk subsystem has two parts:
+
+i 1. | The KDBSO disk controller self test
+
+| 2. | The KDBSO subsystem diagnostics
+
+| 2.3.1 KDBS0 Disk Controller Self Test
+
+| ROM based diagnostics run upon powerup or anytime the KDBS0 is re-started by the host. These diagnostics
+| test the various circuits on both KDBSO modules to ensure they operate correctly. After the tests are com-
+i plete, the diagnostics wait for the host to begin initialization which establishes a connection between the host
+| software and the KDBS0O microcode.
+
+4
+
+| During the self-test portion of the diagnostic, the LEDs report either an error code (if there is a failure)
+| or a cycling pattern. The cycling pattern indicates the self-test portion of the diagnostics has been successful-
+i) ly completed and the KDBS50 is waiting for the initialization process to begin.
+
+| During the cycling pattern, LEDs begin flashing on the T1002 module and then progress to the T1003 module.
+fit The LEDs flash one at a time, starting at the LSB (least significant bit) and progressing through the MSB
+1] (most significant bit). The flash goes on and off for approximately a quarter-second, and then repeats at
+i about a seven-second rate. However, the pattern is executed so fast that it looks like all the LEDs are flashing
+{| at the same time.
+
+|
+
+| Figure 2-5 shows the location of each set of four red LEDs on both KDB50 modules. Table 2-1 provides
+| a description of the LED error codes.
+
+i Table 2-1 LED Error and Symptom Codes
+iH] oO
+| T1002 T1003 Error Symptoms Most
+
+i] LEDs LEDs Likely
+
+| 8421 8421 Failure
+Vi 1 = LED ON, 0 = LED OFF, x = LED may be ON
+
+i or OFF
+
+| 0001 xxx x Hex 1; undefined Undefined
+
+if
+
+|
+
+| 0010 0000 Hex 2; microcode stuck in init step 2 T1002or software
+
+| 0011 0000 Hex 3; microcode stuck in init step 3 T1002 or software
+
+H 0100 0000 Hex 4; microcode stuck in init step 4 T1002
+
+| or VAXBI bus timeout error or host inactive
+
+a
+
+| B
+
+| L
+
+i 0101 0000 Hex 4/5; test complete No problem
+
+| N Normal display for operating KDB50
+
+| K
+
+i)
+
+fi
+
+[| (Cont.)
+ii]
+
+| 28
+
+Table 2-1 LED Error and Symptom Codes
+T1002 T1003 Error Symptoms Most
+LEDs LEDs Likely
+8421 8421 Failure
+Sa eR te
+
+0110 xxx x Hex 6; undefined Undefined
+XXXX 0110
+O1ll xxx x Hex 7; undefined Undefined
+XXXX O1ll
+1000 0000 Hex 8; wrap bit 14 set T1002
+
+in SA register or software
+1001 0000 Hex 9; board one error T1002
+0000 1001
+1010 0000 Hex A; board two error T1003
+1019 1010
+1011 x xxx Hex B; undefined Undefined
+XXXX 1011
+XXXX 1100 Hex C; Timeout error, Many
+1100 xx xx check error code in. SA causes
+
+register. Refer to KDB50 Service Manual
+1101 xxx x Hex D; RAM parity error T1003
+XXXX 1101
+1110 xx xx Hex E; ROM parity error T1002 {
+XXXX 1110
+111i 1111 Hex F; sequencer error T1002
+Cycling Cycling None No problem
+pattern pattern
+
+The cycling pattern continues beyond the T1002
+
+the start of the initialization process. The
+
+KDBSO is not responding to the host
+
+CPU.
+
+2-9
+
+Hh
+| 2.3.2 KDB50 Subsystem Diagnostics
+i The KDBS0 subsystem diagnostics consist of several different tests designed to check out different portions
+| of the KDBS5O subsystem. If the diagnostic program reports errors, refer to the KDB5O Disk Controller Ser-
+vice Manual (EK-KDBS50-SV).
+| Because these diagnostics are subject to future revisions, always follow the program directions that are displayed
+i on your terminal or refer to the software documentation for detailed descriptions and other information. The
+i following paragraphs provide a brief description of each diagnostic.
+‘|
+' NOTE
+i The diagnostic printout identifies the KDB50 software
+"4 and hardware revision levels. It also indicates if these
+a levels are sufficient for the diagnostic. If the revision
+| levels are not sufficient, the diagnostic will indicate this
+\ condition on the printout. The locations of the hard-
+Hh ware revision level jumpers are shown in Figure 2-5.
+I 2.3.2.1 EVRLB (KDBS50 Disk Drive Formatter Utility—uses DM Code) — When EVRLB is run, it erases
+i] customer data on the disk. EVRLB should only be used after it has been established that a hardware problem
+| has created false entries in the RCT (Replacement Control Table).
+| EVRLB, when run, will:
+i
+|
+1 1. Clear the RCT
+| 2. | Move the FCT (Factory Bad Block Control Table) to the RCT
+i
+3. | Write and verify each sector and replace (or revector) as necessary
+} 2.3.2.2 EVRLF (UDA50/KDBS50 Basic Subsystem Diagnostic —uses DM Code) — EVRLF consists of
+| the following three tests:
+1. Test #1 VAXBI Bus Addressing Test .
+This test checks to make sure that each addressing line can be driven to both one and zero (that
+Ht the KDBS50 addresses unique locations as each line is toggled). The test then does large transfers
+i to and from memory with known data patterns.
+Wt 2. Test #2 Disk-Resident Diagnostic Test
+| This test issues a DIAGNOSE command to each disk drive selected for testing. Each drive should
+H accept the DIAGNOSE command and respond. Failure status and all data from the disk drive will -
+i be sent to the host for error reporting. An interactive dialogue allows an operator to manually
+i select any other diagnostic options available in the disk drive.
+3. Test #3 Disk Function Test
+| This test checks out all disk functions as defined by the SDI. The test performs such functions
+a as DRIVE CLEAR, READ, WRITE, SEEK, FORMAT, and RECALIBRATE. All writing and
+| formatting is performed on the diagnostic cylinders of the disk drives. An extensive test of the
+| positioning capability is performed before attempting any format operation. Positional verifica-
+| tion is implemented before any formatting is allowed.
+|
+2-10
+
+2.3.2.3 EVRLG (KDBSO0 Disk Exerciser Test-—uses DM Code) — This exerciser tests the disk drives
+selected by issuing random seeks and read/write transfers. Parameters can be specified to use diagnostic
+or host cylinders, restrict testing to specific areas of the disk, control length of test, and do error logging.
+EVRLG duplicates all the firmware error recovery mechanisms, thereby thoroughly checking out the KDB50
+firmware. ‘
+Before running the KDBSO subsystem diagnostics, the diagnostic supervisor must be booted. To boot the
+diagnostic supervisor from a floppy, insert the floppy into the left drive slot, type CTRL P to call up the
+monitor, and use the following command:
+>>>B
+An example follows:
+>>>BCSAL
+If you need assistance in this task, refer to the appropriate system manual.
+The following procedure describes how to load the KDB5O subsystem diagnostics:
+DS>LOAD EVRNN .
+DS> AT
+DEVICE TYPE? KDES@ 7
+DEVICE LINK? HUB
+DEVICE NAME? DUA COR DUBD |
+NOTE
+
+The presence of B at the third character position in this
+
+string indicates the existence of a second
+
+UDAS50/KDAS50-Q/KDB50 controller.
+NODE ID?
+The response range is 0 to 15. This value is on the node ID plug that is attached to the BI cage backplane
+for the KDBS50 processor module.
+BR LEVEL 7
+Type in 5. This is the VAXBI interrupt level assigned to the KDBSO.
+Any fixed media disk drive will use the following attach sequence.
+DS> AT
+DEVICE TYPE? RANN
+DEVICE LINK? DUA COR DUB)
+DEVICE NAME? DUAN COR DUBN>
+DS>
+
+2-11
+es
+
+I An RA81 example follows:
+
+H | DS> AT
+
+| DEVICE TYPE? RABI
+
+|| DEVICE LINK? DUA COR DUBS
+
+i) DEVICE HAME? DUAL COR DUEL»
+
+|| i DS>
+
+{i :
+
+iH An RA60 must be attached by using the following sequence:
+
+|
+
+|
+
+' DS> AT
+
+i DEVICE TYPE? RASG
+
+(| | DEVICE LINK? DUA COR DUBS
+
+Hl DEVICE NAME? DIAG COR DIB?
+
+| Notice the J instead of the U. This is how VMS iden-
+
+i] tifies the drive as removable.
+
+DS>SELECT DUA» DUAGs DIAG
+
+4 DS>RUN COR START? EVRNN
+
+| PROGRAM: EVRNN - WAX NNNN UDAS@<KDBS@ BASIC SUBSYSTEM DIAGNOSTIC REVISIONG.&
+
+‘|
+
+i
+
+| 2.4 SYSTEM AND SOFTWARE CONSIDERATIONS
+
+| The following sections describe common system and software concerns.
+
+] 2.4.1 System Clock or Timer
+
+q Some aspects of diagnostic and/or functional usage of a KDB50 depend upon the ability of the host processor
+| to time out on an operation.
+
+2.4.2. Error Logs
+
+i The KDBS5O has the ability to return information to the operating system for inclusion into an error log.
+q These entries may include specific information on the operation of the KDBS0O, its attached drives, or other
+i parts of the system (host processor, memory, software, etc.) which may be important in diagnosing problem
+| | sources.
+
+{| NOTE
+
+1 To support the fault tolerant and error recovery
+
+il features of the KDBS50, the host operating system must
+
+| support Bad Block Replacement and error logging.
+
+/ 1 Some reports contained in the error log, however, may represent changes in the configuration or operation
+t of your system that are only informational in nature and do not represent the occurrence of an actual error
+| condition. Examples of this may be:
+
+| | ° Completion of the initialization sequence between the port driver and the KDBSO.
+
+| . Attention messages pertaining to the availability of a disk drive (which may be the result of chang-
+| ing a drive unit number).
+
+| For further directions, refer to the appropriate system documentation.
+
+a
+
+|
+
+|
+
+q
+
+| 2-12
+
+|
+
+2.4.3, Drive Numbering
+
+DSA/SDI drives that can be connected to the KDBS5O0 can usually be given a unit number ranging from 0
+
+to 254. Consult operating system documentation for accepted drive numbers. Consult drive documentation
+
+for unit number programming instructions.
+
+The unit numbers assigned to drives attached to a KDBSO do not imply any priority or other special property: :
+
+all drives are treated equally by the KDBSO. The only requirement is to avoid duplicating drive unit numbers.
+
+If these numbers are duplicated, the KDBSO will not permit a drive to be accessed. This situation may be
+| corrected by assigning unique drive numbers.
+
+Unit numbers can be easily changed at the drive, although it is recommended the drive be taken off line
+\ to the KDBSO (not mounted by the operating system).
+
+2-13
+
+
+CHAPTER 3
+KDB50 PROGRAMMER INFORMATION
+3.1 KDB50-SPECIFIC PROGRAMMING INFORMATION
+All register addresses supplied in this chapter are of the form bb + nn, where:
+1. bb = 20000000H + (2000H x Node ID)
+2. nn varies depending on the register
+For example, if the KDBS50 is node 7, then the BI Control and Status (BICSR) register (bb + 04) is at address:
+20000000H + (2000H x 7) + 04 = 2000E004H.
+The following information is necessary to write software for the KDBS50:
+. The KDBSO initializing and polling register address is bb + F2.
+. The KDBSO0 allows the host to set the vector address. This address is used for both error interrupts
+(generated by the BIIC) and user interface interrupts (generated by the BPROC microcode stream).
+NOTE
+The vector address varies with different system
+configurations.
+° The KDBS0 has a command limit value of 21. This includes 20:MSCP commands plus 1 immediate-
+only command.
+° The KDBS0 supports only 512-byte disk formats.
+. The KDBS50 supports MSCP and UQSSP.
+° The diagnostic option capabilities available on the KDBSO are purge/poll and wrap.
+° The KDBSO supports maintenance read and maintenance write to and from the KDB50 RAM.
+. The KDBSO supports last fail log packets.
+3.2 BIIC REGISTERS
+The KDBSO uses nine BIIC registers which are divided into three groups: five VAXBI-required registers,
+two BIIC control registers, and two KDBSO specific registers. The following sections describe these registers
+as implemented on the KDBSO.
+NOTE
+Refer to your system reference manual for more detail-
+ed information.
+3-1
+
+PLO ena
+| 3.2.1. VAXBI Required Registers
+onl The VAXBI-required registers are the minimum set of registers that any node needs to operate on the VAX-
+BI bus. The required registers are:
+| : 1. Device Register (DTYPE)
+| 2. Control and Status Register (BICSR)
+| | 3. Bus Error Register (BER)
+| 4. Error Interrupt Control Register (EINTRCSR)
+i | 5. Interrupt Destination Register (INTRDES)
+WW
+| The following paragraphs describe the VAXBI-required registers.
+i 3.2.1.1 DTYPE — The DTYPE register (address bb + 00) identifies the type of node and its revision
+| level. The upper 16 bits (31:16) provide the microcode and BI module revision level information. The lower
+| 16 bits (15:00) provide the device-type information. Figure 3-1 shows the format of the DTYPE register.
+|
+q 31 24 23 20 19 16 5 87 0
+1
+| REV REV REV KDB50 DEVICE TYPE
+| | CX-726A
+| 1 Figure 3-1 KDB50 DTYPE Register Format
+|
+|
+i | After the KDBSO completes self test, the DTYPE register is set to the following:
+| XXYZ 010E
+| (hex) — where XX is the KDBSO microcode revision level
+where Y is the KDB50 SDI board revision level
+1 where Z is the KDBSO processor board revision level
+| 3.2.1.2 BICSR — The VAXBI control and status register (BICSR) (address bb + 04) provides status and
+1 | error indicators along with the NODE ID. Figure 3-2 shows the format of the BICSR register.
+Wil
+\
+I |
+I |
+|
+eel)
+el
+Ie |
+Wet ||,
+i)
+|)
+iI)
+i|
+|
+ql
+ntl)
+ll
+| 3-2
+
+1 1oa4 41
+31-24-23 16 5 4 3 2 109 8 7 6 5 43 0
+0000 0001 bb +04
+[mew Pores? 'T TT TTT el | | [oe |ise4 =
+HES ‘
+SES
+INIT
+BROKE
+STS
+SST (NRST)
+Uwe
+HEIE
+SEIE CX-727A
+Figure 3-2 KDBSO BICSR Register Format
+After the KDB50 completes self test, the BICSR is set to XXO1 080n (hex) - where XX is the revision
+level of the host bus interface (BIIC), and n depends on the value of the node ID plug.
+3.2.1.3 BER — The bus error register (BER) (address bb + 08) provides VAXBI transaction error status.
+Unless otherwise noted, all bits in the bus error register can be set during VAXBI and loopback transactions.
+Bits <30:16> are hard error bits, and bits <2:0> are soft error bits. Bit <3>, the User Parity Enable
+(UPEN) bit, is not an error bit: it indicates the BIIC parity mode. (The BIIC contains all necessary logic
+to set the bus error register bits.) Figure 3-3 shows the format of the bus error register.
+SOFT
+ERROR
+<< HARD ERROR BITS (30:16) ————— > feBITS (2:0}e>4
+3°93 2 222222222111 1
+1 09 8 765443 21 09 8 7 615 43 2 1 0
+TTT TITTLE I TTT T T lel TT |e
+NMR UPEN |
+MTCE IPE
+CTE cRD
+MPE NPE
+ISE
+TDF
+IVE
+CPE
+SPE
+RDS
+RTO
+sto —
+BTO
+NEX
+ICE CX-728A
+Figure 3-3 Bus Error Register Format
+3-3
+
+|
+| | After the KDB50 completes self test, the BER register is set to the following:
+a |
+| ABGG BBHE CHEN)
+| i 3.2.1.4. EINTRCSR — The error interrupt control register (EINTRCSR) (address bb + OC) controls the
+operation of error interrupts (those interrupts the BIIC generates when it detects a bus error). Figure 3-4
+| | shows the format of the error interrupt control register.
+|
+|
+| | 31 25 19 16 13 87 210
+0 TET se EEL 0 Ff
+||
+| | INTRAB
+i INTRC
+ql SENT
+| FORCE
+| CX-729A
+| i Figure 3-4 Error Interrupt Control Register Format
+i After the KDBSO completes self test, the EINTRCSR register is set to the following:
+8000 9000 CHEX?
+| Two bits in the BICSR register enable BIIC-generated interrupts: HEIE for hard errors, and SEIE for soft
+| errors. For the KDBSO, the host sets HEIE (SEIE is not set) just after the KDB5O finishes the self test. Therefore,
+| the KDBSO BIIC generates an error interrupt for every-hard error it detects (HES bit set in the BICSR).
+|
+| 3.2.1.5 INTRDES — The KDBS50 can generate two types of interrupts: interrupts the BIIC generates when
+| it detects a bus error (which sets a bit in the BER register), and interrupts the BPROC generates by setting
+| a bit in the UINTRCSR register. The interrupt destination register (INTRDES) (address bb + 10) supplies
+i the BI node address for both types of interrupts. Figure 3-5 shows the format of the interrupt destination register.
+1) | NOTE
+| } After KDB50 completes the self test, the host initializes
+| | the INTRDES field to the host BI node address (NODE
+il) ID).
+I
+: | 3 24 23 16 15 87 0
+| ~ CX-730A
+Figure 3-5 Interrupt Destination Register Format
+i]
+i
+i
+| 3-4
+| a
+
+3.2.2 BIIC Control Registers
+The two control registers give the KDB50 microcode additional control over the BIIC and the ability to issue
+interrupts without using BCI INT <7:4>. They are:
+1. BCI Control Register (BCICSR)
+2. User Interface [KDB50] Interrupt Control Register (UINTRCSR)
+The following paragraphs describe the BIIC control registers.
+3.2.2.1. BCICSR — In general, the BCI control and status register (BCICSR) (bb + 28) contains bits that
+enable or disable various BIIC operations. Figure 3-6 shows the format of the BCI control and status register.
+cs er ee rr
+31 1% 7 65 4 3 21 09 876 5 4 321 «0
+[senor Jo [o[o]o]Po]o[ofefo]sfo]ofo] oj sens Jaws
+: BURSTEN
+IPINTR/STOP FORCE >
+MSEN
+BDCSTEN -
+STOPEN
+RESEN
+IDENTEN
+INVALEN
+WINVALEN
+UCSREN
+BICSREN
+INTREN
+IPINTREN
+PNXTEN
+RTOEVEN
+CX-731A
+Figure 3-6 BCI Control And Status Register Format
+After the KDB5O completes self test, the BCICSR register is set to the following:
+Bae0 2080 (HEX?
+3.2.2.2, UINTRCSR — The user interface interrupt control register (UINTRCSR) (bb + 40) controls and
+monitors interrupts that the KDBSO generates. The KDBS0 sets a force bit in this register to generate inter-
+tupts. Figure 3-7 shows the format of the user interface interrupt, control register.
+3-5
+
+ee |
+1]
+| ° 14
+| 31 28 27 (24 «(23 20 19 16 5 4 13 2100
+| [see wie [ome Loe | [ses [a
+| EX VECTOR
+| CX-732A
+| | Figure 3-7 User Interface Interrupt Control Register
+i |
+i | After the KDBSO completes self test, the UINTRCSR register is set to the following:
+| 9868 6888 (HEX)
+|
+| 3.2.3 KDBS50 Specific Registers
+al The KDB50-specific registers are two BIIC general-purpose registers that are used to make up the KDBS50
+:| IP and SA registers. The KDBSO specific registers are:
+|
+| 1, Initializing and Polling (IP) Register (GPRO)
+i 2. Status and Address (SA) Read Register (lower word of GPR1)
+|
+3. Status and Address (SA) Write Register (upper word of GPR1)
+| The following paragraphs describe the KDBS0-specific registers.
+| 3.2.3.1 Initializing And Polling (IP) Register — The host informs the KDBS5O that a command is in the
+| command queue by reading the IP register (address bb + F2). When the host reads the IP register and a
+connection between the host and the KDBSO exists, the, KDB50 examines the host-command queue for a
+i command. The IP register exists only as a communications mechanism and has no specific bit definitions.
+| Figure 3-8 shows the format of the KDB50 IP register.
+q
+| NOTE
+| Writing the IP register has no effect.
+|
+31 16 15 00
+| / CX-733A
+1 Figure 3-8 KDBSO IP Register Format
+| i After the KDBSO completes self test, the IP register contains the following:
+| 9000 BB00 (HEX?
+i 1
+i 3-6
+i
+t
+
+3.2.3.2 Status And Address (SA) Register — The SA register is made up of a host read only register
+(SAr) and a host write only register (SAw). Together, these registers perform the following three functions:
+1. When the host reads SAr during initialization, SAr contains data and error information relating
+to the initialization process. ’
+2. When the host writes SAw during initialization, it communicates host-specific parameters to the
+KDBSO.
+3. When the host reads SAr during normal operation, SAr contains status information, including port
+and controller-detected fatal errors.
+For the KDBSO, the SA register is made up of two 16-bit registers which reside in one 32-bit general purpose
+BIIC register (GPR1). The SA register is also divided into read and write sections: SAr and SAw. SAr (ad-
+dress bb + F4) [viewed from the host] is the read portion of the SA register, while SAw (address bb +
+F6) [viewed from the host] is the write portion of the SA register. Certain bits in the SAr register are con-
+stant and do not depend on the initialization step. During normal operation, the SA register has the format
+shown in Figure 3-9.
+NOTE
+The data portion of the SAr register (bits 0-8) is
+qualified either by the ER bit (bit 15) or by one of the
+step bits (bits 11-14). The content of the SAr register
+is unspecified if the ER bit is clear and a step bit is
+not set.
+31 16 15°14 1312 11 10 9 8 0
+SA WRITE s INTERPRETATION
+[seas [Ts ]s[s [2] [mee |e] wenn Jose
+SA READ REGISTER
+CX-734A
+Figure 3-9 KDBSO General SA Register Format
+3-7
+
+
+: APPENDIX A
+: GLOSSARY
+This glossary defines terms found in many publications that describe DSA products. It also
+contains terms used to describe devices that interface to the VAXBI bus.
+ABORTED COMMAND
+From the viewpoint of a class driver, any command for which the driver has issued an ABORT
+command. From the viewpoint of an MSCP server, a command for which the server has received
+: an ABORT command, located the specified command, and taken explicit action to abort it.
+An aborted command will be either rejected or terminated.
+- ACK DATA CYCLE
+Ps A data cycle of a VAXBI read- or write-type transaction during which the slave asserts the
+i ACK confirmation (CNF) code to acknowledge that no error has been detected and that the
+. cycle will not be STALLed.
+2 ADAPTER
+2 A device that adapts information from one bus format to another bus format. Adapters do not
+= have intelligence (decision making capability). They merely change one bus format to another.
+2 Contrast this with controllers, which do have intelligence.
+_ ARBITRATION CYCLE
+A cycle during which nodes arbitrate for control of the VAXBI bus.
+4 ASSERT
+- 10 cause a signal to become true (asserted).
+: ASSERTED
+: Synonymous with true. Or, to be in the true state.
+: ASSERTION
+a The transition of a signal from false to true.
+4 ATTENTION CONDITION
+: A status change in the drive significant enough to warrant controller interaction.
+y A-l
+
+| BAD BLOCK
+| A block containing a defect that:
+| 1. Exceeds the correction capability of the subsystem error correction scheme.
+! 2. Exceeds a drive-specified error threshold. Once a block exceeds this threshold, data in-
+tegrity is not guaranteed.
+3. Imposes too great a strain on system performance. In this case, the subsystem still assures
+j data integrity, but the extensive error correction required for each block access causes
+im | too great a strain on system performance.
+BAD BLOCK REPLACEMENT
+|
+] Substituting a spare block (replacement block) for a bad block.
+BAD BLOCK REVECTORING
+| Transferring a read or a write operation from a bad block to a replacement block. Once a bad
+| block is replaced, revectoring occurs upon each access to the bad block. The two types of revec-
+toring in ascending order of complexity and implementation are:
+| 1. Primary — The operation is revectored to the first replacement block on the current track.
+| 2. Non-Primary — The subsystem uses non-primary revectoring when primary revectoring
+| is not possible. During non-primary revectoring, the operation revectors to a replacement
+| | block address supplied by the replacement and caching table (RCT).
+|
+|| | BANDWIDTH
+| The data transfer rate measured in information units transferred per unit of time (for example,
+| megabytes per second). All bandwidth figures quoted in this manual take into account com-
+mand/address and imbedded ARB cycle overhead.
+BCAI
+| | | Backplane Interconnect Chip Interface Adapter Interface: a chip that serves as 4n interface bet-
+| ween the BCI and the KDB50 DBUS and control lines.
+|
+| BCI
+i | Backplane Interconnect Chip Interface: a synchronous interface bus that provides for all com-
+| munication between the BIIC and the KDBSO control lines and internal data bus.
+| BIC
+| Backplane interconnect interface chip; a chip that serves as a general purpose interface to the
+| VAXBI bus.
+BIIC CSR SPACE
+| The first 256 bytes of the 8-Kbyte nodespace which is allocated to BIIC internal registers. See
+ql also NODESPACE.
+A-2
+Bi a Sea = ret Se na —_
+
+/ BIIC-GENERATED REQUEST
+a A transaction request generated by the BIIC rather than by the user interface (KDBSO data and
+: control lines). The BIIC can request only error interrupts.
+
+: BIIC-GENERATED TRANSACTION
+: : A transaction performed solely by the BIIC with no assistance from the master port interface.
+: Only INTR and IPINTR transactions can be independently generated by the BIIC. The user
+
+interface initiates BIIC-generated transactions by using the IPINTR/STOP force bit, the user
+interface or error interrupt force bits, or by asserting one of the BCI INT<7:4> L lines. A
+BIIC-generated transaction can also result from a BIIC-generated request which results from
+a bus error that sets a bit in the Bus Error Register.
+BIT
+The term bit stands for Binary Digit. A binary digit assumes one of two possible states: 0 or
+1. The terms false and true, or deasserted and asserted, or low and high are sometimes substituted
+= for 0 and 1. However, care must be taken not to assume these terms are always synonymous.
+: For example, a signal may be ’’true when low’’, and therefore asserted; however, the physical
+: logic level would be the low logic level usually associated with 0.
+
+: BLOCK
+
+: Block is synonymous with sector. A block is the smallest data unit addressable on a subunit.
+It occupies a specific physical position relative to the index, and it is available for reading or
+3 writing once per disk rotation. Five types of blocks follow:
+
+2 1. Diagnostic Block — The diagnostic block area is used for drive read/write diagnostics.
+
+Eo This area is not visible to the host operating system. However, it is visible to the con-
+4 troller. Diagnostic block addresses are 28-bits wide and are called Diagnostic Block Numbers
+> (DBNs).
+
+2 3 2. External Block — Contains the format control tables. The external block area is not vis-
+= ible to the host operating system. However, it is visible to the controller. External block
+: addresses are 28-bits wide and are called External Block Numbers (XBNs).
+
+-. 3. Logical Block — Contains the host applications area and the replacement and caching table.
+a All logical blocks are visible to the host operating system. Logical block addresses are
+4 28-bits wide and are called Logical Block Numbers (LBNs).
+= 4. Physical Block — This category contains all the blocks on a subunit. DBNs, LBNs, RBNs,
+a and XBNs are subsets of the physical block area. Physical block addresses are 28-bits
+2 wide and are called Physical Block Numbers (PBNs).
+= 5. Replacement Block — A reserved block used as a replacement for a bad block on a subunit.
+> Replacement block addresses are 28-bits wide and are called Replacement Block Numbers
+- (RBNs).
+
+7 BUS ACCESS LATENCY
+: The delay from the time a node desires to perform a transaction on the VAXBI bus until it
+- becomes master.
+
+s BUS ADAPTER
+
+i See ADAPTER
+. A-3
+
+eRe i — ———— —- a —
+
+| ' BUSY EXTENSION CYCLE
+A bus cycle during which a VAXBI node, not necessarily the master or the slave of a transac-
+| | tion, asserts the BI BSY L line to delay the start of the next transaction.
+| BYTE
+iii A group of eight bits. For example, 10010101.
+| CLASS DRIVER
+ii A class driver is a piece of software residing in the host that communicates with a class of devices,
+| such as a disk class. The communication occurs via a port driver and MSCP messages. Hosts
+generally have a class driver for each class of device: disks, tapes, and the controller itself
+| (for maintenance commands). For example, a disk class driver can communicate with a disk
+| subsystem that has any combination of SDI disks. Contrast this with a device driver that can
+communicate with only one type of disk.
+CLOCKS
+Any signal that supplies timing or initiates an action on one or more devices can be considered
+a clock. A clock does not have to be continuous.
+| Pertaining to the SDI bus: The clock signal for all the SDI lines is imbedded within the SDI
+data pattern. Therefore, any data pattern (ones, zeros, or both) generates a clock at the receiv-
+| ing device.
+| q
+|
+| COMMAND/ADDRESS CYCLE
+The first cycle of a VAXBI transaction. The information transmitted in this cycle is used to
+| determine slave selection. In some cases the data on the BI D<31:0>  L lines is not an actual
+address, but it serves the same purpose: to select the desired slave node(s). For example, dur-
+ing an INTR command a destination miask is used.
+COMMAND AND RESPONSE RING BUFFER
+For UNIBUS, QBUS, and some VAXBI bus controllers: An area in host memory that the con-
+troller and host use for communication. The ring buffer points to the location in host memory
+that contains command messages from the host and Tesponse messages from the controller.
+| COMMAND CATEGORIES
+| All MSCP commands fall into one of the following four command categories:
+| 1. Immediate commands
+2. Non-sequential commands
+/ 3. Sequential commands
+4. Special commands
+| | Each command category has certain constraints on when they may be executed, thus limiting
+| | the scope of controller optimizations.
+i
+A-4
+/
+
+- COMMAND CONFIRMATION
+
+7 The response sent by the slave(s) to the bus master to confirm participation in the transaction.
+
+u COMMAND CONFIRMATION CYCLE
+
+a The third cycle of a VAXBI transaction during which slave(s) confirm participation in the
+
+3 transaction.
+
+COMMAND TIMER AND RESPONSE TIMER
+
+Mechanisms in the drive and the controller that monitor controller/drive communication. They
+signal (time out) when controller/drive communication breaks down. Basically, if the drive doesn’t
+receive a command from the controller, or if the controller doesn’t receive a response from
+
+. the drive within the appropriate time, the command or response timer signals a breakdown in
+
+a controller/drive communication.
+
+COMMUNICATIONS PROTOCOL
+
+- A set of rules and conventions that devices use when communicating. For example, MSCP or SDI.
+
+7 COMPLETED COMMAND .
+
+7 A command that the MSCP server executes entirely. The completed response is either
+
+. successful or error.
+
+a CONFIGURATION DATA
+
+a Data loaded into the BIIC on power up that includes the device type and revision code, the
+
+= parity mode, and the node ID.
+
+- CONNECTION
+
+7 A software term indicating useful MSCP communication exists between the intelligent controller
+
+| 4 microcode and the class driver. (Refer to CONTROLLER ON-LINE, CONTROLLER OFF-
+
+7 LINE, and CONTROLLER AVAILABLE.)
+
+' CONTROL MESSAGE
+
+= A set of sequentially transmitted frames that begins with a start frame and terminates with an
+
+4 ad frame. The message contents convey information between the controller and drive. Con-
+
+3 iol messages from the drive are called Responses and control messages from the controller
+
+= are called Commands.
+
+z CONTROLLER
+
+- An interface between the host computer and I/O peripherals. It communicates with the hosts
+
+o via the Mass Storage Control Protocol, and to the peripherals through the STI or SDI.
+
+7 CONTROLLER AVAILABLE
+
+_ State of the controller if its connection is not made, yet the controller recognizes a connection
+
+a can be made.
+
+a -
+
+TE
+|
+| CONTROLLER BYTE
+ia |
+|
+One of the standard drive status bytes outside the generic status. It is used by the controller
+to record information necessary for the proper operation of the MSCP protocol.
+| CONTROLLER OFF-LINE ™~
+| Controller state if its connection is not made and the controller recognizes a connection cannot
+be made.
+CONTROLLER ON-LINE ;
+1
+Condition of the controller if it has a functioning connection to the class driver.
+CONTROLLER TIMEOUT INTERVAL
+A time interval measured in seconds that is supplied by the controller or MSCP server in the
+i end message of the SET CONTROLLER CHARACTERISTICS command. Controllers or MSCP
+| servers guarantee the completion of all immediate commands, plus some measurable amount
+of useful work on their oldest outstanding, non-immediate command within the controller timeout
+interval.
+CYCLE
+| The basic VAXBI bus cycle of 200 nanoseconds (nominal).
+CYLINDER
+See DISK GEOMETRY
+DATA BIT TIME
+At specific data rates, the time from data clock edge to data clock edge. For example, at 1
+j MHz the data bit time is 1/1MHz or 1 microsecond.
+| DATA CYCLE
+/ A cycle in which the VAXBI data path is dedicated to transferring data (such as read or write
+data, as opposed to command/address or arbitration information) between the master and slave(s).
+During read STALL data cycles, the BI D<31:0> Land BI I<3:0> ‘L lines contain undefin-
+| ed data. See also ACK DATA CYCLE, READ DATA CYCLE, STALL DATA CYCLE, VEC-
+TOR DATA CYCLE, and WRITE DATA CYCLE.
+DATA TRANSFER COMMANDS
+| VAXBI commands that involve the transfer of data as well as command/address information:
+read-type, write-type, IDENT, and BDCST commands.
+|
+|
+|
+| A-6
+i
+
+1 DATAGRAM COMMUNICATION SERVICE |
+4 A communication service used across the connection between a class driver and an MSCP server
+: (controller). This service is used for MSCP error log messages. It must deliver messages sent
+on it with very high probability. Messages may (with very low probability) be delivered out
+2 of sequence, lost, or duplicated. The datagram communication service supports messages of ¢
+at least 384 bytes.
+' DEASSERT
+To cause a signal to become false (deasserted).
+DEASSERTED
+: Synonymous with false. Or, to be in the false state.
+i DEASSERTION
+: The transition of a signal from true to false.
+DECODED ID
+a The node ID expressed as a single bit in a 16-bit field.
+7 DEVICE TYPE
+4 A 16-bit code that identifies the node type. This code is contained in the BIIC Device Register.
+q DIAGNOSTIC BLOCK NUMBER (DBN)
+2 See BLOCK
+- DISK GEOMETRY
+a Disk geometry, in this case, refers to how a physical disk geometry is organized into a logical
+2 disk geometry. All SDI disks are organized into logical tracks, logical groups, and logical
+4 cylinders. The following describes the logical track, group, and cylinder interrelationships.
+: - A logical cylinder represents a collection of groups. A group represents a collection of tracks.
+eS A track represents sets of sectors which occupy contiguous physical disk locations. Cylinders,
+= groups, and tracks are all related by access time; not by any physical properties. The following
+- list relates cylinder, group, and track by their relative access times:
+7 1. Cylinder — It takes longer than one disk revolution (in time) to access a logical cylinder.
+3 A cylinder change requires a level two INITIATE SEEK command from the controller.
+. 2. Group — It takes less than one disk revolution (in time) to access a logical group. A group
+a change requires a level one SELECT GROUP type command from the controller.
+7 3. Track — A logical track can be accessed within the intersector time. (Intersector time
+= is from the end of the current sector to the beginning of the next read/write sector.) A
+= track change requires a level one SELECT TRACK type command from the controller.
+a AT
+
+'
+qT
+| Since different drives have different access Properties, they have a different logical
+j geometries. Three examples follow:
+| 1. The RA80 has four platters and seven physical oxide surfaces used for data. Each data
+| surface has two data heads for a total of 14. Any of the 14 data heads may be selected
+| within the intersector time. Therefore, the RA80 has 14 tracks. These 14 tracks make
+| up a group. A one PHYSICAL cylinder seek requires less than one revolution to perform.
+| Therefore, the RA80 has two groups; the one its on and the group that is one PHYSICAL
+| cylinder away. Any further positioning takes longer than one disk revolution. So, anything
+else is a logical cylinder change.
+Thus, the RA80 has a logical geometry of 14 tracks/group, 2 groups/cylinder, and 279
+| cylinders.
+I} NOTE
+The RA80 has 558 PHYSICAL cylinders.
+I 2. Like the RA80, the RA81 has four platters and seven physical oxide surfaces used for
+| data. Each data surface has two data heads for a total of 14. However, unlike the RA80,
+at the RA8I servo technology requires head settling time greater than the intersector time
+\ when a head switch is performed. Therefore, the RA81 has only one track per group.
+| The RA81 has 14 groups per cylinder because switching heads takes greater than the in-
+| tersector time, but less than the disk revolution time. Any further positioning requires
+greater than one revolution to complete, and therefore constitutes a logical cylinder change.
+| Thus, the RA81 has a logical geometry of | track/group, 14 groups/cylinder, and 1258
+| cylinders.
+NOTE
+| On the RA81, a logical group is the same as a physical
+| head, and a logical cylinder is the same as a physical
+cylinder.
+3. Consider this example: — Semiconductor technology is beginning to provide thin-film heads
+| capable of accommodating several read/write heads on a single chip. If an RA81 were
+fitted with such heads, each physical arm (where a head is mounted; there are 14 of them)
+| would have multiple heads (assume 8 for discussion) that would be selectable in the in-
+tersector time. Therefore, this drive would have 8 tracks/group. Assuming the servo
+| technology on this drive is the same as the RA81 servo technology, selecting a head on
+a different arm would require greater than the intersector time and less than the disk revolu-
+i tion time (group change). Therefore, this drive would have 14 groups/cylinder.
+| Thus, the hypothetical drive would have a logical geometry of 8 tracks/group, 14
+groups/cylinder, and 1258 cylinders.
+DMA ADAPTER
+/ An adapter that directly performs block transfers of data to and from memory.
+| DRIVE-AVAILABLE
+| A drive state relative to the controller. The drive is operational, but is not currently online to
+any controller.
+A-8
+
+: DRIVE-OFFLINE
+{ A drive state relative to the controller. The drive is not operational and may not communicate
+4 with the controller via the drive control protocol. .
+| DRIVE-ONLINE
+; A drive state relative to the- controller. The drive is dedicated to the exclusive use of a par-
+& ticular controller and is not available to any other controller.
+DRIVE-UNAVAILABLE
+A drive state relative to the controller. The drive is operational and on-line to another controller.
+S EMBEDDED-CONTROLLER
+4 A controller that does not use a standard interconnect with its devices, but instead is usually
+4 integrated with them. Such a controller must contain implicit knowledge of the characteristics
+- of its devices.
+- ENCODED ID .
+4 The node ID expressed as a four-bit binary number. The encoded ID is used for the master
+3 ID transmitted during an imbedded ARB cycle.
+: END MESSAGES
+4 The last frame of a sequentially transmitted message that began with a start frame. The end
+] frame contains a checksum for all the data fields of the message start and continuation frames.
+; ERROR BYTE
+J One of the status bytes in the get status response the controller receives from the disk drive.
+3 All possible drive detected errors must fit into one of the following five classes available in
+; the error byte:
+4 1. . DE — Drive error.
+3 2. | RE — SDI transmission error.
+7 3. | PE — Level two protocol error.
+3 7 4. DF - - Initialization diagnostic failure.
+> 5. | WE — Write lock error (attempt to write while write locked).
+/ 4 ERROR LOG MESSAGES
+3 ; Messages that pass error information from the controller to the host. They are grouped into
+Pa four basic formats:
+2 1. SDI Error Log Format.
+Es 2. Host Bus Error Log Format.
+a q 3. Disk Transfer Error Log Format.
+3 - 4. Controller Error Error Log Format.
+4 A9
+
+f
+a} EVEN PARITY
+| Even parity refers to the number of ones in a data field. If the number of ones is even, parity
+| is even. See also, ODD PARITY.
+| ) EXCHANGE a
+| A pair of control messages. The first control message in an exchange is a command issued
+by the controller. The second control message in an exchange is a response sent by the drive.
+| EXTENDED STATUS
+i The additional set of status information maintained by the drive that is of interest to a host error
+| log. Extended status is drive-type specific and is not utilized by the c’ atroller except as input
+j to the host error log and diagnostic processes.
+EXTENSION CYCLE
+| A bus cycle during which a VAXBI transaction is extended. See STALL DATA CYCLE, BUSY
+EXTENSION CYCLE, and LOOPBACK EXTENSION CYCLE.
+EXTERNAL BLOCK NUMBER (XBN)
+| See BLOCK
+FORCED ERROR
+A forced error indicates data in the block is possibly invalid. It does not indicate the block is .
+| unreliable. For example, if an unrecoverable ECC error occurs when data is copied from one
+block to another, the data is questionable. Because of the questionable data, the block that receives
+the data will contain a forced error. However, the receiving block itself is not unreliable.
+| FORCED ERROR INDICATOR
+The logical flag, present in each disk block, used to record the presence of a Forced Error.
+| Depending upon the detailed, low-level format of the disk device, this may be implemented
+| either as an actual bit flag or as a special pattern (such as the complement of the normal value)
+i of error-correcting and/or error-detecting codes.
+| FRAME
+Frame refers to serial data streams: for the SDI, a 16-bit quantity. It is the smallest unit of
+| control, command, or response information passed between the controller and the disk drive
+by the interface hardware.
+| GENERIC STATUS
+A subset of the status information maintained by the drive that is independent of drive type.
+It provides the basic information necessary for normal drive operation.
+] GROUP
+See DISK GEOMETRY
+|
+A-10
+|
+|
+
+H
+Designates a high-voltage logic level (that is, the logic level closest to Vcc). Contrast with L.
+See also, BIT.
+HOST .
+E 4 The central processing unit connected to the controller.
+: IDENT ARB CYCLE
+: The fourth cycle of an IDENT transaction during which nodes arbitrate to determine which
+: is to send the vector.
+: ILLEGAL CONFIRMATION CODE
+A confirmation (CNF) code that is not permitted in a particular VAXBI cycle (such as a RETRY
+4 command confirmation to a multi-responder command).
+; IMBEDDED ARBITRATION CYCLE
+; q An arbitration cycle that occurs (is imbedded) in a VAXBI transaction.
+q IMMEDIATE COMMANDS
+3 Commands that MSCP servers should execute immediately, without waiting for any other com-
+4 mands to complete. Immediate commands are typically status inquiries and must be completed
+' within the controller timeout interval.
+E INTERLOCK COMMANDS
+; - The two commands, IRCI (Interlock Read with Cache Intent) and UWMCI (Unlock Write Mask
+a with Cache Intent), that are used to implement indivisible read-modify-write operations.
+. = INTERNODE TRANSFER
+q A‘VAXBI transaction in which the master and slave(s) are in different VAXBI nodes. Contrast
+4 with INTRANODE TRANSFER.
+ _ INTERRUPT PORT
+; 2 1 10se BCI signals that are used in generating INTR transactions.
+: 3 INTERRUPT PORT INTERFACE
+4 That portion of KDBSO logic used to interface to the interrupt port of the BIIC.
+q INTERRUPT SUBLEVEL PRIORITY
+] . Interrupt priority information used during an IDENT transaction to determine which node with
+E a pending interrupt is to provide the vector. The interrupt sublevel priority corresponds to the
+4 node ID.
+a Add
+
+|
+INTERRUPT VECTOR
+i | In VAX/VMS systems, an unsigned binary number used as an offset into the system control
+i block. The system control block entry pointed to by the VAXBI interrupt vector contains the
+| | Starting address of an interrupt handling routine. (The system control bleck is defined in the
+| VAX-11 Architecture Reference Manual.)
+| INTRANODE TRANSFER
+| | A transaction in which the master and slave are‘in the same node. Loopback transactions are
+| intranode transfers. Contrast with INTERNODE TRANSFER.
+al
+| L
+| Designates a low-voltage logic level (that is, the logic level closest to ground). Contrast with
+| | H. See also, BIT.
+| LATENCY
+See BUS ACCESS LATENCY; READ ACCESS TIME.
+|
+| LEVEL ZERO, LEVEL ONE, LEVEL TWO
+| Refers to layers of the Standard Disk Interface (SDI).
+| ° Level zero — Level zero is the electrical interface.
+. Level one — Level one refers to the Real-Time SDI operations. These operations include
+- |i the protocol associated with the Real-Time Controller State (RTCS) line and the Real-
+4 Time Drive State (RTDS) line. It also refers to level one real-time data commands, such
+= Ii as Select Group. hese commands do not have the start-continue-end frame format associated
+= with the level two commands. Level one commands also do not require a response from
+. i the drive.
+2 * Level two — Level two refers to the SDI command and response protocol. Level two
+4 commands require the start-continue-end frame format. Also, for each level two command
+= | the drive receives, the drive must respond with a level two response.
+LOCAL MEMORY
+.
+VAXBI memory that can be accessed without using VAXBI transactions; for example, VAXBI-
+| accessible memory on a single board computer.
+| LOGICAL BLOCK NUMBER (LBN)
+See DISK GEOMETRY
+| LOOPBACK EXTENSION CYCLE
+A cycle of a loopback’ transaction during which a node asserts both BI BSY L and
+BI NO ARB L to delay the start of the next transaction.
+| A-12
+q
+
+: LOOPBACK REQUEST
+] A request from the master port interface asserted on the BCI RQ<1:0> L lines which per-
+j mits intranode transfers to be performed without using the VAXBI bus.
+LOOPBACK TRANSACTION .
+F A transaction in which information is transferred within a given node without use of the VAX-
+: BI data path. Contrast with VAXBI TRANSACTION.
+e MASS STORAGE CONTROL PROTOCOL (MSCP)
+: A set of messages that allows the host to communicate with intelligent controllers.
+’ MAPPED ADAPTER
+A DMA adapter that performs data transfers between a system with a contiguous memory space
+and VAXBI address space (in which memory need not be contiguous). The mapping is done
+; 3 by using a set of map registers located in the adapter.
+: MASTER .
+4 The node that gains control of the VAXBI bus and initiates a VAXBI or loopback transaction.
+See also PENDING MASTER.
+q : MASTER PORT
+Those BCI signals used to generate VAXBI or loopback transactions.
+ _ MASTER PORT INTERFACE
+3 That portion of user logic that interfaces to the master port of the BIIC.
+2 MASTER PORT REQUEST
+q A request (either VAXBI or loopback) generated by the master port interface through the use
+. a of the BCI RQ<1:0> L lines.
+fa MASTER PORT TRANSACTION
+4 Any transaction initiated as a result of a master port request.
+E MESSAGE
+Qa A non-real time exchange of frames between a controller and disk drive. It is comprised of
+4 a command (which the controller sends to the disk drive) and its response (which the drive
+4 sends to the controller). See also, LEVEL ZERO, LEVEL ONE, LEVEL TWO.
+4 MODE BYTE
+[4 One of the status bytes in the generic status. It is used to store the current state of drive-operating
+2 modes that the controller can alter.
+4 A-13
+
+al
+|
+| MSCP SERVER XN
+|
+Server that processes host MSCP commands and sends responses to host commands back to
+| the issuing class driver.
+| MULTI-RESPONDER COMMANDS
+|
+| VAXBI commands that allow for more than one responder. These include the INTR, IPINTR,
+STOP, INVAL, and BDCST commands.
+i MULTI-UNIT DRIVES
+| A single drive attached to the controller via a single SDI cable which has media divided into
+j multiple independent subunits, each subunit representing a distinct logical unit to the host. The
+| SDI limits the number of multiple subunits to four.
+NODE
+A VAXBI device that occupies one of sixteen logical locations on a VAXBI bus. A VAXBI
+node consists of one or more BI modules.
+NODE ID
+A number that identifies a VAXBI node. The source of the node ID is an ID plug attached
+| to the backplane.
+| NODE RESET
+S A sequence that causes an individual node to be initialized — initiated by setting the start self
+| test (SST) bit in the BI Control and Status Register.
+. NODESPACE
+= | An 8-Kbyte block of I/O addresses that is allocated to each node. Each node has a unique
+| nodespace based on its node ID.
+NULL CYCLE
+A cycle in which all VAXBI lines are deasserted (that is, no transaction or arbitration is taking
+place).
+NON-PRIMARY REPLACEMENT BLOCK
+Refer to BAD BLOCK REVECTORING
+NON-SEQUENTIAL COMMANDS
+Commands whose execution order MSCP servers may rearrange to optimize performance. The
+optimization may not move a non-sequential command past the barrier imposed by a sequential
+command,
+A-14
+
+ODD PARITY
+Odd parity refers to the number of ones ina data field. If the number of ones is odd, parity is odd.
+Pertairiing to VAXBI parity: BI PO Lis either true or false based on the number of asserted
+bits in the data field. If the number of asserted bits is even (even parity), BI PO L asserts to
+generate odd parity. If the number of asserted bits is odd (odd parity), BI PO L deasserts so
+odd parity remains.
+= PARITY MODE
+I Specifies whether parity is generated by the BIIC or by the user interface.
+a PENDING MASTER
+A node that has won an arbitration but which has not yet begun a transaction.
+7 PENDING REQUEST
+a q A request of any type, whether from the master port or a BIIC-generated request, that has not
+a yet resulted in.a transaction.
+q PHYSICAL BLOCK NUMBER (PBN)
+: See BLOCK
+PIPELINE REQUEST
+1 A request from the master port that is asserted prior to the deassertion of BCI] RAK L for the
+. present master port transaction; that is, a new request is posted prior to the completion of the
+previous transaction.
+PORT DRIVER
+q A software message handler that passes MSCP messages between the class driver and a specific
+controller.
+4 POWER-DOWN/POWER-UP SEQUENCE
+3 The sequencing of the BI AC LO L and BI DC LO L lines upon the loss and restoration
+4 of power to a VAXBI system. See also SYSTEM RESET.
+4 7 PRIMARY REPLACEMENT BLOCK
+2 See BAD BLOCK REVECTORING
+: PRIVATE MEMORY
+3 4 Memory that cannot be accessed from the VAXBI bus.
+2 A-15
+
+| PROGRAMMED 1/O (PIO) ADAPTER
+An adapter that does not access memory on the VAXBI bus but interacts only with a host
+| processor.
+PROTOCOL
+See COMMUNICATIONS PROTOCOL
+| READ ACCESS TIME
+| The delay from the time a node requests read data until it receives that data from the VAXBI bus.
+| RCLK (RECEIVE CLOCK)
+| The clock phase during which information is received from the VAXBI vus.
+| READ DATA
+Relative to a particular device, read data is data it receives. The term read data may also in-
+dicate data read from the disk surface, relative to any device.
+| READ DATA CYCLE
+A data cycle in which data is‘ transmitted from a slave to a master.
+READ-TYPE COMMANDS
+a Any of the various VAXBI read commands, including READ, RCI (Read with Cache Intent),
+|| and IRCI (Interlock Read with Cache Intent).
+7 | REAL-TIME COMMANDS
+_ Level-one frames sent from the controller to the drive.
+: REINITIALIZATION
+Resetting all devices in a system to a known state. Intelligent subsystems generally execute
+minimum integrity diagnostics before entering the proper idle state.
+| REJECTED COMMAND
+| A command that the MSCP server rejects, discards, aborts, or otherwise finishes before it begins
+| the command execution.
+REPLACEMENT BLOCK NUMBER (RBN)
+| See BLOCK
+| REQUEST BYTE
+| One of the status bytes in the generic status. It is used to signal requests from the drive for
+controller action.
+| A-16
+
+LEED LL ALLELE ALINE
+3 RESERVED CODE
+A code reserved for use by DIGITAL.
+1 RESERVED FIELD
+3 A field reserved for use by DIGITAL. The node driving the bus must ensure that all VAXBI
+q lines in the RESERVED field are deasserted. Nodes receiving VAXBI data must ignore
+s ESERVED field information. This requirement provides for adding functionality to future VAXBI
+Fe node designs without affecting compatibility with present designs. Example: The
+: BI D<31:0> Land BI I<3:0> L lines during the third cycle of an INTR transaction are
+= RESERVED fields.
+' RESET MODULE
+In a VAXBI system, the logic that monitors the BI RESET L line and any battery backup voltages
+q and that initiates the system reset sequence.
+E RESETTING NODE
+4 The node that asserts the BJ RESET L line.
+3 RESPONSE TIMER
+q Implemented by the controller as a way to detect a non-functioning disk drive.
+RETRY STATE
+i A state that the BIIC enters upon receipt of a RETRY confirmation code from a slave. If the
+master reasserts the transaction request, the BIIC re-sends the transaction without having the
+7 user interface provide the transaction information again. The command/address information
+a and the first data longword, if a write transaction, are stored in buffers in the BIIC.
+2 SDI-CONTROLLER
+. 4 A controller that attaches to its drives via the SDI interconnect.
+E 2 SECTOR
+3 See BLOCK
+; SEQUENTIAL COMMANDS
+a 7 Commands that MSCP servers must execute in the exact order in which they are received from
+a class drivers. Sequential commands typically change a unit’s state or context.
+4 SINGLE-RESPONDER COMMANDS
+4 VAXBI commands that allow for only one responder. These include read- and write-type com-
+4 mands and the IDENT command. Although multiple nodes can be selected by an IDENT, only
+4 one returns a vector.
+= AIT
+
+SLAVE
+A node that responds to a transaction initiated by a node that has gained control of the VAXBI
+i bus (the master).
+SLAVE PORT
+| Those BCI signals used to respond to VAXBI and loopback transactions.
+SLAVE PORT INTERFACE
+| That portion of user logic that interfaces to the slave port of the BIIC.
+SPECIAL COMMANDS
+Commands that have both the execution order constraints of non-sequential commands, plus
+certain special, command- dependent execution order constraints.
+STALL DATA CYCLE
+| A data cycle of a read- or write-type transaction during which the slave asserts the STALL
+confirmation (CNF) code to delay the transmission of the next data word.
+! STANDARD DISK INTERFACE (SDI) BUS
+|
+| The SDI bus is a four-signal radial bus that uses messages and protocol to communicate with
+the disk drives.
+| STATE BIT TIME
+See DATA BIT TIME
+| SUMMARY STATUS
+This is a partial set of the available status.
+| SYNC CHARACTER
+| Can be any recognizable character (bit) or series of characters in a serial data stream that syn-
+chronizes the receiver circuitry so that meaningful data is received.
+| For the SDI: The sync character is a 12-bit binary pattern that identifies the start of mean-
+ingful data on the SDI read/response or write/command data lines. The sync character itself
+is 111101011001 (with time=zero on the left). It is is preceded by an undefined number of
+| leading zeros, and followed immediately by two zeros. Including the leading and trailing zeros,
+i the sync pattern looks like this (time =zero on the left): 0011110101100100 (3D64 hex). Mean-
+ingful data immediately follows this pattern. Sometimes the sync character is referred to as
+| 26BC hex. 26BC is the same pattern as 3D64 except the time reference (time =zero) is on the
+right instead of on the left.
+i
+|
+| A-18
+
+SYSTEM RESET
+An emulation of the power-down/power-up sequence that causes all nodes to initialize themselves;
+initiated by the assertion of the BI RESET L line. See also, REINITIALIZATION
+TARGET BUS
+The bus that a VAXBI node: interfaces to the VAXBI bus.
+: TCLK (TRANSMIT CLOCK)
+i
+k The clock phase during which information is transmitted on the VAXBI bus.
+TERMINATED COMMAND
+i A command that the MSCP server terminates after it has been partially executed.
+a TRACK
+; See DISK GEOMETRY
+q TRANSACTION .
+i 7 The execution of a VAXBI command. The term transaction includes both VAXBI and loop-
+back transactions.
+; UNDEFINED FIELD
+A field that must be ignored by the receiving node(s). There are no restrictions on the data
+2 pattern for the node driving the VAXBI bus. For example, the BI D<31:0> L and
+3 BI I1<3:0> L lines during read STALL data cycles and vector STALL data cycles are
+3 UNDEFINED fields.
+4 USER INTERFACE
+- 4 All node logic exclusive of the BIIC.
+: 9 USER INTERFACE CSR SPACE
+’ That portion of each nodespace allocated for user interface registers. The user interface CSR
+_ = sp ce is the 8-Kbyte nodespace minus the lowest 256 bytes which comprise the BIIC CSR space.
+r= USER INTERFACE REQUEST
+; A transaction request from the user interface which can take the form of a master port request,
+4 J an assertion of a BCI INT<7:4> L line, or the setting of a force bit.
+e VAX INTERRUPT PRIORITY LEVEL (IPL)
+, 3 ) In VAX/VMS systems, a number between 0 and 31 that indicates the priority level of an inter-
+. 4 rupt with 31 being the highest priority. When a processor is executing at a particular level,
+4 it accepts only interrupts at a higher level, and on acceptance starts executing at that higher level.
+; A-19
+
+VAX PORT ADAPTER
+In a VAXBI system, an adapter that conforms to the VAX port architecture, uses interlock tran-
+| sactions to access command and response queues in VAXBI memory, and performs virtual-to-
+physical memory translation by using page tables located in memory on the VAXBI bus.
+| VAXBI PRIMARY INTERFACE
+| The portion of a node that provides the electrical connection to the VAXBI signal lines and
+i implements the VAXBI protocol; for example, the BIIC.
+| VAXBI REQUEST
+A request for a VAXBI transaction from the master port interface that is asserted on the
+| BCI RQ<1:0> L lines.
+VAXBI SYSTEM
+| All VAXBI cages, BI modules, reset modules, and power supplies that are required to operate
+| a VAXBI bus. A VAXBI system can be a subsystem of a larger computer system.
+VAXBI TRANSACTION
+A transaction in which information is transmitted on the VAXBI signal lines. Contrast with
+t loopback transaction.
+| VECTOR DATA CYCLE
+= || A data cycle in which an interrupt vector is transmitted from a slave to a master.
+— WINDOW ADAPTER
+| A bus adapter that maps a contiguous portion of address space (window) from one bus to a
+ae similar, but not necessarily the same, portion of address space on another bus.
+- WINDOW SPACE
+A 256-Kbyte block of I/O addresses allocated to each node based on node ID and used by bus
+adapters to map VAXBI transactions to other buses.
+j WRITE-TYPE COMMAND
+Any of the various VAXBI write commands, including WRITE, WCI (Write with Cache In-
+/ tent), WMCI (Write Mask with Cache Intent), and UWMCI (Unlock Write Mask with Cache
+Intent).
+| WRITE DATA
+Relative to a particular device, write data is transmitted data.
+A-20
+|
+
+INDEX
+B I
+Backplane Interconnect Chip Installation
+j Interface, 1-8 preparation, 2-1
+Backplane Interconnect Chip procedure, 2-1
+2 Interface Adapter Interface, Internal SDI cables
+1-9 INTRDES register, 3-4
+Backplane Interconnect Interface IP register, 3-6
+| Chip, 1-9
+BCAI features, 1-9 K
+BCI, 1-8
+| BCICSR register, 3-5 KDBSO disk controller
+j BER register, 3-3 general description, 1-1
+| { BI control stream, 1-11 self test, 2-10
+4 BICSR register, 3-2 KDBSO functional microcode, 1-10
+4 BIIC and BCAI KDBSO modules, 1-5
+ie introduction, 1-8 KDBSO related documentation, 1-14
+BIIC features, 1-9 KDBSO specifications, 1-13
+4 . KDBSO subsystem, 1-1
+Cc KDBSO subsystem diagnostics, 2-12
+4 Control Store Read Only Memory, M
+1-10
+CROM, 1-10 Mass Storage Control Protocol
+{ (MSCP), 1-2
+4 D Module
+4 installation, 2-1
+a Data conversion, 1-6
+4 Digital customer service contract P
+3 3 options, 1-13
+q 3 hardware services, 1-13 Processor module, 1-8
+3 software services, 1-14 Programming information
+3 Drive control stream, 1-12 KDBS50-specific, 3-1
+7 DTYPE register, 3-2
+Dual microprocessor, 1-9 R
+[4 E RAM data buffer, 1-6
+4 RAM parity error detection, 1-6
+. a ECC, 1-7 RAM parity generation, 1-6
+3 EINTRCSR register 3-4 Reed-Solomon Error Correction
+3 External SDI cable: yA Code, 1-7
+3 installation, 2-7 Registers
+p BIIC, 3-1
+4 F BIIC controt, 3-5
+4 KDBSO specific, 3-6
+. Field acceptance test procedure, VAXBI required, 3-2
+4 2-10 Revision level jumpers, 2-12
+| 4 Index-1
+
+| Ss
+SA register, 3-7
+SDI bus interface, 1-3
+SDI module, 1-5
+! System and software
+considerations
+drive numbering, 2-16
+= error logs, 2-15
+: ! system clock or timer, 2-15
+>| vu
+qi
+- | UINTRCSR register, 3-5
+li VAXBI bus interface, 1-4
+. VAXBI system configurations, 1-4
+= || Zero insertion force connectors,
+i 24
+4 | ZIF connectors, 2-4
+Pil
+|
+
+| _
+. 4
+: ’
+a
+
+Digital Equipment Corporation e Colorado Springs, CO 80919
+

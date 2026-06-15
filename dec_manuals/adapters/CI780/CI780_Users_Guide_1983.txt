@@ -1,0 +1,3419 @@
+EK-CI780-UG-001
+
+Cops cight € .982 by Digital Equipment Corporation
+All Rights Keserved
+
+The iiformation in this document is subject to change without notice
+
+and should not be construed as a Commitment by Digital cquipr. oo:
+Corporation. Digital Equipment Corporation assumes no responsi iity
+for any errors that may appear in thes document.
+
+Printed in (S.A.
+
+The masuscrist for this book was created on a DIGITAL Word
+Processing System and, via a translation program, wes automatically
+
+typeset na DIGITAL’s DECset lategraied Publishing System. Book
+
+prosaction was dome by Educational Services Development aad
+Prablishing in South Lawrence, MA.
+
+eee
+
+‘
+
+DECtape
+
+Rainoow
+
+DEC
+DEC mate
+DEC net
+
+DEC writer
+CIBOL
+MASSBUS
+
+RSX
+LNERLUS
+VAX
+
+DECse:
+
+POP
+
+VMS
+
+ah
+
+DOK
+rj
+
+1}
+1-2
+
+C1780 Specifications ....
+Related Hardware and Soft are Document
+
+2-]
+
+Node Address Switch Settir,
+
+ee
+
+’
+
+:
+
+ee
+
+.
+
+7
+
+Ce
+
+ee
+
+ee
+
+-
+
+ee
+
+ee
+
+ee
+
+ee
+
+oe
+
+ee
+
+ee
+
+ee
+
+ee
+
+ee
+
+ee ee ee B- }
+
+ee ee
+
+ee ee
+
+a
+
+1 ks
+
+'
+
+ce
+
++
+
+ee
+
+"
+
+,
+
+7
+
+2
+
+ee
+
+“
+
+;
+4
+
+F
+
+ee
+ee
+es
+
+*
+
+’
+
+J
+
+ee
+
+ee
+
+*
+
+ee
+
+*
+
+ee
+
+he,
+
+Lo
+
+a
+
+“
+
+ee
+
+ee
+
+ee
+
+ee
+
+ee
+
+ee
+
+ee
+
+ee
+
+ee
+
+ee
+
+ee
+
+ee
+
+ee
+
+ay
+
+ee
+
+7
+ee
+
+1
+
+ee
+
+ee
+
+ee
+
+ee
+
+fis ter ee
+
+q
+
+ee
+
+,
+
+.
+
+ee
+
+ae
+
+Be Aa ARE HAS ARI ae Mae fi BM
+
+od Bh afm
+
+RN IAI OR A or OR MRT at tie SE ame tk
+
+|d
+
+CHAPTER 1}
+INTRODUCTION
+
+The Computer Interconnect (CI) is a high-speed, serial data bus used to link computer subsystems (noes)
+to form a CI cluster. Typically, the cluster is confined to a computer room environment. Nodes may consist
+of CPUs, memory, and inte:ligent mass storage, communication, and data acquisition subsystems. Features
+of the Cl include:
+
+@a4o6e¢&
+
+Dual signal paths capabie of simultaneous operation
+70 megabit/sec path bandwidth
+Low error rates
+Packet-oriented iransiaission
+immediateiy acknowledges successful packet receipt
+Contention arbitration (light loading)
+
+Round-robin arbitration (heavy loading)
+
+Each node withia 2 CI cluster connects to the CI via an interface that provides two separate signal paths
+(Figure 1-1). Dual paths provide a high degree of data availability between nodes. One pair of nodes can
+comm«:nicate over one path (path A), while another pair of nodes communicaies over the second path (path
+
+A single Cl path consists of a pair of bus cables (one for transmit, one for receive). These cables connect a
+node and the cignal distribution coupler for that path. For each path, a central Star Coupler (SCOO8)
+receives the daca tronsrmitted by a node and distributes this data to the other nodes within the cluster.
+"
+
+1
+
+T
+
+f
+
+R
+
+|
+
+|
+VAX
+
+V1780
+
+| 780
+
+STAR
+
+COUPLER A
+
+|
+
+cif
+
+|
+
+i
+
+|
+
+cr
+
+orc
+
+eae
+
+|)
+
+courters
+
+T
+
+4 C8
+
+|
+|
+
+(ho ofi
+
+a
+
+-
+
+im
+r
+
+:
+
+i
+
+i
+
+.
+
+| VAX
+
+7BC | 11/780
+
+Cor,
+
+i
+
+|
+
+ee, le lam ga
+
+|
+
+f
+
+ath
+
+MK
+
+'
+
+i
+y
+
+N(R
+
+MBO)
+
+thom
+
+7
+
+La
+
+F
+
+i
+
+Figure }-)
+
+4Node Cl Cluster
+
+1 PR
+
+1.2
+
+THE Ci780 INTERFACE
+
+The C1780 interface connects the Synchronous Backplane Interface (SBD) of a host VAX-11/780 system
+to the CI (Figure 1-2).
+
+NOTE
+References to VAX-11/780 imply the VA%~-11/782
+Primary Processor.
+The C1780 is an inteliigent intertace that functions as a buffered communications port. It uses the queue
+-tyuctures pro.iicd under the VAX,/VMS operating sysiem to transfer messages and blocks of deta
+vetween the hast system's memory and other nodes within the Ci cluster. By providing the necessary data
+buffering, address translation, and serial encoding/decoding, the C1780 reduces the amount of overhead
+software processing required (o complete typical high-ieve! intercomputer communications.
+
+The C1780 may be installed in any 4 inch option slot in either the standard CPU cabinet or H9602-H SB!
+expansion cabinet of the host system. It consists of the following major compx cents:
+#
+
+Four extended hex “L” series modu'ss
+
+dtBoaedm
+@
+
+Link Interface Module (LT) LO100
+Packet Buffer Module (IPB) 1.0101
+Data Path Module (IDP) LO'02
+SBI Interface Module USi) L.0104
+
+= Pressed pin backplane (P/N 70 17654)
+
+VAX
+
+ADAPTER
+
+:
+
+|
+
+UNIBLS
+
+“ome MASSBUS
+
+|
+
+ADAPTER
+
+|
+
+C78
+
+:
+
+il THM/AK A
+
+1 i XR B
+bead
+
+.
+
+wii
+le
+
+TAR
+
+COUPLER &,
+STAR
+| COUPLER B
+ail
+
+THR
+
+te
+
+ART
+
+@
+
+H7100 power supply with H710! ~S V regulator (P/N 70 14956)
+
+®
+
+TXK/RX cable sets (2) with atiached bul head connectors (P/N 70 18527)
+
+Ci bus cables and SCO8 Star “ouplers are separate
+cptions. They sre sot « part of the C1780 Interface
+option.
+
+Figure |-3 shows the module-level block diagram of the C1780.
+For the CI780 to operate correctly, the hast VWAX-11/780 system must have:
+
+Hardware at revision level 4 or higher,
+Two (2) MBytes or more of memory installed.
+VAX/VMS software version 3.1 or higher installed.
+
+1.
+
+2.
+3.
+
+a{
+
+38i
+
+JA INTERFACE
+|
+
+AMODULE
+
+eW" | Lots
+
+DATA
+
+PACKET
+
+PATH
+
+BUFFER
+
+MODULE
+
+MODULE |
+
+Loiaz
+
+}
+
+|}
+
+OIL
+
+INTERFACE POrm nn BX PATH A
+MODULE — penned TX PATH B
+
+10100
+
+Fda
+
+Figure 1-*
+
+C1780 Block Diagram
+
+C780 SPECIFICATIONS
+
+1.3
+
+The C1780 specifications are outlined in Table 1-1.
+
+Table 1-1
+
+C1780 Specifications
+
+Data Format
+
+Manchester encoded serial packets
+
+ata Transfer Rate
+
+5 MB/Sec maximum
+
+Data Throughput
+
+3 MB/Sec sustained
+
+Modes
+
+Uninitialized
+Uninitialized /Maintenance
+Disabled
+Disabled/Maintenance
+Enabied
+
+Enabled /Maintenance
+SBI Priority Level
+
+TRIi4
+BR4
+
+Cl Cluster Cabling
+
+Half-duplex - BNCIA-XX shicided coaxial cables, 45 meters
+(148 feet) maximum radius from coupler
+
+Power
+
++8 V at 48.3A nominal
+~5.2 V at 10A nominal
+
+Cyperating Temperature
+
+10° C to 40° C (50° F to 104° F) with a temperature gradient of
+
+Range
+
+20° C/hour (36° F/hour)
+
+Operating Relativ:
+Humidity Range
+
+10% to 90% with a wet bulb temperature of 28° C (82° F), and a
+minimum dew point of 2° C (36° F)
+
+Operating Altitude
+Range
+
+Sea level to 2400 meters (8000 f0)
+
+Derate the maximum allowable operating temperature by 1.8°
+C/1000 meters (1° F/1000 feet) for operation above sea level
+
+1.4
+
+RELATED DOCUMENTS
+
+Table 1-2 lists the documents related to this guide.
+
+Table 1-2
+
+Tithe
+
+-
+
+|
+
+Related Hardware and Software Documents
+
+Documeat Numbers
+
+CI780 Technical Description
+
+EK-C1780-TD-001
+
+SCOOE Stor Coupler User's Guide
+
+EK -SC008-UG-001
+
+VAX-11 {780 System Installation Manual
+
+EK -SI780-IN-002
+
+DIGITAL personnel may order hardcopy documents from:
+Digital Equipment Corporation
+444 Whitney Street
+Northboro, MA. 01532
+
+Attn:
+
+Publishing and Circulation Services (NRO3/W?}
+Order Processing Section
+
+Customers may order hardware documents from:
+Digital Equipment Corporation
+Accessories and Supplies Group
+
+Cotton Road
+Neshua, New Hampshire 03060
+For information call: 1-800-257-1710
+
+a
+
+i 6 ull
+
+CHAPTER 2
+INSTALLATION
+
+The installation procedure for the C1780 requires:
+1.
+
+Unpacking and inspecting the coinponents
+
+2.
+
+Mounting the components in either of the following cabinets:
+
+e@
+®
+
+= =The standard VAX-11/780 CPU cabinet
+The H960?-H SBI expansion cabinet
+
+3.
+
+Connecting the components
+
+4.
+
+Configuring the jumpers and switches
+
+The C1780 is packaged for shipment in two cardboard containers placed on a wooden pallet and covered
+with a single outer carton (see Figure 2-1). The outer carton is secured to the pallet with two shipping
+straps.
+
+1.
+to
+
+Cut the shipping straps and remove the outer carton.
+Check each of the two inner containers forexternal daviage such as dents, hoes, or crushed
+corners.
+
+3,
+
+Natify your DIGITAL Representative of
+
+zeny Gamage and list it on the appropriate instalation
+
+report form. Clanfy the extent of the damage.
+4.
+
+Make sure the containers are seaied.
+
+Any opened containers should be called to the attention of the customer and documerted on tne appre
+priate installation report form.
+5S,
+
+Open the two containers and check their contents against the packing Ist (Py
+
+Packing maerials such as foam fillers and plastic
+inserts should be retained if reshinment is
+contemplated.
+
+Notify your DIGITAL Representative
+of any missing or moorrect items.
+
+POWER SUPPLY.
+CONTAINER
+
+SHIPPING,
+
+Figure 2-2
+
+C780 Oniter Packaging
+
+BACKPLANE
+ASSE MeO LY
+
+ce
+
+Figure I~?
+
+CV?RO Backplane Corteimer Arrangement
+Me
+
+st
+
+6.
+
+Inspect each component for damage such as scratches, dents, or breaks. Report any damage to
+shipping and record it on the appropriate installation report form.
+Notuy vour DIGITAL
+
+Representative of any damaged components that require immediate replaceme.'t.
+
+< in the standara
+*
+
+Check with the system manager before shutting the
+sys-em. down.
+To tum off the system, aini remove power, perform the following (Figure 2-3):
+1.
+
+2.
+
+Shut down the system from ihe console terminai.
+
+a.
+
+Log in to the “SYSTEM” account.
+
+c.
+
+Answer any questions asked by the program.
+
+Set the front panel keyswitch to the OFF position.
+
+LOCAL
+
+LOCAL
+
+:
+
+_ REMOTE
+
+orSET
+ee one TCH
+
+OFF
+
+‘ =>
+
+f
+
+_.
+
+tothe
+
+if
+
+Ha
+
+it
+
+a cor |
+
+i
+Corre |“way
+M
+
+mm fie
+
+SET MAIN POWER
+
+r
+
+CIRCUIT BREAKER CM
+TO OFF (DOWN:
+
+Figure 2-3
+
+‘OFPRIMARY.
+
+WAX-{ 1/780 System Turn-off
+
+3.
+4.
+
+2.3.2
+
+Set the main power circuit breaker to the OFF (down) position.
+_ Disconnect the primary power cable from its outlet.
+
+Mounting The CI780 Power Supply (H7100 wich H7101 -5 V Regutator)
+
+if the CI780 will share a power suppl: with amother
+VAX-11/780 option, then the H7100 with the
+
+H7101 -5 V regulator (P/N 7014956) MUST be the
+power supply used. Remove the existing option power
+supply in step 2 below.
+
+To mount the C1780 Power Supply (Figure 2-4):
+1.
+
+Open the front and back CPU cabinet covers.
+
+2.
+
+Remove the option power supply blank panel.
+
+Lad
+
+a.
+
+From the front, remove the screw at the top center of the blank power supply panel.
+
+b.
+
+From the back, release the mounting chassis slide Ic:k from the locking pin at the bottom
+of the blank power supply panel.
+
+c.
+
+From the front, slide the blank power supply panel out of the mounting chassis.
+
+Carefully slide the H7100 power supply (P/TM 7014956) into the empty slot from the front, Be
+sure to align the rear locking pin of the power supply with the hole at the back of the mounting
+chassts.
+
+4.
+
+Secure the back of the power supply to the chassis by engaging the mounting chassis slide lock
+over the power supply locking pin.
+
+5.
+2.3.3
+
+Secure the front of the power supply to the chassis.
+
+an & X 32 screw supplied.
+
+Mounting The C1780 Backplane Assembly
+
+To mount the CI780 Backplane Assembly:
+
+1.
+
+From the back, remove and save the six 12° SBI jumper cables (P/N 1700087-01) connecting
+
+J} through J6 of the System Far End Terminator (SFT) to J} through J6 of the adjacent backplane to the right of the SFT.
+
+These cables wii! be used to commect the C1780 backplane assembly to the SFT im Section 2.5.
+2.
+
+Remove the blank pane! from the next empty 4° option siot (Figure 2-4).
+
+a.
+
+From the front, remove the four screws holding the blank panel to the bottom of the
+chassis.
+
+b.
+
+From the back, remove the two screws hoiding the biank panel to the top of the chassis.
+
+c.
+
+From the back, slide the blank panel out of the chassis.
+
+2-4
+
+ler
+
+Blower © jpower &
+
+t OWE R
+
+SUPPLY
+
+SUPPLY
+
+i SUPPLY
+
+FOR CPU
+
+FOR CPL
+
+TIME-OF-YEAR CLOCK BATTERY
+MEMORY BATI CRY BACKUP
+
+{OPTION}
+
+brn
+
+OPTION
+POWER SUPPLY
+
+PANEL
+
+O00.
+FRONT VIEW
+
+POWER SUPPLY
+LOCKING FIN
+
+ey,
+3
+
+REAR VIEW
+
+\
+MOUNTING CHASSIS
+SLIDE LOCK
+Taare
+
+Carefully slide the C1780 backplane assembly (P/N 7017654) into the empty slot from the back
+of the cabinet.
+
+Secy're the backplane assembly to the front and back of the chassis using four 8 x 2 screws.
+
+Locate the CI780 Module Utiliza*’on Labei (P/N 3618809-01) and remove its paper backing.
+From the front, place the label on the inside of the left vertical! cabinet channel (Figure 2-11).
+
+2.4
+
+MOUNTING THE CI780 IN THE H9602-H SBi EXPANSION CABINET
+
+The following paragraphs describe the procedure for mounting the C1780 components in the H9602-H SBI
+expansion cabinet. The procedure for connecting the C1780 components is describedin Section2.5.
+2.4.1
+
+Turning Off the System and Re ving AC Power
+
+Check with the system manage
+down the system.
+
+To turn off the system and remove power (Figure 2-3):
+1.
+
+Shut down the system from the console terminai.
+a.
+b.
+c.
+
+Log into the “SYSTEM” account.
+Type @SYSSSYSTEM:SHUTDOWN.
+Answer any questions asked by the program.
+
+2,
+
+Set the front pane! keyswitch to the OFF position.
+
+3.
+
+Set the main power circuit breaker to the OFF (down) position.
+
+4.
+
+Disconnect the primary power cable from the outlet.
+
+2.4.2 Mounting the CI780 Power Supply (H7100 with H7101 -5 V Regulator)
+If the Ci'780 is to share a power supply with another
+VAX 11/780 option, then the H7100 with the
+H7101 -5V regulator (P/N 7014956) MUST be the
+power supply used. Remove the existing option power
+supply in step 2 below.
+To mount the CI780 Power Supply:
+I.
+
+Open the front and back expansion cabinet covers.
+
+2.
+
+Remove the blank power supply panel from the next empty power supply slot (Figure 2-5).
+
+a
+
+From the front, remove the screw at the top center of the blank power supply panel.
+
+b.
+
+From the back, release the mounting chassis slide lock from the locking pin at the bottom
+of the blank mower supply panel.
+
+¢.
+
+From the front, slide the blank power supply panel out of the mounting chassis.
+
+Carefully slide the H7100 power supply (P/N 7014956) into the empty slot from the front. Be
+sure to align the rear locking pin of the power supply with the hole at the back of the mounting
+chassis.
+
+Secure the back of the power supply to the chassis by engaging the mounting chassis slide lock
+over the power supply locking pin.
+
+Secure the front of the power supply to the chassis with an § » 32 screw.
+
+~iowleste
+
+ta
+
+pe|
+
+al Ud Ll
+Lal Lol
+
+Ld
+
+CIOPOolalal
+Ato
+
+an
+
+we
+
+1
+
+ZizZizizizizi
+
+ee ore oi
+
+Pg Sai nar 5 |
+
+AN H7100 INSTALLED AS
+
+| He [POWER
+° 15;
+|
+POWER
+
+POWER SUPPLY NO.1
+
+BECOMES DEDICATED
+3
+TO OPTION SLOTS 1,2, AND
+
+a SUPPLY SUPPLY
+SLOT SLOT
+
+|
+|
+
+INO.t
+
+INO.
+2
+
+H8802
+FRONT VIEW
+
+AN H7100 INSTALLED AS
+POWER SUPPLY NO.2
+BECOMES DEDICATED
+TO OPTION SLOTS 4, 5,
+
+AS
+
+/
+/
+
+om.
+
+f
+
+|
+
+Ret bad
+
+cd eat
+
+|
+
+Pairaraniein:
+a bel as ad
+
+é
+CI7BO BACKPLANE MUST
+
+BE INSTALLED IN SLOT 20R 3
+
+BIS 1S S15)
+
+iF H7100 INSTALLED
+AS
+
+POE LE IRIEL]
+
+POWER SUPPLY NO.1
+
+SESESESE ES
+
+HOGO?
+FRONT VIEW
+Te erry
+
+CI780 BACKPLANE MUSY
+BE INSTALLED IN SLOT 4 OR 5
+
+IF 17100INSTALLED
+AS
+
+-~—~
+
+\ \
+
+POWER SUPPLY NO. 2
+
+,
+
+a
+
+\\
+4
+
+“a
+
+y
+
+we date ome te fae ta
+
+fo
+
+de |
+
+eb pe
+
+be Pte
+
+pdt
+
+oat
+
+oe Ed
+
+OlOla
+wd
+
+|
+
+i
+
+o1olal
+
+md
+
+Qe i Zi
+ZiTBiz
+S15;5;/S/S15|
+
+RiEpe
+
+elie pe
+
+Sisa BAS
+POWER
+SUPOL
+SLOT
+iO. }
+
+HWE
+
+/
+
+y,
+it
+
+|
+
+R
+
+YELP
+P v4
+LOT
+Oo. 7
+
+FRONT VIEW
+
+Figure 2-5
+
+Expansion Cabinet Option, Mounting Details
+ond
+
+|
+
+Relocating the System Far End Terminator (SFT)
+
+2.4.3
+
+From the back of the cabinet:
+I
+
+*
+
+Remove and save the six 12° SBI jumper cables (P/N 1700087-01) connecting J] through J6 of
+the System Far End Terminator (SFT) to JI through J6 of the adjacent backplane to the nght of
+the SFT.
+NOTE
+
+These cables will be used to coanect the C1780 backplane assembly to the SFT in Section 2.5.
+
+Disconnect the cable harness plugs from J7, J8, and J9 on the lower portion of the SFT.
+Remove and save the ten screws that hold the SFT to the blank panel.
+Remove the SFT from the blank panel.
+
+Mount the SFT on a blank panel to the left of the 4° option slot that will contain the C1780
+backplane assembly (Figure 2-5).
+
+Secure the relocated SFT to the blank panel using the ten screws saved in step 3.
+Connect plugs P7, P8, and P9 from the cabinet cable harness to J7. J8, and J9 on the SFT.
+
+2.4.4
+
+Mounting the C1780 Backplane Assembly
+
+To mount the CI780 Backplane Assembly:
+I.
+
+Remove the blank panel from the 4 inch option slot that will contain the backplane assembly
+(Figure 2-5).
+
+a.
+
+From the front, remove the four screws holding the blank panel to the bottom of the
+chassis.
+
+he
+
+b.
+
+From the back, remove the two screws holding the blank panel to the top of the chassis.
+
+»
+
+From the back, slide the blank panel out of the chassis.
+
+Carefully slide the C1780 backplane assembly (P/N 7017654) into the empty siot from the back
+of the cabinet.
+
+hos
+
+Secure the backplane assembly to the front and back of the chassis using four 8 x 32.
+Locate the C1780 module utilization label (P/N 3618809-01) and remove its paper backing.
+From the front, place the label on the inside of the left vertical cabinet channel (Figure 2-12).
+
+2.55
+
+CONNECTING THE C1780
+
+Connect the C1780 components using the procedures in the following paragraphs. The procedure for configuring the C1780 jumpers and switches is described in Section 2.6.
+
+2.5.1
+
+Connecting the H7100 Power Supply
+
+To connect the H7100 Power Supply:
+
+1.
+
+2.
+
+Remove the exhaust plenum from the lower rear portion of the cabinet.
+
+a.
+
+At the upper corners of the plenum, loosen the two captive thumb screws holding the plenum mounting brackets to the cabinet braces.
+
+b.
+
+Lift the plenum up and toward the rear to release the pins holding it to the lower cabinet
+braces.
+
+Locate the male end of the power suppiy AC power cable, and check that it is plugged into a
+switched outlet on the power controller (Figure 2-6).
+
+< SWITCHED OUTLETS
+
+TT _UNSWITCHED OUTLETS
+lw
+
+| UNSWITCHED
+
+SHUTDOWN
+
+SWITCHED
+
+TOTAL.
+
+SHUTOCOWNTM
+
+SHUTDOWN
+
+ee ee
+
+Poe
+NOT ROM ETE RAL AOR
+
+ry fe TemeD OUTLETS
+
+Aley |
+vZA,
+aaaah meet CHRDOUTLET
+1) rae
+meme)
+
+SWITCHED
+
+UNSWITCHED
+
+OUTLETS
+
+OUTLETS
+oe
+
+Figure 2-6
+
+869B/869D Power Controllers (Rear Views)
+
+Se
+
+Fit
+
+©) Power wORMAL
+
+H71 OOA
+
+© riuc in recuiavor rarune = "Ne 12
+© over current
+© over vorrace
+
+@) POWER INVERTER FAILURE
+OVER TEMP
+
+Cc
+
+H7100
+
+>
+
+OOO]
+ooo
+000
+
+8 8]
+
+loool
+
+S 98
+
+O00
+
+es
+8S 8S]
+
+r .
+[900]
+
+8 §
+
+POWE
+
+L | gus
+{ RETURN
+
+REC
+
+[a
+
+LATOR BOARO
+
+spin conn
+
+BV
+
+@30 AMPS
+
+OUTPUT
+BUS
+|
+vers ames
+0]
+
+FAIL
+
+Bl ourput (Rh
+
+Y
+
+|wrentor
+
+F
+
+MIO]
+
++5 V
+
+OVER TEME
+
+12
+
+(6)
+
+—
+
+50]
+
+miekere’
+
+|
+
+ADAPTOR
+
+BATTERY
+
+©
+Y heed y
+
+Figure 2-7
+
+4.
+
+H7100 Power Supply (Front View)
+
+Vmaerys
+
+Figure 2-8
+
+H7100 Power Supply (Rear View)
+
+Perform the following cable connections at the back of the power cupply (Figure 2-8).
+a.
+
+Secure the two BLACK cables (P/N 7014249-0L) from the backplane assembly to the
+RETURN terminals on the left side of the power supp.y output bus using two 10 x 32
+screws and lock washers.
+Secure the two RED cables (P/N 7014530-O0L) from the backplane assembly to the +5V
+terminals on the RIGHT side of the power supply output bus using two 10 x 32 screws and
+lock washers.
+
+CAUTION
+Incorrect connection cf the +5V (red) and returs
+(black) power cables will cause serious damage to the
+components on the C1780 modales.
+
+Connect P6 on the ~5V cable (P/N 7018524-1F) to J6 (15-pin connector) on the power
+supply.
+Connect PI on the AC LOW/DC LOW cable (P/N 70i14212-0M) to J3 on the power
+supply.
+
+2.5.2
+
+e.
+
+Connect the OVER TEMP cable (P/N 7014213-0K) from J4 on the C1780 power suppty
+to J4 on the next option power supply (if present).
+
+f.
+
+Locate and connect the cabinet harness OVER TEMP cauie (P/N 7014213-4A in CPU
+cabinet, P/N 7016001-4A in H9602-H expansion cabinet) to JS on the power supply.
+
+Connecting the C1780 Backplane Assembly
+NOTE
+All cable connections are made at the rear of the
+backplane.
+
+To connect the CI780 Backplane Assembly (Figures 2-9 and 2-10):
+I.
+
+Connect P16 on the —5S V cable (P/N 7018524-1F) from the power supply to J16 on the
+backplane.
+
+Connect P2 on the AC LOW/DC LOW cable (P/N 7014212-0M) from the power supply to
+513 on the backplane.
+Locate and connect P3 (plug number may vary depending on the option slot) on the ~S V cabinet cable harness (P/N 7015073-00 in CPU cabinet, P/N 7015630-00 in H9602-H cabinet) to
+J15 on the backplane.
+Connect six 4 inch SBI jumper cables (P/N 1700087-00) from J7 through J12 on the C1780
+backplane to JI through J6 on the adjacent backplane to the right of the C1780.
+CAUTION
+Always connect SBI jumper cables with the
+“SIGNAL” label on the outside of the loop.
+
+NOTE
+if the C1780 is the first option installed in an
+H9662-H cabinet, use the 18° SBI jumper cables
+(P/N 1700087-03) supplied with the H9602-H cabinet when performing step 4.
+
+5.
+
+2.5.3
+
+Connect the six 12 inch SBI jumper cables (P/N 1700087-01) removed in paragraphs 2.3.3 or
+2.4.3, from JI through J6 on the C1780 backplane to J] through J6 on the SFT.
+Connecting the C1780 TX/RX Bulkhead Cable Assemblies
+
+Two sets of TX/RX bulkhead cable assemblies are supplied with the CI780Q: one set for signal path A (P/N
+7018527-00), and the other for signal path B (P/N 7017527-01). These cables should be rouicd and connected from the back of the cabinet.
+l.
+
+Mount the bulkhead connector plate of each cable assembly, from the inside, to the MASSBUS
+
+cutouts on the I/O panel at the bottom of the cabinet. Refer to Figure 2-11 (CPU cabinet) or
+Figure 2-12 (H9602-H expansion cabinet) for details.
+a.
+
+Secure the TX/RX B bulkhead connector plate to the first available cutout on the right
+side of the par! using four 6 x 32 screws.
+
+b.
+
+Secure the TX/RX A bulkhead connector plate to the next adjacent cutout on the left
+using four 6 x 32 screws.
+
+C1780
+
+:
+
+BACKPLANE
+
+SFT
+
+116
+
++6V
+
+3
+
+J
+
+rr
+
+514553
+
+P3
+
+RET
+
+—o
+
+Po
+
+P2
+
+onTM
+1
+
+ne
+
+BLACK
+
+~ f= AED
+
+oi
+
+T pnom EXISTING
+HARNES
+IN SYSTEM
+S
+
+A!
+
+{A
+
+8
+
+8
+
+én 76) oO
+
+AC/OC LO af TP
+Sie
+
+clolole
+
+sv «of [ee
+
+pj oj ofp
+
+_
+
+RET +6
+
+,
+
+47100
+
+OVERTEMP af lm TO NEXT OPTION PAS (54)
+
+OVERTEMP asf ln FROM EXISTING UNIT
+Tio res
+
+Figure 2-9
+
+C1780 Power Connection Details
+
+r
+
+Ne
+
+W
+
+rT
+
+»)
+
+C
+
+Ps
+
+pre
+
+JZ}
+
+5
+
+| 38
+
+_
+
+iat
+
+a
+
+-
+
+J9
+
+3
+
+he |
+
+—
+
+2
+
+C
+on
+
+J4
+
+JO
+
+sal
+
+e
+
+J18
+
+a
+
+Ts @
+
+TM
+
+JS
+
+gt
+
+8
+
+S12
+
+e
+JIS 416
+
+fe)
+
+)
+RET
+
+O12
+
++.
+
+Figure 2-10
+
+eae
+
+C1780 Backolane Connectors
+
+Route the four coaxial cables up through the cabinet cable ways to the backplane. Take care to
+
+avoid any sharp bends, kinks, or twists in the cables (Figure 2-11 or 2-12).
+
+Place a P-clamp aver each cable, just behind the pin plug on the end, and carefully insert the
+plug into the proper jack on the backplane (Figure 2-10). Gradually push the cable plug into the
+jack until it 1s secured by the detent lock.
+
+a.
+b.
+c.
+d.
+
+Transmit B (TB) to Ji8 on the backplane.
+Transmit A (TA) to 319 on the backplane,
+Receive B (RB) to J20 on the backplane.
+Receive A (RA) to J25 on the backplane.
+
+GFT
+
+RECW AP
+
+ao
+
+|
+
+ROUTING IF
+
+IN SLOTS.
+
+TM
+
+HT100 LOCATION:
+
++E OPTION
+MOUNTED
+IN
+
+SLOT 4 OR 5.
+
+TRANS
+A|
+
+1S
+
+Tg
+
+ef Dh tar ks
+
+eA
+
+4.
+
+Secure the P-clamp on each cable to the piaste cable support with a if)
+
+FD: crew. washer, and
+
+nut (Figure 2-13).
+
+s
+
+Pr
+
+Attach the exhaust plenum removed in paragraph 2.5.1 to the back of the cabinet
+
+There are two types of jumpers on the C1780 backplane:
+¢
+
+Arrow of seventeen jumpers on header jack J17 tha! are used to select Vanous hardware options
+via Jumper plugs
+
+¢
+
+= Anadditiona!l “irewrap jumper located on slot 1, raw C to connect the SBI interface logic to the
+desired TR arbitration level
+
+The C1780 is shipped with the backplane jumpers installed and siot CO] pins wirewrapped for a single
+cluster configuration. This consists of one CI7&0 installed per VAX-11,/780 system. set-up as follows:
+@
+¢
+
+SBi TR Arbitration Level - 14
+SBi BR Priority Level - 4
+
+POLAME
+i
+
+é
+
+SCR Ew
+
+Figure 2-32
+
+CITEO Backplane Cable Assemoiy Connection Detacks
+
+2.6.1 Verifying the Backplane Jumper Configuration
+To verify the Backplane Jumper Configuration (Figure 2-14):
+1,
+2.
+
+Jumpers W2, W3, and W4 on J17should be IN. All others shouie be OUT.
+Pin COI-S3 should be wirewrapped to pin CU}-87.
+
+For additional information on the backplane jusupers, refer to Appendix A.
+
+@lewiz oewt fwoie Weioe (e@wi?
+
+ofelwi {iw*yeT©*W
+Tea
+
+U0
+
+el
+
+#e@e6¢ e8oe2e8
+
+HO
+
+(
+8
+g
+os]
+Bi
+
+Lx)
+
+e#2£#o2o498 @#2es P38RREF
+
+S(LOT CO!
+Pit’
+
+BRE*.KOUT
+
+4a
+
+2.6.2
+
+Coufiguring the Link Module Switches
+
+The switches on the Link Interface Module (L0100) provide the system, with a unique node address within
+a CI cluster. This address is typicaliy a number from 0 to 15. To assign a node address, cach of the two
+switch packs (SI and $2) on the link module must be set to the binary value of the assigned number (Figure
+
+1.
+
+Assign the swstern a node address.
+
+a.
+
+For C1780 installations that create a wew Cl cluster, assign a node address within the range
+of the number of Civ Sus Ucing insts Med.
+
+b.
+
+For C1780 installations that add a node to an existing CI cluster, determine the highest
+node address currently in use and assign the next higher sequential number.
+
+Difficult to dingnose software failures will occur if
+two nodes in a cluster are assigned the same address.
+
+2.
+
+Without removing the link module from the CI780 backplane, set S1 and S2 tu the assigned
+address. The ON position of each switch represents a logic zero, and the OFF position a logic
+one (Tabie 2-1).
+a.
+b.
+
+Set Si-! through SI-8 to the logic value of the assigned address.
+Se: $2-1 through S2-8 to the logic value of the assigned address.
+
+Sn
+eect
+un AR
+
+SWITCHES SHOWN SET
+FOR NODE ADORESS #3
+
+UC PO MODULE
+(
+
+pn
+
+yess sage
+
+ea
+
+if Yo SUT #1
+4.0102 MODULE
+SuUCT #2
+
+S07 @ 4
+
+MI)
+
+AO TOO MODULE
+
+is:
+
+SLOT #6
+BLANK MODULE
+
+Figure 2-15
+
+Link Module Switch Detasis
+
+te
+
+3.
+
+Locate the correct node address identification label and remove its paper backing. This label is
+part of a set (P/N 3619264-17) shipped with the SCO08 Star Coupler,
+
+Refer to the SC008 Star Coupler User's Gaide (EK-
+
+4.
+
+Place the label at eye level on the outside of the rear door of the cabinet which how
+
+B
+
+—
+=
+
+a=
+
+oSset
+
+2
+
+Qo°°
+
+CHAPTER 3
+ACCEPTANCE TESTING
+
+3.4
+
+INTKODUCTION
+
+Acceptance testing of the CI780 is basically a two-step procedure:
+i.
+
+The newly installed CI780 1s operationally verified stand-alone (not connected to the CT).
+
+2.
+
+fhe system is connected to the Computer Interconnect and operationally verified as a node within the I cluster.
+
+Stand-alone verification consists of running the system microdiagnostics, which contain CI780 support,
+followed by the C1780 Level 3 diagnostics.
+
+Operational verification of the system within the CI Cluster consists of:
+1.
+
+Connecting the node to the CI and verifying the connection by running the Cl Exerciser (CIE)
+program (EVXCT).
+
+2.
+
+Running a copy of the User Environmental Test Package (UETP) on the node under test.
+
+If all VAX nodes within a CT cluster are being tested,
+UETP must be run on each node.
+
+To verify the CI780 installation:
+1.
+«
+
+Power-up the system,
+Run the VAX-11/780 microdiagnosucs.
+
+To determine if the CI786 is functioning properly, the following Level 3 diageostic programs must be run.
+&
+
+@
+@
+
+ESCGA ~ CI780 Repair Level Diagnostic }
+ESCGB ~ C1780 Repair Level Diagnostic 2
+ESCGC -~ CI780 Repair Level Diagnostic 3
+
+®
+
+Before loading the diagnostics, make the following connections to the 1/O connector panel at the back of
+the cabinet:
+i.
+
+Using one of the attenuator pads (P/N 1219907-01) and two of the SCOOS modularity cabies
+
+(P/N 7018530-00) supplied in the C1780 CD Kit, connect the TRANSMIT A bulkhead conneciion to the RECEIVE A bulkhead connection.
+
+2.
+
+Perform the same connection for path B using the other attenuator pad and two SCOO8 modvlarity cables from the C1780 CD Kit to connect TRANSMIT B to RECEIVE B.
+
+Use the following procedure to load the diagnostic programs into the system.
+
+}.
+
+Put the VAX-11/780 in a stable, halted condition.
+
+2.
+
+Imiualize and unjam the SBI via the consoie commands:
+9) INIT
+sy) UNJAM
+
+3.
+
+Load the Diagnostic Superviscr, ESSAA.EXE, via the command BOOT (or LOAD
+ESSAA.EXE/ST:FEOO), from the diskette. or BOOT it from the system disk.
+
+4.
+
+Load the diagnostic program using LOAD ESCGA.
+
+5.
+
+Attach the device to be tested:
+
+6.
+
+Select the unit to be tested via the corwmand SELECT (UNIT #).
+Set any desired supervisor flags.
+
+8.
+
+Start the diagnostic program.
+
+Diagnostics ESCGB and ESCGD contain manual
+intervention test sections. To run them once the diagnostic is loaded, type
+
+and perform the required manual actions listed by
+the diagnostic printout.
+When running the diagnostics for the first time after
+installing the C1780, run them in ascending order
+from ESCGA to ESCGD and include the manual
+intervention test sections.
+9.
+
+After successfully running the four diagnostics, remove the attenuator pads and medularity
+cables from the 1/O panel bulkhead connectors.
+
+bulkhead connector.
+7
+NOTE
+DO NOT unroll or route the Ci bus cables at this
+time.
+
+1}.
+
+Connect the two atteruator pads to the iree ends of the Cl cables. Be sure to connect
+TRANSMIT A to
+RECEIVE A and TRANSMIT B to RECEIVE B.
+
+Run the EXTLOOP section of diagnostic ESCGD five times to test the CI cables prior to rout-
+
+_!
+
+ing and connecting them to the SCOQO8 by typing:
+
+DS) START/SECTION:MANUAL/PASS:5
+Disconnect the Cl bus cables from the bulkhead and remove the two attenuators.
+
+3.3
+
+anes: 4.
+
+Carefully unroll, route, and connect the CI bus cabies to the SCOO8 and the C1780 bulkhead.
+Refer to Section 2.4 of the SCO08 Star Coupler User's Guide for the cable routing procedure.
+
+15.
+
+Rerun the EXTLOOP section of diagnostic ESCGD five times to verify the cable connections.
+
+ON-LINE TESTING OF THE Ci780 AND THE CI CLUSTER
+
+Use the procedure described in Appendix C to update SYE with the SYE update kit supplied in
+the C1780 software box (BX-Q3113-TE) and the console floppy diskette with the C1780
+microcode. —
+
+2.
+
+Run the CI Exerciser program, EVXCI. Refer to the procedure Installing and Running the Cl
+Exerciser Software (AV-T311A-TE) supplied in the C1780 sofware box for operating
+instructions.
+
+3.
+
+Run VETP on each VAX node where a CI780 has been installed. Refer to the VAX/VMS
+UETP User's Guide (AA-D643C-TE) for operating instructions.
+
+A.l
+
+LONG TIMEOUT (WI)
+
+IN= 2048 SBI cycles
+OUT= $12 SBI cycles
+A.2
+
+TR ARBITRATION LEVEL (W2, W3, W4, W7 and CO1-53 Wirewrap)
+
+TR No.
+
+W2
+
+W3
+
+W7
+
+Ww4
+
+C01-53 TO
+
+OUT
+
+OUT
+
+OUT
+
+OLT
+
+01-57
+
+OUT
+
+OUT
+
+OUT
+
+OUT
+
+IN
+
+OUT
+
+CO1-62
+
+OUT
+OUT
+
+IN
+IN
+
+OUT
+OUT
+
+OUT
+IN
+
+C0i-59
+CO1-71
+
+OUT
+
+IN
+
+IN
+
+OUT
+
+C01-73
+
+10
+
+IN
+
+OUT
+
+OUT
+
+IN
+
+CO1-81
+
+'
+
+IN
+
+OUT
+
+IN
+
+OUT
+
+—CO1-83
+
+12
+
+IN
+
+OUT
+
+IN
+
+13
+4
+
+IN
+IN
+
+IN
+IN
+
+OUT
+OUT
+
+is
+
+IN
+
+IN
+
+IN
+
+[IN
+
+IN
+
+IN
+
+COI-8S
+
+OUT
+IN
+
+CO1-86
+CO1-87
+
+OUT
+
+CO1-R8
+
+TR No. 0 is resei ved as the HOLD line
+BR INTERRUPT PRIORITY LEVEL (WS and W6)
+BR No.
+
+A.4
+
+W6
+
+PANIC MODE (W'8)
+.EN = Pamic Mode Disabled
+OUT = Panic Mode Enabled
+
+Ws
+
+CO1-65
+
+A.S
+
+BOOT TIMER (W9, W10, W12, W13)
+
+Time (Sec)
+
+W9
+
+Wi3
+
+Wi0
+
+Wiz
+
+OUT
+
+0200
+
+OUT
+
+OUT
+
+IN
+
+OUT
+
+0700
+0800
+
+IN
+iN
+
+OUT
+OUT
+
+OUT
+OUT
+
+OUT
+
+OUT
+Th.
+OUT
+IN
+
+A.7
+
+DISARLE ARBITRATION (W14)
+
+[N= Disable Norma! Arbitration
+
+A.2
+
+EXTEND HEADER/TRAILER (W15)
+IN= Extended Header /Trailer
+
+OUT= Norma! Header /Trailer
+
+IN= Long Delta Time
+OUT= Short Delta Time
+
+IN= Long Timeout
+OUT= Short Timeout
+
+CI780
+
+B.t
+
+REGISTER SUMMARY
+
+SBI REGISTER ADDRESS ASSIGNMENT
+
+The TR number selected for the CI’40 determines which SBI addresses are assigned to the registers. To
+find the actual address of a register, add the byte offset specified for the desired register to the base address
+specified by TR number in Table B-1. The normal configurationfor the CI78&0 is TRIS.
+
+Table B-1
+
+SBI Address Assignment
+
+TR Number
+
+‘Bit Physical Address
+
+{Base 10}
+
+(Hex)
+2000 2000
+
+oes oe
+
+2000 e000
+
+ne0
+
+ase
+
+B.1.1
+
+SBI Configuration Register (CNFGR)
+Byte offset= 0 Hex
+
+The CNFGR contains the SBI fault bits, port status buts
+This register is writable by tongword only. kt car be1
+
+mode of access results in error confirmation bythecaePRO
+bit is described in Tabie B-2.
+B.1.2
+
+28-Bit SBIAddress
+
+(Hex)
+
+Port Maintenance Control and Status Register (PMICSR}
+Byte offset= 4 or 10 Hex
+
+The PMCSR contains the port hardware errs
+B-2 iWustrates the register format. Each bit is
+
+Ye
+
+1
+
+OY
+
+YO
+
+Th
+
+fe
+
+99
+
+FPF
+
+ty
+
+1G
+
+OF
+
+OF
+
+OT
+
+oe
+
+Oe
+
+Oe
+
+OF
+
+a
+
+OT
+
+oo
+
+=
+'
+
+ae
+
+i
+
+i
+i
+
+meme BEATS CT
+
+i
+
+a)
+
+f
+
+POE FAI,
+TSAR. E
+
+BAe Cie
+
+hee COMMAND TRONS:T
+Time gy,
+fF
+
+aes OWE A
+
+bern TB ah bite
+i
+
+PAL
+
+mE MPL STED
+Ea
+CATA
+
+berate BRITE SEE MCE
+aT
+Rememammcss
+
+GRY S on
+
+FAULT
+
+Figure B1
+
+SBi Corfiguration Register
+
+Tabte B-2
+
+SBI Configuration Reginier
+
+Function
+3
+
+Parity Fault
+
+(PAR FLT)
+w®
+
+Wrie Sequence Fault
+
+Set when the port receives a Winite Mask or Interlock Write Mask command that
+
+Unexpected Read Data
+
+Set when the port received read data and had not issued a Read Mask, Extended
+Read or Interlock Read Mask command.
+
+Mialupie Transmitter
+Faust (M&T FLT}
+
+Set when port is transrcitting information on the SSI and the ID bits transmitted
+
+Transmit Fault
+
+Set when the CETRG is the transmitter that asserts the SBI Fault line.
+
+Reserved
+
+Read as zero,
+
+Power Down
+
+Indicates tha! the port is powenng down.
+
+is not immediately followed by the expected write data.
+
+din,
+
+i.
+
+Set dy assertion of ACLO when the port is in the uninitialized state.
+
+2.
+
+Set by microcade control when the port is in the initialized state.
+
+3.
+
+Cleared by writing a! 10 it, or when the Power Up bit sets.
+
+Table B-2
+
+22
+
+Power Up
+
+SBI Configuration Register (Coat)
+
+Indicates tha! the port has powered up
+
+2.
+
+Cleared by writing a | te of, or when the Power Down bo sets.
+
+2!
+
+Reserved
+
+Read as zero.
+
+20
+
+Command Transmit
+
+Set when no confirmation w received for a port-irutiated SBI command transfer
+
+Timeout (CXTMO)
+
+within 542 or 2048 SBI cycles (102.4 or 409.6 gs). This count is pumper selectable
+on the C1780 back piane.
+
+19
+
+Read Data Timeout
+
+Set when the port initiates a SBI read command and receives no data within $12
+
+18
+
+Command Transmit
+
+Set when the port receives an SBI error confirmation for a port-initmted SBI
+
+Read Data Substitute
+
+Set when the response to a port-initiated read command contains a read data sub-
+
+1?
+
+16
+
+(RDS)
+
+stitute tag.
+
+Corrected Read Data
+
+Set when the response to a port-initiated read command contains a corrected read
+
+(CRD)
+
+data tag.
+
+8:1}
+
+Reserved
+
+Read as zero.
+
+10
+
+Transmit Fail
+(T FAIL)
+
+This bit ts the input to the SBI FAIL driver and is set by the microcode.
+
+oO
+
+Transmit Dead
+
+This bit is the input to the SBI DEAD driver and is set by the microcode.
+
+Power Fail Disable
+
+When set disabies gateing Fai! or Dead to the SBI. This enables. the diagnostic to
+
+08
+
+07:00
+
+(PFD)
+
+test the ability to generate these signais without affecting the SBI.
+
+Adapter Code
+
+The C1780 adapter code equals 28 hex.
+
+w
+
+1%
+
+4°19
+=8
+
+TF
+
+OK
+
+of
+
+ow
+
+Ol UOlUmlUOlULlUlUt
+
+~[TITITITIIIIIIIIT1
+
+Nn
+
+PARITY ——
+
+ERROR
+
+CONTROL STORE ~~
+PARITY ERROR
+
+LOCAL STORE
+
+omen
+
+PARITY EXAOR
+
+RECEIWE BUFFER ——~
+PARITY ERAOR
+TRANSMIT MULTIPLE ——
+
+PARITY
+
+ERROR
+
+INPUT PARITY ——
+EAROA
+
+OUTPUT PARITY —
+ERROR
+
+TRANSRATT BUFFER wnmunt
+PARITY ERROR
+
+STATE
+
+PROGRAMMABLE
+
+~~
+
+STARTING ADOSESS
+
+RESERVED ~~
+
+RONG —
+PARITY
+MAINTENANCE
+
+=~
+
+INTERRUPT FLAG
+
+—
+
+MAINTE MANCE
+INTERRUPT ENABLE
+
+MAINTENANCE —TIMER O1SA8
+WE
+
+RA INTE NANCE m4
+iITIALIZE
+
+Figure B-2
+
+Port Maintenance Controi and Status Register
+
+Table B-3
+
+Pert Maintenance Contre! sad Status Register
+
+31:16
+
+Reserved
+
+Read as zero.
+
+18
+
+Parity Error
+
+Set if any one or more of bits 8 through [4 are set.
+
+14
+
+Control Store Parity
+
+Set by microcode when a parity error ts detected in the control store RAM or
+
+Error (CSPE}
+
+PROM. Not used when the contro! store is. accessed from the SBI.
+
+13
+
+Local Store Parity
+Error (LSPE}
+
+Set by microcode when a parity error is detected in the local store or VCDT.
+Not used when the local store is accessed from the SBI.
+
+12
+
+Receive Buffer Parity
+Error (RBPE}
+
+Set when a parity error is detected on the data path board while reading a
+receive buffer or transmit buffer (for loopback test) located on the packet
+buffer board.
+
+Table B-3
+
+07
+
+Port Maintenance Control and States Register (Cont)
+
+Fuecticn
+
+Description
+
+Transmit Multipie
+
+Set when the link module detects a paruy error in the data being transmitted.
+
+Input Panty Error
+(IPE)
+
+Set when a panty error is detected on a daia transfer from the SBI iransceivers
+to the Data Path board.
+
+Output Panty Error
+
+(OPE)
+
+Set when a panty error is detected on a data transfer from the Data Path
+Board to the SBI ironsceivers.
+
+Transmit Buffer
+Parity Error (XBPE}
+
+Set when a parity error is detected while the link board ts unloading the transmit taffer.
+
+Unitialized State
+(UNIN)
+
+Set when the port is in the Uninitialized state. The microcode is stopped and
+the port will mot respond to CI traffic. This bit is read-only and is set by
+
+Programmabie Starting
+Addreas (PSA)
+
+Wrong Parity (WP)
+
+When set, the microcode will start at the address loaded in MADR when
+
+PICR is written with a “I” or a boot timeout occurs. Wher clear, the micro
+code will start at address 000 (in the PROM area). PSA is read/write and is
+cleared by DEAD or setting the MIN bit.
+
+Set to generatc and check for even parity on the Data Path board IBUS.
+
+Maintenance Interrupt
+
+When set, an interrupt has occurred and the PSR register is valid. This bit
+
+Flag (MIF)
+
+allows the diagnostic to operate the port with interrupts to the SBI disabled.
+
+Maintenance Interrupt
+Enable (MIE)
+
+wnting MIE with a one. It is cleared by setting the PMCSR MIN bit, SBI
+
+Interrupts are enabled when this bit is set. This bit is set by DC LO or by
+
+UNJAM, or by writing MIE with 0.
+Ol
+
+Maintenance Timer
+
+When set, the boot and sanity timers are disabied and cannot cause an inter-
+
+rupt. When clear. the timers are enabled.
+
+Maintenance Initialize
+(MIN)
+
+B.1.3
+
+When set, an iniUalize signal is generated that clears all port errors and leaves
+the port in the uninitialized state. Setting this bit clears the PMCSR MIE bit.
+MIN is write-only and always reads as a zero.
+
+Maintenance Address Register (MADR)
+Byte Offset = 14 Hex
+
+The MADR is loaded with the address to be referenced in the port control store when initially loading the
+microcode or specifying the microcode starting address. Figure B-3 illustrates the register format. Each bit
+is described in Table B-4.
+
+rT
+
+‘yo
+
+[eo
+
+ot:
+
+30
+
+i
+epee
+
+io
+
+CONTROL STORE
+
+MIC ROWORE
+
+P,
+
+;—<
+
+SEGMENT SELECT
+
+BANK SELECT
+
+Figure B33)
+
+Maintenance Address Register
+
+B- 4
+Bat
+
+0
+
+fe
+
+i
+
+of
+
+fF
+
+06
+
+oF
+
+OF
+
+Gl
+
+Of
+
+|
+
+OF
+
+|
+
+~y
+WORD SELECT
+
+G2
+
+ot
+
+OO
+
+i
+|
+ao
+J
+
+34:13
+
+Reserved
+
+Read as zero.
+
+12
+
+Aj2
+
+Selects a segment of the control store word.
+
+14:10
+
+ALL:AIO
+
+Seiects a bank within the control store.
+
+= control store bits (47:32)
+
+All
+
+Ald
+
+Bark Selected
+
+0
+
+0
+
+0(000-3FF PROM)
+
+1
+
+0
+
+2 (800-BFF RAM)
+
+I
+
+1
+
+3 (COO-FFF Reserved)
+
+0
+
+90
+
+B.1.4
+
+A9-AQ
+
+1 (400-7FF RA‘)
+
+Selects a word within the selected bank.
+
+Maintenance Data Register (MDATR)
+Byte Offset = 18 Hex
+
+The MDATR is used to access the contents of the control store location pointed to by the Maintenance
+Address Register. This register is used to initially load the port microcode. The MDATR register is both
+read and write accessible, bit is valid only when the port is in the uninitialized state. Figure B-4 illustrates
+the register format.
+
+B.1.5
+
+Port Status Register (PSR)
+Byte Offset = 900 Hex
+NOTE
+The PSR is used by the port driver software and is
+only valid when the operational port microcode is
+loaded and running.
+
+Figure B4
+
+Maintenance Data Register
+
+The PSR displays the cause of interrupts from the C1780. The PSR is read-only and writing to it can cause
+false interrupt indications to the Port Driver. Figure B-S itiustrates the register format: each bit is described
+in Table B-S.
+
+of
+
+—
+
+oO
+
+oc
+
+&
+
+OF mM
+
+OF
+
+oo
+
+1p Ett
+
+SANITY Timer _|
+
+MAINTE RANCE CAROR
+
+EXPIRATION
+
+EMORY SYSTEM
+
+mnt
+
+ERROR
+
+DATA STRUCTURE ——~
+FARA
+
+PORT INITIALIZATION ——4
+COMPLETE
+
+PORT DISABLE ~—~
+COMPLETE
+
+MESSAGE FREE —~
+QUEUE EMPTY
+
+RESPONSE QUEUE —
+YA dite
+
+Fumctios
+31
+
+Figure B-S
+
+Port Status Register
+
+Table 8-5
+
+Port Status Register
+
+Deseriptics
+
+Maintenance Error
+
+(MTE)
+
+Set when the Port has detected an internal hardware failure. The exact error
+can be determined by reading the PMCSR and CNFGR. Wher: set:
+I.
+
+Port enters uninitialined state
+
+2.
+
+Microcode is halted
+
+3.
+
+_An interrupt 1s. generated
+
+(PSR (0:7) are invalid)
+30:07
+
+05
+
+Read as zero
+
+Sanity Timer
+Expiration (SE)
+
+Set when the Sanity or Boot timer has expired and the Port has entered the
+Uninitialized /Maintenance state.
+
+Memory System Error
+
+Set when the Port has detected an uncorrectable data or non-existent memory
+error while accessing SBI memory. MSE can set as a result of CKTMO,
+RDTO, CXTER or RDS in the CNFGR register. The PFAR register displays
+further information.
+
+(MSE)
+
+Data Structure Error
+
+Set when the port encounters an error in a port data structure. Further information can be found in the PFAR register.
+
+Port Iniualization
+
+When set indicates that the port has completed internal initialization and is in
+the Disabled or Disabled/Maintenance state.
+
+(PDC)
+
+When set the Port is disabled and ceases to process the command queues. The
+port will also cease to respond to incoming CI transmissions (except maintenance class if enabled). The port is in the Disabled or Disabled /Maintenance
+state.
+
+Empty (MFQE)
+
+Set when Port attempted to remove an entry from the Message Free Queue
+and found it empty.
+Set when port has inserted an entry onto an empty response queue.
+
+Available (RQA)}
+
+B.1.6 Port Feiling Address Register (PFAR)
+Byte Offset = 938 Hex
+
+NOTE
+
+This register is used by the port driver software and
+is only valid when the operational port microcode is
+loaded and running.
+
+The PFAR register contains the memory address at which a failure occured after a MSE or DSE interrupt,
+or, after a response with buffer memory system error status. This address may be the exact address, an
+address in the same page as the failing address, or, in the case or DSE interrupts, and address in some part
+to the data structure. For DSE :aterrupts, PFAR contains a virtual address or offset; for MSE interrupts
+and buffer memory system errors, the PFAR contains a physical address. PESR may contain further information about the contents of PFAR for DSE interrupts. Figure B-6 illustrates the register format.
+
+Mu
+
+I
+
+FALLING ADORESS
+
+Figure B-6
+
+B.1.7
+
+Port Failing Address Register
+
+Port Error Status Register (PESR)
+Byte Offset = 93C Hex
+
+This register is used by the port driver software and
+is only valid when the operational port microcode is
+
+The PESR register indicates which type of error resulted in a DSE interrust. This register is read only by
+the port driver and is valid after a DSE interrupt. Table B-6 describes the contents of this register.
+
+Table BG
+
+Port Errer Status Register
+
+Errer
+
+Description
+
+Hex Code
+
+PFAR Coatents
+
+SYS.VAL_FRM
+
+legal system virtual address
+
+j
+
+Virtual address
+
+Noncaxistent system virtual
+address (VA(29:9) }= SPTULEN)
+
+2
+
+Virtual address
+
+Invalid system PTE (Bits
+
+3
+
+format (Fits (3}:30) () 10)
+
+NX_SYS_UVA
+
+INVOUSYSWUPTE
+
+(31,26,22) GO EXX,000, or O01)
+INV. BUFLPTE
+
+NX_GLBL_SVA
+
+Virtual address
+(being mapped)
+
+Invalid buffer PTE (Bits
+(34.26,22) (} 1XX,000,001)
+
+4
+
+PTE virtual
+address
+
+Nonexistent system global
+
+5
+
+Virtual address
+
+virtual address (GPXT d= GPT_OLEN)
+
+B-S
+
+Table B-6 Port Error Seatus Register (Cot)
+
+NX__GLBL_VA
+
+Nonexisient buffer global
+
+6
+
+PTE virtual
+
+virtual address (GPTX )= GPTUULEN)
+
+address
+
+INV. SGLBL__PTE
+
+invalid system global PTE
+PTE ((31,26,22) () 1XX or 000)
+
+7
+
+Virtual address
+
+INV
+
+PTE
+
+Invalid buffer global PTE
+PTE ((31,26,22) () 1XX or 000)
+
+8
+
+PTE virtual
+address
+
+INV_SGPTE_MAP
+
+Invalid system global PTE
+mapping. System virtual address
+of system global PTE ts globally
+
+9
+
+Virtual address
+
+invalid buffer global PTE
+
+A
+
+BGLBL__
+
+INV_.BGPTE.MAP
+
+mapping. System viriual address
+of buffer global PTE is globally
+mapped.
+
+Q__INTL__FAIL
+
+Queue interlock retry failure.
+
+PTE virtual
+address
+
+B
+
+Queue head
+
+c
+
+Queue head
+
+Interlock was tested and found
+locked.
+
+ILL_Q__ALIGN
+
+legal queue offset alignment
+(FLINK (2:1) 0 0 of BLINK (2:1) G 0)
+
+ILL__PQB.__FRM
+
+illegal PQB format. A field of
+
+virtual address
+
+D
+
+the PQB specified to be MBZ was
+found to be non-zerv.
+
+REG_.PROT.VIOL
+
+Register protocol violation,
+
+E
+
+Register was written with wrong
+value or under wrong conditions.
+
+B.i.8
+
+Field offset in
+PQB in bytes
+
+Register byte
+offset from
+device base
+address
+
+Port Parameter Register (PPR)
+Byte Offset = 940 Hex
+
+This register is used by the port driver sostware and
+is only valid when the operational port microcode is
+loaded and running.
+The PPR is set up by microcode during ihe port initialization process and is valid in any state except the
+uninitialized state. This register displays the port number. Figure B-7 illustrates the register and Tabie B-7
+describes the contents.
+
+B.1.9
+
+Port Initialize Control Register (PICR)
+Byte Offset = 924 Hex
+
+The driver initializes the port and starts execution of the microcode by writing a | into bit (0) of the PICR.
+Figure B-8 illustrates the register format.
+
+B-9
+
+a
+
+ee er ee
+
+6
+
+CTeTeTe]
+
+6G 14°99 12 «TF 110
+
+OB oO
+
+eo
+
+pefefefefefe}eye|
+v
+
+A
+
+v
+
+LENGTH = 3F9 WEX
+
+A
+
+PORT MURDER
+
+hem SIZE « O
+
+Figure B-?
+
+Tedle B-7
+
+Port Parameter Register
+
+Port Parameter Register
+
+34
+
+Size
+
+initialized to zero, indicates 16 nodes maximum on the Cl.
+
+30:28
+
+Reserved
+
+Read as zero.
+
+27:16
+
+Length
+
+Indicates size of internal buffers and is preset to JF9 hex.
+
+15:8
+
+Reserved
+
+Read as 0.
+
+07:0
+
+Port Number
+
+Indicates the CI node numbei selected by the switches on the ILI board.
+
+as
+
+or
+
+@
+
+he.
+
+nent
+
+ol
+
+Cc
+
+—
+
+am
+
+|
+
+POAT |
+CONTROL OFT
+Teena
+
+Figure BS = Port Initialize Control Register
+
+ak
+
+yt
+
+

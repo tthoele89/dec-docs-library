@@ -1,0 +1,5902 @@
+EK-CIBCA-UG-001
+
+,,
+
+' ... ~ , ,:r~ ' ,.
+
+.
+
+.
+
+-.
+
+~
+
+CIBCA. ".
+User GU.i,d 'e '\· '._
+
+. _I
+
+, .
+
+.. ":'T ~
+
+"
+
+••
+
+,, '
+
+.: ;.
+
+-:,
+
+'
+
+• ..... _,""
+
+....
+
+. .
+
+-
+
+."
+
+"
+
+'..I!":
+
+., .
+
+. .
+
+.
+
+.
+
+t~..
+
+',.::_-
+
+.;'~
+
+.'
+
+•\
+
+5
+
+oJ
+
+.
+
+,.
+
+.
+~\!
+
+~\ .
+
+I
+
+~
+
+t.' \ .. i-.. . "
+~.
+
+i
+
+t -"
+
+c
+
+c
+
+eiBeA,
+'"
+·d·"· ,. . ·
+U
+.··.·ser
+•..•G·······.ul:e
+
+c
+
+c
+
+{;
+~/
+
+Prepared by Educational Services.
+of .
+Digital Eqllrpment Corporation
+
+"'~,","I
+!'
+CIBCA
+PORT
+ADAPTER
+
+CIBUS
+
+STAR
+COUPLER
+
+MKV87·1038
+
+Figure 1-1
+
+Simplified' CIBCA Port Adapter Connection'
+
+(
+
+1.2.2 )features
+•
+
+VAX' Backplane' Interconnect design
+
+•
+
+DiagnQstic data loopback (internal/external) capability
+
+•
+
+~ta',integrity 'via cyclic redundancy checking,
+
+•
+
+Round·robin arbitration at heavy loading
+
+'.
+
+Contention arbitration at light loading
+
+•
+
+'Packe't-oriented data transmission
+
+•
+
+Immediate acknowledgment of packet reception
+
+•
+
+Operational" modes
+Disabled
+Enabled
+Uninitialized
+
+•
+
+Dual signal paths
+
+1-2
+
+(
+
+1.3 SPECIFICATIONS
+(
+
+CI GENERAL SPECIFICATIONS
+Priority arbitration
+Light loading
+Heavy loading
+
+Contention
+Round-robin
+
+Parity
+
+Cyclic redundancy check
+
+Data format
+
+Manchester-encoded serial packet
+
+ENVIRONMENTAL SPECIFICATIONS
+.Temperature
+
+(
+
+Operating
+
+10°C to 40°C (50°F to 104°F) ambient temperature with
+a gradient of 10°C (18°F)/hr
+
+Storage/shipping
+
+-40°C to 70°C (-40°F to 158°F) ambient temperature
+with a gradient of 2°C (36°F)/hr
+
+Relative Humidity
+Operating
+
+10% to 90% with a maximum wei bulb temperature of
+28°C (82°F) and a minimum dew point of 2°C (36°F)
+with no condensation
+
+Storage/shipping
+
+5% to 95% with no condensation
+
+(
+Altitude
+Operating
+
+Sea level to 2.4 km (8,000 ft)
+Maximum operating temperatures decrease by a factor of
+1. 8°C/ 1000 (1 OF /1000 ft) for operation above sea level.
+
+(
+Storage/shipping
+
+Up to 9.1 km (30,000 ft) above sea level (actual or effective by means of cabin pressurization)
+5 Gs peak at 7 to 13 ms duration in three axes mutually
+perpendicular (maximum)
+
+Shock
+
+ELECTRICAL SPECIFICATIONS
+Power consumption
++5.0 V at 8 A nominal
+-5.2 V at 2 A nominal
+-2.0 V at 1 A nominal
+
+(
+1-3
+
+VAXBI BUS Sl»ECIFICATIONS
+Bus Cha.racteristics
+Type
+
+Synchronous
+
+Width
+
+32 data bits
+
+Cycle·time
+
+200ns
+
+Priority arbitration
+
+Distributed embedded
+
+Parity
+
+Odd
+
+Data transfers
+
+Block mode (masked)
+Longword
+Quadword
+Octaword
+
+(
+
+Transmission Characteristics
+Bandwidth
+Master port
+Slave port
+
+11.4 Mbytes/s
+13.3 Mbytes/s
+
+Length· (maximum)
+
+1.5 m (5 ft)
+
+Bus loading (maximum)
+
+16 logical nodes
+
+(
+
+CI BUS SPECIFICATIONS
+. Bus Characteristics
+Width
+
+Serial
+
+External length (maximum)
+
+45 m (147.64 ft) radius from star coupler
+
+Data transfer rate
+
+70 Mbits/s (maximum)
+
+Bus loading (maximum)
+
+16 logical nodes
+
+Cable type (BNCIA-XX)
+
+Double shielded coaxial
+
+Cable impedance
+
+50 ohms
+
+(
+
+(\
+1-4
+
+(
+
+1.4 PHYSICAL HARDWARE DESCRIPTION
+. Refer to Table 1-1 and Figure 1-2 for an overview of the hardware components of theCIBCA.
+Table 1-1
+
+(
+
+Hardware Components of the CIBCA Adapter
+
+Part Number
+
+Component Type
+
+TI015
+
+Port controller module
+
+T1025
+
+Link/packet buffer module
+
+17-01504-01
+
+2.0 inch cable (1 each)
+
+17 -01504-02
+
+0.7 inch cable (1 each)
+
+17-01473-01
+
+Internal CI bulkhead cable assembly
+
+12-27249-01
+
+Dummy connector (Receive)
+
+12-27249-02
+
+Dummy connector (Transmit)
+
+12-22246-01
+
+Transition connector assembly (2 each)
+
+c
+PORT
+CONTROLLER
+
+CILP
+
+T1015
+
+LINK/PACKET
+BUFFER
+
+T1025
+
+TXPATH A
+RX PATH A
+TXPATH B
+RX PATH B
+
+(
+MKV87·1039
+
+Figure 1-2 Simplified CIBCA Block Diagram
+
+(
+1-5
+
+CIBCA HARDWARE
+.
+
+.
+
+Refer to Figure 1-3. The CIBCA consists of two T -series type modules. The T -series modules are housed in
+two adjacent slots within an H9400-A VAXBI card cage. These modules are used to interface the host
+system's VAXBI bus to the CI bus.
+
+PORT·
+CONTROLLER
+
+LINK/PACKET
+BUFFER
+
+T1015
+
+T1025
+
+DUMMY
+CONNECTORS
+
+INTERMODULE CABLES
+
+CIINTERNAL
+BULKHEAD
+CABLE ASSEMBLY
+
+17-01473-01
+
+c
+
+12~27249-02
+
+17-01504-02
+
+.12-27249-01
+
+17-01504-01
+
+TRANSITION CONNECTOR
+ASSEMBLY
+
+(
+
+12-22246-01
+MKV87-1040
+
+Figure 1:.3
+
+Hardware Components of the CIBCA
+
+1-6
+
+(
+
+The Port Controller Module
+The port controller module, part number Tl 0 15, contains the VAXBI protocol, the VAXBI control logic,
+microprocessor, and control store.
+The Link/Packet Buffer Module
+The link/packet buffer module, part number TI025, contains the CI bus protocol logic and CI packet
+buffer memory.
+CIBCA Cables
+The two CIBCA cables are used to electrically interconnect the TI015 and TI025 modules. Each cable
+consists of two 30.. pin female connectors and an interconnecting ribbon cable arranged in a ground-signalground-fashion. The cables are mated to cable connectors located on the VAXBI card cage corresponding
+to Zone C of the modules. The short cable completes the innermost electrical connection while the longer
+cable completes the outermost electrical connection between the two modules.
+
+(
+
+The CI Bulkhead Connector Panel
+The CIBCA is connected internally from the VAXBI backplane to the CI bulkhead connector panel via
+two pairs of coaxial cables. The CI bulkhead connector panel provides the electrical isolation for the
+system by creating an EMI/RFI shield without compromising signal integrity. The panel is mounted in the
+cable connector openings located on the rear inside I/O panels of the cabinet. Two pairs of double-shielded
+coaxial cables connect the CI paths of the node from theCI bulkhead connector panel to the star coupler.
+One cable of each pair is for transmitting data, the other for receiving data.
+1.5 REFERENCE DOCUMENTS
+
+(
+
+Title
+
+Document Number
+
+CIBCA Maintenance Print Set
+
+MP-01836-01
+
+CIBCA Hardware Technical Description
+
+EK-CIBCA-TD
+
+SC008 Star Coupler User's Guide
+
+EK-SC008-UG
+
+DIGITAL personnel may order hardware documents from:
+
+(
+
+Digital Equipment Corporation
+10 Forbes Road
+Northboro, MA 01532-2597
+Attn:
+
+Printing and Circulation Services (NR03/W3)
+Order Processing Section
+
+Customers may order hardware documents from:
+Digital Equipment Corporation
+Peripherals and Supplies Group
+Cotton Road
+Nashua, NH 03063-1260
+
+(
+1-7
+
+(
+,,-1
+\
+
+(
+
+-J
+
+(
+CHAPTER 2
+SITE PREPARATION
+AND INSTALLATION
+
+2.1 INTRODUCfION
+This chapter contains information on site preparation and illstallation, including:
+Operating Environment - Verifying that the CIBCA option meets all of the minimum physical, environmental, and grounding specifications.
+System Configurations - Configuring the CIBCA option to various VAX systems with a VAXBI installed.
+Unpacking and Inventory - Unpacking and verifying that the shipment is complete and undamaged.
+Installation and' Configuration - Installing the modules, intermodule cables, and internal CI bulkhead
+cable assembly; and .configuring the node address of, the CIBCA adapter option and other jumper
+selectable parameters.
+.
+
+(
+
+2.2 OPERATING ENVIRONMENT
+2.2.1 Physical Elements
+The CIBCA option requires two adjacent VAXBI slots.
+There must be two available S.lcm X 10.2 cm (2 inx 4 in) or one 10.2 cm X 10.2 cm (4 in X 4 in) I/O
+connector panel opening(s) inthe cabinet for the CI bulkhead cable 'connector panel.
+
+(
+
+2.2.2 System Environment and Grounding Elements
+Consult the applicable system installation manual for information regarding system environment and
+grounding requirements.
+2.3 SYSTEM CONFIGURATIONS'
+Refer to Figures 2-1, 2-2, and 2-3.
+NOTE
+Ensure that the CIBCA hardware and microcode
+revision level is consistent with the revision level of
+the cluster and vice versa. Consult the VAXcluster
+System Revision Document for more information.
+
+(2-1
+
+c
+CIBCA
+BULKHEAD
+CABLES
+
+[~~~~~~~~~~~~r
+occce
+
+ecce
+
+(
+
+(
+
+(
+MKV87-1041
+
+Figure 2-1
+
+CIBCA Adapter - VAX 8200/8300
+
+(
+2-2
+
+mmaama -
+
+VAX 8500
+
+AIR MOVER
+
+I
+
+I
+POWER REGULATORS
+
+\
+
+(
+CPU
+
+>
+a:
+0
+
+I-
+
+U
+W
+Wz
+Zz
+
+~
+
+W
+~
+
+:So
+a.. u
+
+(
+
+~a:
+
+U W
+a:J~
+
+«I-
+
+"---
+
+(
+
+50HZ
+TRANSFORMER
+
+SPC
+SYSTEM POWER
+CONTROLLER
+
+MKV87-1042
+
+Figure 2-2 CIBCA Adapter":' VAX 8500
+
+2-3
+
+c
+FRONT END CABINET
+(H9652)
+
+EXPANSION CABINET EXPANSION CABINET
+(H9652)
+(H9652)
+(OPTIONAL)
+(OPTIONAL)
+
+CPU CABINET (H9650)
+BLOWER ASSEMBLY
+MODULAR POWER SUPPLIES IMPS)
+
+EXPANDER
+BOX
+
+EXPANDER BOX
+
+:J
+
+m
+m
+
+>ee>-
+
+0«
+~
+
+EXPANDER.
+BOX
+50 HZ
+TRANSFORMER
+(OPTIONAL)
+ACINPUT
+
+~ee
+
+wee
+~«
+
+~
+
+..J
+
+:J"';'
+
+Il.u-
+
+u~
+
+u
+
+o:tI
+
+0
+~
+
+IJ:
+C!l
+
+ee
+:J
+
+Il.
+
+u
+
+....
+
+0
+
+ai
+
+ai
+
+~
+
+EXPANDER BOX
+
+(
+
+«X
+
+>
+EXPANDER BOX
+
+EXPANDER BOX
+
+NBOX
+
+MKV87-1043
+
+c
+
+Figure 2-3 CIBCA Adapter - VAX 8800
+
+(
+
+l
+2-4
+
+(
+
+2.4 UNPACKING AND INVENTORY
+The customer is responsible for the actual movement of the equipment to the installation site.
+For all VAXBI systems, ensure that all equipment for the CIBCA option is moved to the designated
+. .
+.
+installation site.
+
+.
+
+Verifying Shipment Inventory
+
+PROCEDURE
+
+(
+
+1.
+
+Inventory all equipment against the shipping list accompanying the equipment.
+
+2.
+
+Notify the customer of any opened cartons or boxes and document this fact on the installation
+report.
+
+3.
+
+Notify the Field Service. unit ma,nager of any missing or incorrect items.
+
+4.
+
+Request that the customer contact the shipping carrier to locate any missing items.
+
+5.
+
+Request that the Field Service unit manager check with the Digital Equipment Corporation
+Traffic and Shipping Department if the shipping carrier does not have the missing items.
+
+6.
+
+Check all boxes for external ,damage (dents, holes, or crushed comers).
+
+7.
+
+Notify 'the customer of all damage and list all damage on the installation report.
+
+Unpacking· the Shipping Boxes
+
+(
+
+(
+
+PROCEDURE
+1.
+
+Locate and open the box marked "OPEN ME FIRST". It contains the shipping/accessory list.
+
+2.
+
+Open all remaining boxes and inventory the contents against the shipping/accessory list.
+
+3;
+
+Inspect the equipment for damage. Report any damage and note it on theinstallation report.
+
+4.
+
+If damage is extensive, notify Digital Equipment Corporation for instructions on how to
+proceed.
+
+(
+2-5
+
+2.5 CIBCA INSTALLATION AND CONFIGURATION
+2.5.1
+
+(
+
+TI015 and TI025 Module Installation
+CAUTION
+Use ~n antistatic wrist ground strap (Velostat™ Kit,
+PIN 29-11762-00) while working on a VAXBI system with. its covers removed or when handling any
+VAXBI module. Do not remove any mQdule from its
+antistatic packaging until you are ready to install it.
+
+Before installation of the CIBCA, perform the following steps.
+1.
+
+For CIBCA add-ons, the CIBCA.BIN micrOCode must be resident on the system console boot
+device. Before shutting the system down, copy CIBCA.BIN from the appropriate media (supplied with the CIBCA) to the console boot device .. Contents of the supplied media are listed
+.
+below.
+VAX CIBCA MICROCODE UPDATE FLOPPY
+This floppy contains the latest version of the microcode file, CIBCA.BIN. It has the EEPROM
+Programming and Update utility (EVGDA) which is used to update the CIBCA EEPROM.
+This floppy is also used to place and/or update theCIBCA microcode on the systein console
+.
+boot device.
+Floppy Directory
+
+Description
+
+EVGDA.EXE
+EVGDA.HLP
+CIBCA.BIN
+VMB.EXE
+
+CIBCA EEPROM PROGRAM UTILITY
+HELP FILE ·FOR EVGOA
+CIBCA MICROCODE FILE
+VAX PRIMARY BOOT FILE (with CIBCA patch
+until VMS V4.6·· is released)
+
+2.
+
+Turn OFF power to the system.
+
+3.
+
+. Ground yourself.
+
+4.
+
+Expose the VAXBI card cage.
+
+(
+
+(
+
+NOTE
+Proceed directly to Section 2.5.2 if the CI bulkhead
+cable assembly is installed and the VAXBI card cage
+contains the TI015 module, TI025 module, and the
+CIBCA intermodule cables.
+
+Velostat isa trademark of the Minnesota Mining and Manufacturing Co.
+
+2-6
+
+(
+
+c
+
+PROCEDURE
+1.
+
+Carefully insert the TIOl5 and TI025 modules into any two unoccupied but adjacent module
+slots within the same VAXBI card cage (see Figure 2-4). The TIOI5 is inserted in the lower
+numbered slot. If the present system cable configuration interferes with the installation of the
+CIBCA, cables, and jumpers, then the TIOI5 and TI025 module slot positions (including
+jumpers and cables) can be interchanged, however, this is not recommended.
+
+VAXBI·
+
+CARD CAGE
+(FRONT)
+
+(
+
+(
+
+MKV87·1044
+
+Figure 2-4 VAXBI Card Cage - Module Installation
+
+2-7
+
+2.
+
+If necessary, install the two'transition connector assemblies, DEC PIN 12-22246-01, onto the
+VAXBI backplane on the slots containing the TlO 15 and TI025 modules. Using the torque
+screwdriver supplied in the VAXBI tool kit, DECPIN 29-25608-00, torque the transition
+connector assemblies to 5 in/lbs ±1 in/lbs.
+
+3.
+
+Refer to Figure 2-5 while carefully connecting the CIBCA intermodule cables to the VAXBI
+card cage connectors as follows:
+
+(
+
+Attach a 0.7 inch cable at Zone C between the innermost connectors of the TI015 and T1025
+modules.
+Form the 2.0 inch cable as shown and attach at Zone C between the outermost connectors of
+the TI015 and TI025 modules.
+
+(
+
+J1
+
+ZONE C
+
+ZONE 0
+
+(
+2.0 INCH CABLE
+17-01504-01
+
+ZONE E
+
+(
+
+MKV87·1045
+
+Figure 2-5 , VAXBI Backplane - CIBCA Intermodule Cable Connections
+
+2-8
+
+(
+
+4.
+
+Refer to Figure 2-6 while carefully connecting the internal CI bulkhead cables.
+
+5.
+
+. Route the internal CI bulkhead cables and install the I/O bulkhead panel.
+
+6.
+
+Install the RECEIVE dummy connector in Zone E of the slot containing the TI025 (solder
+side); Install the TRANSMIT dummy connector in Zone D of the slot containing the TI025
+(solder side).
+.
+
+7.
+
+Install the RECEIVE cable connector into the transition header in Zone E of the slot containing
+the TI025 (component side). Install the TRANSMIT cable connector into the transition header
+in Zone D of the slot containing the TI025 (component side). Cables must exit toward Zone E.
+Use tie-wraps to secure cables.
+
+J1
+
+(
+
+DUMMY
+
+ZONE C
+
+CONNECTORS
+
+ZONE .D
+
+c
+
+c
+
+ZONE E
+
+T1015
+
+T1025
+
+VAX 8500/8550/8700/8800 VIEW
+MKV87-1046
+
+Figure·2-6 CIBCA CI Internal Bulkhead Cable Assembly Installation
+
+2-9
+
+2.5.2 VAXBI Backplane Jumper Verification
+Several jumpers and a VAXBI node ID encapsulated plug are used on the user section of the VAXBI
+backplane to control certain operating parameters for the CIBCA. These jumpers are configured at the
+factory for normal operation when the CIBCA is shipped installed in the system. The configuration
+settings of the CIBCA backplane jumpers must match the parameters selected in the other VAXc1uster
+nodes. Figure 2·7 illustrates a VAXBI backplane assembly.
+
+(
+
+(
+
+VAXBI BACKPLANE
+ASSEMBLY
+
+(
+
+(
+J6
+
+Jl
+
+MKVB7-1047
+
+Figure 2·7
+
+VAXBI Stationary Backplane
+
+2.5.3 VAXBI Node ID Plug
+An encapsulated plug on the VAXBI backplane (on the T 10 15 module slot) provides an encoded 4·bit
+binary identification number. The decimal equivalent identification number or VAXBI NODE ID is
+printed on the plug .
+. 2.5.4 CI Node Address Jumpers
+The CI node address is obtained from the T1015 backplane slot. The CI node address and its complement
+must be configured exactly the same. Table 2·1 lists the way the CI node address jumpers should be
+configured for a respective address. See Figure 2·8 for a detailed view of CIBCA jumper backplane
+pinning.
+2-10
+
+(
+
+(
+
+Table 2-1
+
+CI Node Address Jumpers
+
+D5-D35
+EI-E31
+
+06-036
+E2-E32
+
+D7-037
+E3-E33
+
+08-038
+E4-E44
+
+09-039
+E5-E35
+
+DI0-040
+E6-E36
+
+011-041
+E7-E37
+
+012-042
+E8-E38
+
+<27>
+
+<26>
+
+<25>
+
+<24>
+
+<23>
+
+<22>
+
+<21>
+
+<2°>
+
+OUT
+OUT
+OUT
+
+OUT
+OUT
+OUT
+
+OUT
+OUT
+OUT
+
+OUT
+OUT
+OUT
+
+OUT
+OUT
+OUT
+
+OUT
+OUT
+OUT
+
+OUT
+OUT
+
+OUT
+
+0
+
+IN
+
+IN
+
+OUT
+
+1
+2
+
+IN
+IN
+IN
+
+IN
+IN
+IN
+
+OUT
+OUT
+
+IN
+IN
+
+IN
+IN
+
+IN
+IN
+
+IN
+IN
+
+OUT
+
+IN
+
+OUT
+
+OUT
+
+OUT
+
+OUT
+
+OUT
+
+222
+223
+224
+
+NODE A 27
+
+NOTE:
+Addresses above 223 decimal are illegal.
+
+BOOT TIME 0
+
+@@
+
+@@)
+
+@ @
+
+@€)
+
+®@)
+
+@ @)
+@ @)
+(8 <§)
+
+@ @)
+
+@@)
+@ @)
+
+@@
+
+(
+
+@@)
+@@
+
+CNODE A 2 6
+
+@ @
+@ @)
+@ @
+@ @
+
+CNODE A 2 5
+
+@) @
+
+CNODE A 24
+
+@ @
+
+CNODE A 2 3
+
+@@
+
+CNODE A 2 2
+
+@ @
+
+CNODE A 21
+
+@) @
+
+@@
+®<0
+
+® ®
+
+@@
+
+@) @
+@ @
+@ @)
+
+@ @
+
+@) @
+
+@~
+@ @)
+@ @)
+
+@@
+@ @
+
+@@)
+@@)
+
+@ @
+@@
+
+@@
+® <0
+
+®®
+
+@ @
+
+CNODE A 2 0
+
+@ @
+
+@ @
+
+BOOT TIME 3
+
+CLUSSIZE 1
+
+@)@
+
+BOOT TIME 2
+
+CLUSSIZE 0
+
+@@)
+
+9@
+@@)
+
+@ @
+
+(
+
+IN
+
+CINOOE
+AOORESS
+OECIMAL
+
+EXT HEADER
+EXT ACK TO
+
+CNODE A 27
+
+BOOT TIME 1
+
+SECTION D
+
+(89
+
+@@
+@9
+@@
+@@)
+@@>
+
+NODE A 2 6
+NGDE A 2 5
+NODE A 2 4
+NODE A 2 3
+NODE A 2
+
+2
+
+NODE A 21
+NODE A 2 0
+DELTA TIME 2
+DELTA TIME 1
+DELTA TIME 0
+DIS ARB
+
+9 @
+@ @)
+
+SECTION E
+MKV87-1048
+
+(
+
+Figure 2-8
+
+CIB.CA Backplane Jumper Pinning
+
+2-11
+
+2.5.5 Boot Time Jumpers
+Boot time is the length of time the CIBCA adapter waits after power up before exiting the CI UNINIT
+state. Table 2-2 identifies jumper positions to select the desired boot time.
+Table 2-2
+
+Boot Time Jumpers
+
+D13-D43
+
+D14-D44
+
+D15-D45
+
+Dl6-D46
+
+Time in Seconds
+
+OUT
+OUT
+OUT
+OUT
+OUT
+OUT
+OUT
+OUT
+IN
+IN
+IN
+IN
+IN
+IN
+IN
+IN
+
+OUT
+OUT
+OUT
+OUT
+IN
+IN
+IN
+IN
+OUT
+OUT
+OUT
+OUT
+IN
+IN
+IN
+IN
+
+OUT
+OUT
+IN
+IN
+OUT
+OUT
+IN
+IN
+OUT
+OUT
+IN
+IN
+OUT
+OUT
+IN
+IN
+
+OUT
+IN
+IN
+OUT
+OUT
+IN
+OUT
+IN
+OUT
+IN
+OUT
+IN
+OUT
+IN
+OUT
+IN
+
+1500 (Default)
+1400
+1300
+1200
+1100
+1000
+0900
+0800
+0700
+0600
+0500
+0400
+0300
+0200
+0100
+0000·
+
+(
+
+(
+
+(
+2.5.6 Disable Arbitration Jumpers
+Jumper E12-E42 is the Disable Arbitration jumper. When inserted, this jumper defeats the normal
+arbitration sequence and allows the TI025 to transmit after waiting only one basic quiet slot (Delta) time.
+This jumper is normally out.
+2.5.7 Extend Header Jumper
+Jumper 024-054 is the Extend Header jumper. When inserted, this jumper allows the TI025 to extend
+the number of bit synchronous characters in the header. This jumper is normally out.
+
+(
+
+2.5.8 Alter Delta Time Jumpers
+These jumpers force the TI025 to increase the basic CI quiet slot Delta time. Table 2-3 identifies jumper
+insertion to select the desired Delta time.
+Table 2-3
+
+Alter Delta Time Jumpers
+
+E09-E39
+
+.EIO-E40
+
+Ell-E41
+
+Quiet Slot Count
+
+OUT
+OUT
+OUT
+OUT
+IN
+IN
+IN
+IN
+
+OUT
+OUT
+IN
+IN
+OUT
+OUT
+IN
+IN
+
+OUT
+IN
+OUT
+IN
+OUT
+IN
+OUT
+IN
+
+7
+10
+14
+16
+21
+25
+32
+Illegal
+
+2-12
+
+(
+
+(
+
+2.5.9 Node Count Jumpers
+These jumpers force the CI arbitration logic to arbitrate for more than 16 nodes. Table 2-4 identifies the
+jumper insertions to select the node count.
+Table 2-4
+029-059
+OUT
+OUT
+IN
+IN
+
+(
+
+Node Count Jumpers
+,
+
+030-060
+
+Node Count
+(In Oecimal)
+
+OUT
+IN
+OUT
+IN
+
+16
+32
+64
+128
+
+2.5.10 Extend ACK Timeout Jumper
+Jumper 025-055 is the Extend ACK Timeout jumper. When installed, this jumper forces the T1025 to
+increase the timeout period for a CI ACK return. This jumper is normally out.
+
+(
+
+(
+
+2-13
+
+.
+
+(,
+
+(~
+
+i
+
+(
+.
+CHAPTER 3
+ACCEPTANCE VERIFICATION
+
+3.1INTRODUCfION
+Diagnostic Verification - Verifying the CIBCA hardware operation by running diagnostic tests with
+the system in a standalone environment.
+
+(
+
+Maintenance Verification - Facilitating V AXcluster maintenance by describing the tools that are
+required and/or provided for individual nodes or options within a VAXcluster system.
+3.2 POWER-ON PROCEDURE .
+Refer to the appropriate system user guide for power-on procedures.
+3.3 DIAGNOSTIC VERIFICAnON
+To determine if the CIBCA adapter hardware is functioning properly, seven Level 3 diagnostic programs
+must be executed. These diagnostic programs and their applicable diagnostic supervisor program, are
+contained on separate RX50 floppy diskettes.
+
+(
+
+Five of the seven Level 3 diagnostic programs are executed with the system operating in a· standalone
+environment (not connected to a VAXcluster and not running under the VMS operating system).
+Two of the seven Level 3 diagnostic programs are then executed with the system operating in a
+standalone environment (not running under the VMS operating system) but connected to the coupler in
+order to verify the functional CIBCA hardware operation within the system. This is referred to as
+functional level testing.
+
+(
+
+Table 3-1 lists the CIBCA diagnostic programs. Table 3-2 provides a summary of the CIBCA diagnostic
+testing hierarchy. Figure 3-1 describes the CIBCA acceptance testing flow.
+
+3-1
+
+.
+
+Table 3-1
+
+List of CIBCA Diagnostic Programs
+
+Program
+Designation
+
+Program
+Title
+
+EVGCA
+EVGCB
+EVGCC
+EVGCD
+. EVGCE
+EVGCK
+EVGCL
+EVGCM
+EVGCN
+EVGDA
+EVGAA
+EVGAB
+EVXCI
+
+CIBCA T 10 15 Repair Level Diagnostic 1
+CIBCA TlOlS Repair Level Diagnostic 2
+CIBCA T 10 15 Repair Level Diagnostic 3
+CIBCA T 1015 Repair Level Diagnostic 4
+CIBCA T 1025 Repair Level Diagnostic 1
+CIBCA Repair Level MicrOCode 1
+CIBCA. Repair Level Microcode 2
+CIBCA RePair Level Microcode 3
+CIBCA Repair Level Microcode 4
+CIBCA EEPROM Programming and Update Utility·
+CI Functional Diagnostic 1
+CI Functional Diagnostic 2
+CI Exerciser Diagnostic
+
+c
+(
+
+Table 3-2 CIBCA Diagnostic Testing Hierarc:hy
+Diagnostic
+Category
+
+. Diagnostic
+Program Level
+
+. Testing Function
+
+Repair
+
+3
+
+Tests the detailed hardware operation of the CIBCA adapter.
+
+Functional
+
+3
+
+Tests the functional hardware operation of theCIBCA
+adapter.
+
+Exerciser
+
+2R
+
+Tests the communications between CI nodes.
+Detects a failing CI node".
+Verifies repair of a failing CI node.
+
+3-2
+
+(
+
+c
+
+C
+
+START
+
+POWER-UP SELF·TEST
+
+REPAIR LEVEL DIAGNOSTIC
+TESTING W/ATTENUATORS
+ATTACHED TO CI BULKHEAD
+CONNECTORS
+
+(
+CI BUS CABLE TESTING
+WITH REPAIR LEVEL
+DIAGNOSTIC EXT_LOOP TEST
+AND ATTENUATORS ATTACHED
+TO ENDS OF CI BUS CABLES
+
+c
+PROGRAM/UPDATE THE
+CIBCA MICROCODE EEPROM
+USING EVGDA
+
+c
+
+FUNCTIONAL DIAGNOSTIC
+TESTING OF CIBCA LOCALLY
+THEN CONNECTED TO SCCCS
+AND COMMUNICATING WITH
+OTHER CI NODES.
+
+(
+
+STOP
+
+MKV87·1049
+
+Figure 3-1
+
+CIBCA Acceptance Testing Flow Diagram
+
+(
+3-3
+
+3.3.1 Preliminary Setup
+Before running the diagnostics, make .the following c:I bus loopback connections on the CI bulkhead
+connector panel located at the back of the cabinet (see Figure 3-2).
+
+(
+
+PROCEDURE
+1.
+
+Using one of the attenuator pads (PIN 12-19907-01) and· two of the modularity cables (PIN
+70-18530-00) supplied in the CIBCA Controlled Distribution (CD) kit, DEC PIN
+A2~WI207-lO, connect TRANSMIT A to RECEIVE A.
+.
+
+2.
+
+Perform the same connection for path B using the other attenuator pad and two modularity
+cables from the CIBCA CD kit. Connect TRANSMIT B to RECEIVE B.
+
+MODULARITY
+CABLE
+
+(
+
+PIN 70-1 8530-00
+
+ATTENUATOR
+PAD
+
+PIN 12-19907-01
+
+MODULARITY
+CABLE
+
+PIN 70-18530-00
+MKV87-1050
+
+Figure 3-2
+3.3.2
+
+Diagnostic Loopback Cable Connections
+
+Loading the Diagnostic Supenisor Program
+
+PROCEDURE
+1.
+
+Insert the proper RX50 diskette into the console RX50 disk drive unit O.
+
+2.
+
+Load the diagnostic supervisor program into physical memory from the console load device.
+This procedure may vary depending· on the system type in which the CIBCA is installed.
+Consult the applicable system installation manual for diagnostic supervisor load and run
+procedures.The following are examples to load the diagnostic supervisor.
+VAX 8800 SYSTEMS
+»>@DIABOO (boots the diagnostic supervisor from the VAX console fixed disk)
+
+3-4
+
+(
+
+VAX 8200 SYSTEMS
+
+(
+
+Insert the diagnostic supervisor diskette into the left RX50 drive, then
+
+»> B CSAI (boots the diagnostic supervisor from the console load device).
+3.
+
+Identify the CIBCA adapter and its node configuration parameters to the diagnostic supervisor
+program. The ATTACH/SELECT sequence will onCe again vary depending upon the system
+type in which the CIBCA is installed. It is assumed that the installer is familiar with the
+diagnostic supervisor A ITACH and SELECTsequences for V AXBI devices on the processor
+being used. Below are examples for attaching the CIBCA hardware in VAX 8800 and VAX
+8200 series system environments.·
+.
+CIBCA ON A VAX 8800
+
+(
+
+c
+
+c
+
+a.
+
+All A ITACHes specifying BI NODE numbers should be documented to show that node
+numbers are to be in hexadecimal.
+
+b.
+
+BI nodes instead of being attached to HUB should be attached to NBIBn, that is, the
+following sequence should be added:
+AITACH NBIA HUB NBIAn
+LOGICAL ADAPTER # ? N
+
+! 0 or 1
+
+AITACH NBIB NBIAn
+Device Name? NBIBil
+BI #? n
+BI Node Number (HEX)? n
+
+! where n 0 to 3
+! 0 or 1
+!nOtoF
+
+! where n 0 or 1
+
+! Then attach UUT
+! Device to test
+
+ATTACH
+Device name? CIBCA
+Device link? NBIBn
+Device? PAAn
+BI Node (DEC) ? n
+BR Level? 4
+CI address (DEC) ? n
+
+,
+
+! Specify the CI
+! BI node #
+! BR level 4
+
+! 0 - 16
+
+For example:
+ATTACH NBIA HUB NBIAO 0
+ATTACH NBIB NBIAO NBIBO 1 0
+ATTACH CIBCA NBIBO PAAO 2 4 0
+SELECT PAAO
+
+! logical unit 0
+! BI #1, BI node 0
+! BI node 2, BR level 4
+! CI node 0
+! device to be run
+
+CIBCA ON A VAX 8200
+ATTACH
+Device name? CIBCA
+Device link? HUB
+Device? PAAn
+BI Node (DEC) ? n
+BR Level? n
+CI address (DEC) ? n
+
+! Then attach UUT
+! Device to test
+! Specify the CI
+! BI node #
+! BR level #
+
+! 0 - 16
+
+3-5
+
+4.
+
+Select the CIBCA adapter as the unit· under test, as follows:
+
+(
+
+DS> SELECT PAAO
+5.
+
+Show the unit selected, as follows:
+DS> SHOW SELECT
+
+3.3.3 Repair Level Testing
+,
+A minimum of five successful passes of each diagnostic program must be completed to satisfy acceptance
+testing requirements. Examples 3-1 through 3-5 provide trace printouts for diagnostics EVGCA through
+EVGCE, respectively.
+NOTE
+HELP files are available under. the diagnostiC
+supenisor for all the diagnostic programs including
+th~ supenisor program itself.
+
+(
+
+PROCEDURE
+1.
+
+While proceeding· through the diagnostic acceptance testing, ensure that the diagnostics are
+accessible via the DEFAULT LOAD PATH. This may require changing diagnostic media in
+the current load path device.
+
+2.
+
+Load the EVGCA diagnostic program, as follows:
+OS> LOAD EVGCA (first repair level diagnostic)
+
+3.
+
+(
+
+Set the desired diagnostic supervisor control flags to enable printing of the number and title of
+. each test before it is executed and to halt on· a detected error.
+DS> SET FLAGS TRACE, HALT
+
+4.
+
+Start the diagnostic program.
+
+(
+
+DS> START/PASS:5
+5.
+
+Repeat Steps 1 through 4 to load and execute the remaining repair level diagnostics (EVGCB
+through EVGCE). Substitute the target filename in Step 2.
+
+3-6
+
+(
+
+"os> ATTACH CIBCA HUB PAAO 12 4 0
+os> SEL PAAO
+os> SET TRACE, HALT
+OS> LOAD EVGCA OS> START
+Pro g ram: EVGCA - T1 0 1 5 CI BCAR e p ai r Level 0 i a g nos tic P a"r t
+1, Revision 1.0, 13 t~sts, at 11:45:34.75. Testing: PAAO
+
+(
+
+(
+
+T-est1: Device Type/BIIC Configuration Register Test
+Test 2: BI ControL and Status Register Test
+Test 3: BeA BI Required ~egister Test
+Test 4: BCA GeneraL Purpose Device Register Test
+Test 5: BCA User CSR Space Regist~r Test
+Test 6: Port Statu~ Register Test
+Test 7: eCA Specific Register Test
+Test 8: LocaL Store/VCDT Address Read/Writ~ Test
+Test 9: LocaL Store!VCDT Data Read/W~ite Test
+Te~t 10: LocaL Store/VCDT Dynamic Memory Test
+Te~t 11: Control Store Address Test
+Test 12: ControL Store Read/Write Ram Test
+Test 13: ControL Store Ram Dynamic Memory Test
+End of run, 0 errors de t ec ted , p as s count is 1 ,
+24-0CT-1986 11:47:09.98
+Example 3-1
+
+Trace Printout for Repair Level Diagnostic EVGCA
+
+3-7
+
+time is
+
+(
+DS> LOAD EVGCB
+DS> START
+•• Program: .EVGCB - T1015 .CIBCA Repair Level Diagnostic Part
+2, Revision 1.0, 17 tests, at 11:49:36.98. Testing: PAAO
+Test 1: EEPROM Integrity Verification Test
+Test 2: Internal Bus Branch/Sequ~ncer Jump Test
+Test 3: Microprogram Controller UPC+1 Test
+Test 4: Microprogram Controller JSB/RSB Test
+Test 5: Microprogram Controller Pop Micro Stack T~st
+Test 6: Single Operand Instruction ·Test
+Test 7: Two Operand Instruction Test
+Test 8: . Single Bit Shift Instruction Test
+Test 9: Rotate By n Bit Instruction Test
+Test 10: Set RAM Bit n Instruction T~st
+Test 11: Set Ram MIMUK Bit n Instruetion Test
+Test 12: Set ACC Minus Bit n Inatruction Test
+Test 13: Set DLATCH Bit n Instruction Test
+Test 1 4 : Reset RAM Bit n Ins t .r u c t i 0 nT est
+Test 1 5 : Reset ACC Bit n I n s.t r u ct i 0 nT est
+Test 16: Res~t DLATCH Bitn lnstruction Test
+Test 17: Test RAM Bit n instruction Test ,
+End 0 f r un , 0 err 0 r s d e t e c ted, pa s s co un t i s 1, tim e i s
+24-0CT-1986 11:50:00.02
+
+C·-
+
+C
+
+Example 3·2 . Trace Printout for Repair Level Diagnostic EVGCB
+
+(
+
+3-8
+
+I
+
+c
+DS> LOAD EVGCC
+DS> START
+•• Program: EVGCC - T1015 CISCA Repair Level Diagnostic Part
+3, Revision 1.0, 18 tests, at 11:50:13.17. Testing: PAAO
+
+(
+
+(
+
+Test 1: Test ACC Sit n Instru~tion Test
+Test 2: Test DLATCH Sit n Instruction T~st
+Test 3: Load RAM Sit n Instruction Test
+Test 4: Load RAM NOT Sit n Instruction Test
+Test 5: Load ACC Sit n Instruction Test
+Test 6: Load ACC NOT"Sitn Instructi~n Test
+Test 7: Load YSUS Sit n Instruction Test
+Test 8: Load YSUS NOT Sit n Instruction Teit
+Test 9: Add RAM Sit n Instr~ction Test
+Test 10: Add ACC Bit n Instruction Test
+Test 11: Add DLATCH 5it nlnstructionTest
+Test 12: Rotate and Mer9~ by n Instruction Test
+Test 13: Rotate and Compare by n Instruction Test
+Test 14: Prioritize Instruction Test
+Test 15: CRe Instruc~i~n Test
+Test 16: No Operatio~ Instruction Test
+Test 17: AMD29116 Internal Register Address" Test
+Test 18: Local Store/VC~T Microco~e Access Test
+••. End of run, 0 errors detected, pass count is 1 ,
+24-0CT-1986 11:50:59.24
+.
+Example 3-3 Trace Printout for Repair Level Diagnostic EVGCC
+
+(
+
+l
+3-9
+
+time. is
+
+(
+os> LOAD EVGCD
+OS> START
+•• Program: EVGCD - T1015 CIBCA Repair Level Diagnostic Part
+4, Re~ision 1.0, 23 tests, at 11:A5:34.75~ Testing: _PAAO
+Test 1~ Register Dual Address Test
+Test 2: Local Store/Virtual Circuit Descriptor Table Parity
+Error Test
+Test 3: Interrupt Test
+Test 4: MTE ~uring Interrupt Test
+Test 5: Microword Verifi~ation Test
+Test 6: Control Store Pari~y Error (CSPE) Test
+Test 7: Condition Code Branch MUX Test
+Test 8: Maintenance Timer Disable Branch Test
+Test 9: Tick Branch Test
+Test 10: IB Register Read/Write Loopback Test
+Test 11: BCAI Register T~st
+Te s t 1 2 : Reg i ster Wr itt en Test
+Test 13: Bt Master Write/Read Test
+Test 14: Power Fail Test with Power Fail Disable Set Test
+Test 15: CBOR/CBIR Port Initiated LoopbackTest
+Test 16! Command Address/Byte Count R~gister
+Test 17: Datamover Loopback Test
+Test 18: Datamover Read/Write to Host Memory Test
+Test 19: Page Overflow Test
+Test 20: Write/Stop Command Test
+Test 21: BI Slave TransactiQn Test
+Test 22: Suspend and Release II Bus Test
+Test 23: Suspend and Release CILP Bus Test
+End of run, 0 errors·· detected, pass count is 1, time is
+24-0CT-198611:50:25.08
+Example 3-4 Trace Printout for Repair Level Diagnostic EVGCD
+
+3-10
+
+.
+
+C
+
+(
+
+I
+
+C··
+.
+
+(
+.~ S>
+
+LOA 0 EVGCE
+OS> START
+•• Program: EVGCE - CIBCA T1025 Repair L.vel Diagnostic
+Revision 1.0, 15 tests, at 11:51:52.34. Testing: _PAAO
+
+Test 1: Link Configuration & CILP Bus Integrity Test
+Contents of
+
+(
+
+CO~FIGURATlONRegister
+
+True Node Address
+Cluster Size
+Extended ACK
+Extended Header
+Disable ARB
+Delta Time
+
+0
+
+DE
+00
+00
+00
+00
+01
+
+Contents of CONFIGURATION Register 1
+Compl.ment Node Address : F1
+Boot Time
+O~
+
+(
+
+(
+
+Test 2: Packet Buffer Data Integrity Test
+Test 3: Transmit with External/Internal Loopback Set Test
+Test 4: Transmit with Intern~l Loopback Set Test
+Test 5: Transmit with External Loopback Set Test
+Test 6: Force Transmit Parity Error in Internal Loopback Test
+Test 7: Invalid Complement Destination Node Number Test
+Test 8: True/Complement Destination Node Number Swap Test
+Test 9: B~d CRC Test
+Test 10: Negative (NAK) Ackn~wledgement Test
+Test 11: Tr~nsmit Abort Test
+Test 12: Ext,nded Link Configuration Test
+Test 13~ Valid CI Node Number Test, All Combinations
+Test 14: Internal Interaction Test
+Test 15: Arbitration Time Test
+End of run, 0 errors detected, pass count is 1, ti me is
+24-0CT-1986 11:57:21.16
+Example 3-5 Trace Printout for Repair Level Di~gnostic EVGCE
+
+l
+
+3.3.4 CI Bus Cable Testing
+After successfully completing five passes of each of the five repair level diagnostics, remove the attenuator pads and modularity cables from the CI bulkhead connectors (J21-J24) and perform the following
+steps.
+
+(--
+
+PROCEDURE
+1.
+
+Verify that this CIBCA port has a unique node address within the VAXcluster before connecting any cables.
+
+2.
+
+Locate the set of four CI bus. coaxial cables (BNCIA-XX). Label each end of the CI bus
+coaxial cables with the CI node and CI path information using the labels provided with the
+BNCIA-XX cables. Connect one end of each cable to the appropriate CI bulkhead connector.
+NOTE
+The coaxial CI bus cables. may be connected to or
+removed from the CI bulkhead connectoJ'S without
+powering down the system. DO NOT· unroll or
+route the CI bus cables at this time.
+
+3.
+
+Connect the two attenuator pads to the free ends of the coaxial Clbus cables. Be sure to
+connect TRANSMIT A to RECEIVE A, and TRANSMIT B to RECEIVE B.
+
+4.
+
+Run five passes of the EXTERNAI......J.OOP section of the diagnostic program EVGCE to
+test the CI bus cables.
+
+os> RUN EVGCE/SEC:EXTERNAI......J.OOP/PASS:5
+
+(
+
+(1
+
+3.3.5 CIBCA EEPROM Programming and Update Utility
+PROCEDURE
+1.
+
+Insert the RX50 floppy containing EVGDA and the CIBCA microcode file CIBCA.BIN into
+the console floppy drive being used as the diagnostic load path.
+By default, tests 3 through 5 are run. Tests 1,2, 6, and 7 are special purpose tests; these are not
+normally executed in the field.
+
+2.
+
+Load the EVGDA diagnostic program as follows:
+DS> LOAD EVGDA
+
+3.
+
+Start the diagnostic program..
+DS> START
+Example 3-6 shows a trace printout when running the (default) update section.
+
+3-12
+
+(C
+
+c
+•• Program: EVGOA - CrBCA EEPROM Programming and Update
+Utility, Revision 1.1, 7 tests, at 1a:32:34.78. Testing:
+PAAO
+Summary of EEPROM data from File Header.
+The EEPRO~ Version Number is: 00a1
+The EEPROM CRC Value is: 5012E01c
+The EEPROM Starting Logical BlockNu~b~r is: 1
+The EEPROM Microcode Size, in Bytes, is: 8190
+
+(
+
+Summary of Functional data from File Header
+The Functional Version-number is: 0001
+The Functional CRC Value is: 5B906A8F
+The Functional Startin9 Logical Block .umber is: 17
+T~e FunctionaL Microcode Size, in· 16-Bit Word~, is: 12288
+Test 3: Update the EEPROM Microcode Started Update of the
+EEPRO Mat 29 --0 CT-1 986 1 0 : 3 2 : 46 • 0 5
+CURRENT .value of EEPROM Update Counter is : 4
+
+c
+(
+
+NEW value of EEPROM Update Counter is : 5 Finished with
+Update 6f the EEPROM at 29-0CT-1986 10:34:09.39
+Test. 4:
+Verify
+the
+Contents
+of
+EEPROM
+Started
+Verification of the EEPROM at 29-0CT-1986 10:34:10.29
+Finished with Verification of the EEPROM at 29-0CT-1986
+1 0 :34 :10.98
+Test 5:
+Self test
+SeLf test
+
+Execute and Check Selfte~t Status Started
+Execution at 29-0CT-1986 10:34:11.99 Finished
+Executi~n at 29-0CT-198610:34:11.99
+
+End of run, 0 errors detected, pass count is 1, time
+is 29-0CT-1986 10:34:13.24
+Example 3-6 Trace Printout for Repair Level Diagnostic EVGDA
+
+3-13
+
+3.3.6 Functional Level Testing
+With the CI bus cables and attenuator pads providing signal loopback, load and run the CI functional
+diagnostics EVGAA and EVGAB. A minimum of five passes of each diagnostic must be completed to
+satisfy acceptance testing requirements. Examples 3-7 and 3-8 show trace printouts for diagnostics
+EVGAA'and EVGAB, respectively.
+
+(
+
+PROCEDURE
+1.
+
+While proceeding through the diagnostic acceptance testing, ensure that the diagnostics are
+accessible via the DEFAULT LOAD PATH. This may require changing diagnostic media in
+the current load path device.
+
+2.
+
+Load the EVGAA diagnostic program.
+DS> LOAD EVGAA (first functional diagnostic)
+
+3.
+
+Set event flag 1 to load the CIBCA.BIN microcode. This is always required after running the
+repair level diagnostics.
+
+(',
+.
+
+DS> SET EVENT FLAG 1
+4.
+
+Set the desired diagnostic supervisor control flags to enable printing of the number and title of
+each test before it is executed and to halt on a detected error.
+DS> SET FLAGS TRACE, HALT
+
+5.
+
+(
+
+Start the EVGAA diagnostic program
+DS> START/PASS:5
+
+6.
+
+After five successful passes of EVGAA, load and run EVGAB by typing the following.
+DS> LOAD EVGAB
+DS> CLEAR EVENT FLAG 1
+DS> START/PASS:5
+
+7.
+. 8.
+
+Disconnect the attenuators from the ends of the CI bus cables in preparation for routing and
+connecting the cables to the star coupler.
+Route and connect the CI bus coaxial cables to the coupler.
+
+NOTE
+For information and connecting of the coaxial CI
+bus cables to the star coupler, refer to the SC008
+Star Coupler User's Guide.
+9.
+
+Run EVGAA and EVGAB
+
+3-14
+
+c
+
+DS> LOAD EVGAA
+DS> SET EVENT FLAG 1
+DS> SET FLAGS TRACEi HALT
+DS> START/PASS:5
+
+c
+
+•• Program: EVGAA - CIFUNCTIONAL PART I, Revision 4.0,
+17 tests, at 11:11:45.99. Testing PAAO
+Event Flag 1 SET = Load CI Microcode
+Event Flag 2 SET = Print Queue Entries
+Event Flag 3 SET = REQID Loop Function in Test 1
+Testing Device _PAAO
+EEPROM Revision = 0001
+
+Functional Revision = 0001
+
+Test 1: Cluster Configuration
+Contents
+of
+the
+PORT
+PARAMETER
+PPR:COFF0010EeX)J ;
+CLUSTER SIZE=16,
+IBUF LEN=OFFOeX),
+MBZ=OeX),
+.
+DISABLE ARB=OeX),
+EXTENDEW HEADER=OeX),
+SLOT COUNT=10,
+.
+PORT-NUMBER=OEeX)
+
+(
+
+c
+
+Cluster
+
+Configuration
+
+REGISTER
+
+for
+
+i s
+
+Path
+
+A
+
+********************************
+
+You CANNOT Diff e rent i ate between a CI 780 , CI 7 5 0 , o r a
+CIBCI remotely. eps = Path Select, TP = Transmit Path, RP
+= Receive Path)
+
+(
+
+Node
+Number
+
+Device
+Type
+
+Hard Soft
+Rev. Rev.
+
+Port
+Functionality
+
+Path
+Status
+
+P T R
+S P P
+
+02
+
+CIXXX
+HSC50
+CIBCA
+
+0007 0007
+0225
+0001 000.1
+
+FFFFOFOOeX)
+4F710200eX)
+FFFFOFOO(X)
+
+OK
+OK
+OK
+
+A A A
+A A A
+A A A
+
+03
+
+OE
+
+Cluster Configuration for Path B
+
+********************************
+
+eps = Path Select, TP = Transmit Path; RP = Receive Path)
+
+Node
+Number
+
+Device
+Type
+
+Hard Soft
+Rev. Rev.
+
+02
+
+CIXXX
+HSC50
+CIBCA
+
+0007 0007
+0225
+0001 0001
+
+Port
+Functionality
+
+Path
+Status
+
+P T R
+SP P
+
+OK
+OK
+OK
+
+B B B
+B B B
+B B B
+
+-,,---~-"------
+
+03
+
+OE
+
+FFFFOFOOeX)
+4F710200(X)
+FFFFOFOOO)
+
+Example 3-7 Trace Printout for Functional Diagnostic EVGAA (Sheet 1 of 2)
+
+3-15
+
+Nodes NOT Listed do not exist on Cluster
+Test 2: SETCKT with Various Masks and M Values
+Test 3: SETCKT for Each Valid Po~t
+Te s t 4: SET CKT- for I n val i d Po r t
+Test 5: RE~ID Basic
+Test 6: REQID With 6 Packets on DGFQ
+Test 7: Datagram Discard
+Test 8: Response Queue Available Interrupt
+Test 9: Send Datagram
+Test 10: SNDMSG With No Virtual Circuit Open
+Test 11: Send Message Crossing Page Boundary
+Test 12: Message Length Test
+Test 13: Packet Size Violation
+Test 14: Send Loopback (SNDLB).
+Test 1 5: SN0 LB Fu l l Buffer On Path A
+Test 16: SNDLB Full Buffer On Path B
+Test 17: SMDLB Automatic Path Selection
+~. First pass done, 0 errors detected, time is 24-0CT-1986
+11 : 1 2 : 55 • 07
+
+(
+
+(
+
+Example 3-7 Trace Printout for Functional Diagnostic EVGAA (Sheet 2 of2)
+
+c)
+
+OS> LOAD EVGAB
+OS> CLEAR EVENT FLA~ f, 2
+OS> SET FLAGS TRACE, HALT
+OS> START/PASS:5
+•• Program: EVGAB - CI FUNCTIONAL PART II, Revision 4.0, 12 tests
+at 00:00:00.00. Testing:PAAO
+ROM REVISION - 0001
+
+WCS REVISION - 0001
+
+Test 1 : SEND DATA TEST, WITH OFFSET COMBINATIONS
+Test 2 : ~EQUEST DATA TEST, WITH OFFSET COMBINATIONS
+Test 3 : INVALIDATE TRANSLATION C~CHE TEST
+Test 4: SNDMDAT TEST, ENABLED/MAINTENANCE STATE
+Test 5 : SNDMDAT TEST, ENABLED STATE
+Test 6.: REQMDAT TEST, ENABLED/MAINT STATE
+Test 7 : REQMDATTEST, ENABLED STATE
+Test 8: SEND RESET TEST IN ENABLED STATE
+Test 9: QUEUE CONTENTION TEST
+Test 10: BUFFER READ ACCESS TEST
+Test 11: BUFFER WRITE ACCESS TEST
+Test 12: WRITE TO GLOBAL BUFFER TEST
+••• End of run, 0 errors detected, pass c~unt is 1,
+time is 15-JUL-1985 00:00:00.00
+Example 3-8 Trace Printout For Functional Diagnostic EVGAB
+
+3-16
+
+(
+
+(
+
+3.4 REFERENCES
+
+Table 3-3 Summary of the Functions of VAXcluster System Maintenance and Management Tools
+
+(
+
+Tool
+
+Function
+
+CI Exerciser
+
+A Level 2R multipurpose exerciser that provides local CI interface functional
+testing as well as a means to determine the ability of VAXcluster nodes to reliably
+communicate using the CI bus.
+
+VAXsim
+
+A VAX system integrity monitor utility program that monitors and filters errors
+as they are logged by the VMS operating system. It provides the user with a
+warning mechanism that quickly identifies an option that is either failed or has
+degraded operationally. See Note 1.
+
+SHOW Cluster
+
+Allows the display of a large variety of utility information relevant to the configuration and operation of theVAXcluster of which the host system is a member. See
+Note 2.
+
+SET HOST/HSC
+
+Allows a terminal on a host VMS system to effectively become an HSC50
+. terminal. The user may then issue any standard HSC50 commands and look at or
+control the HSC50 just as if it were a terminal connected directly to one of the
+HSC50 terminal ports. See Note 3.
+
+NOTES:
+1.
+
+For more information, consult the VAX System Integrity Monitor Manual.
+
+2.
+
+For more information, consult the VAX/VMS Show Cluster Utility Manual.
+
+3.
+
+For more information, consult the VAX/VMS DCL Dictionary under SET HOST/HSC.
+
+(
+
+(
+3-17
+
+c
+
+(
+
+-
+
+(\
+
+-\
+
+c
+
+(I
+
+(
+CHAPTER 4
+CIBCA TROUBLESHOOTING
+
+4.1 INTRODUCTION
+This chapter provides information that will help in troubleshooting a CIBCA.
+
+(
+
+4.2 CIBCA MICROCODE REVISIONS
+The loadable binary file CIBCA.BIN revision can be checked by using the VMS DUMP utility. A dump
+of the file is illustrated in Example 4-1.
+After successful completion of CIBCA self-test, the microcode CIBCA.BIN is loaded into the control
+store. Control store location bb+ 108C contains the revision number of the functional microcode and
+location bb+ 1090 contains the revision number of the EEPROM code.
+
+OU.P of fila OISKSBCA_LATEST:C6CA_LATEST.UCOOE1CIBCA.BIN;2 on
+File 10 (176.48192.0)
+End of 1il. Olock 55 , Allocated 6_
+
+(
+
+Vi .. tual block numb ... 1 (00000001).
+
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+
+00010000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+
+IFFEOOOO
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+
+5-0:C-1986 09:24:22.37
+
+r
+
+512 (0200) bytllS
+
+00015012
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000001
+00000000
+
+e01C3130
+OOCOOOOO
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00003000
+00000000
+
+30302Q4E
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000011
+00000000
+
+49422E41
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+56906A8F
+00000000
+
+43424943
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+31303030
+00000000
+
+EEPROM VERSION NUMBER
+
+CIBCA.8IN 0001.·.p •••• - •••••••••
+••••••••••••••••••••••••••••••••
+••••••••••••••••••••••••••••••••
+••••••••••••••••••••••••••••••••
+••••••••••••••••••••••••••••••••
+••••••••••••••••••••••••••••••••
+••••••••••••••••••••••••••••••••
+••••••••••••••••••••••••••••••••
+OOOl.j.C ••••• O••••••••••••••••••
+•
+
+t ............................
+
+000000
+000020
+000040
+000060
+000080
+OOOOAO
+OOOOCO
+ooooeo
+000100
+000120
+
+FUNCTIONAL VERSION NUMBER
+
+(
+
+Example 4-1
+
+CIBCA.BIN
+
+4.3· CIBCA FRU LIST
+See Table 1-1 for a list of the hardware FRUs used in the CIBCA.
+4.4 CIBCA SELF-TEST TEST DESCRIPTION
+TheCIBCA self-test is made up of a collection of tests. These tests, along with a brief description of what
+each test checks, are listed in Table 4..;1.
+
+(
+
+4.5 CIBCA SELF-TEST TEST/FAILURE CODE REGISTER (STFCR) bb+lFFC
+Figure 4-1 illustrates the STFCR register. At the beginning of each test, register STFCR is loaded with the
+test number and 0 for a failure code. If test 1 is ready to run, the STFCR is loaded with 1000 (hex).
+During each key failure point of the test, the failure code is incremented in case of a failure. If a failure
+occurs, the STFCR is written to local store location 3FF (hex) or bb+ IFFC (hex) so it can be accessed
+from the host bus.
+4-1
+
+Table 4-1. CIBCA Self-Test
+Test
+Number
+
+(
+
+Test
+Name
+
+Description
+
+29116 Status
+Register Test
+
+Checks the Z, N, 0, and C bits.
+
+2
+
+ALU RAM Test
+
+Checks the 32 RAM locations.
+
+3
+
+Index Register,
+Literal Register,
+Local Store, and
+MUX Test
+
+Checks the different w~ys to WRITE and READ the control
+store.
+
+4
+
+Packe.t Buffer
+WRITE/READ Test
+
+WRITEs all four packet buffers with a da.ta pattern and then
+reads/checks the data.
+
+5
+
+Move Data Test
+
+Performs a loopback of data from the BCAI DMA files
+through the link/packet buffer module and back into the
+BCAI DMA files.
+
+6
+
+(BIIC) STS Bit
+Set Test
+
+Verifies that the BIICself-test passed.
+
+7
+
+Data Mover WRITE
+Loopback to Local
+Store Test
+
+Checks the SEL logic.
+
+8
+
+WRITE/READ
+Loopback to
+Local Store Test
+
+Checks the IB, I1,BCAI, BIIC, local store, and the. 29116 data
+and address lines.
+
+9
+
+Toggle Register'
+Test
+
+Sets and clears the, bits in the toggle register.
+
+A
+
+Parity Bits Test
+
+Checks the different PE bits in the PMCSR register.
+
+B
+
+XBUS Register
+Test
+
+WRITEs all the XBUS registers and then checks the data by
+way of the index register.
+
+C
+
+BI WRITE/READ
+Test
+
+Performs a self-directed WRITE/READ to the BIle GPR
+number 0 (defined in CIBCA as the PQBBR) to ensure that
+the CIBCA can access itself over the BI bus.
+
+15
+
+I
+
+14
+
+13
+
+12
+
+TEST NUMBER
+
+(
+
+(
+
+11
+
+I
+
+109
+
+8
+
+7
+
+6
+
+5
+
+4
+
+3
+
+)
+
+C
+
+a
+
+2
+
+I
+
+FAILURE CODE
+
+MKV87-1051
+
+Figure 4-1
+
+Self-Test Failure Code Register (STFCR)
+
+4-2
+
+l)
+
+(
+
+(
+
+(
+
+4.6 CIBCASELF-TEST FAILuRE CODES AND FRUs
+The following is a look-up chart for the STFCRregister. If the CIBCA self-test fails, the contents of the
+STFCR register, bb+IFFC, in conjunction with this chart, can be used to identify the failing FRU.
+STFCR Contents
+
+Probable FRU Failure
+
+100X
+200X
+3XXX
+400X
+SOOl
+S002
+S003
+S004
+SOOS
+S006
+S007
+S008
+S009
+500A
+SOOB
+SOOC
+SOOD
+SOOE
+SOOF
+SOlX
+S020
+S021
+S022
+S023
+S024
+S02S
+S026
+S027
+S028
+S029
+S02A
+S02B
+S02e
+S02B
+S02C
+S02D
+S02E
+S02F
+S03X
+600X
+700X
+800X
+90XX
+AOXX
+BOXX
+COXX
+
+TI01S PCM
+TI01S PCM
+TIOIS PCM
+TI01S PCM
+TIOIS/T102S PCM/CCI
+TI015 PCM
+T1015 PCM
+TlOl5 PCM
+TlO15 PCM
+T1015 PCM
+T1025 CCI
+T1025 CCI
+TlO15 PCM
+T1025 CCI
+TI025 CCI
+TI025 CCI
+TIOl5 PCM
+TIOl5 PCM
+TIOl5 PCM
+TlO15/T1025 PC'M/CCI
+TIOl5 PCM
+TI015 PCM
+TIOl5 PCM
+TIOl5 PCM
+TIOI5/TI025 PCM/CCI
+T1025 CCI
+TlO15 PCM
+TI015 PCM
+TI025 CCI
+TI025 CCI
+TI025 CCI
+TI015 PCM
+TIOl5 PCM
+TIOl5 PCM
+TIOl5 PCM
+TIOl5 PCM
+TI015 PCM
+TI 0 15 /T1 025 PCM/CCI
+TI015/T1025 PCM/CCI
+TIOl5 PCM
+TIOl5 PCM
+TIOl5 PCM
+TI015 PCM
+TIOl5 PCM
+TIOl5 PCM
+TlOl5 PCM
+
+4-3
+
+(
+
+(
+
+(
+
+,
+
+(
+APPENDIX A
+CIBCA REGISTER SUMMARY
+
+A.I INTRODUCTION
+This section presents the interface conventions which allow programmer access to the CIBcA adapter
+functions a:nd access to the software registers that are used to control and monitor the operation within the
+CIBCA adapter itself. Entry to these registers is accomplished through the VAXBI address space area.
+
+(
+
+A.2 VAXBI PHYSICAL ADDRESS SPACE
+The physical address on the VAXBI is 30 bits long, thereby, providing a VAXBI physical address space of
+one gigabyte. A program will access this physical address space whenever it makes reference to a CIBCA
+.
+adapter's hardware or software registers.
+The VAXBI physical address space is divided into two parts; memory space and I/O space. Selection of
+memory space and I/O space is determined by address bit <29> of a READ or WRITE VAXBI bus
+transaction.
+•
+
+Physical Memory Space Addresses
+The first 512 Mbytes (addresses 00000000 through IFFF FFFF hexadecimal) ar~Qh.,,-,ys=ic=a=-I_ _ _~
+memory space addresses.
+
+•
+
+I/O Space Addresses
+The last 512 Mbytes of the VAXBI physical address space (addresses 2000 0000 through 3FFF
+FFFF hexadecimal) are I/O spaceaddresses..
+
+c
+
+Figure A-l illustrates the physical partitioning of the VAXBI physical address space. As shown in Figure
+. A -2, the 512 Mbyte VAXBI I/O address space is organized into several categories: map window,
+broadcast space, and node space. Only the VAXBI nod.e space is used by the CIBCA adapter.
+Node Space
+The VAXBI node space (Figure A-3) is organized into sixteen 8-Kbyte address blocks. The CIBCA
+adapter hardware is assigned to one of these address blocks. This address block is referred to as the CIBCA
+adapter node. Ii is accessed whenever· a CIBCA adapter hardware or software register is referenced.
+
+A-I
+
+(
+DURING THE CIA CYCLE ON VAXBI 0<31 :00>
+31 3029
+
+0
+
+I I
+
+I
+
+~------
+
+LENGTH
+
+__----__----------~v_------------------------_J
+30-BIT ADDRESS
+~
+
+29.28
+
+o
+
+(
+
+o = MEMORY SPACE
+1 = I/O SPACE
+
+'''---------..v---J
+
+\.
+
+1 612 MBYTE 1 3FFFFFFF
+
+T
+1
+
+I/O SPACE
+2000 0000
+61 2 M8YTE
+1 FFF FFFF
+MEMORY···
+SPACE
+0000 0000
+
+c
+
+T
+
+GIGABYTE ADDRESS SPACE
+MKV86·2038
+
+Figure A-I
+
+VAXBI Physical Address Space
+
+(
+RESERVED
+MAP WINDOW
+NODE PRIVATE
+MUlTIBROADCAST.
+SPACE
+VAXBI NODE SPACE
+MKV85~2552
+
+Figure A-2 VAXBI Physical I/O Address Space
+
+(,
+
+(
+
+1
+
+VAXBINODE15
+
+RESERVED
+MAPWINDOW
+
+1
+
+NODE P.RIVATE
+CIBCA ADAPTER NODE
+
+MULTIBROADCASr
+SPACE
+VAXBI NODE SPACE
+
+1
+
+VAXBI ADDRESS SPACE
+
+VAXBI NODE 0
+
+J
+MKV85-2550
+
+(
+
+Figure A-3
+A.3
+
+(
+
+VAXBI Node Space
+
+CIBCA ADAPTER NODE
+
+A.3.t Addressing
+The address area of the CIBCA adapter node is calculated by taking the base address representing the
+VAXBI I/O address space (2000 0000 hex) and adding 8K times the node ID, plus the offset address of
+the device register_ For simplicity, this calculated address is represented by "bb+" whenever a reference is
+made to any of the following register bit maps_ Figure A-4 illustrates the format structure of a 30-bit I/O
+address_ Table A-I lists the starting addresses of the 16 VAXBI node spaces.
+DURING THE CIA CYCLE ON VAXBI 0<31 :00>:
+
+o
+
+31 3029
+
+(
+
+~----------------------------v~--------------------------~I
+
+LENGTH
+
+30-BIT ADDRESS
+
+l
+1716
+
+2928
+
+1312
+
+0
+
+I
+
+NODE 10 [_ _ _ _ _.....".-_ _ _ _,.,}
+
+I
+
+I/O ADDRESS SPACE
+
+ADDRESS WITH 8 KBYTES OF NODE SPACE
+MKV86·2039
+
+Figure A-4
+
+30-Bit I/O Address Bit Map
+
+A-3
+
+Table A-l
+
+Node Space Address Assignments
+
+NodeID
+
+Base Address
+
+o
+
+20000000
+20002000
+20004000
+20006000
+20008000
+2000 AOOO
+2000 COOO
+2000 EOOO
+2001 0000
+2001 2000
+2001 4000
+2001 6000
+2001 8000
+2001 AOOO
+2001 COOO
+2001 EOOO
+
+1
+2
+3
+4
+
+5
+6
+7
+
+8
+9
+
+A
+
+B
+C
+
+o
+
+E
+F
+
+(
+
+(
+
+NOTE:
+.Offset address range 0000 to. 1FFF hex.
+
+-
+
+A.3.2 Partitioning.
+
+.
+As'shown in Figure A-5, the CIBCA node space is divided into two segments: VAXBI CSR space and
+User CSR space. The VAXBI CSR space occupies the first 256 byte locations and is used by the VAXBI
+protOCol and VAXBI control logic of the CIBCA adapter hardware. The User CSR space occupies the
+remaining locations of the address block. Only a portion of these addresses are used by the CIBCA
+adapter. Reading or writing to an unused register address will produce unpredictable results such as,
+'
+unpredictable data, possible parity errors,and possible VAXBI NO ACK responses.
+
+(
+
+VAXBI NODE 15
+RESERVED
+
+VAXBI NODE 14
+
+MAP WINDOW
+
+,. .....
+
+USER CSR SPACE
+
+NODE PRIVATE
+MULTIBROADCAST
+SPACE
+
+CIBCA NODE SPACE
+VAXBI CSR SPACE
+
+r .....
+
+VAXBI NODE SPACE
+VAXBI ADDRESS SPACE
+
+VAXBI NODE 1
+VAXBI NODE 0
+MKV85·2553
+
+Figure A-5
+
+CIBCA Address Node Space
+
+A-4
+
+c
+
+A.3.3 Registers
+Figure A-6 shows that the first 256 bytes of theCIBCA node space are reserved for the VAXBI CSR
+registers. VAXBI required registers and specific device registers fall into the category of VAXBI CSR
+registers. The VAXBI required registers are used by all VAXBI nodes including the CIBCA. The specific
+device registers are special-purpose VAXBI registers used to control the VAXBI device window area, and
+VAXBI data transfer control and interrupt control. The remaining addresses of the CIBCA node space are
+reserved for User CSR registers. The adapter registers fall into this category and are used for initializing
+and controlling the CIBCAadapter hardware. All these registers .are accessed using longword addresses.
+Figure A-7 illustrates the VAXBI interface registers and adapter registers.
+
+NOTE
+The CIBCA adapter hardware only issues longword
+or octaword VAXBI bus transactions.
+
+(
+
+1
+
+FFFF
+IFFC
+VAXBI NODE 0
+
+~~
+
+1
+
+VCDT
+ICOO
+I'--~-LO-.C';"'A-L--S-T.-O-R-E-·-...... I BFC
+~_......-_ _ _ _ _--I 1050
+CIBCA SPECIFIC
+104C
+
+~".
+
+I-!-_R_E_G_IS_T....E...
+R...
+S.....~--t 1000
+USER INTERFACE
+200
+CSR SPACE
+100
+USER CSR SPACE
+
+CIBCA NODE SPACE
+
+(
+
+,.
+
+r
+
+1
+
+.. VAXBI NODE 0
+
+GENERAL PURPOSE
+REGISTERS
+
+r
+
+VAXBI SPECIFIC
+REGISTERS
+VAXBI REQUIRED
+REGISTERS
+
+(
+
+OOFC
+OOFO
+0040
+0020
+001C
+0000
+
+VAXBICSR
+SPACE
+MKV86-2040
+
+Figure A-6
+
+CIBCA Adapter Register Address Space
+
+A-S
+
+bb+OO
+
+1VAXBI REQUIRED REGISTERS
+
+1
+
+bb+1 C
+bb+20
+
+I
+
+I
+
+bb+FO
+bb+FC
+bb+100
+bb+200
+bb+204
+
+I
+I
+I
+I
+
+BUC SPECIFIC DEVICE REGISTERS
+
+I
+
+GENERAL PURPOSE REGISTERS
+
+I
+
+SLAVE-ONLY STATUS REGISTER
+
+I
+I
+
+RECEIVE CONSOLE DATA REGISTER
+RESERVED/NOT ASSIGNED
+
+(
+
+bb+FFC
+
+RESERVED/NOT ASSIGNED
+
+bb+1000
+bb+1004
+bb+1008
+bb+100C
+bb+1010
+bb+1014
+bb+1018
+bb+101 C
+bb+1020
+bb+1024
+bb+1028
+bb+102C
+bb+1030
+bb+1034
+bb+1038
+bb+103C
+bb+1040
+bb+1044
+
+PORT STATUS REGISTER
+PORT MAINTENANCE CONTROl/STATUS REGISTER
+MAINTENANCE ADDRESS REGISTER
+MAINTENANCE DATA REGISTER
+PORT COMMAND QUEUE 0 CONTROL REGISTER·
+PORT COMMAND QUEUE 1 CONTROL REGISTER
+PORT COMMAND QUEUE 2 CONTROL REGISTER
+PORT COMMAND QUEUE 3 CONTROL REGISTER
+PORT STATUS RELEASE CONTROL REGISTER
+PORT ENABLE CONTROL REGISTER
+PORT DISABLE CONTROL REGISTER
+PORT INITIALIZE CONTROL REGISTER
+PORT DATAGRAM FREE QUEUE CONTROL REG.
+PORT MESSAGE FREE QUEUE CONTROL REG.
+PORT MAINTENANCE TIMER CONTROL REG.
+PORT MAINT. TIMER EXPIRATION CONTROL REG.
+RESERVED REGISTER 3
+
+bb+1048
+bb+104C
+bb+1050
+
+RESERVED REGISTER 1
+RESERVED REGISTER 2
+LOCAL STORE
+
+bb+1BFC
+
+bb+1 coo
+.bb+1 FFC
+
+(
+
+(
+
+(
+
+RESERVED REGISTER 4
+
+I
+
+I
+
+LOCAL STORE
+VIRTUAL CIRCUIT DESCRIPTOR TABLE
+
+T VIRTUAL CIRCUIT DESCRIPTOR TABLE
+
+J
+
+MKV86·2041
+
+Figure A-7
+
+VAXBI Interface Registers and Adapter Registers
+
+A-6
+
+(
+
+(
+
+(
+
+A.4 VAXBI REQUIRED REGISTERS
+Figure A-8 illustrates a more detailed diagram of the VAXBI required registers ..
+
+bb+OOOO
+bb+OOO4
+bb+OOO8
+bb+OOOC
+bb+OO10
+bb+OO14
+bb+OO18
+bb+OO1C
+bb+OO20
+bb+OO24
+bb+OO28
+bb+OO2C
+bb+OO30
+bb+OO40
+bb+OOFO
+bb+OOF4
+bb+OOF8
+bb+OOFC
+
+DEVICE REGISTER
+VAXBI CONTROL AND STATUS REGISTER
+BUS ERROR REGISTER
+ERROR INTERRUPT CONTR,Ol REGISTER.
+INTERRUPT DESTINATION REGISTER
+IPINTR MASK REGISTER
+FORCE-BIT IPINTR/STOP DESTINATION REG.
+IPINTR SOURCE REGISTER
+RESERVED
+RESERVED
+BCI CONTROL AND STATUS REGISTER
+WRITE STATUS REGISTER
+RESERVED
+. USER INTERFACE INTERRUPT CONTROL REG.
+PORT QUEUE BLOCK BASE REGISTER
+PORT FAILING ADDRESS REGISTER
+PORT PARAMETER REGISTER
+PORT ERROR STATUS REGISTER
+
+(
+
+MKV86·2042
+
+Figure A-8
+
+VAXBI CSR Space
+
+(
+
+l
+A-7
+
+A.4.1 Device Register (DTYPE) (R/W,DMW,DCLOL) OFFSET = 0000
+The Device Register (Figure A-9) address offset = 00 hex, field bits <15:00> identifies the type of node
+for use by the VMS operating system's device driver software. The device type assigned to the CIBCA
+adapter is 0108 (hex).
+
+(
+
+Field bits <23: 16> identify the port revision level. Field bits <28:24> identify the link revision level. Bit
+<29> is reserved. Bit <30> indicates packet buffer size (0= 1K, 1=4K). If bit <31> is a 0, it implies halfduplex operation. If bit <31> is ai, it implies full-duplex operation.
+
+1615
+PORT REV
+
+DEVICE TYPE = 0108 (HEX)
+
+FULL-DUPLEX H
+PACKET BUFFER SIZE 4K H
+RESERVED
+REV 24
+REV 23
+REV 22
+REV 21
+REV 20
+
+(
+
+PORT MODULE REVISION LEVEL:
+NODE TYPE
+MKV86·2043
+
+Figure A-9
+
+(
+
+Device Register, Bit Map
+
+(
+
+l
+A-8
+
+i
+
+(
+
+A.4.2 VAXBIControl and Status Register (V AXBICSR) OFFSET = 0004
+The VAXBI Control and Status Register, address offset 0004 (hex), contains control and status information bits. It alsocontains the BIIC type and the node 10, and specifies the mode of arbitration. FigureA-lO
+illustrates the register format. The bit assignments are described in Table A-2.
+2423
+VAXBI
+INTER REV
+
+VAXBI
+INTER TYPE
+
+INIT
+BROKE
+STS
+NRST
+
+UWP
+HEIE
+SEIE
+MKV86-2044
+
+Figure A-I0
+
+(
+
+VAXBIControl and Status Register
+
+Table A-2
+
+VAXBI Control and Status Register Bit Definitions
+
+Bit
+
+Description
+
+<31:24>
+
+VAXBI INTERFACE REVISION (RO) - Indicates revision level of the BIIC chip.
+
+<23:16>
+
+VAXBI INTERFACE TYPE (RO) - Indicates the type of device that provides the primary
+interface to the VAXBI (always 00000001).
+
+<15>
+
+HARD ERROR SUMMARY (RO) - Indicates that one or more of the hard error bits in
+the Bus Error Register are set.
+
+<14>
+
+SOFT ERROR SUMMARY (RO) - Indicates that one or more of the soft error bits in the
+"Bus Error Register are set.
+
+<13>
+
+INIT - This bit is not used.
+
+<12>
+
+BROKE (WIC, DCLOS) - Self-test failure. Adapter will clear this bit when both the
+BIIC's internal self-test and the port's self-test passes. The port will do a self-test on power
+"up only.
+
+<11>
+
+SELF TEST STATUS (R/W, DCLOC) - This bit will be a "I" if the BIIC's internal selftest paSses. This bit enables the BIIC's BI drivers, and, therefore, a chip that fails self-test
+will be unable to drive the BI. If the node has a reset STS bit, then a WRITE that sets this
+bit will receive a NOACK response. Because the node's VAXBI driver is disabled, the
+WRITE must be either a loopback or a V AXBI internode transaction.
+
+l
+A-9
+
+Table A-2
+
+VAXBI Control and Status Register Bit Definitions (Cont)
+
+Bit
+
+Description·
+
+< 10>
+
+NODE RESET (SC) - Writing a "1" to this bit location forces the initiation of a complete
+node self-test. When this bit is written as. a "1", the self-test statuS (STS) bit must also be
+written as a "1" to ensure proper operation of the WRITE-type transaction. READs to this
+bit will always return a "0". The BIIC asserts the BCI DC LO L line following the setting of
+. the NRST bit. When BCI DC LO L line is deasserted, theBIIC begins its self-test. This will
+also cause the CIBCA to reload self-test code from the EEPROM into the control store and
+the CIBCA self-test will commence.
+
+<09>
+
+Must be zero.
+
+<08>
+
+UNLOCK WRITE PENDING (WIC, DCLOC, SC) - Indicates that a successful IRCI
+transaction has been completed by the master port in~erface at this node and there has not
+been a subsequent UMWCI command. This bit is cleared by a UMWCI transaction that is
+completed successfully by the master port interface. If a UWMCI transaction is attempted
+by the master port interface when the UWP bit is not set, the ISE bit in the Bus Error
+Register will be set.
+
+<07>
+
+HARD ERROR INTERRUPT ENABLE (R/W, DCLOC, STOPC) - Enables an error
+interrupt to be generated by the VAXBI· node when HES is asserted. This bit should be "0"
+for the CIBCA.
+
+<06>
+
+SOFT ERROR INTERRUPT ENABLE (R/W, DCLOC, STOPC, [VMSL]) - This bit
+determines whether an error interrupt will be generated by this node when SES is asserted.
+VMS can set this bit to allow an interrupt to be generated by this node when a soft error is .
+detected. VMS must load the vector in the Error Interrupt Control Register-if it sets this bit.
+
+<05:04>
+
+ARBITRATION (R/W, DCLOC) - Twoarbitration control bits determine the mode of
+arbitration to be used by the interface.
+ARB
+10
+
+o1
+10
+11
+
+<03:00>
+
+(
+
+(}
+
+Arbitration Mod~
+.
+
+00
+
+(
+
+_...
+
+Dual Round Robin
+Fixed Hjgh Pnority (Reserved)
+Fixed Low Priority (Reserved)
+Disable Arbitration (Reserved)
+
+VAXBI NODE ID (RO, DMW, OCLOL) - Indicates this node ID which is formed by
+backplane jumpers on pins B9, B10, B11, and B12 on the Blbackplane. This information is
+loaded from BCI 1<3:0> H lines during the last cycle in which BCI DC LO is asserted.
+
+A-tO
+
+(
+
+(
+
+A.4.3 Bus Error Register (BER) (WIC,DCLOC) OFFSET = 0008
+The Bus Error Register provides bus error status information resulting from VAXBI bus or internal
+loopback transactions. Figure A-II· illustrates the register format. The bit assignments are described in
+Table A-3.
+NOTE
+Unless otherwise noted, all BER bits can be set
+during VAXBI and· loopback transactions; Bits
+<30:16>'are hard error bits, and bits <2:0> are soft
+error bits. Bit ·<3>, user parity enable (UPEN), is
+not an error bit. It indicates the BIIC parity mode.
+SOFT ERROR BITS
+
+HARD ERROR BITS
+
+~
+
+____________
+
+JJl~.
+
+______
+
+~
+
+c
+
+(
+
+(
+
+A
+
+_____
+
+ALL ZERO'S
+
+IPE
+CRD
+NPE
+
+CTE
+MPE
+ISE
+TDF
+IVE
+CPE
+SPE
+RDS
+. RTO
+STO
+BTO
+NEX
+ICE
+
+MKV86·2045
+
+Figure A-II
+
+Bus Error Register
+
+l
+A-II
+
+c
+
+Table A-3 Bus Error Register Bit Definitions
+Bit
+
+Description
+
+<31>
+
+Will be zero.
+
+<30>
+
+NO ACK to MULTI-RESPONDER COMMAND RECEIVED (W1C, DCLOC).- This
+bit will be set if the master receives a NO ACK command response for an INV AL, STOP,
+INTR, IPINTR, BDCST, or RESERVED COMMAND.
+
+<29>
+
+MASTER TRANSMIT CHECK ERROR - During cycles of a transaction in which the
+master is the only source of data on the BI D, I, and P lines, the BIIC verifies that the
+master's transmitted data matches the received data from the BI. If the transmitted data
+does not match the received data, this bit is set. This check is 110t performed for the master's
+asSertion of its encoded ID on the I lines during the embedded ARB cycle. When this bit
+sets, the MSE in the Por~ Status Register also sets, causing the port to initiate an interrupt.
+
+<28>
+
+CONTROL TRANSMIT ERROR - This bit is not used by the CIBCA.
+
+<27>
+
+MASTER PARITY ERROR - This bit is set if the master detects a parity error on the bus
+during a data cycle of a transaction that has an ACK confirmation on the CNF <2:0>lines.
+When this bit sets, the MSE in the Port Status Register also sets, causing the port to initiate
+an interrupt.
+
+<26>
+
+INTERLOCK SEQUENCE ERROR - Not used by the CIBCA.
+
+<25>
+
+TRANSMITTER DURING FAULT - Not used by the CIBCA.
+
+<24>
+
+IDENT VECTOR ERROR - This bit is set if an ACK response is not received from the
+master. When this bit sets, the MSE in the Port Status Register also sets, causing the port to
+initiate an interrupt.
+
+<23>
+
+COMMAND PARITY ERROR - Not used by the CIBCA.
+
+<22>
+
+SLA VE PARITY ERROR - This bit is set by the selected slave if the BIlC detects a parity
+error during a data cycle of a WRITE-type transaction. The BIlC suppresses all parity error
+checking during data cycles that do not .have an ACK confirmation on the CNF lines. This
+assures that the BIIC will not check parity during data cycles that have undefined data, such
+as STALLed data cycles~ When this.bit sets, the MSE in the Port Status Register also sets,
+causing the port to initiate an interrupt.
+
+<21>
+
+READ DATA SUBSTITUTE - This bit is set if a read data substitute (RDS) or reserved
+status code is received during· a READ-type or IDENT (for vector status) transaction. In
+order for this bit to be set the BIIC logic also requires a successful parity check for the data
+cycl~ that contains the RDS code. This bit will be set even if the transaction is aborted some
+time after the receipt of the RDS or reserved status code. When this bit sets, the MSE in the
+Port Status Register also sets, causing the port to initiate an interrupt.
+
+<20>
+
+RETR Y TIMEOUT - This bit is set if the master receives 4096 consecutive RETRY
+responses from the selected slave for the same master port transaction. When this bit sets,
+the MSE in the Port Status Register also sets, causing the port to initiate an interrupt.
+
+A-12
+
+(
+
+c
+(
+
+c
+
+(
+
+(
+
+(
+
+Table A-3
+
+Bus Error Register Bit Definitions (Cont)
+
+Bit
+
+Description
+
+< 19>
+
+STALL TIMEOUT - This bit is set if the slave port asserts the STALL code on the
+RS<1:0> lines for 128 consecutive cycles. When this bit is set, the MSE in the Port Status
+Register also sets, causing the port to initiate an interrupt.
+
+< 18>
+
+BUS TIMEOUT - This bit is set if the BIIC is unable to start at least one pending
+transaction before 4096 cycles have elapsed. When this bit is set, the MSE in the Port
+Status Register also sets, causing the port to initiate an interrupt.
+
+<17>
+
+NON-EXISTENT ADDRESS -This bit is set when a NO ACK response is received for a
+READ-type or WRITE-type command sent by the BIle. This bit is set only if the master
+loopback and master parity check of the command/address cycle was successful. This bit is
+not set for NO ACK responses to other commands. When this bit is set, the MSE in the
+Port Status Register also sets,causing the port to initiate an interrupt.
+
+<16>
+
+ILLEGAL CONFIRMATION ERROR - A reserved or illegal CNF code has been
+received during a transaction in which the BIIC is involved~ This bit can be set by either the
+master or slave node. NO ACK is not considered an illegal response for command confirmation. When this bit is set, the MSE in the Port Status Register also sets, causing the port to
+initiate an interrupt.
+
+<15:04>
+
+All zeros.
+
+<03>
+
+USER PARITY ENABLE (RO, DCLOC) - This bit indicates the BIIC parity mode. A
+"1" indicates the BIIC is configured for user-generated parity, while a "0" indicates the
+BIIC will provide the parity generations. This is opposite to the polarity provided on the BCI
+PO .line during BI DC L, which indicates which device generates parity. On power-up, an
+"H" (default) configures the BIIC for BIIC-generated parity, whereas, an "L" configures
+the chip for user-generated parity. While UPEN is set, the user interface is required to
+provide parity on the Bel PO L llne whenever Bel SOB L or Bel MOE L is asserted. The
+CIBCA sets this bit at the end of a successful self-test but before it clears the BROKE bit in
+the VAXBI Control and Status Register. The port controller module provides parity for the
+BIIC.
+.
+
+<02>
+
+10 PARITY ERROR (WIC, DCLOC)- This bit is set if a parity error is detected on the
+BI I lines when the master's encoded 10 is asserted during embedded ARB cycles. All nodes
+perform this parity check. This bit is not set during loopback request transactions. When
+. this bit is set, it causes the BIIC to generate. an interrupt if the SEIE bit in the VAXBI
+Control and Status Register is set.
+
+<01>
+
+CORRECTED READ DATA (WIC, DCLOC) - This bit is set if the master receives a
+corrected read data status code. For this bit to be set, the BIIC logic requires the receipt of
+good· parity for the data cycle that contains the CRD code. This bit is set even if the
+transaction aborts after the CRD status code has been received. When this bit is set, it
+causes the BIIC to generate an interrupt if the SEIE bit in the VAXBIControl and. Status
+Register is set.
+NULL BUS PARITY ERROR (W 1C, DCLOC) - Odd parity is detected on the bus during
+the second cycle of a two-cycle sequence during which BI NO ARB Land BI BSY L were
+unasserted. When this bit is set, it causes the BIIC to generate an interrupt if the SEIE bit in
+the BI Control and Status Register is set.
+
+A-13
+
+A.4.4 Error Interrupt Control Register (EINTRCSR) OFFSET = OOOC
+The Error Interrupt Control Register controls the operation of the interrupts initiated by a BIIC detected
+bus error (which sets a bit in the Bus Error Register) or by setting the FORCE bit in this register. An error
+interrupt request is the logical OR of all the BER register bits with the FORCE bit and error interrupt
+enable bits set in the VAXBI Control and Status Register. This register is set up by the software if the
+SEIE bit in the VAXBI Control and Status Register is set.
+
+(/
+
+Figure A-12 illustrates the register format. The bit assignments are described is Table A-4.
+
+2
+ALL ZERO'S
+
+VECTOR
+
+INTRC
+
+(
+
+SENT
+FORCE
+MKV86-2046
+
+Figure A-12
+
+Error Interrupt Control Register
+
+Table A-4
+
+Error Interrupt Control Register Bit Definitions
+
+Bit
+
+Description
+
+<31:25>
+
+All zeros.
+
+<24>
+
+INTERRUPT ABORT BIT - Not used by the CIBCA.
+
+<23>
+
+INTERRUPT COMPLETE BIT - Not used by the CIBCA.
+
+<22>
+
+Zero.
+
+<21>
+
+INTERRUPT SENT - Not used by the CIBCA.
+
+<20>
+
+INTERRUPT FORCE - Not used by the CIBCA.
+
+<19:16>
+
+LEVEL <7:4> (RjW, DCLOC) - Not used by the CIBCA.
+
+<15:14>
+
+Zero.
+
+<13:02>
+
+VECTOR (DCLOC, RjW, [VMSL]) - This field contains the vector usee! during error
+interrupt sequences. It is transmitted when this node wins an IDENT ARB cycle on an
+IDENT transaction that matches the conditions in the Error Interrupt Control Register.
+
+<01:00>
+
+Zero.
+
+(
+
+(
+
+A-14
+
+c
+
+=
+
+A.4.S Interrupt Destination Register (INTRDE8) (R/W,DCLOC,(VMSL]) OFFSET 0010
+The Interrupt Destination Register indicates which nodes of the· VAXBI are to be targeted by interrupt
+commands. The. destination is sent out during the INTR command and is monitored by all· nodes to
+determine whether to respond. Figure A-13 illustrates the register format. The bit assignments are
+described in Table A-5.
+
+31
+
+o
+
+1615
+ALL ZERO'S
+
+I
+
+INTERRUPT DESTINATION
+MKV86-2047
+
+Figure A-13
+
+Interrupt Destination Register
+
+(
+Table A-S . InterruPt Destination Register Bit Definitions
+Bit
+
+Description
+
+<31:16>
+
+All zeros.
+
+<15:00>
+
+INTERRUPT DESTINATION - This field determines which -node(s) on the VAXBI are
+to be targeted by INTR commands sent by this node. This field is sent out during the INTR
+command and is used by the· destination to determine whether to respond.
+During an IDENT command, the decoded master's ID is compared to the destination field.
+If there is no match, this node will not respond to the IDENT.
+
+If there is a match, the master's decoded ID is set in the Interrupt Destination Register. The
+. BIle will then respond to the IDENT, provided that there is an unservicedinterrupt request
+at that node that matches the level transmitted in the IDENT command.
+
+(
+
+A-iS
+
+(I
+
+A.4.6IP Interrupt Mask Register (IPINTRMSK) (R/W,DCLOC) OFFSET = 0014
+The' CIBCA does not use this register.
+
+o
+
+1615
+
+31
+IP INTERRUPT MASK
+
+ALL ZERO'S
+MKV86-2048
+
+Figure A-I4 IP Interrupt Mask Register
+A.4.7 Force Bit IPINTR/STOP Destination Register (IPIDR) (R/W,DCLOC) OFFSET = 0018
+The CIBCA does not use this register.
+
+o
+
+1615
+
+31
+
+I '
+
+ALL ZERO'S
+
+(
+
+IPINTERRUPT DESTINATION
+, MKV86-2049
+
+Figure A-I5
+
+-
+
+Force Bit· IPINTR/STOP Destination Register
+
+()
+
+A.4.8 IP'Interrupt Source Register (lPNTRSRC) (WU:::,OCLOC) OFFSET = 001C
+The CIBCA does riot use this register.
+
+o
+
+31
+.. ALL 'ZERO'S
+
+IP INTERRUPTSOURCE .
+
+MKV86-2050
+
+Figure A-16
+
+IP Interrupt Source Register
+
+A.4.9 Starting Address Register
+The Starting Address Register is not used by t.he CIBCA.
+A.4.10 Ending Address Register
+The Ending Address Register is not used by the CIBCA.
+
+A-16
+
+(
+
+c
+
+A.4.11 BCI Control and Status Register (BCICSR) OFFSET = 0028
+The BCI Control and Status Register enables various functions between the BIIC chip and the user's port
+to occur. Figure A-17 illustrates the register format. The bit assignments are described in Table A-6.
+
+31
+ALL ZERO'S
+BURSTEN
+IPINfR
+MSEN
+BDCSTEN
+STOPEN
+RSVDEN
+IDENTEN
+INVALEN
+WINVALEN
+UCSREN
+BtCSREN
+INTREN
+IPINTREN
+PNXTEN
+RTOEV
+MKV86-2051
+
+Figure A-17 BCI Control and Status .Register
+
+(
+
+-
+
+Table A-6 Bel Control and Status Register Bit Definitions
+
+(
+
+Bit
+
+Description
+
+<31:18>
+
+All zeros.
+
+<17>
+
+BURST ENABLE - When set, this bi~ causes BI NO ARB L to be asserted continuously
+after the next successful ARB by this node, until the BURSTEN bit is reset or BCI MAB L
+is asserted. The assertion of BI MAB L does not reset the BURSTEN bit. It merely clears
+the burst mode state in the BIIC, which is holding aI NO ARB L. Unless a subsequent
+transaction clears this bit, the next successful ARB by this node will cause the BIIC to once
+again hold BI NO ARB L continuously. Only BI requests may be used in burst mode.
+Loopback requests must not be used. The CIBCA clears this bit. If this bit is set, the action
+of the CIBCA is undefined.
+
+<16>
+
+IP INTERRUPT/STOP FORCE (R/W, DCLOC) - When set, this bit causes the BIIC to
+arbitrate for the bus and transmit an IPINTR or STOP command. The command transmitted depends on the command stored in the Force Bit IPINn/STOP Command Register,
+using the Force ait IPINTRISTOP Destination Register for the destination field. The
+IPINTR/STOP Force Bit is reset by the BIIC following the transmission of an IPINTR
+transaction. If the transmission fails, the NICIPS (NO ACK or illegalCNF received for
+Force Bit INTR/STOP command) EV code is output and the NMR (NO ACK to Mul- .
+tiresponder Command Received) bit is set. The CIBCA clears this bit. If this bit is set, the
+action of the CIBCA is undefined.
+
+A-I7
+
+Table A-6 BCI Control and Status Register Bit Definitions (Cont)
+Bit
+
+Description
+
+<15>
+
+MULTICAST SPACE ENABLE (RjW, DCLOC) - The CIBCA clears this bit. If this bit
+is set, the action of the CIBCA is undefined.
+
+<14>
+
+BROADCAST ENABLE - The BI BROADCAST command directed at the CIBCA is
+NO ACKED. The CIBCA clears this bit. If this bit is set, the action of the CIBCA is
+undefined.
+
+<13>
+
+STOP ENABLE - When set, this bit causes the BIlC to assert SEL and the appropriate
+SC<2:0> code following the receipt of a STOP command directed at this node. The CIBCA
+sets this bit at the end of self-test and before the green light comes ON.
+
+<12>
+
+RESERVED ENABLE - When set, the BIlC asserts SEL and the appropriate SC<2:0>
+code following the receipt of a RESER VEO command code. The CIBCA clears this bit.
+The CIBCA NO ACKs RESERVED commands that are received even if the bit is set.
+
+<11>
+
+IDENT ENABLE - The CIBCA clears this bit. If this bit is set, the action of the CIBCA is
+undefined.
+
+<10>
+
+INVALIDATE ENABLE - The CIBCA clears this bit. The CIBCA NO ACKs INVALIDATE commands that are received. If this bit is set, the action of the CIBCA is undefined.
+
+<09>
+
+WRITE INVALIDATE ENABLE - The CIBCAclears this bit. If this bit is set, the action
+of the CIBCA is undefined.
+
+<08>
+
+USER INTERFACE CSR SPACE ENABLE - When set, this bit causes the BIle to
+assert SEL and the appropriate SC<2:0> code following the receipt of a READ or WRITE
+type command directed at this node's User CSR space. The CIBCA sets this bit at the end
+of a successful self-test just after the green light comes ON to allow access to the port's
+User CSR space.
+
+<07>
+
+BIlC CSR SPACE ENABLE - The CIBCA clears this bit.
+
+<06>
+
+INTERRUPT ENABLE - The CIBCA clears this bit. If this bit is set, the action of the
+CIBCA is undefined. The CIBCA returns NO ACKs to BI INTERRUPT commands.
+
+<05>
+
+IP INTERRUPT ENABLE...,. The CIBCA does not respond to IP INTR commands. If this
+bit is set, the action of the CIBCA is undefined.
+
+<04>
+
+PIPELINE NEXT ENABLE - The CIBCA clears this bit. If this bit is set, the action of
+the CIBCA is undefined.
+
+<03>
+
+RTO EV ENABLE - The CIBCA sets this bit at the end of a successful self-test, but before
+it clears the BROKE bit in the VAXBI Control and Status Register. If this bit is cleared,
+the action of the CIBCA is undefined.
+
+<02:00>
+
+Zero.
+
+A-lS
+
+c
+
+(
+
+(
+
+c
+
+(
+
+A.4.12 Write Status Register (WSTAT) OFFSET =002C
+The CIBCA does not use this register.
+
+o
+All ZERO'S
+
+GPR3
+,GPR2
+GPRJ
+G~RO
+MKV86-2052
+
+Figure A-18
+
+(
+
+Write Status Register
+
+A.4.13 User Interface Interrupt Control Register (UINTRCSR) OFFSET = 0040
+The User Interface Interrupt Control Register controls the operation of interrupts initiated by the user
+interface. Interrupts may be initiated by either the assertion of any of the Bel INT <7:4> L lines or by
+setting any of the force bits in this register. Figure A-19 illustrates the register format. The bit assignments
+are described in Table A-7.
+2
+
+(
+
+VECTOR
+
+INTR
+CMPlT
+
+<7:4>
+INTR
+SENT
+
+(
+
+<7:4>
+INTR
+FORCE
+
+<7:4>
+EXVEC
+MKV86-2053
+
+Figure A-19
+
+User Interface Interrupt Control Register
+
+(
+A-19
+
+Table A-7
+
+User Interface Interrupt Control Register Bit Definitions
+
+Bit
+
+Description
+
+<31:28>
+
+INTERRUPT ABORT <7:4> (WIC, DCLOC) -There are four interrupt abort bits
+corresponding to the four interrupt levels. An interrupt abort bit is set if an INTR command
+sent under the control of this register is aborted. INTRAB is a status bit set by the BIIC and
+can be reset only by the user interface. The bit has no effect on the ability of the BIIC to
+send or respond to further INTR or IDENT transactions.
+
+<27:24>
+
+INTERRUPT COMPLETE <7:4> (WlC, DCLOC) -There are four interrupt complete
+bits corresponding to the four interrupt levels. An interrupt complete bit is set when the
+vector for an interrupt has been successfully transmitted, or if an INTR command sent
+under the control of this register is aborted. Removal of the interrupt request clears the
+corresponding INTRC bit. While an INTR bit is set, no further interrupts at that level are
+generated by this register. Further, no IDENTS will. be responded to by this register when
+the INTRC bit is set at the IDENT level.
+
+<23:20>
+
+INTERRUPT SENT <7:4> (WIC, DCLOC, STOPC) ~There are four interrupt sent bits
+corresponding to the four interrupt levels. When asserted, an INTRSENT bit indicates that
+an INTR command for the corresponding level has been successfully transmitted. This bit is
+cleared during an IDENT command following the detection ofa level and master ID match.
+Clearing the bit allows the interrupt to be resent if this node loses the IDENT arbitration, or
+if the node wins but the vector· transmission fails. Deassertion of an interrupt request causes
+the appropriate INTR SENT bit to be cleared.
+It is not necessary for the INTR SENT bit at a given level to be set in order for the BIIC to
+respond to an IDENT at that level. All that is required is that the interrupt request be
+posted at the IDENT level.
+
+<19:16>
+
+(
+
+(\
+
+INTERRUPT FORCE <7:4> (R/W, DCLOC, STOPC) - There are four FORCE bits
+corresponding to the four interrupt levels .. Setting a FORCE bit is equivalent to asserting
+the corresponding BCI INT<7:4> L input.
+When multiple interrupt requests are asserted simultaneously, the BIIC transmits INTR
+commands for the highest priority requests first. Similarly, when an IDENT command
+solicits more than one level, the BIIC responds with the highest pending level.
+CIBCA diagnostics may use the FORCE bits to cause the CIBCA to generate interrupt
+commands onto the VAXBI.
+
+<15>
+
+EXTERNAL VECTOR (R/W, DCLOC) - The CIBCA does not support the external
+vector mode. If the external vector bit is set, the action of the CIBCA is undefined.
+
+<14>
+
+Zero..
+
+<13:02>
+
+VECTOR (R/W, DCLOC, [VMSL]) - This .field contains the vector used during user
+interface interrupt sequences (unless the external vector bit is set). The vector is transmitted
+when this node wins an IDENT .ARB that matches the conditions in the User Interface
+Interrupt Control Register.
+
+(
+
+The vector must be loaded by software prior to enabling interrupts. The interrupt level
+utilized by the CIBCA is Level 4.
+.
+<01:00>
+
+()
+
+Zero. ,
+
+A-20
+
+(
+
+A.4.14 Port Queue Block Base Register (PQBBR) (R/W,DCLOC,(SC]) OFFSET = OOFO
+The Port Queue Block Base Register contains the physical address of the base for the port queue block in
+bits <28:09>. All other bits must be zero.
+The PQBBR is READ/WRITE by the port driver and can be written only when the port is in the disabled
+or disabled/maintenance state. Its value before being written is unpredictable. Figure A-20 illustrates the
+register format.
+31
+
+I MBZ I
+
+o
+
+9
+
+28
+POB BASE <28:09>
+
+MBZ
+MKV86-2054
+
+Figure A-20
+
+(
+
+Port Queue Block Base Register
+
+A.4.1S Port Failing Address Register (PFAR) (R/W,DCLOC,[SC]) OFFSET = OOF4
+For DSE interrupts the PF AR contains the virtual address or structure. For MSE interrupts and buffer
+memory system errors, the PFAR contains a physical address.
+The PF AR is READ ONLY by the port driver and valid after a DSE or MSE interrupt, or after a
+response with buffer memory system error status. Figure A-21 illustrates the register format.
+
+(
+
+o
+
+31
+FAILING ADDRESS
+
+MKV86-2055
+
+Figure A-21
+
+Port Failing Address Register
+
+(
+
+(
+A-21
+
+A.4.16 Port Parameter Register (PPR) (R/W,DCLOC,(SC]) OFFSET = 00F8
+The Port Parameter Register contains· port implementation parameters and the port number. The PPR is
+set up by microcode during the port initialization process. It is valid in any state except the uninitialized
+state. The PPR is READ ONLY. Writing to this register destroys the port state with unpredictable
+results. Figure A-22 illustrates the register format. The bit assignments are described in Table A-8.
+
+CSZ2
+CSZ1
+CSZO
+
+(
+.
+
+DARB
+XHDR
+
+SLOT
+SLOT
+SLOT
+PN07
+PN06
+PN05
+PN04
+PN03
+PN02
+
+L12
+L11
+L10
+L09
+
+Loa
+L07
+L06
+
+L05
+L04
+
+(
+
+PN01
+
+L03
+
+PNOO
+
+L02
+L01
+
+(
+
+LOO
+MKV86-2056
+
+Figure A-22
+
+Port Parameter Register
+
+(
+
+A-22
+
+Table A-8 Port Parameter Register Bit Definitions
+Bit
+
+Description
+
+<31:29>
+
+CLUSTER SIZE <02:00> - This field indicates the maximum number of nodes allowed
+on the CI as follows:
+
+02
+
+01
+
+00
+
+Cluster Size
+(decimal)
+
+0
+0
+0
+0
+
+0
+0
+1
+1
+X
+
+0
+1
+0
+1
+X
+
+16 (Max)
+32 (Max)
+64 (Max)
+128 (Max)
+Reserved
+
+CSZ
+
+1
+
+(
+
+(
+
+Range
+(decimal)
+0-15
+0-31
+0-63
+0-127
+
+<28:16>
+
+LENGTH <12:00> - This field indicates the size of the internal buffers available for
+message and data·transfers. 4 Kbyte buffers are utilized, therefore, this field is preset to .
+FF8 (hex) ot [4088 (dec)].
+.
+
+<15:13>
+
+Reserved and read as zero.
+
+<12>
+
+DISABLE ARBITRAnON - When this bit is set, defeats the normal arbitration
+sequence and allows the LINK to transmit after waiting only one basic quiet slot (Delta
+time).
+
+<11>
+
+EXTENDED HEADER - When this bit is set,allows the LINK to extend the number
+of bit synchronous characters in the header.
+
+<10:08>
+
+ALTER DELTA TIME <01:00> - These three bits force the LINK to a specific quiet
+slot Delta time as follows:
+
+ADT<2> ADT<l> ADT<O>
+
+o
+o
+o
+o
+
+(
+
+1
+1
+1
+
+1
+
+<07:00>
+
+o
+
+o
+1
+1
+
+o
+o
+1
+1
+
+QUIET SLOT COUNT (in decimal)
+
+o
+
+7
+
+1
+
+10
+14
+16
+21
+25
+32
+Illegal
+
+o
+, 1
+
+o
+1
+
+o
+1
+
+PORT NUMBER <07:00> - This field indicates the CI node number of this port.
+
+(
+A-23
+
+A.4.17 Port Error Status Register (PESR) (RjW,DCLOC,[SC]) OFFSET = OOFC
+The PESR indicates the type of error which resulted in a data structure error (PSR-DSE) interrupt.
+PESR is READ ONLY by the port driver and valid after a Port Status Register DSE interrupt. Figure
+A-23 illustrates the register format.
+
+( .
+
+313029282726252423222120191817161514131211109 876 5 4 3 2 10
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+II
+
+J
+
+EC31
+EC30EC29EC28EC27EC26EC25EC24EC23EC22. EC21 EC20EC19EC18EC17EC16EC15EC14EC13I
+EC12ECllEC10EC09EC08EC07EC06EC05EC04EC03EC02EC01ECOOMKV86-2057
+
+Figure A-23
+
+Port Error Status Register
+
+A-24
+
+(
+
+(
+
+(
+
+(
+
+A.4.1S Port Status Register (PSR) OFFSET = 1000
+The PSR returns status to the port driver after an interrupt. When an interrupt is requested by the port,
+these bits .are fixed and are not changed until the port driver releases the register by writing the PSRCR
+witha "1".
+.
+ThePSRis READ ONLY by the port driver and is valid only after an interrupt and before writing the
+PSRCR with a "I n. A WRITE operation to the PSR can cause false interrupt indications to the port
+driver. Figure A-24 illustrates the register format. The bit assignments are described in Table A-9.
+
+31
+MUST BE ZERO
+
+NRSPE
+
+UNIN
+MIF
+MTE
+MiSe
+SE/ME
+MSE
+DSE.
+Pie
+
+(
+
+poe
+
+(
+
+MFQE
+RCA
+MKV86-2058
+
+Figure A-24
+
+l
+
+Port Status Register
+
+Table A-9
+
+Port Status Register Bit Definitions
+
+Bit
+
+Description
+
+<31:16>
+
+.Must be zero.
+
+<15>
+
+NO RESPONSE ERROR (DCLOC,·STAC, RO) - When this bit is set, indicates that one
+or more of the following in the PSR is set: UNIN, MTE, MISC, SE, MSE, DSE, PIC,
+PDC, MFQE.
+
+<14:11>
+
+Reserved arid read as zero.
+
+<10>
+
+UNINITIALIZED (DCLOC, RO, [STAS]) - When this bit is set, the port is in the
+uninitialized state. The port does not respond to CI traffic. MTE also sets this bit. The
+uninitialized state is exited by writing a "1" in the PICR or by a boot timeout.
+
+<09>
+
+MAINTENANCE INTERRUPT FLAG (DCLOC, RE; [STAC]) - When MIF=I, an
+interrupt-causing condition has occurred. in the port. MIF is used with MIE to allow a
+diagnostic program to operate the port with interrupts disabled. MIF indicates to the
+program that the PSR is valid. Writing this bit has no effect.
+
+A-2S
+
+Table A-9
+
+Port Status Register Bit Definitions (Cont)
+
+Bit
+
+Description
+
+<08>
+
+MAINTENANCE ERROR {DCLOC, STAC, RO) - When this bit is set, the port.has
+detected an internal hardware failure. The exact error can be determined by. reading the
+PMCSR. When MTE is set, the port enters the uninitialized state. The microcode is halted
+and the port is no longer functional (except for BI slave transactions). An interrupt is
+generated and hardware error flags remain valid.
+
+c
+
+MTE can beset as a result of any parity error flags set in the PMCSR.
+An MTE can occur at any time. If MTE occurs after the port has interrupted from another
+flag, a new interrupt is generated by the port after the PSRCR is written for the previous
+interrupt. After the MTE is serviced, writing the PSRCR clears the interrupt but not the
+error flags that caused MTE. When this bit sets, the NRSPE bit also sets.
+<07>
+
+MISCELLANEOUS ERROR DETECTED (DCLOC, STAC, RO) - When this bit is set,
+informs the port driver that the microcode haS detected one of the miscellaneous errors and
+is about to enter the disabled or disabled/maintenance state. An interrupt is generated.
+When this bit sets, the PSR-NRSPE bit also sets. Additional information is available in
+the PESR.
+
+<06>
+
+SANITY TIMER EXPIRATION· (DCLOC, STAC, RO) .... When this bit is set, the
+maintenance sanity timer or boot timer has expired and the port has entered the uninitialized/maintenance state. When this bit sets, the PSR-NRSPEbit also setS. This bit is also
+referred to as the ME bit.
+
+<05>
+
+~EMORYSYSTEM ERROR (DCLOC, STAC, RO) -This bit sets. whenever one of the
+hardware error bits in the Bus Error Register is set. When this bit sets, the NRSPE bit also
+sets. The port is in the disabled or disabled/maintenance state when MSE is set.
+
+<04>
+
+DATA STRUCTURE ERROR (DCLOC, STAC, RO) - When this bit is set, the port has
+encountered an error in a port data structure (that is; queue entry, PQB, BDT, page table,
+values out of range, or MBZ bits that are not. zero). The port is in the disabled or
+disabled/maintenance state. When this bit sets, the NRSPE bit also sets.
+
+<03>
+
+PORT INITIALIZAnON COMPLETE (DCLOC, STAC, RO) - When this bit is set,the
+port has completed internal initialization. The portis in the disabled or disabled/maintenance state. The local store, virtual circuit descriptor table, and the port's
+internal data structures are initialized. When this bit sets, the NRSPE bit also sets. .
+
+<02>
+
+PORT DISABLE COMPLETE (DCLOC, STAC, RO) - When this bit is set, the port is
+disabled. It ceases processing the command queues and does not respond to incoming CI
+transmissions, except maintenance class, if enabled. The port is in the disabled or disabled/maintenance state. When this bit sets, the NRSPE bit also sets.
+
+<01>
+
+MESSAGE FREE QUEUE.EMPTY (DCLQC, STAC, RQ) - When this bit is set, the
+port attempted to remove an entry from the message free q\leueand found it empty. Port
+processing of commands continues and, therefore, the message free queue may not be
+empty.at the time the interrupt service·routine gets controL An interrupt is posted. When
+this bit sets, the NR8PE bit also sets.
+.
+
+<00>
+
+RESPONSE QUEUE A VAILABLE (DCLOC, STAC, RO) - When this bit is set, the port
+has inserted an entry on an empty response queue. An interrupt is posted.
+
+A-26
+
+(
+
+()
+
+c
+
+(
+
+A.4.19 Port Maintenance Control/Status Register (PMCSR) OFFSET = 1004
+Figure A-25 illustrates the register format. The bit assignments. are described in Table A·IO.
+
+DON'T CARE
+
+BCIPE
+CSPEIBPE
+XMPE
+CPEMBIE
+IIPE
+BTO
+HALT
+
+(
+
+MIE
+WP
+MTD
+START
+MKV86·2059
+
+. Figure A-25
+
+(
+
+Port Maintenance Control/Status Register
+
+Table A-I0 Port Maintenance Control/Status Register Bit Definitions
+Bit
+
+Description
+
+<31:16>
+
+Don't care.
+
+<15>
+
+BCI PARITY ERROR (DCLOC, STAC, RO) - This bit is set when a VAXBI or a BCI
+parity error occurs during a master transaction initiated by the CIBCA. When this bit is set,
+the Port Status Register MTEbit also sets.
+
+<14>
+
+CONTROL STORE' PARITY ERROR (DCLOC, STAC, RO) - This bit sets when a
+parity error is detected in the control store RAM. CSPE can only be set when the
+microcode is executing. CSPE is inhibited from setting when the control store is READ in
+the uninitialized state (that is, a valid console or macrocode access). The MTE bit in the
+Port Status Register is set when this bit is set.
+
+<13>
+
+INTERNAL BUS PARITY ERROR (DCLOC, STAC, RO) - This bit sets when a parity
+error. is detected on the internal bus on unsolicited WRITEs to an IB destination (including
+control store or on READs when the local store or VCDT is the IB source). The READs
+apply to both a microcode specified READ as well as to an unsolicited READ. The MTE
+bit in the Port Status Register is set when this bit is set.
+
+<12>
+
+TRANSMIT BUFFER PARITY ERROR (DCLOC,STAC, RO) -When this bit is set,
+indicates that a parity error was detected while the link was unloading a transmit buffer.
+The current CI transmission is aborted. The circuit that detects XMPE is located on the link
+module. The MTE bit in the Port Status Register is set when this bit is set.
+
+(
+
+A·27
+
+TableA-lO Port Maintenance Control/Status Register Bit Definitions (Cont)
+Bit
+
+Description
+
+<11>
+
+CILP PARITY ERROR (DCLOC, STAC, RO) - This bit is set when a parity error is
+detected on the CILP bus or when a parity mismatch occurs on the IB data when the source
+is the CILP bus. A CPE results in the setting of the PSR-MTE via microcode. The
+assertion of the PSR-MTE via micr~ode allows the relevant status to be saved.
+
+<10>
+
+MAP BCI/BI ERROR (DCLOC, STAC, RO) - This bit is set when the BIIC EV error
+code is detected while the CIBCA is doing a MAP transaction. When this bit is set, the Port
+Status Register MTE bit also sets.
+
+<09>
+
+II PARITY ERROR (DCLOC, STAC, RO) - This bit is set when a parity error is detected
+on a READ over the II bus. When this bit is set, the Port Status Register MTE bit also sets.
+
+<08>
+
+BI BUS TIMEOUT (DCLOC, STAC, RO) - This bit is set when BTO L is asserted. It can
+be used by the microcode to recover from a bus timeout.
+
+<07>
+
+HALT SEQUENCER (R/W, DCLOC, STOPS, STAC) - When this bit is set, the
+sequencer halts which allows the loading of the controistore RAM. In the case of the STOP
+command, HALT prevents the port from initiating any BI traffic. When this bit is cleared,
+the sequencer continues unless a power-up sequence is in progress. If .HALT is set as a
+consequence of the BI STOP command,- the result of a continuation is unpredictable. The
+actual loading sequence should be:
+a.
+b.
+c.
+
+Set the HALT bit
+Load the microcode
+WRITE the START bit, which causes the microprocessor to start running.
+
+<06>
+
+Reserved and ,read as zero.
+
+<05>
+
+MAINTENANCE INTERRUPT ENABLE (R/W, DCLOC, STAC) - When this bit is
+set, enables interrupts.
+.
+
+<04>
+
+WRONG PARITY (R/W, DC LOC, STAC) - When this bit is set, the parity
+. checker/generator on the internal bus of the port controller checks/generates even rather
+than odd parity. When this bit is set, the Port Status Register MTE does not halt the
+microsequencer.
+
+<03:02>
+
+Reserved and read as zero.
+
+<01>
+
+MAINTENANCE TIMER DISABLE (R/W, DCLOC, STAC) - When MTD=I, the boot
+and maintenance sanity timers are disabled and cannot cause an interrupt .. When MTD=O,
+the timers are enabled and the PMTCR must be periodically written by the port driver to
+prevent the port from entering the uninitialized/maintenance state and generating an SE
+interrupt.
+
+<00>
+
+START (SC) - When this bit is set, an initialize signal is generated that clears all port errors
+except for the error bits internat'in theCIBCA. This leaves the port in the uninitialized
+state. START is WRITE ONLY and cleared on power-up and at the end of the clear pulse
+generated by setting START. START always reads as "0" and writing a "0" has no effect.
+
+A-28
+
+(
+
+(
+
+()
+
+(
+
+(!
+
+A.4.20 Maintenance Address Register (MADR) OFFSET = 1008
+The Maintenance Address Register is utilized for reading/writing the control store or the EEPROM. To
+READ or WRITE a particular location in either the control store or the EEPROM, the MADR has to be
+loaded with that particular location.
+The control store is organized as 4K by 48 bits when used by the port sequencer. When the control store is
+accessed from the BI, it is organized as 12K by 16 bits. When accessing the EEPROM from the BI, the
+EEPROM is organized as 8K by 8 bits.
+The MADR is WRITE ONLY when the port is in the uninitialized state and the MADR is not cleared by
+START.
+The MADR is incremented automatically at the end of a MDATR WRITE but not at the end of a
+MDATR READ.
+
+(
+
+At the end of a WRITE to the control store, the MADR increments to point to the next 16-bit section .
+. This means that MADR address bits <12:00> are incremented only at the end of a WRITE to control
+store bits <47:32> and that MADR address bits <AI5:AI4> are incremented at the end of each WRITE
+to a control store section. A section of the control store can be either bits <47:32>, <31:16>, or <15:00>.
+At the end of a WRITE to the EEPROM, the MADR bits <13:00> are incremented, however, MADR
+bits < 15: 14> remain unchanged.
+The incrementing of the MADR at the end of each WRITE to either the control store or to the EEPROM,
+. allows for sequential WRITEs to the MDATR without having to update the MADR. The MADR is not
+incremented at the end of a READ of either the control store or the EEPROM.
+
+(
+
+When the port is not in the uninitialized state, a READ returns undefined data and a WRITE has no
+effect. Figure A-26 illustrates the register format. The bit assignments are described in Table A-II. Figure
+A-27 is a map of the control strore.
+31
+DON'T CARE
+
+.A15
+A14
+A13
+A12
+All
+Al0
+A09
+A08
+A07
+A06
+A05
+A04
+A03
+A02
+
+c
+
+AOl
+AOO
+MKV86-2060
+
+c
+
+Figure A-26
+
+Maintenance Address Register
+
+A-29
+
+(
+
+Table A-II
+Bit
+
+Maintenance Address Register Bit Definitions
+.
+.
+.
+Description
+
+<31:16>
+
+Don't care.
+
+<15:14>
+
+This field selects bits of control store or EEPROM as follows:
+AIS
+
+Al4
+
+Selects Bits
+
+o
+o
+
+o
+
+<15:00> of the control store
+<31: 16> of the control store
+<47:32> of the control store
+<07:00> of the EEPROM
+
+1
+1
+
+1
+
+o
+1
+
+<13>
+
+Reserved.
+
+<12:00>
+
+The meaning of these bits depends on the value of address bits <AI5:AI4> as follows:
+With address bits <A15:AI4> equal to 00; 01, or 10; and <AI2> equal to zero:
+All
+
+AIO
+
+Bank Selected
+
+o
+o
+
+0
+
+0
+
+1
+
+1
+
+I
+
+0
+
+2
+
+1
+
+r
+
+3
+
+c
+(l
+
+Address Range
+000-3FF
+400-7FF
+800-BFF
+COO-FFF
+
+<A09:AOO> select the word within the 1K bank.
+With address bits <AI5:AI4> equal to 11, <A12:AOO> select the location (byte) within
+the 8K EEPROM.
+
+A-30
+
+(
+
+(
+A<15:14>= --t--~----+I-----+-------t
+
+V
+V--=11
+
+V
+
+V
+
+v
+
+=10
+
+=01
+
+=00
+
+A<12:00>~
+
+07
+
+•
+
+•
+
+00
+
+1 4 7 . . . . 32 31 • • • •
+
+16 15 • • • •
+
+00
+
+V
+
+0000
+
+•
+03FF
+
+(
+
+0400
+
+•
+07FF
+0800
+
+•
+
+OBFF
+OCOO,
+•
+OFFF
+1000
+
+(
+
+•
+
+•
+
+•
+•
+•
+
+•
+•
+
+(
+
+•
+•
+
+•
+
+1 FFF
+EEPROM MAP
+MKV86-2061
+
+Figure A-27 Control Store Map
+
+A-31
+
+A.4.21 Maintenance Data Register (MDATR) (R/W) OFFSET = lOOe
+When writing the Maintenance Data Register, the data is written into the address specified by the MADR
+(which can be a location in the control store or a location in the EEPROM). The upper 16 bits <31: 16> of
+the MDATR must be zero. At the end of the WRITE, the MADR is incremented to point to the next
+section/location.
+
+(
+
+When reading the MDATR, the data is READ from the address specified by the MADR (which can be a
+location in the control store or a location in the EEPROM). The upper 16 bits are "don't care". At the end
+of the READ, the MADR is not incremented.
+The MDATRis only valid when the port is in the uninitialized state with HALT in the PMCSR set. When
+the port is not in the uninitialized state, a READ returns undefined data and a WRITE has no effect.
+Figure A-28 illustrates the register format.
+
+31
+
+(
+
+MUST BE ZERO
+
+015
+014
+013
+012
+011
+010
+009
+008
+007
+006
+005
+004
+003
+002
+001
+000
+MKV86-2062
+
+Figure A-28
+
+Maintenance Data Register
+
+A-32
+
+(
+
+(
+
+(
+
+A.4.22 Port Command Queue 0 Control Register (PCQOCR) OFFSET = 1010
+When the port driver inserts an entry in an empty Command Queue 0, the port driver WRITEs a "1" in
+the PCQOCR to initiate port processing of the command queue. ThePCQOCR is ignored if the P9rt is in
+the uninitialized,uninitialized/maintenance, disabled, or disabled/maintenance state.
+The PCQOCR is WRITE ONLY. Reading this register returns undefined data. Writing a "0" has no
+effect. Figure A-29 illustrates the register forma,t. .
+31
+
+I
+
+1 0
+
+1615
+
+DON'T CARE
+
+I
+
+MUST BE ZERO
+
+II
+caoJ
+MKV86·2063
+
+(
+
+Figure A-29
+
+Port Command Queue 0 Control Register
+
+A.4.23 Port Command Queuel Control Register (PCQ1CR) OFFSET = 1014
+When the port driver inserts an entry in an empty Command Queue 1, the port driver WRITEs a "1" in
+the PCQ 1CR to initiate port processing of the command queue. The PCQ 1CR is ignored if the port is in
+the uninitialized, uninitialized/maintenance, disabled, or disabled/maintenance state. . .
+.
+
+(
+
+The PCQICRis WRITE ONLY. Reading this register returns undefined data. Writing a "0" has no
+effect. Figure A-30 illustrates the register format.
+
+31
+
+1615
+
+DON'T CARE
+
+. MUST BE ZERO
+
+(
+
+MKV86-2064
+
+Figure A-30
+
+Port Command Queue 1 Control Register
+
+l'
+A-33
+
+A.4.14 Port Command Queue 1 Control Register (PCQ1CR) OFFSET = 1018
+When the port driver inserts an entry in an empty Command Queue 2, the port· driver WRITEs a "I" in
+the PCQ2CR to initiate port processing of the command queue. The PCQ2CR is ignored if the port is in
+theuninitialized, uninitialized/maintenance, disabled, or disabled/maintenance state.
+
+.,
+The PCQ2CR is WRITE ONLY. Reading this register returns undefined data. Writing a "0" has rio
+effect. Figure A-31 illustrates the register format.
+
+... 1
+1 0
+
+MUST BE ZERO
+
+DON'T CARE
+
+Figure A-31
+
+1
+
+(
+
+Port Command Queue 2 Control Register
+
+A.4.1S Port Command Queue 3 Control Register (PCQ3CR) OFFSET = 101C
+When the pert driver inserts an entry in an empty Command Queue 3, the port driver WRITEs a "1" in
+the· PCQ3CR to initiate port processing of the command queue. The PCQ3CR is ignored if the port is in
+the uninitialized, uninitialized/maintenance, disabled,· or disabled/maintenance ·state.
+The PCQ3CR is WRITE ONLY. R~ding this register returns undefined .data. Wnting a "0" has no
+effect. Figure A-32 illustrates the register format.
+.
+.
+.31
+
+1 0
+
+1615
+DON'T CARE
+
+MUSTBE ZERO
+
+CQ3C~11
+MKV86·2066
+
+Figure A-32
+
+(1
+
+(
+
+Port Command Queue 3 Control· Register
+
+(
+A-34
+
+A.4.26 Port Status Release Control Register (PSRCR) (SC,VMSL) OFFSET == 1020
+After the port driver has received an interrupt and READ. the PSR, it returns the PSR to the port by
+writing a "1" in the PSRCR. The PSR is invlaid until the next interrupt is received from the port. The
+PSRCR is ignored if the port is in the uninitialized, uninitialized/maintenance, disabled, or disabled/maintenance s t a t e . ·
+.
+The PSRCR is WRITE ONLY. Reading this register returns undefined data. Writing a "0" into this
+register has no. effect. Figure A-33 illustrates the register format.
+31 .
+
+1 0
+
+1615
+MUST BE ZERO
+
+DON'T CARE
+
+II
+PSRCJ
+MKV86-2067
+
+(
+
+(
+
+Figure A-33
+
+Port Status Release Control Register
+
+A.4~27 Port Enable Control Register (}lECR) (SC,VMSL) OFFSET =.1024
+The port driver enables the port by writing a "1" in the PECR. The PECR is WRITE ONLY and the
+WRITE is ignored if the port is in the uninitialized,uninitialized/maintenance, enabled, or enabled/maintenance state. Reading the-PECR returns undefined data. Writing a "0" into this register has no
+effect. Figure A-34 illustrates the register format.
+
+31
+
+I
+
+1 0
+
+1615
+DON'T CARE
+
+MUST BE ZERO
+
+(
+
+PEc~1
+MKV86-2068
+
+Figure A~34
+
+Port Enable Control Register
+
+l
+A-3S
+
+A.4.28 Port Disable Control Register (PDCR) (SC, VMSL) OFFSET = t 028
+The port driver enables the port by writing" 1" in the PDCR. When the port is disabled, it requests an
+interrupt with the PDC bit in the PSR set.
+
+(
+
+The PDCR is WRITE ONLY and is ignored if the port is in the uninitialized, uninitialized/maintenance,
+disabled, or disabled/maintenance state. Reading the PDCR returns undefined data. Writing a "0" into
+this register has no effect. Figure A-35 illustrates the register format.
+1615
+
+31
+
+1 0
+
+II
+
+MUST BE ZERO
+
+DON'T CARE
+
+poe]
+
+MKV86-2069
+
+Figure A-35
+
+(
+
+Port Disable Control Register
+
+A.4.29 Port Initialize Control Register (PICR) (SC,VMSL) OFFSET = t02C
+The port driver initializes the port by writing a "1 "in the PICR. When the initialization is complete, the
+port sets the PIC bit in the PSR and requests an interrupt. The port enters the disabled, state.
+The PICRis WRITE ONLY and is ignored if the port is in the disabled or disabled/maintenance state. If
+the PICR is written with a "1" while the port is in the enabled or enabled/maintenance state, the port will
+go to the disabled or disabled/maintenance state with loss of processing state. Reading this register returns
+undefined data. Writing a "0" into this register has no effect. Figure A-36 illustrates the register format.
+1615
+
+31
+DON'T CARE
+
+'
+
+1 0
+MUST BE ZERO
+
+PICR
+
+~I
+
+MKV86-2070
+
+Figure A-36
+
+C'
+
+Port Initialize Control Register
+
+(
+
+(
+
+A.4.30Port' Datagram Fr~ Queue, Control Register (PDFQCR) (SC,VMSL) OFFSET = 1030
+The PDFQCR is written with a" 1" by the POit drive,r when the datagram free queue is found to be empty
+at the time of a datagram free queue entry insertion..
+The PDFQCR is WRITE ONLY and is ignored if the port is in the un initialized, uninitialized/maintenance, disabled, or disabled/maintenance state. Writing a "0" into this register has no effect
+Figure A-37 illustrates the register format
+
+1615
+
+31
+DON'T CARE
+
+1 0
+MUST BE ZERO
+
+II
+
+MKV86·2071
+
+(
+
+(
+
+Figure A-37 'Port Datagram Free Queue Control Register
+
+A.4.31 Port Message Free Queue Control Register'(PMFQCRl (SC,VMSL) OFFSET,= 1034
+The PMFQCR is written with a "1" by the port driver when the message free queue is found to be empty
+at the_time of a free queue 1 entry insertion. If the message free queue is exhausted and the port has posted
+an MFQE interrupt, the pon will wait until the PMFQCR has been written before it removes arree queue
+entry.
+The: PMFQCR is WRITE ONLY and is ignored if the port is in the uninitialized, uninitialized/maintenance, disabled, or disabled/maintenance state. Writing a "0" into this register has no effect
+Figure A-38 illustrates the register format:
+1615
+
+31
+
+c
+
+DON'T CARE
+
+10
+MUST BE ZERO
+
+II
+MKV86·2072
+
+Figure A-38
+
+Port Message Free Queue Control Register
+
+A-37
+
+A.4.32 Port Maintenance Timer Control Register (PMTCR) (SC,VMSL) OFFSET = 0038
+The PMTCR allows the macrocode to control the expiration times of the boot ·and sanity timers. The
+timers are reset to their initial values when a "1" is written into the PMTCR. The PMTCR is WRITE
+ONLY. Reading this register returns undefined data. Writing a "0" into this register has no effect. Figure
+A-39 illustrates the register format.
+
+1615
+
+31
+DON'T CARE
+
+(
+
+1 0
+MUST BE ZERO
+
+II
+
+MTCJ
+MKV86-2073
+
+Figure A-39
+
+Port Maintenance Timer Control Register
+
+A.4.33 Sanity Timer
+The sanity timer is implemented in microcode by branching on a hardware time base. It is reset when the
+PMTCR is written with a "1". If the macrocode fails to WRITE a "1" in the PMTCR within 100 seconds,
+the port will post an interrupt and enter the uninitialized/maintenance state with SE=l in the Port Status
+Register. The sanity.timeris disabled if MTD=1 in the PMCSR.
+
+(
+.
+
+A.4.34 Boot Timer· '
+The delay time is selected by backplane setup.
+If START is set and the PMCTR is written with a "1", the uninitialized state will be exited after the
+preset delay unless the time was setfor "0" seconds. If the jumpers were.set for "0" delay, the port will
+wait 50 .seconds before exiting theuninitialized state. If MTE= 1 or MTD= 1 the microcode, will not start.
+
+(
+
+After the boot timer expires, the uninitialized, bit in the PSR is cleared. The port then postsan interrupt
+and enters the uninitialized/mairttenance state with SE=1 in the PSR. The expiration time can be
+extended indefinitely by periodically writing a "1" in the PMTCR. The boot timer is disabled if MTD=l
+in the PMCSR or the port entered theuninitialized state because MTE=l in the Port Status Register.
+Port Maintenance Timer 'Expiration Control Register (PMTECR) (SC,VMSL) OFFSET =
+t03C
+The port driver forces a maintenance timer expiration interrupt by writing the PMTECR. This register
+may be written only when the port is in the enabled, enabled/maintenance, disabled, or disabled/maintenance state and only while the maintenance timer is not disabled. Figure A-40 illustrates the
+register format.
+A.4.35
+
+o
+
+31
+MUST BE ZERO
+
+MKV87-1054
+
+Figure A-40
+
+Port Maintenance Timer Expiration Control Register
+A-38
+
+c".
+
+Digital Equipment Corporation • Bedford, MA 01730
+
+

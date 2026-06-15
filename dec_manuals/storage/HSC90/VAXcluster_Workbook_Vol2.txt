@@ -1,0 +1,9820 @@
+Educational Services
+
+EY·9222E·SB-OOO 1
+
+VAXcluster Maintenance
+Student Workbook
+Volume 2
+
+The information in this document is subjcct to change without noticc and should
+not be construed as a commitment by Digital Equipment Corporation. Digital
+
+Equipment Corporation assumes no responsibility for any errors that may appear
+in this document.
+The softW2te described in this document is furnished under a license and may be
+used or copied only in accordancc with the terms of such license.
+No responsibility is assumcd for the usc or reliability of software on eqUipment
+that is not supplicd by Digital Equipment Corporation or itS affiliatcd companies.
+
+Copyright © 1988 by Digital Equipment Corporation
+'\
+
+All RightS Reserved.
+Printed in the U.S.A.
+
+The following are trademarks of Digital EqUipment Corporation:
+CI
+DEC
+DECnet
+DECsystcm-t 0
+DECSYSTEM· 20
+HSC
+
+)-11
+
+(.-\5
+
+RSX
+
+LAI2/50/70
+~lASSBt.:S
+
+POP
+POT
+
+RSTS
+
+R..X
+UNIBUS
+VAX
+VAXcluster
+VAXsim
+VMS
+
+~DmaDma
+
+CONTENTS
+Volume 2
+
+................................................
+
+1-3
+Introduction to the HSC
+HSC50no Overview .................................. ,. .............. . 1.. 5
+HSC50nO Differences ..... '........................................... 1-9
+HSC50no Operator Control and Indicators ......................... . 1.. 11
+Operator Control Panel ............................................ . 1.. 12
+Module Layout Summary ........................................... . 1.. 18
+Host Interface ................................................... . 1-18
+Port Processor Module .......................................... ". 1-18
+Port Buffer Module .............................................. . 1-18
+Port Link Module ................................... '.............~ 1.. 18
+Disk'Data Channel Module ......................................... 1.. 18
+Tape Data Channel Module ................••..............•....... 1-19
+Memory Module ...................•......•....................... 1-19
+I/O Control Processor Module ...................................... 1.. 19
+Power Distribution in the HSe ............ ~ . . . . . . . . . . . . . . . . . . . . . . . .. 1-23
+HSC Module Descri peon ............................................
+2.. 3
+Input/Output Control Processor (HSC50) P.ioc LOI05 ................ 2.. 5
+LED Indicators on P .ioc ......................
+2.. 8
+Detailed Block of P.ioc (HSC50) ..........
+2.. 9
+Input/Output Control Processor (HSC70) P.ioj LOllI ................ 2-12
+LED Indicators onP.ioj ........................................... 2.. 13
+Detailed Block of P.ioj (HSC70) .............................
+2-16
+Memory Module (HSC50) M.stel LOI06 ....... 0..................... 2.. 18
+LED Indicators on M.std .............
+2.. 19
+Detailed Block of M.std (HSC50) ................
+~
+2-21
+Memory Module (HSC70) M.std2 L0117 .......•......
+2-22
+LED ~dicators on M.std2 .................•.•.•................... 2-23
+Details of M.std2 (HSC70) ............................
+2-24
+Disk Data Channel K.sdi L0108-YA ............................... 2-26
+LED Indicators on K.sdi ....
+2-27
+Detailed Block of K.sdi ..............
+2-30
+Port Processor Module K.pli LOI07 ................................ 2-32
+LED Indicators on K. pli ........................................... 2..33
+Detailed Block of K.pli ..............
+2-36
+Port Buffer Module PILA LOI09 ................................... 2..38
+LED Indicators on PILA ..................................
+2-39
+••
+
+0
+
+•
+
+•
+
+•
+
+•
+
+0
+
+iii
+
+•
+
+••
+
+0
+
+0
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+••
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+••
+
+0
+
+•
+
+•
+
+•
+
+•
+
+•
+
+••
+
+• • • • • • • • • • • • • • • • • • • • '.
+
+0
+
+•
+
+•
+
+•
+
+•
+
+••
+
+•••••••
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+0
+
+0
+
+•
+
+0
+
+0
+
+0
+
+0
+
+••••
+
+0
+
+•
+
+"
+
+•
+
+•
+
+••
+
+0
+
+••
+
+0
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+••
+
+0
+
+•
+
+0
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+••
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+••
+
+0
+
+•••
+
+:
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+••
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+••
+
+0
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+••
+
+•
+
+•
+
+Detailed Block of PILA .............................................
+Port Link Module llJ LOI00
+LED Indicators on ILl .............................................
+Port Link Module Block ............................................
+• • • • • • • • • • • • • e _ e. • • • • • • • • • • • • • • • • • • • • • •
+
+2·42
+2-44
+2·45
+2-47
+
+3-3
+HSC System Initializa.tion ....
+Booting an HSC ........•...........•...••.•.••.......• · · · · · · · · · · . · · · . 3-5
+Detail of HSCSO Boot (ROM Portion) ................................ 3-7
+Detail of HSCSO Boot (System Tape Portion) .•.••.•.................. 3-11
+Detail of HSCSO Boot (Offline Tape Portion) ........................ . 3.. 13
+0
+
+•••••••••••••••••••••••••••••••
+
+•
+
+•
+
+•
+
+•
+
+•
+
+II
+
+•
+
+•
+
+•••
+
+3.. 15
+Detail of HSC70 Boot (ROM Portion)
+Detail of HSC70 Boot (System Diskette Portion) ..................... . 3-19
+Detail of HSC70 Boot (Omine Diskette Portion) ..................... . 3-21
+••••••••••••••••••••••••
+
+oil
+
+••••••••
+
+:HSC Omine Diagnostics ........................ ~ ............' ....
+
+0
+
+••••••
+
+4-3
+
+. ...............••..•••...••.....
+- 4-5
+·
+Oflline Dlagn.ostics
+Convenience Commands Under ODL ................................... . 4.. 6
+4-7
+Size Co.mm.and ................
+4-8
+Size Command Example
+Interpreting Requestor Status ... .- ................................... . 4..9
+ODL Test Commands ............................................... 4-10
+0
+
+CI
+
+••••••••••••••
+
+0
+
+0
+
+•••••••••••••••••
+
+••••••••
+
+0
+
+••••••••••••••
+
+Hse System Operation
+Operating the HSe From the Console
+HSe Console Commands
+System Configuration Table
+HSe ODT and uODT
+Hse Proc.e§es .............
+
+II
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+HSC Inline Diagnostics .................................. '. . . . . . . . . . . . . . . . . . .
+Inline Diagnostics
+Inline Diagnostics Initiated on Demand or from DUP ................. .
+Inline'Diagnostics Initiated Periodically ............................... .
+Inline Diagnostics Initiated Automatically ........................... .
+
+...................................................
+
+iv
+
+5-3
+5.. 5
+5..6
+5.. 8
+5-9
+5-10
+6..3
+6-5
+6-6
+6-8
+
+6..9
+
+HSC as a DSA Controller
+DSA in General
+Non-DSA Devices
+DSA Devices ................. .
+DSA From the Host View ............................... .
+DSA From the Controller View .......................... .
+DSA From the Unit View ...................•...............
+DSDF Ovemew .............................................. .
+Bad Block Replacement ....................................... .
+SDI Overview ................................................ .
+
+7-22
+7-23
+
+HSC Utilities ............... .
+HSC Utilities Overview
+Hardware-Related Utilities
+Software-Related Utilities
+
+8-3
+8-5
+8-6
+8-7
+
+v
+
+7-3
+7-5
+7-8
+
+7-10
+7-14
+7-15
+7-16
+7-17
+
+INTRODUCTION TO THE HSC
+
+Introduction to the HSC
+Lesson Introduction
+This module gives an overview of the HSC ~29troller. It outlines the physical
+attributes of both the HSC50 and HSC70:\nad'e'iines the various controls and
+indicators.
+
+Lesson Objectives
+1. Locate and identify the major components of the HSC and describe the
+function of each.
+2. Describe each of the bulkhead cabling .connections.
+
+3. Identify each control and indicator and explain its function.
+
+Lesson Outline
+I.
+
+n.
+ill.
+
+Overview
+Controls and Indicators
+Physical Introduction
+
+1-3
+
+Introduction to the HSC
+
+Introduction to the HSC
+
+1-4
+
+HSC50/70 Overview
+The HSC50 and HSC70 are intelligent mass storage controllers for a cluster
+environment. The HSC50 is an earlier version, but the two models are very similar.
+Both are members of the product family designated as Digital Storage Architecture
+(DSA), which includes storage units (such as RA disks) and controllers (such as the
+UDA50). The following is a list of the HSC features:
+•
+
+Host Connection
+-
+
+The HSC connects to the rest of the cluster only through the CI Bus (two
+redundant pairs of cou cable).
+L. '\'~ ~., ~C:; "'YL~S.
+/"))2.-<2- T",··'::-"
+
+-
+
+The HSC receives commands from the host and returns end messages that
+follow the rules of MaSs Storage Control ProtocOl (MSCP). Data blocks
+exchanged between the host and HSC also follow the same niles'-
+
+,,- Messages on the CI Bus that relate to the cluster connection are governed
+':-!C-?by rules of the System Communication Architecture (SCA) and System
+Communication Services (SeS).,
+M~~iI~~D)
+
+tJ CI A ,ru;;"'f"~_ y
+Because it is-a clu~~i.e.fei , the HSC is _auCQp.trol1~r that can handle
+~ t;1f'
+
+-
+
+multiple hosts.
+•
+
+Storage Unit Connection
+-
+
+The HSC handles both disks and tapes that are connected in radial fashion
+using the Standard Disk Interconnect (SDI) and Standard Tape
+Interconnect (STl) cables.
+
+-
+
+Commands, responses, azid data transmission between the HSC and the
+, storage device is done using the protocol of SDIISTI.
+
+<
+
+- \ The HSe handles SDIISTI ports through "data channel modules," each \t ~"lveJ ~
+. module driving four ports.
+)
+-
+
+A data channel module is for a disk or a tape, but not both.
+
+-
+
+The HSC manages L'O operations by decoding an MSCP COmm8J:l.d and
+lni~ating.the seeks and head switches necessary to select the proper track.
+It also monitors rotational position, checks headers, reads/writes data, and
+checks for errors.
+
+1-5
+
+Introduction to the HSC
+
+HSC50/70 Overview (Cont.)
+
+•
+
+•
+
+-
+
+The HSC can reorder the sequence of commands from other hosts in order
+to optimize throughput.
+
+-
+
+Long transfers are fragmented for faster throughput.
+
+-
+
+The HSC pmyidesJ~qnt:oller Initiated Bad Block Replacement (CmBR).
+
+-
+
+Disk drives that are supported include RA60, RA80, RA81, and RA82.
+Tape drives supported include TA78 and TASl.
+
+HSC System So~are
+-
+
+When the HSe is powered on, it performs an extensive self-test and then
+loads the operating system software called CRONIC (Colorado
+Rudimentary Operating Nucleus for Intelligent Controllers).
+
+-
+
+The self-test and boot process are initiated automatically on power-up, but
+can also be started by the operator, CRONIC, or host software.
+
+-
+
+The CRONIC operating system has no knowledge of file management, file
+protection, or tile structure, all of which are the responsibility of VMS on
+the host nodes.
+
+-
+
+The system software is divided into" the following categories: operating
+system, utilities, inline diagnostics, and amine diagnostics.
+
+HSe Diagnostics
+
+- There are no
+
+hos0'A~~ent diagnostics to test the HSC or the storage units
+
+attached to it.
+-
+
+Inline diagnostics are run in addition to the sell-tests that are run
+automatically during initialization. They are usually started by the
+operator and can be run while the HSC is online to the cluster. !nline
+diagnostics test the units attached to the HSe or the HSC itself.
+
+-
+
+Omine diagnostics test only the HSC internals. They are loaded from the
+HSC load device (TU58 or RX floppy) by the operator at the local terminal.
+They are run in place of the operating system (CRONIC cannot be up).
+While running omine diagnostics, the HSe is effectively off the CI bus and
+therefore not functioning as an l'IISCP server.
+
+Introduction to the HSC
+
+1-6
+
+HSC50/70 Overview (Cont.)
+-
+
+Utilities are run with CRO:N"1C up_and the HSC online to the cluster. They
+provide services such as formatting, disk verification, bad block
+t- L r /rf !.,.y
+replacement, and storage unit exercising.
+.I /. . . e J"" i "j:.,L
+
+.J l
+
+• Error Indicators
+-
+
+The HSC ensures data integrity with the following types of checks:
+a. eRe on all eI Packets.
+b. EDe on all data blocks.rc~ PItfJ..A U-Et- J>ATA PltrIf
+c. ECC on all data blocks.fipse~(ltt, j)ItTk PI1IH (SbI cA8~)
+d. Byte parity on all internal memory.
+
+-
+
+The HSC provides an Operator Control Panel (OCP) fault code when it
+detects a fatal error.
+
+~
+
+Red/green (go/nogo) LEDs on each of the modules help to locate the failing
+FRU.
+
+-
+
+If the HSC detects an error that cannot be-cortected,it reboots itself.
+. System status at the- ti-me-af the crash is recorded in the System
+'Configuration Table (SeT) located on the load medium.
+
+SC ~
+
+~O
+
+l)o,v7
+
+(,N')/lt7 J:.-
+
+('OJ0 SOL?
+
+1-7
+
+IMTEZr
+
+/YJ£DI/f
+
+Introduction to the HSC
+
+HOST
+
+~I!i HOST
+
+HOST
+
+VT220
+
+VT220
+
+HSC70
+
+HSC70
+
+LASO
+
+LASO
+
+::::::
+: : : ...-.
+v..INTcac:
+.. .. , "'"CE
+"
+
+eX-886B
+
+Redundant Cluster Configuration
+
+Introduction to the HSC
+
+1-8
+
+&£> 5 ftf£M
+·btpE CPU
+
+,Til, '70
+
+HSC50/70 Differences
+
+HSC50
+
+HSC70
+
+Console terminal
+
+LAl20r
+VT220 and LA50/70
+
+I
+VT220 and
+LA50/70
+
+Load device
+
+Tt!58
+
+RX33
+
+e
+
+'IT"luD
+v, ...... , '--Ii 75
+
+"f-
+
+Auxiliary power supply
+
+\'i'C '''7~:t 1 "'~i'ib ;J''''
+Optional t1i~£- ~1t~i15
+
+Standard
+
+I/O control processor
+
+F-ll based :!::~vCfl
+
+J-l1 based
+
+256Kb
+
+1Mb
+
+ffSG 4 0_
+
+SAMe:: 1i5
+70
+
+i
+
+Program Memory
+
+'L
+
+l28Kb
+
+'il zIIR
+
+Data memory
+
+l28Kb
+
+5(7-«8
+I!j it Ii
+
+Data Channel modules
+installed
+
+Upto6
+
+Upto8
+
+Disk drive/tape
+formatters connected
+
+Up to 24
+
+Up to 32
+
+Control Memo1
+
+~if\
+{)Jeff-
+
+1-9
+
+PDP II}7C
+GitiP
+
+,cg
+
+Introduction to the HSC
+
+12- ,-11nK
+
+Introduction to the HSC
+
+1-10
+
+HSC50/70 Operator Control and Indicators
+•
+
+Outside the HSC -- the Operator Control Panel (OCP) is the only means by
+which the user can interface with the HSC .
+
+•
+
+Inside the HSC
+-
+
+The DC power switch removes power from the HSC backplane to enable
+board module removal. Cooling Cans and main power supplies continue to
+operate.
+
+-
+
+The SecurelEnable switch disables/enables the Cront panel operation.
+When it is in the ftsecuret9 position, the HSC software ignores any switch
+changes on the OCP. However, fault light and fault codes are displayed
+normally. Also, the console terminal can be used with the SHOW
+commands of the SETSHO utility.
+
+1-11
+
+Introduction to the HSC
+
+IIII
+CX-G1C
+
+HSC50 DC Power Switch
+
+HSC70 DC Power Switch
+
+[ntroduction to the HSC
+
+OECAL
+
+TUYD.UVl$
+
+SECUIUiiNAI&:E
+SWlreH
+
+o
+
+CX-111A
+
+HSC50 SecurelEnable Switch
+
+MSC70
+
+SfCUMlI;ENAaLE
+SWITC'"
+
+OC1' gGNAt.."'OWflll
+...Ihl COI\UIIEC'TOIII
+
+ex-....
+
+HSC70 SecurelEnable Switch
+
+1-13
+
+Introduction to the HSC
+
+Operator Control Panel
+MOMENTARY
+CONTACT
+SWITCH
+
+MOMENTARY
+CONTACT
+SWITCH
+
+ALTERNATE
+ACTION
+SWITCH
+
+\
+
+I
+
+/
+
+\,
+
+I
+
+@
+
+(I)
+
+State
+
+Power
+
+cx-ooaa
+
+• State and !NIT indicators - these indicators describe the state of the HSe.
+Under run-time conditions, the !NIT indicator is otl'while the State indicator
+is pulsing. During HSC initialization (booting) these indicators change to
+reflect the current initialization phase of the subsystem.·
+.
+
+• Power indicator -- the Power indicator is driven from a dc comparator circuit
+D;JL.
+oJ ~~N on the I/O control processor module. This circuit constantly monitors the + 5,
+? t\r~ ~~~+ 12, and -5.2 voltages. If it detects a drop of approximately one-third in any
+:'" ftt..
+of these three voltages, the indicator goes ofT.
+
+'5
+
+NOTE:
+
+The power indicator does not mean these voltages are within
+specification of + 5 percent.
+
+• Online indicator - when the Online indicator is on, a virtual circuit is
+established between the HSC and a host CPU. When this indicator is off, no
+virtual circuits have been established with any host.
+•
+
+Blank indicators -- the two Blank indicatorsJorm a part of the fault display to
+produce a 5-bit fault code.
+
+Introduction to the HSC
+
+1-14
+
+Operator Control Panel (Cont.)
+•
+
+INIT switch - this is a momentary contact switch that causes the HSC to
+initialize and reboot as if powering on.
+-
+
+Holding in the INIT switch engages the loopback mode for terminal
+testing.
+
+- The SecurelEnable switch must be in the enable position for the INIT
+switch to be operational.
+•
+
+Fault switch - the Fault indicator comes on when the HSC logic detects a
+fault, indicating a problem internal to the HSC.
+-
+
+Pushing and releasing this switch will yield a blinking 5-bit error code on
+the OCP indicators. These error codes will be covered in detail later. -
+
+-
+
+Up to eight error codes can be displayed.
+
+-
+
+Used to create template System Configuration Table (SeT)
+£.,
+
+•
+
+---AT/' \
+
+It M f
+
+T ~Sr
+
+I"
+
+n() iA,,:9 F!'Ji,lLT
+
+f3Y~ IA./ ~d/LE
+
+.
+
+I I I!-~ BoC'TS (,.#tY~
+
+Online switch -- when the Online switch is pushed-in, the HSC logic is in the
+availabl-e··state. Thi.sallo.ws a host to establish a virtual cireui t with the HSC.
+When thi~ switc~ is ~eleased, no new virtual circuits can be ma~7iiP,£~~yer.!- __ . ., ..
+current vIrtual Clrcwts are not broken.
+WoRKS
+o/~ B L""c ~,K'S71N<r/lki
+
+! F fr 5 Y~
+
+fZ-&-BooT5
+
+II ~) I L f..., NO! ~£t::( i wflt£N I T
+
+1-15
+
+CL/M£S
+
+Introduction to the HSC
+
+tIP'
+
+\"\
+
+q
+
+~ \'()-1
+
+~~
+
+.
+0--..
+
+":J
+Q
+
+U
+
+'-
+
+~
+vi'
+.! 0(
+~
+'3
+8"'~
+8I ;II >I ~
+I
+o (5
+8 .. 8 i ,..
+;~~ -,
+Mod 01~acu
+."acu ~acu
+
+!
+
+B' Lnj(' t-iEAJ>
+1
+
+13 12 11
+
+2
+
+3
+
+10 9
+
+8
+
+5
+
+6
+
+7
+
+8
+
+9
+
+7
+
+6
+
+5
+
+4
+
+3
+
+o
+
+2
+
+1
+
+CX-utA
+
+HSC70 Module Utilization Label Example
+
+801 MICRO OOT
+
+a
+
+02 SERIAL. L.INE UNIT
+
+a
+
+OJ MEMORY OK
+
+8 o. SEQUENCING
+
+D5STATt INDICATOR
+
+~ 06
+
+RUN INDICA TOR
+
+MEMORV ACCESS
+INDICATOR
+
+~07
+
+BOARD STATUS
+"..'NOICATOR
+08 SOARD STATuS
+INDICATOR
+
+•
+
+o
+
+AEO
+AMIEA
+
+® GREEN
+Cx-93JI
+
+HSC70 Module Layout
+Introduction to the HSC
+
+1-16
+
+.i
+
+l
+
+Mod
+
+ic;
+
+I
+
+Q
+
+I
+
+fa
+
+~c.!
+
+~a::u
+
+.Bkhd X
+
+Slot
+
+.•!
+
+1
+
+14 13 12 11
+
+J:
+
+I
+
+y
+
+.
+
+<
+»
+
+~
+
+I
+
+Q
+!-»'5
+
+-,co
+
+.
+==
+c:
+
+< u
+
+»
+
+..a
+
+'ii
+
+c;
+
+i
+
+J:
+
+! c - ...
+-,& 9a::':
+-,a ;1:;
+
+!
+
+Qo_
+
+ReQ
+
+..
+
+.=.
+y
+
+•» ;.. »• :;,..
+
+:3 ! :3 •~ »<I Ii:_~
+8"'i !~ 2 .. l
+o&~ Q , -cu ~CZ:(,J
+
+..
+
+ic:
+
+1
+u
+
+~
+
+.=.
+u
+;•
+
+8I 2
+c
+8 ...> g.d
+-l~ ;~o
+
+! .. ~
+
+-,co
+
+=. -
+
+;,:
+..ICO
+
+ct
+
+<
+-<I
+
+9a::~
+
+-'C~
+
+A
+
+La
+
+~c
+
+10
+
+E
+
+IF
+
+ty
+
+2
+
+3
+
+4
+
+5
+
+e
+
+1
+
+0
+
+10 9
+
+8
+
+7
+
+6
+
+5
+
+4
+
+3
+
+2
+
+1
+
+CX-ZI3B
+
+HSC50 Mod~le Utilization Label Example
+
+NOT USED
+
+L.INK BOARD
+STATUS
+I No.eATORS
+
+MEMORY ACCESS
+'NOICATOR
+
+•
+
+I
+
+j
+
+a
+
+a:::
+
+STATE INOICATOR
+
+RUN INDICA TOR
+
+~ BOARD
+•
+
+•
+
+o
+
+STATuS
+INDICATORS
+
+REO
+
+AMaER
+
+@ GREEN
+eX-Q2'A
+
+HSC50 Module Layout
+1-17
+
+Introduction to the HSC
+
+Module Layout Summary
+Host Interface
+• Called the K.ci.
+
+• Interfaces the CI Bus with the HSC.
+• Consists of the following three modules:
+-
+
+Port Processor module
+
+-
+
+Port Buffer module
+
+-
+
+Port Link module
+
+Port Processor Module
+•
+
+Called the K.pli.
+
+• Moves command/message packets to/from the HSC control memory.
+•
+
+Moves data packet to/from HSe data memory.
+2-'( c \
+
+•
+
+It' \.:
+t.. ~S £fi( •
+
+Contains 2900-~~es microprocessor with onboard ROM.
+
+Port Buffer Module
+•
+
+Called thePILA module.
+
+•
+
+Acts as high speed memory buffer for traffic to/from the CI Bus.
+
+-.
+<
+
+Port Link Module
+
+ttf'iY
+
+~ IPt.
+
+So.
+
+le
+
+prc, 400
+cf:\N\'-.
+
+Called the LINK module.
+Implements packet transmission onto CI Bus and packet reception oiTC! Bus.
+
+e Body ofpa~et handed to PILA board.
+Disk Data Channel Module
+•
+
+Called the K.sdi.
+
+•
+
+Monitors and controls disks attached to the HSC.
+
+Introduction to the HSC
+
+1·18
+
+)<,si
+
+Module Layout Summary (Cont.)
+• Each module can control up to 4 RA drives.
+•
+
+Contains a 2900-series microprocessor wi th onboard ROM.
+
+Tape Data Channel Module
+
+s-ti
+
+•
+
+Called the K;fdr.
+
+• Monitorslcontrols data transmission between the HSC and any attached tape
+drives.
+•
+
+Contains a 2900-series microprocessor with onboard ROM.
+
+Memory Module
+•
+
+Called the M.stdon the HSC50.
+2J~~ ~
+
+• Called the M.std2 --on the HSC70.
+•
+
+Contains three separate and independent memory sections (data, program,
+and control) .
+
+•
+
+Considered to be HSC's main memory.
+
+IiO Control Processor Module
+
+•
+
+Called the P.ioc on the HSC50.
+
+•
+
+Called the P .ioj on the HSC70.
+
+•
+
+Contains F-11 chip set (PDP-11J34) on the HSC50.
+
+•
+
+Contains J-11 chip set (PDP-11nO) on the HSC70.
+
+•
+
+Considered the main CPU of the HSe.
+
+1-19
+
+Introduction to the HSC
+
+II.
+
+®A
+
+0Ia.
+
+DAlv.
+
+~
+
+o
+
+.
+
+lit.
+
+1,,------.
+
+CI 'A1. . .
+
+.. ..,
+
+II.
+
+LOU'
+
+r - - -....\
+
+....
+
+I..'AI" A
+
+t.IIHD
+
+~'ICIJ·'f"
+
+••
+
+DAIA
+
+...........
+
+LO'.lA
+
+'LI
+
+L--- ________________- J L______•____________~~]Ii9t.jLul.______________~"*==~'.~OL~'~ut~
+
+'-----
+
+_____
+
+-----------------------------~I
+c.-.....
+
+.10. OAIA Cit"'..... , MOIkIt.I'
+
+........
+
+I-ISC70 Functional Block Diagram
+
+.....,
+u-~
+
+...
+
+Sf'
+
+o.~.
+
+' •• 111
+
+'- "..-
+
+-:1'.'" A
+C. ,,,,".
+
+LlICID
+
+••
+
+..
+
+~
+
+lO"
+
+\
+
+'.'
+
+LI"'·".
+
+iO.
+
+....
+LlIIII'I"
+
+IT'
+
+"III
+
+I ...
+
+.
+L-__________________~L_______,~--------~'~'!§L~~----------~~CO~"~'AOL~~.~~~.~----
+
+__________~-----------------------J4
+
+........
+
+1 TO IDA'" t""_U IIOOULU
+
+C.-III$.A
+
+IISC50 Functional Block Diagram
+
+.... ,.u
+CJI-I~
+
+CABLING
+BULKHEAD
+
+PRINTER
+
+AUXIl.IARY
+TERM.NAL
+-COMM.
+
+~OA~
+CX-2438
+
+HSC50 Console Terminal Connection
+CONNECT CONSOLE
+TERMINAL. TO J60
+
+CABl.E
+
+BULKHEAD
+
+CABLE CONNECTORS
+
+WITHIN A DATA CHANNEL
+
+eX-89'B
+
+HSC70 Console Terminal Connection
+
+Introduction to the HSC
+
+1-22
+
+Power Distribution in the HSC
+•
+
+HSC contains two power supplies: main supply and
+
+•
+
+HSC50 always has a main supply and win have an auxiliary supply ifmore
+than eight modules are installed.
+
+•
+
+HSC70 always has both supplies.
+
+•
+
+No adjustments in any of the supplies.
+
+•
+
+HSC provides following the voltages:
+
+-------
+
++ 12V
+- 5.2V
++ 5V
+
+CI A REC
+CI A TRANS
+LOGIC MODULES
+CI B REC
+DC
+
+CI B TRANS
+
+AC
+
+MAIN PS
+
+AC
+POWER
+. CONTROLLER
+
+SDI/STI
+PORTS
+
+AC
+t------~ AUX PS
+
+AIAFLOW
+SENSOR
+
+AC
+
+SIG
+
+AC
+
+AC SEa
+CX-3368
+
+1-23
+
+Introduction to the HSC
+
+111111
+
+IIIIII
+111111
+
+MAIN
+POWER
+
+•
+
+SUPPLY
+
+\
+
+\
+
+CARD
+CAGE
+
+AUXILIARY
+POWER
+
+SUPPLY
+CX-927B
+
+Location of Power Supplies in HSC
+
+Introduction to the HSC
+
+1·24
+
+It) 110 G-
+
+cHIN
+blltSYJ ;TC.
+J
+
+GROMMETED
+CORD
+OPENING
+
+/
+
+,0 GP
+
+~o(L
+
+l C
+
+POWER CONTROL
+BUS CONNECTORS
+
+t;\ SECONOARY
+\:.J ON
+~--..;::.....:. UNOe LA YEO
+
+OELAYEO
+(0.5 SEC)
+
+a
+I'~
+,
+
+I
+
+SECONOARY
+OFF
+REMOTE BUS
+CONTROL
+
+tN-TER-NATJ-G-NAL SYMBOLS
+
+SERIAL LOGO
+LABEL
+
+o
+
+CX-893A
+
+HSC70 AC Power Controller - Front View
+
+1-25
+
+Introduction to the HSC
+
+OELA
+
+yeo OUTPUT
+
+CONNECTOR
+
+L.INE POWER
+CI RCUIT BREAKERS
+
+C82·4 (SWITCHEO)
+
+CBS (UNSWITCHEO)
+
+~-
+
+..-_
+
+....... -.
+
+-- -- - -'
+
+CX-0138
+
+HSC50 AC Power Controller (120/208 Vac) -- Front View
+
+Introduction to the HSC
+
+1-26
+
+DELAYED OUTPUT
+CONNECTOR
+DEC POWER CONTROL
+BUS CONNECTOR
+REMOTE/OF F I LOCA L
+ON SWITCH
+
+A.C. Input
+
+LINE PHASE
+LINE POWER
+CIRCUIT
+BREAKER
+
+INOiCAiORS
+
+a
+
+CBl
+
+o
+
+0
+
+o
+
+0
+
+CX-013C
+
+HSC50 AC Power Controller (380-415 Vac) - Front View
+
+1-27
+
+Introduction to the HSC
+
+HSC MODULE DESCRIPTION
+
+HSC Module Description
+Lesson Introduction
+This lesson discusses the modules used in the HSC50 and HSC70. The HSC contains
+three basic parts: the 110 processor, the Host interface, and the Data Channels.
+The HSC50 and HSC70 use different 110 processors. The I/O processor for the HSC70
+is called P .ioj . The 110 Processor for the HSC50 is called P .ioe. The rest of the
+modules are interchangeable between the two HSCs.
+
+Lesson Objectives
+1. Name each of the modules in the HSC and describe its function.
+
+2. Describe the buses present in the HSC and how each is used.
+Lesson Outline
+I.
+
+n.
+
+m.
+IV.
+V.
+VI.
+
+vn.
+
+P.ioc
+P.ioj
+M.std
+M.std2
+Data Channel
+K.ci
+LOllS
+
+2-3
+
+HSC Module Description
+
+HSC Module Description
+
+2-4
+
+Input/Output Control Processor (HSC50) P.ioc LOtos
+•
+
+•
+
+The P.ioc performs high-level control of the HSC50 and is similar to a CPU in
+a computer system.
+11/2.3 w/~~ iN~KiJCJi·,,,.)$·
+An F-11 chip set performs the standard PDP· I 1/34 instruction set.
+
+•
+
+P.ioc contains the following:
+-
+
+Memory management unit (MMU) for 16-to-22 bit translation.
+
+-
+
+ROM for boating and self-tests.
+
+-
+
+Fixed frequency line clock.
+Control and data bus arbitration logic.
+
+•
+
+•
+
+,Parity generation and checking for the three memories.
+
+The P .icc directly interfaces to the following devices:
+-
+
+Operator control panel.
+
+-
+
+Secure!Enable swi tch.
+
+-
+
+TU58 controller. .
+
+-
+
+Local console terminal (LAI2, VT220).
+
+-
+
+Status bus for each K.
+
+The Program bus belongs exclusively to the P.ioc; it is dedicated to system
+program execution.
+
+2-5
+
+HSC Module Description
+
+ClK
+
+TIMING
+
+elK CTL
+
+INTERRUPT
+
+F·11
+
+XCVRS
+
+LOGIC
+
+DAL
+
+lOAD $TR08ES (
+
+'".-----.. OECODE
+
+ADDRESS
+
+BUS
+
+DRIVERS
+
+A
+READ STROBES (
+\'4'----~
+
+_-----
+
+.....
+
+OUT BUS
+
+BOOTSTRAP
+PAOM
+
+TUS8
+INTERFACES
+
+SERIAL
+NUM8ER
+
+CONSOJ.,E
+
+REGISTER
+
+INTERFACE
+
+TERMINAL
+
+ERROR
+ADDRESS
+REGISTERS
+
+SWITCH
+DISPLAY
+REGISTER
+
+IN BUS
+
+•
+rusa· ,
+
+CONSOLE
+
+TU 58·2
+
+TERMINAL
+
+OPERATOR
+CONTROL
+
+PANEL
+
+CX-l067A
+
+HSC50 Input/Output Control Processor Module Block Diagram (Sheet 1 of 2)
+HSC Module Description
+
+2-6
+
+OAEO
+PAOGRAM
+
+MEMORY
+
+DATA BUS
+ARBITRATOR
+AND TIMING
+
+OGRANT
+
+BllS
+ONMA
+
+DTIMING
+
+BUS
+DRiVERS
+
+OUT BUS
+
+DATA SUS
+INTERFACE
+
+PIO
+CONTROY
+STATUS
+
+REGISTER
+
+I( INIT
+
+ANO
+STATUS
+REGISTER
+
+MEMORY
+
+E:ONTROL
+BUS
+
+WINDOWS
+
+INTERFACE
+
+CONTROL
+
+CONTROL BUS
+
+STATUS
+CLEARS
+
+CREO
+
+CCYCLE
+
+CONTROL BUS t------. CORANT
+ARBITRATOR
+~--~ CTIMING
+ANO TIMING
+.....- - - - - - CACK
+t - - -...... CERR
+
+CX-l087A
+
+HSC50 InPUt/Output Control Processor Module Block Diagram (Sheet 2 of 2)
+
+2-7
+
+HSC Module Description
+
+r
+
+PROGRAM BUS
+
+STATUS BUS
+
+OATA BUS
+
+I
+
+STATUS ENA8LE I
+I
+
+INIT
+
+POWER FAIL --111M
+
+F • 11
+ROM
+MMU
+
+LINE CL.OCK
+POWER SUPPLY MONITOR
+
+OCP
+
+CONTROL MEMORY WINDOWS
+
+rusa
+. . .--IIW CONSOLE
+
+TERMINAL
+
+o
+
+o
+o
+o
+
+YELLOW LEO ,
+YELLOW LEO 2.
+
+AEO LED
+GREEN LEO
+CX-1081A
+
+Input/Output Control Processor Module (HSCSO)
+
+LED Indicators OD P.ioc
+Yellow I
+
+Blinks under normal operation and is tied directly to the
+
+State indicator on OCP.
+Yellow 2.
+
+Run indicator that blinks each instruction fetch of the
+F.. II.
+tJC,iZ.Il-\Au. . r b I/VI
+1
+
+Red
+
+Indicates module has not passed self-test.
+
+Green
+
+Indicates module has passed self-test.
+
+HSC Module Description
+
+2-8
+
+Detailed Block of P .ioc (HSC50)
+•
+
+The F ·11 processor consists of three chips:
+-
+
+The Data Chip (DC302) peribrms ALU functions and handles data/address
+transfers onto DAL bus.
+
+-
+
+The Control Chip (DC303) performs micro-program sequencing for PDP·1I
+instruction decode and contains Control Store ROM.
+
+-
+
+The MMU Chip (DCa04) contains registers for 22·bitmemory addressing.
+
+•
+
+A 16-bit virtual address enters on DAL, is relocated by MMU to 22-bit
+physical address, and returned to DAL for transmission to Program Memory
+bus.
+
+•
+
+Address Decode provides read and load strobes for various I/O registers on
+P.ioc.
+
+•
+
+Bootstrap PROM is 1Kword in length:
+-
+
+•
+
+•
+
+=17773000
+Starting address (warm start) =17773010
+Starting address (cold start)
+
+TU58 Interface provides parallel-to-serial and serial-to.parallel connection to
+both load devices.
+-
+
+DDO occupies 17777520--17777526
+
+-
+
+DDI occupies 17777530--17777536
+
+-
+
+No parity check done on either interface
+
+-
+
+Baud rate selectable on TU58 controller
+
+Console Interface is a DL-1ID containing four registers:
+-
+
+.Receiver Status Register (RCSR) -- 17777560
+
+-
+
+Receiver Buffer Register (RB UF) • -17777562
+
+-
+
+Transmit Status Register (XCSR) -- 17777564
+
+-
+
+Transmit Buffer Register (XBUF)· ·17777566
+
+2-9
+
+HSC Module Description
+
+Detailed Block of P.ioc (Cont.)
+• The Serial Number Register is loaded from a set of jumper switches during
+SCT INIT; located at 17770056.
+•
+
+The Error Address Registers latch a 22-bit address from the out bus on parity
+orNXMtrap.
+
+• The SwitchIDisplay Register is located at 1777042
+• The PIO ControVStatus Register is located at 17770040
+• The K INIT and Status Register:
+
+=
+=
+
+-
+
+K INIT 17770044
+K Status 17770046
+
+-
+
+Zero in K INIT Register (15:08) hangs the appropriate K, then a one frees
+K to begin microdiagnostics.
+
+SPARE
+
+KINIT
+<7:0>
+
+KST
+<3:0>
+
+15 14 13 12 11 10 09 08 07 06
+
+05 04 03 02 01 00
+
+CXO-1140A
+
+•
+
+Bits 3:0 ofK INlT decoded to select backplane slot (K) Cor status return.
+
+Control Memory Windows are needed to access control blocks scattered
+throughout Control Memory.
+-
+
+MMU is normally not used to accesS Control Memory.
+
+-
+
+Changes 1S-bit address to 17-bit address.
+
+HSC Module Description
+
+2-10
+
+Detailed Block of P.ioc (Cont.)
+• The memory map ofHSC50 is as follows:
+
+22-BIT ADDRESS ALLOCATION
+BUS
+
+ACTIVATED
+
+SIZE
+
+COMMENT
+
+INTERNAL
+
+INTERNAL
+
+2KW
+
+INTERNAL REGISTERS
+
+CBUS
+
+M.CONT
+
+2KW
+
+RESERVED ADDRESSES
+
+NONE
+
+NONE
+
+248 KW
+
+NOT ACCESSIBLE
+
+17000000
+16777777
+
+CBUS
+
+NONE
+
+64 KW
+
+EXPANSION ROOM
+
+16400000 ~""""''''''''''''''"'''''''''''"'1
+163n777
+
+CBUS
+
+M.CONT
+
+64 KW
+
+CONTROL MEMORY
+
+DBUS
+
+NONE
+
+192 KW
+
+EXPANSiON -ROOM
+
+Deus
+
+M.DATA
+
+64KW
+
+- DATAMEMORY
+
+PBUS
+
+NONE
+
+1.5 MW
+
+EXPANSION ROOM
+
+PBUS
+
+M.PROG
+
+128 KW
+
+PROGRAM MEMORY
+
+ADDRESS
+
+SPACE
+
+177777n
+
+110 PAGE
+
+17noooo
+1n67777
+
+CONTROL
+WINDOWS
+
+1n60000
+17757777 ~~itjitj~
+
+16.000000
+157m77 ~~~
+
+14400000
+143n777
+
+14000000 ~~~'?'7'77~
+
+137m77 ~~~~~
+
+01000000
+007n777
+
+M.PROG
+PRESENT SIZE
+
+()-4()OO RESERVED
+FOR TRAP VECTORS
+CX-3388
+
+_
+
+=
+
+undefined or unused areas of memory
+
+2-11
+
+HSC Module Description
+
+Input/Output Control Processor (HSC70) P.ioj LOllI
+• The P.ioj performs high-level control of the HSC70 and is similar to a CPU in
+a computer system.
+•
+
+AJ·ll chip set performs the standard PDP·I1J70 instruction set. The module
+also contains the following:
+-
+
+8 Kbyte instruction cache.
+
+- ROM for booting and self· tests.
+-
+
+Fixed·frequency line clock.
+
+-
+
+Control and data bus arbitration logic.
+
+-
+
+Pari ty generation and checking for the three memories.
+
+• The P joe directly interfaces to the following devices:
+-
+
+Operator control panel.
+
+-
+
+SecurelEnable switch.
+
+-
+
+Local console terminal (LA12, VT220).
+
+-
+
+S~tus bus for each K.
+
+• The Program bus belongs exclusively to the P.ioj; it is dedicated to system
+program. execution.
+
+~ ~c ~ OfUu.EeQ- TFtL-t$
+
+/'~
+
+,0
+
+CiJ!J;{)~E
+
+''''.£ be I!\ 'Dtfli-C-TLY (r,c; 14) sc}
+{,,(brlt-TiEt> TO m£/"v1#
+
+HSC Module Description
+
+2-12
+
+4------....
+fIOWI" 'AIL
+
+J. "
+
+~
+
+IIOWIR SUPI'L 'f MONITOR
+LJNI a.oa
+10 "KISTI"
+CDNTItOL MEr.GII'f ....aa.s
+CACHI CONTROL
+
+0
+0
+0
+0
+
+0
+0
+0
+0
+
+YI!UDW LEO l
+• YELLOW LEO "Z.
+YILLOW &.ED
+
+.3
+
+'fIUOW &.EO Lf
+'fELLOW UO ~
+'fILUlW &.EO
+
+b
+
+"'0 LID
+GilliN &.aD
+CX-1a.A
+
+Input/Output Control Processor Module (HSC70)
+
+LED Indicators on P.ioj
+/ Yellow (top)
+
+\51 oFF
+
+On at power up and then turned off after internal J-ll
+sequencer test is done (micro-ODT).. QVIC/< FL.-As II
+
+2- Yellow
+
+yrlf ofF
+
+On at power up and then turned ofT after check for
+presence of console terminal.
+
+3 Yellow
+
+"t)) (iFf
+
+On at power up and then turned off after check for
+Program Memory space.
+
+if Yellow
+
+2tvl) cff
+
+On at power up and then turned otT; J-ll internal
+sequencer test.
+
+~Yel1ow
+
+State indicator that blinks under normal operation and is
+tied directly to the State indicator on OCP.
+
+& Yellow
+
+Run indicator that blinks each instruction fetch of J-ll.
+
+~
+
+Indicates module has not passed self-test or module
+testing is in progress.
+
+Green
+
+Indicates module has passed self-test and operating
+software is running.
+
+HSC Module Description
+
+TIMING
+
+CLK All
+CLK ctL
+...11
+
+0U1PUT
+REGISTER
+(7.3731 1---.
+
+•
+
+c 21:00 » H
+
+---
+
+MOAL
+c 21:00 » H
+
+«WORD
+INSTR CACHE
+AND CONTROL
+
+PROGRAM
+
+OMA
+
+MEMORY
+
+REGISTER
+
+8US
+XCVRS
+
+(29081
+
+INTERRUPT
+LOGIC
+
+J·ll
+
+',.,UT
+
+' - - - - t REGISTER
+
+(74F373)
+
+0UTaUS
+
+TO
+PROGRAM
+
+MEMORY
+
+DRIVERS
+OUT8US c
+
+,74W4Ia
+
+21:00 » H
+
+8US
+
+LOAD
+
+SWITCHIOISPU. Y
+REGISTER
+
+STRoeES
+
+READ
+
+(117700.
+
+(17 770 (12)
+
+STROIES
+
+IN8US
+RCVRS
+
+IN8US c 15:00 :a H
+
+(741.2411
+
+TO
+OPERATOR
+CONTROL
+PANEL
+
+• THESE ILOCXS HAVE INPUTS TO
+THE INTERRUPT LOGIC
+
+HSC70 InPUt/Output Control Processor Module Block Diagram (Sheet 1 of 2)
+
+HSC Module Description
+
+2-14
+
+PROGRAM
+MEMORY
+BUS
+
+BISUS
+XCVRS
+BIBUS
+
+CDC021J
+
+800TSTRAP
+PROM
+
+117773000
+TO
+
+17 77677&1
+
+c 15:00 » H
+
+.------...
+
+CONSOLE
+TERMtNAL
+INTERFACE
+
+10C3191
+(17 777 seX)
+
+TO
+CONSOLE
+TEAMINAL
+
+Ie INIT AND
+STATUS
+REGISTERS
+
+ERROR
+AOORESS
+REGISTER
+
+417770 04At
+117 770046i
+
+(17 7702',
+
+SERIAL
+NUM8ER
+REGISTER
+
+(17 770 osea
+
+CONTROL
+MEMORY
+
+CONTROL
+BUS
+WINDOWS .....--".1 INTERFAce
+
+DATA BUS
+INTERFACE
+
+17 7700261
+
+INBUS c t5.oo > H
+
+CLEARS
+TO I(s
+
+STATUS
+BUS
+c
+
+CREO
+
+CONTROL
+BUS
+
+7:0 »
+CGRANT
+CONTROL BUS
+AR81TRATOR
+AND TIMING 1---1. CTIMING
+
+OREO
+
+1---1. CACK
+
+CCYCLE
+
+....-'11.
+
+ONMA
+
+CERR
+
+OATA 8US
+ARBITRATOR
+AND TIMING
+
+DATA
+BUS
+
+OGRANT
+
+r---
+
+OTIMING
+
+CX-l070A
+
+HSC70 Input/Output Control Processor Module Block Diagram (Sheet 2 of 2)
+2-15
+
+HSC Module Description
+
+Detailed Block of P.ioj (HSC70)
+• J-ll contains the same MMU as F-ll for 22-bit addressing ofProgt:am
+Memory.
+MEllv IY1tVG-MtJT bONE-
+
+K
+
+•
+
+•
+
+•
+
+oI\JC--l>U
+
+The 4K Word Instr Cache is used only by Program Memory for faster
+execution:
+-
+
+On each memory access, instruction word plus next word are buffered in
+cache
+
+-
+
+On next instruction retch (usually next consecutive word,) the instruction
+is found in cache (hit).
+
+The DMA Register related to cache operation:
+-
+
+Loaded with address when write is about to be done to Program Memory
+(loading from~33).
+
+-
+
+DMA address compared with that in cache; if identical then cache location
+is invalidated.
+
+-
+
+Now cache locations are identical to those in Program Memory.
+
+Bootstrap PROM is 2 Kwords in length but only 1 Kword is used at power-up.
+
+-
+
+If an error occurs in the first 1 Kword (page) then P.ioj can use the second
+page to boot.
+
+-
+
+Starting address = 17773000
+
+•
+
+The Console Terminal Interface standard EIA port defaults to 9600 baud; uses
+identical registers and addresses as P .ioe ofHSC50.
+
+•
+
+The YO Page Address Decodes generate read and load strobes to various
+registers in the YO page of HSC70 memory.
+
+•
+
+The PIO eSR is the at same address as P .ioc on HSC50.
+
+•
+
+The SwitchIDisplay Register is the same as on HSC50.
+
+•
+
+K!NIT and Status Register is the same as on HSC50 except ten requester
+codes (instead of eight) can be returned.
+
+HSC Module Description
+
+2-16
+
+HSC ~lodule Description
+
+Detailed Block of P.ioj (Cont.)
+• The Error Address Register is the same as on HSC50.
+•
+
+The Serial Number Register is the same as on HSC50 .
+
+•
+
+The Control Memory Windows are the same as on HSC50.
+
+• A Memory Map of HSC70 is as follows:
+
+22·81T ADDRESS ALLOCATION
+ADDRESS
+
+SPACE
+
+17777777
+
+1/0 PAGE
+
+17770000
+17767777
+
+CONTROL
+WINDOWS
+
+17760000
+17757777
+~
+
+16000000
+15777777
+14000000
+13777777
+04000000
+03777777
+
+SIZE
+
+COMMENT
+
+INTERNAL
+
+2 KW
+
+INTERNAL REGISTERS
+
+CBUS
+
+2KW
+
+RESERVEO ADDRESSES
+
+NONE
+
+248KW
+
+NOT ACCESSIBLE
+
+CBUS
+
+256 KB (X2)
+
+CONTROL MEMORY
+
+Deus
+
+512 KB
+
+DATA MEMORY
+
+PBUS
+
+2 MB
+
+EXPANSION ROOM
+
+UNDEFINED
+..
+
+.. ..
+...
+
+'f
+
+'7000000
+16777777
+
+BUS
+
+M.CTL
+
+M.DAT
+
+UNUSED
+
+M.PROG
+PBUS
+
+00000000
+
+PROGRAM MEMOR Y
+1 MB
+
+0-4000 RESERVEO
+FOR TRAP VECTORS
+
+CX-931A
+
+2-17
+
+HSC Module Description
+
+} f1ffr
+-1/
+
+Memory Module (HSC50) M.std LOt06
+• The M.std board is divided into three independent sections:
+-
+
+Program Memory
+L
+
+Contains system software executed by the P.ioe board.
+
+b. Loaded from the TU58.
+c. Contains 256Kb of dynamic RAM.
+
+-
+
+Control Memory
+
+a. Contains control structures set up by the system software and shared by
+the other K boards.
+b. Contains 128Kb of dynamic RAM.
+
+-
+
+Data Memory
+a. Provides sector size (512 byte) buffers for all data transfers through the
+HSC.
+b. Contains 128Kb static RAM. .:-- tJ ()
+
+HSC Module Description
+
+2-18
+
+f2£r{(J£S itJ
+
+PROGRAM
+MeMORY
+256 KBYTES
+
+DYNAMIC
+DATA
+
+MEMORY
+128 KSYTES
+STATIC
+
+DATA BUS
+
+CONTROL
+MEMORY
+128 KBYTES
+DYNAMIC
+
+PROGRAM MEMORY ACTIVE
+DATA MEMORY ACTIVE
+CONTROL MEMORY ACTIVE
+
+~ •
+
+CONTROL BUS
+
+r
+
+GREEN LEO
+
+CX-l089A
+
+Memory Module (HSC50)
+
+LED Indicators on M.std
+Green
+
+Memory access taking place.
+
+2-19
+
+HSC Module Description
+
+CONTROL BUS
+
+MEMORY MODULE fL0106.
+
+M.ctl
+
+M.prag
+
+PROGRAM MEMORY
+258 KBYTES
+
+CONTROL MEMORY
+128 KBYTES
+
+M.data
+
+DATA MEMORY
+128 K8YTES
+
+CX-954A
+
+HSC50 Memory Module Block Diagram
+
+HSC Module Description
+
+2-20
+
+Detailed Block of M.std (HSC50)
+•
+
+M.std has no self-test:
+
+-
+
+Program Memory is tested by P.ioc.
+
+-
+
+Data and Control Memory are tested by one of the K boards.
+
+•
+
+No parity checking is done on the memory board (it is done on P .ioc).
+
+•
+
+Refresh is done on Control and Program Memory every 15 usec.
+
+• Program Memory is divided into two banks of 128Kb each; on powerup either
+bank can be selected.
+• Data Memory is organized into four banks of 18 RAMS (each RAM
+
+=16K X
+
+1):
+
+•
+
+-
+
+Sixteen data bits.
+
+-
+
+Two parity bits.
+
+Control Memory is organized as one bank of 18 R.A.1\IIS (each RAM
+-
+
+Sixteen data bits.
+
+-
+
+Two parity bi ts.
+
+2-21
+
+=64K XI):
+
+HSC Module Description
+
+Memory Module (HSC70) M.std2 LOl17
+• The M.std2 module is divided into three independent sections:
+-
+
+Program Memory
+
+a. Contains system software executed by P.ioj.
+b. Loaded from RX33 floppy drive.
+c. ContainSlMb of dynamic RAM.
+
+-
+
+Control Memory
+a. Contains control structures set up by system software and shared by the
+other K boards.
+5"1 z-}Cb
+b. Containstlltit'oCdynamicRAM
+
+-
+
+Data Memory
+
+a. Provides sector size (512 byte) buffers for all data transfers through
+
+HSC.
+
+N0 /C£FRfSrt
+
+h. 512KbERAM:=J
+
+HSC Module Description
+
+2·22
+
+FLOPPY DISK
+CONTROLLER
+
+PROGRAM
+MEMORY
+1.0 MSYTE
+DYNAMIC
+
+DATA
+MEMORY
+512 I(SYTES
+STATIC
+
+DATA BUS
+
+I CONTROL
+ME-MOR-¥
+256 KBYTES - 256 KB YTES
+DYNAMIC
+
+REO L.EO
+
+i>ROGRAM MEMORY ACTIVE
+DATA MEMORY ACTIVE
+CONTROL. MEMORY ACTIVE
+
+YEi.LOW LEO
+GREEN L.EO
+
+CX-l090A
+
+Memory Module (HSC70)
+
+LED Indicators on M.std2
+Red (top)
+
+On and then off during initialization by P.ioj or during
+testing performed by a K.
+
+Yellow
+
+Memory cycle taking place. "-- ALit V Fry
+00:::::::
+
+Green
+
+Testing has successfully finished and software is
+running.
+
+2·23
+
+HSC Module Description
+
+Details of M.std2 (HSC70)
+•
+
+M.std2 has no self-test:
+-
+
+Program Memory is tested by P .ioj.
+
+-
+
+Data and Control Memory is tested by one of the K boards.
+
+•
+
+No parity checking is done on the memory board (it is done on P .ioj).
+
+•
+
+Program Memory is divided into two banks of 512 Kb each; on power·up only
+one of the banks is selected.
+
+•
+
+Floppy Disk Controller (FDC) logic:
+-
+
+DMAs done between the diskette and Program Memory.
+
+-
+
+Minimum data transfer length is one sector (512 bytes).
+
+-
+
+Maximum data transfer length is 15 sectors (1 track).
+
+-
+
+Byte parity checked for all data transfers.
+
+HSC Module Description
+
+2-24
+
+)
+
+CONTROL BUS
+
+\
+
+\------------~---------(
+MEMORY MODULE (LOl17)
+
+M.etl
+
+M.prog
+
+PROGRAM MEMORY
+1024 KBYTES
+
+CONTROL MEMORY
+256 KB YTES .. 256 KB YTES
+
+M.dltl
+
+K.rx
+
+DATA MEMORY
+512 KBYTES
+
+FLOPPY DISK
+CONTROLLER
+
+FLOPPY
+INTERFACE
+DATA BUS'
+
+CX-959A
+
+HSC70 Memory Module Block Diagram
+
+2-25
+
+HSC Module Description
+
+Disk Data Channel K.sdi LOIOS· YA
+• The K.sdi module is the interface between the HSC system software and the
+disks attached to the HSC.
+• The K.sdi module is identical to the Tape Data Channel module except for
+different ROM chips and one jumper.
+• The K.sdi module has the following characteristics:
+
+- Supports up to four RA disk drives.
+-
+
+Monitors rotational position drive.
+
+-
+
+Transfers sector size data (512 bytes) between an RA drive and Data
+Memory.
+
+-
+
+Transfers control/status information between the RA drive and Control
+,,' "" ,,' \\",
+~
+-1f.,/tTEl>
+Memory.
+j'i '.
+
+_ ChecksE~dO~ali~t~rs. __ €pC ~~ ~I/cw;c~)
+(: C
+
+I1-BLE
+
+L./
+
+_ CheckslgeneratesECCerrorcode. •
+
+VSlH4L,{..,t&t2'~o~~J~
+
+The K.sti module has the following characteristics:
+-
+
+Supports four formatters (sixteen TA78s or four TA81s).
+
+-
+
+Transfers data between Data Memory and the formatter.
+
+-
+
+Generates an EDC during a write operation to the formatter.
+
+HSC Module Description
+
+2-26
+
+C'I"-i
+
+_
+'bfl-It)CS'
+
+1 - - - - SDl/STr PORT 0
+
+.........-==== SO liST! PO RT 1
+1 - - - - SOI/STI PORT 2
+1 - - - - SOI15TI PORT 3
+
+DATA BUS
+
+INIT FROM
+
+P. ioe/P. ioj ---.-.
+STATUS ENABLE
+FROM P.ioc/P.ioj -
+
+....
+
+STATUS BUS
+
+o
+
+o
+
+RED LEO
+GReeN LEO
+
+CX-341B
+
+Data Channel Module
+
+LED Indicators on K.sdi
+Red (top)
+
+Indicates module has not passed self-test.
+
+Green
+
+Indicates module has passed self-test.
+
+2-27
+
+HSC Module Description
+
+ALU SIItC 2:0
+ALUOUT2:0
+
+DIAGNOSTIC R£Glsn"
+
+ALU'UNCT.:2::0~~____,
+
+A "IGl:O_
+I "EG 3:0 - _.....
+..-.of
+
+AW
+
+INDEX 3:Q
+
+SCRATCHf'AO
+
+IUSSRCl:O
+IOCSlL2:0
+
+"AM
+"AOOR,SSU
+
+SIT IOC....._--t
+
+"'ITS
+
+SECTOA 3:0
+
+t
+
+K.SDI IUStI' Ius. KL IUS-INV I ... 011:00
+
+GOATA
+15:oa.
+
++
+
+--
+
+L1.""
+
+OIUI
+OATA
+
+,....---.....--...
+
+~----~
+
+4-
+
+DAD"
+
+17:00.
+
+ONMA
+
+-.
+
+oeus
+
+OOATA PAR
+ERR
+
+.\OR
+
+INST"A" .
+
+ERR
+
+COATA
+I5: CD. ,...-....
+U'.....
+
+AORS
+
+CAD" 11:00. ,...._-.
+ccYCLE 2:0
+
+JuWCMTl t
+STATUS 7:0 STATUS
+
+""~_-.iRIG
+
+aA AD" 11:00
+
+....
+4 - -. . .
+
+TEST 'OR T"UE
+TEST CONO J;O
+
+stNAlLE
+
+o GRANT
+
+o TIMING
+
+~ 0 RIG C CRANT
+
+-t:::J
+
+C TIMIHCi
+
+CIUS
+TIMING
+
+CREG
+RCVR CLf(
+
+CX-1Z01A
+~'of2
+
+Data Channel Module Block Diagram (Sheet 1 of2)
+
+HSC Module Desc:ription
+
+2-28
+
+TTl. . . iCl.
+CONTROL
+SEAOES
+
+0"" 0 RT05
+
+DRY o DATA
+
+ocal1
+
+OUT
+
+cue .....-._--'"-1
+
+DATA IN ..._ _ _ _~
+
+ECC
+SIROIS
+
+DC011
+18.,T
+
+ocall
+101lT
+
+...._
+
+... WRTOATAO
+
+.......... WRTOATA1
+' - '___ WRTOATA2
+
+.....RTOATA]
+
+~++
+
+TTl.OUT~-'"
+
+RIR
+DATA
+
+ATC DATA Q
+W"TOATAO
+
+RTCS
+
+ORV'RTOS
+ORV 1 DATA
+
+RTOS
+R/R
+DATA
+
+RTCOATA 1
+.RTOATA t
+
+ATCS
+
+ECC OUT 01:00 ~
+DATA
+...._ - -.. UROES
+
+RTOS
+
+cue
+
+W/C
+DATA
+
+W/C
+DATA
+
+DATA IN
+OUT
+
+O"VOc:uc
+DRY 1 CLK
+DRY 2Cl.IIt
+ORV]CU
+
+OR" 2 RTOS
+0""2 DATA
+
+RTOS
+RIR
+DATA
+
+RTCOATA2
+
+RTCS
+
+"""TOATA2
+
+W/C
+DATA
+
+O"V3 "TO$
+0"Y30ATA
+
+RT05
+AlA
+DATA
+
+"TCOATA]
+W"TOATA3
+
+RTCS
+W/C
+DATA
+
+.....-41. ATC OA fA 0
+.....,"'"""'-41. "TC DATA 1
+
+~
+
+.....,1-+..-41. RTC OA TA 2
+
+~.........~
+
+ATCOATA]
+
+ORV OCl.l(
+DR'" CLK
+OA" 2CLI(
+OR" 3CLI(
+
+OAY 2 RTOS
+
+OAY 1 RTOS
+
+•
+
+ORV STATUS liT$; AVAIL. AM ROY. ATTN. AOY TO AEC. INDEX. SECTOR
+
+• • RTCS liT$; ORV INIT. RCVR ROV, AD GATE. WRT GATE
+
+CX-1lO'A
+~2of2
+
+Data Channel Module Block Diagram (Sheet 2 of2)
+
+2-29
+
+HSC Module Description
+
+Detailed Block of K.sdi
+•
+
+Uses the 2900.family of bit slice devices.
+
+•
+
+Dual microsequencers (2911s) alternately access different areas of common
+
+ROM:
+-
+
+Each sequencer has a micro-cycle time ofaOO ns.
+
+-
+
+Each sequencer consists of three 2911s connected to form a 12-bit wide
+address bus.
+
+-
+
+The sequencers are defined as Upper and Lower:
+a. The Upper sequencer examines Control Memory for work, acquires!
+retires buffers in Data Memory, sends level 2 SDI commands to drive,
+and has overall control of the Data Channel module.
+b. The Lower sequencer handles the actual data transfer between the
+drive and Data Memory.
+
+•
+
+The Control Store microinstruction is 48-bits wide and each section is decoded
+as follows:
+-
+
+ALU CNTL dete~ne8 the input, output and operation of ALU.
+
+-
+
+BUS SRC CNTL determines the source of data onto the K.sdi bus.
+
+-
+
+BUS DES CNTL determines the destination of data on the K.sdi bus.
+
+-
+
+IOC CNTL enables the various I/O components on the K.sdi.
+
+•
+
+The Upper and Lower sequencers share a common AL U consisting of four
+29018 connected to form a IS-bit data path.
+
+•
+
+The Upper and Lower sequencers can communicate with each other through a
+register internal to the ALU and share scratch pad RAM.
+
+•
+
+The sequencers, the Control Store, and the Instruction Register form a
+"pipeline" that allows one processor to fetch the next instruction while the
+other processor is presently executing an instruction
+
+•
+
+The UPR and LWR CNTL REG are used by the upper/lower processors for
+various control purposes.
+
+HSC Module Description
+
+2-30
+
+Detailed Block of K.sdi (Cont.)
+•
+
+The DIAG REG is used by microcode to generate signals to test parity check
+circuits (used only in diagnostic mode).
+
+•
+
+The CNTL ERR REG contains control bus error information or error
+information from an SDIISTI connection (pulse error, drive not present).
+
+•
+
+The DATA ERR REG contains data bus-related errors or SDL'STI data
+transmission errors (pulse/parity on RTDS, ECC).
+
+•
+
+SectorlIndex PALS polled by upper sequencer to monitor rotational position of
+selected drive; jumper for K.sti disables these.
+
+•
+
+K.sdi can.perform seven basic functions through any of its four ports:
+
+•
+
+•
+
+-
+
+Send Level 2 SD! commands to drive.
+
+-
+
+Receive Level 2 SOl response from drive.
+
+-
+
+Send Levell SDI commands to drive.
+
+-
+
+Send "write" data to drive.
+
+-
+
+Receive "read" data from drive.
+
+-
+
+Send Real-Time Controller State (RTCS) to drive.
+
+-
+
+Receive Real-Time Drive State (RTDS) from drive.
+
+ECC SERDES takes data being written to the disk and: ,
+-
+
+Converts it to lO-bit parallel input for Reed Solomon Generator (RSGEN).
+
+-
+
+Synchronizes serial data flow out of the DATA SERDES.
+
+The Clock used to move data to/from disk is actually derived from the
+RdlResponse line of the target drive.
+
+HSC Module Description
+
+2-31
+
+HSC Module Description
+
+Port Processor Module K.pli LOI07
+•
+
+The K.pli is the "intelligence" or the port processor (K.ci) in the HSe.
+
+•
+
+K. pli has the following functions:
+
+-
+
+Passes MSCP messages to/Crom control memory via the Control bus.
+
+-
+
+Passes data blocks toICrom data memory via the Data bus.
+
+-
+
+Generates a lS-bit EDe code for each block of write data.
+
+-
+
+Checks and stri ps-offEDC code for each block of read data.
+
+-
+
+Performs testing of Port buffer (PILI) and Link (ILl) modules.
+
+-
+
+Initializes the P.iOClP.ioj (causing an HSC reboot> upon reception ora r.eset
+packet from host.
+
+• The K.pU module can be initialized by the P.ioclP.ioj.
+•
+
+Upon receipt ofINIT from the HSC CPU, the K.pli starts its self-test and the
+results of the test are put on the Status bus.
+
+•
+
+The K.pli interfaces with other module in the HSe on the Control and Data
+buses; however, it communicates with the other elements of the K.ci via the
+PUbus.
+
+HSC Module Description
+
+2-32
+
+DATA BUS
+
+INIT FROM
+
+. . - . - P. iocJP. iOi
+STATUS ENABLE
+
+PLI
+
+....-
+
+FROM P.ioc/P.ioj
+
+STATUS BUS
+
+o
+
+t-~.
+
+TO P.ioc
+
+HOST INIT TO
+
+P. ioc/P. ioj
+REO LEO
+
+o GREEN LEO
+
+CX-342B
+
+Port Processor Module (K.pli)
+
+LED Indicators on K.pli
+Red (top)
+
+Indicates module has not passed self-test.
+
+Yellow
+
+On when P.iocIP.ioj assert !NIT (not present on later etch
+revs).
+Indicates module has passed self-test.
+
+Green
+
+2-33
+
+HSC Module Description
+
+0&0· ••
+O"UII "
+
+4"_,,, 0"_
+,,&0
+
+.... ..
+
+"I._,,~ l'ltO
+
+:,.,
+
+0 .. ' ........ f ••
+
+........
+"\.. ,.11
+
+~MIS
+
+-
+
+........
+n'&G~
+
+COfIO tllC
+,Jr Ca-o , .
+
+ute .. CQIIO '1tUI
+
+0"'. IIIIOC
+
+IIOu.
+
+(,,'u ...
+
+""---' sr,.~
+
+,,,,,r.If~--J
+
+011 ....
+
+.fll'~
+
+II, ."'.'"
+
+...... 'Ctttl
+OAf. til.
+
+......, UK
+
+~~.'!ID
+
+':CYC"" 0
+CCYC"'t •
+C:C:"'CU I
+
+C8\4
+
+'.110.
+
+....
+
+"'"
+..."a I".
+
+.-......
+
+COA'. M. f ••
+P....
+~
+
+• CII'SIO!II
+
+"'''II.
+
+SWlrc....
+110 01"" II'.
+
+o:~c
+
+"\.. CIII-~
+
+..~p&'1
+
+:J.'.
+
+~O ..... OA'A
+
+10 D'A .... OII
+
+1.0 srA1'VS
+
+,,7 CllfO
+.13
+AO.
+"0 CIII'~ o.. r ..
+
+""I.
+
+1.00 ..... ana
+
+~O OAOII .ce;
+... , OAr •
+1.0 OAr.. lUI
+
+.c;v.'
+
+, . AU. "'lII
+
+.... _elllrl,
+'U' lOll ,..".
+rlS' COIllO SO
+
+Port Processsor Module Block Diagram (Sheet 1 of 2)
+
+HSC Module Description
+
+2-34
+
+~~U
+
+TO IuS - - - ,
+
+8 life 10
+
+o OUT '~OII
+
+51 T ',X;
+
+",~ '~OII
+
+.,"u TO IUS
+CAlia., 'ill
+
+"'U 'UfIoC 20
+o IN ,tOO
+
+:======::jO
+
+o IN 1\ 011
+
+o OUT ' .. 011
+
+.. ~::::::::::~
+o our ItCli
+
+o our' 0
+:), .. J 0
+
+et... ~'N. ceNTIIO,- 10
+
+o OUT I., 011
+CaNTllaL
+
+"EGISn"
+
+:>1"0 TO~I
+~'SlL 0
+$IL I
+
+~I
+
+OIAG 1l0l00.
+
+'IIIST" _All rUT
+LO "Aa rlST
+... "Aa TUT
+'IidTII sraooOST CLl'
+
+Port Processsor Module Block Diagram (Sheet 2 of2)
+
+boFS
+2-35
+
+/1)0
+
+r ;f!t-E))
+
+flit rJE focc be
+(jz;v' PRoft1)
+HSC Module Description
+
+Detailed Block of K.pli
+•
+
+K.pli is the controller for the Port Buffer module (PILA) and the Link module
+(LINX).
+
+•
+
+Uses 2900-series bit slice technology to form two sequencers that alternately
+and independently access a common control store and ALU:
+-
+
+Each sequencer consists of three 29115 connected to form a 12-bit address
+bus to the Control Store.
+
+-
+
+Sequencers are defined as Control ~d Data:
+a. The Control sequencers examine queues in Control Memory for work
+and acquire/retire buffers to accommodate traffic on the CI bus.
+b. The Data sequencers handle movement of data from the PILA buffers
+(CI Bus) to Data/Control Memory.
+
+•
+
+Same "pipeline" approach as in the Data Channel module.
+
+•
+
+Microinstruction is 48-bits wide and controls functions on the Port Processor,
+the Port Buffer, and the Link module.
+
+•
+
+Scratchpad RAM (512 words) is shared by both processors and contains tables
+for CI virtual circuits and connection information <equivalent to VCDT ofCI
+Interface).
+
+•
+
+The Control Register contains logic for PU interface control, Control Store
+parity tes~ data parity tes~ and P.iojlP.ioc reset.
+
+•
+
+The PU interface logic performs byte-word conversion for data movement
+from PILA to HSe memory, and word-byte conversion for data movement
+from HSC memory to PILA.
+
+HSC Module Description
+
+2-36
+
+2-37
+
+HSC Module Description
+
+Port Buffer Module PILA LOI09
+• The Port Buffer module (PILA) provides buffering for data and message
+packets to and from the CI Bus:
+-
+
+Two lKb receive buffers.
+
+- Two lKb transmit buffers.
+• The PILA module communicates with the Port Link module over the ILl bus.
+•
+
+Communicates with the Port Link module and the K.pli module over the PLI
+bus.
+
+•
+
+Not connected to either the Control or Data bus in the HSC.
+
+•
+
+Contains no self-test but is tested instead "by the K.pli, which can loop data
+through the buffers in maintenance mode.
+
+HSC Module Description
+
+2-38
+
+TRANS
+BUFF
+A
+
+TRANS
+BUFF
+
+III
+
+PLI
+
+B
+
+TOIF ROM K. pli
+
+TO/FROM LINK
+PLI
+
+TO/fROM LINK
+
+I :~~F I
+
+0
+
+o
+
+REO LEO
+GREEN lEO
+
+Port Buffer Module (PILA)
+
+LED Indicators on PILA
+Yellow (top)
+
+Test point, not used, is always on (not on later etch revs).
+
+Yellow
+
+Indicates receipt ofINIT from K.pli (not on later etch
+revs).
+
+Red
+Green
+
+Indicates module has n<;lt passed test performed by the
+K.pli.
+Indicates module has passed K.pli test and is operable.
+
+2-39
+
+HSC Module Description
+
+~CVR
+
+XMT
+STATUS
+
+STATUS
+
+8
+RO RCVA STAT
+PLI DATA
+
+8
+RO XMT STAT
+
+7:0,P
+
+Pl.1 0 7:o.P
+
+Rec DATA P
+
+LO T 8FfI
+
+Pl.1 AECElve OATA PAR
+
+TRANSMIT
+T XMIT
+PLI LINK CONTROL
+
+so
+V STAT
+T STAT
+
+PLI LINK CONTROL I SI
+
+R
+
+PLI LINK CONTROL 2 52
+'-_J-P_L...' .....L...' N_K
+__C_O...N..,T"""R..
+O;.;;L...J-tSl
+r ____
+
+-
+
+~--------_S_e_LE-C-T~
+
+DE AOR
+
+LA Sit
+
+DE
+UF
+
+EN
+
+TA Cl.K _ _...TA
+
+~~~T8
+
+.JV
+XMT a
+XMIT OAT PARITY
+VALID RCVR DATA
+
+DATA EN
+
+Ta Cl.K.....
+L.O T8 AOR ++++t+oI....,CONTAOL
+RO T8
+T8 EMPTY
+
+A EN
+
+A STAT
+AT
+
+XMIT OAT A ENABLE
+
+_ _ _ WR TA
+
+l.0 T A ADA
+CONTROL
+TA CS
+RD TA
+TA AOR CLR
+TA EMPTY
+INC ADR TA
+TRANSMIT
+- E N O TA
+PLIOO
+- C L . K OUT TA
+LO T SFR
+- - X M T A ROY 0
+AIS
+I-XMT A
+A80RT XMT_.........
+T DATA EN
+~.
+LOAO/AEAO
+_ -L-/ . XMT
+
+I PATH 8
+
+P.=
+
+,XMT DATA
+ROY
+XMT a
+I
+XMT 8 ROY 0
+WA T6
+t----T8 cs
+t - - - - T8 ADR CLR
+.....--INC AOR T8
+tooo---ENO T8
+~CLK OUT Ta
+
+Sl
+1
+~ ..
+
+P
+
+RECEIV.E ~l
+RA Cl.K- AA
+CONTAOL
+LO RA AOR.. ~ONTROL ~9UF A FULL
+LO LO
+RO RA-CRC ERA A
+Nl.-O.......
+H-I- - - - - - - . . . .
+..RA ADR CLR
+-WR RA
+'----~
+oec LEN
+-RA CS
+\1AINT MODE
+DECODE ~
+STOP
+-INC ADR RA
+, - - - - - - - - - - - - - - -.... 50
+O~LO RA AOR
+SET MOOE---....+P+-...
+-CLK OUT RA
+,---------4S1
+l i-LD RI AOA
+PLI 00--.,....H-H-t
+N
+2 -LO TA AOR
+PLIO 1I!5-...,.++H-t+I
+3"'l.0 T8 ADA
+A/8 __.....-++++H
+PLIOO
+ICes PATH 9
+RCVR DATA PARITV
+
+r----
+
+VA 1..1 0 ST AT .......'"'"-t+~H
+CACSTAT'f'+jl-Ho++....H
+
+Pl.1 0 1
+PL. 02
+
+~O
+
+seL aUF
+
+AA
+
+1 ~RO TA
+
+2~RD R8
+3~RO T8
+
+PL. 0 ~
+Pl.1 0 6
+Pl.1 0 7
+
+seT MoDe
+CX-1039A
+sa-.t 1 of 2
+
+Port Buffer Module Block Diagram (PILA) (Sheet 1 of 2)
+HSC Module Description
+
+2-40
+
+III Nooe ADDRESS 7:0
+
+(
+RD NODE ADR
+PLIO
+
+-
+
+u
+
+I
+
+7:0.P
+
+XMIT
+DATA
+Q.1,P
+
+lPU D 8:3
+')
+
+......,..
+
+a~
+
+1'-'
+
+PLIO
+
+6.l
+
+a
+
+0
+ADR
+CNT
+
+/
+
+Q
+
+~
+12
+
+AOR
+CNT
+
+I--
+
+II
+
+I
+
+1K X 9
+RA
+BuFFeR
+IADR
+
+rI-
+
+-
+
+f~
+
+Q
+D
+lK X 9
+TA
+BUFFER
+AOR
+
+to
+
+~O
+12
+
+10
+
+a
+8YTE
+CNT
+
+,
+
+RD RAJ
+
+-
+
+.....
+
+aI--
+
+LJ
+
+PLIO
+
+6;3
+0
+
+Q
+AOR
+CNT
+
+I
+
+1K X 9 ~
+R8
+8UFFEF!
+IAOR
+
+PLI D
+
+1:0.'
+
+a
+
+0
+PL' 0
+
+10
+
+6;3
+
+o
+
+Q
+
+AOR
+CNT
+
+RORJ
+
+11( X 9
+fB
+BUFFER
+
+.
+
+~ ~OR
+r:z:
+12
+10
+
+a~
+
+l,Zo
+Q
+
+0
+
+CNT!
+CMPR
+
+-
+
+12
+
+RCVR PACKET eNO ~
+
+....'NT MODE-ra
+
+ILl RCVR DATA
+
+RCVR 7:0.P
+XMIT OATA
+
+R8
+CONTROL
+
+CRC ERR A
+CRC ERR 8
+
+CRC
+CHECK
+
+aUF A FULL
+
+.
+
+RECEIVE
+STATUS
+
+BYTE
+CNT
+
+--
+
+--
+
+.r--t
+
+j
+
+7:0.P
+
+.'
+XMIT ClK
+PU CLOCK
+
+RC ERR
+
+R8 ADR CLR
+R RI
+R8 CS
+INC AOR R8
+1.1( OUT R8
+aUF I FUll
+
+"
+
+1:0.P
+
+XMIT
+BUFFER
+EMPTY
+
+TRANSMIT
+CLOCK
+GENERATOR
+
+RECEiVE
+ClOCI(
+GENERATOR
+A FIRST
+
+TA CLK
+f8 ClK
+
+RA CLK
+R8 ClK
+ReVR ClK
+
+RCVR 8UFFERS FUll
+CX-l039A
+$Met 2 of 2
+
+Port Buffer Module Block Diagram (PILA) (Sheet 2 of 2)
+2-41
+
+HSC Module Description
+
+Detailed Block of PILA
+•
+
+PILA operation centers around the loading and unloading of the dual,
+independent lKb transmit buffers (TA and TB) and the dual independent lKb
+receive buffers (RA and RB).
+
+•
+
+A typical receive operation (LINK to PILA) happens in this sequence:
+-
+
+LINK recognizes valid incoming data from the CI Bus upon receiving the
+CHAR SYNC byte of the packet.
+
+-
+
+LINK assembles the first byte (packet typeJ1ength, high) and places it on
+ILl RCVR DATA lines.
+
+-
+
+Output ofmux is counter/comparator and input buffer RA.
+-
+
+...
+
+LINK then asserts control signals that clear the address counter for RA,
+strobe the packet length byte into the counter/comparator and first
+location ofRA, and increments the address counter to location one.
+
+•
+
+-
+
+LINK assembles the next byte (packet length low) and strobes it into the
+counter/comparator and RA buffer, and increments the address counter.
+
+-
+
+As each byte received by LINK is passed to the RA buffer, the
+counter/comparator is decremented.
+
+-
+
+When the counter decrements to two, RCVR PACKET END is asserted
+back to LINK to begin the eRC check.
+
+-
+
+LINK asserts RCVR BUFFER A FULL to K.pli.
+
+A typical transmit operation (PILA to LINK) follows this sequence:
+-
+
+K.pli loads the TA buffer and byte count register (not shown) via the PLI
+bus.
+
+-
+
+K. pli commands LINK PALs to execute a transmit operation.
+
+-
+
+Address counter is cleared, byte counter is loaded, and outputs of the TA.
+buffer to LIN'K are enabled.
+
+HSC Module Description
+
+2-42
+
+Detailed Block of PILA (Cont.)
+-
+
+LINK strobes bytes onto XMIT DATA lines while incrementing address
+counter and decrementing byte counter.
+
+-
+
+When the byte counter reaches zero, XMIT BUFFER EMPrY causes LINK
+to add eRC bytes.
+
+• The COMMAND DECODER is the source of most commands from K.pli to
+LINK or PILA (note RD NODE ADDR output of decoder, this is how CRONIC
+can determine its node number).
+• In maintenance mode, the transmit buffers can be loaded and then their
+output looped back to the receive buffers for checking by the K. pH.
+
+2-43
+
+HSC Module Description
+
+Port Link Module ILl LOIOO
+• The Port Link module is the HSC's direct interface to the CI Bus.
+
+• It is the same module as in the CI750, CI780, or CIBCI port adapters.
+• Contains the following:
+-
+
+Drivers/receivers for dual CI path operation.
+
+-
+
+CI Bus arbitration.
+
+-
+
+Node address switches.
+
+-
+
+Generates/checks CRC ofCI Packet.
+
+-
+
+Interfaces to ILl and PilA buses.
+
+• The newer LINK board (LOl18) allows an upgrade oithe cluster to greater
+than 16 nodes.
+
+HSC Module Description
+
+2-44
+
+ILl
+
+TO/FROM
+PILA BUFFER
+
+CIA REC-~
+CIATRANS ...........
+
+PLI
+
+CIBREC-~
+
+TO/FROM K.pH
+AND PILA BUFFER
+
+CI B TRANS ~--4
+
+o
+o RED
+
+GREEN LEO
+LEO
+
+I
+
+CX-3448
+
+Port Link Module (LINK)
+
+LED Indicators on ILl
+Green (top)
+
+Indicates external CI Bus activity.
+
+Red
+
+Internalloopback enabled, usually on when K.pli
+initializes LINK board.
+
+2-45
+
+HSC Module Description
+
+SYNC/
+TRAILER
+PROM
+
+lEt
+
+I' ROM PilAt XMIT DATA <J:O>
+
+XM'T
+DATA
+:- INPUT
+LATCH
+
+_ _ _ XM'T SERIAL
+
+CIA XMIT
+
+r----e-I
+
+XM'T TDATA XUI'
+DATA _.., MANCHESTER
+XUIT
+DATA <J:o> SERIAL
+ME DATA PATH
+REG
+...;. SHI'T
+ENCODER
+.- SEUCT
+TO
+.Ea
+REG
+.Tt
+LOGIC ~ CI IUS
+~===~ ......
+IRa_ ....f---li-o
+na
+XMIT ClK
+------'
+CII XMIT
+
+XUIT DATA IIIUS<J.O>
+
+I
+
+fEt
+
+ACK
+-- TYPE
+lOGIC
+
+IfROU P'LAt RCVR IUffERS fULL
+
+.
+
+....._ _ BUS
+
+ACK
+SOURCE
+lOGIC
+.Et
+
+lEt
+
+ACK
+DESTINATION
+lOGIC
+
+4
+
+CRC
+GENERATOR
+=:Y-:::::!..l-- - - CRC
+~ CHECKER
+LI:.;;U;,:..V:.:t_ _
+
+---------no
+1--------------.-------1
+-----_....
+lOt
+
+PILAt ....
+
+•
+
+---
+
+TRANSMIT CHANNEL
+RECEIVE CHANNEL
+
+TO MESSAGE
+RECEIVE STA TIE
+CRC STATUS lOGIC AND PILA
+
+...J-------...
+
+ACK
+
+-III SOURCE
+
+COMPARE
+101
+
+r--
+
+NODE
+DESTINA liON
+ADDRESS
+COMPARE
+SWITCHESI--....a..-.,I--.1.... CD'
+CKa
+
+/
+/'
+
+no PILAt ~ RCVR DATA(7:0>
+
+RCVR
+OUTPUT __
+
+ROAT<J.O>
+
+~E~G
+
+RCVR
+, . - - -.. RCVR SiRIAL DATA .....- - - IYTE
+L...
+MANCHESTER
+DECODER
+I-- 'ATH
+SEL
+MUX
+.,.
+UDECODER CLOCK ...._5._ _.--....
+CSI
+
+..1.--1 fRAMER L-
+
+. . . .....1--_ _ _ _ _ _
+
+ME
+i - - DATA
+
+CIA RCVR
+CII RCV"
+
+fROM
+} CIIUS
+
+SYNC
+
+RCVR
+CLK
+...
+-::.....R_C_V_R_C_L_K_ _ _ _ _-I GEN
+IN,
+NOTE; LETTER DESIGNATIONS IN PARENTHESES REfER TO ENGINEERING DRAWINGS CONTAINING CORRESPONDING LOGIC.
+
+LINK Simplified Block Diagram
+
+CARRIER DETECT!
+'-- MUX SELECT
+LOGIC
+lSI ..
+CX-I6'A
+
+Port Link Module Block
+•
+
+As a CI Port receiver, the LINK board:
+
+-
+
+Detects packet arrival.
+
+-
+
+Performs Manchester decoding.
+
+-
+
+Performs serial-to-parallel conversion.
+
+-
+
+Checks node address.
+
+-
+
+Directs packet contents to a receive buffer on the PILA module.
+
+-
+
+Checks CRC.
+Generates response (A~K, NACK, NORESP).
+
+•
+
+As a CI Port driver, the LINK board:
+
+-
+
+Arbitrates for the CI Bus.
+
+-
+
+Performs parallel-to-serial conversion.
+
+-
+
+Generates CRC code.
+
+-
+
+Listens for response (ACK or NACK).
+
+2-47
+
+HSC Module Description
+
+HSC SYSTEM INITIALIZATION
+
+HSC System Initialization
+Lesson Introduction
+. This module discusses the initialization and boot sequence of the HSCs. It is broken
+into two major sections. We discuss first the HSC50 and then the HSC70.
+Ro~ 0 . 0,\ ~£.
+
+The boot/initialization sequence is in three parts, 1) the ROM·based portion, 2) the
+omine media, and 3) the system media. The omine and system sections are executed
+by first loading them from the media into program memory. The ROM portion is run
+directly from ROMs on the individual requestors.
+The ability to follow through a boot sequence step-by·step will greatly simplify the
+troubleshooting process.
+
+Lesson Objectives
+1. Describe what tests are run from ROM during initialization.
+2. Define what is tested duririg a system boot.
+3. Define what is tested during an effiine bootQ
+4. Replace failing FRUs from QC~and module LED fault indications.
+
+Lesson Outline
+I.
+ll.
+ill.
+IV.
+V.
+VI.
+Vil.
+
+Introduction
+HSC50 ROM-Based
+HSC50 System Tape
+HSC50 amine Tape
+HSC70 ROM·Based
+HSC70 System Diskette
+HSC50 Omine Tape
+
+3-3
+
+HSC System Initialization
+
+HSC System Initialization
+
+3-4
+
+Booting an HSC
+•
+
+HSC boots itself due to the following external events:
+-
+
+Power is applied to the HSC.
+
+- !NIT swi tch is pressed.
+
+•
+
+•
+
+-
+
+Host reset request is received on the CI Port.
+
+-
+
+Command from terminal.
+
+HSC also boots itself due to the following internal events:
+
+-
+
+HSC softwarft,Crash.
+
+-
+
+Module failure.
+
+Whatever the cause of the re-boot, the events that compose an HSe
+initialization are outlined below:
+--- --- --- ----
+
+...,.r-------
+
+------------------ - ----- --._--- --.---
+
+SE~;~:~S~J~-~~,:~RUCTION
+
+CHECKS FOR GOOD IKW-rv--AR£A tN M.PRQG
+CHECKS FOR GOOD 8KW CHUNK IN M.PROG
+-- Te.
+L.cJJt-j) ~bbl nONAL
+CHECKS FOR GOQQ_ ~OAO DEVICE/MEDIA
+_ __ v'
+TEsT'S, 1"/".7C
+READ-S-88l0CKS F ROM-MEfltA--··--'------._---·----------
+
+IF OFFLINE TAPE
+
+LOAD AND RUN OF LPIO
+
+LOAD AND RUN INIPro
+
+TESTS REST OF P.IOC_
+
+TESTS REST OF P.IOC
+ERROf\.= FAULT
+TEST ~ (flU. j( 8C"'i.~0
+TEST REST OF M.PROG
+TEST M.DATA
+TeST M.CTL
+CHAIN MEMORY
+
+ERROR s TYPEOUT
+LOAD AND RUN OF LOR
+WAIT FOR COMMANDS
+
+LOAD SYSTEM SOFTWARE
+INITIALIZE SYSTEM SOFTWARE
+RUN OPERATING SYSTEM
+
+CX-3S2A
+
+3-5
+
+HSC System Initialization
+
+~CAU5£5
+EXTERNAL EVENTS
+- POWER UP
+- 'NIT SWITCH
+- HOST RESET REOUEST
+
+INTERNAL EVENTS
+- HSC SiW CRASH
+- MODULE FAILURE
+
+I
+~
+TO-
+
+TURN ON P.ioe
+RED LED (3t
+
+FAil?
+
+TURNOFF ALL
+OCP INDICA TORS
+
+FAil?
+
+I CHECK POWER (4)
+FAULTY P.ioe OR
+POWER SUBSYSTEM
+FAULT COCE:= NONE
+
+a-
+
+TEST
+TEST F 11
+BASIC INSTRUCTION SET J
+
+FAIL?
+
+-
+
+STATE
+OFF
+
+INIT
+FAULT POSSIBLE FRUs
+-OFF
+P.Iac or powe R
+OF.F
+
+FAULT CODE s 21 OCTAL
+TEST 0 - TEST MOR E
+F 11 INSTRUCTION SET
+
+FAIL?
+
+~
+OFF
+
+1(2 SECOND-
+
+-
+
+INIT
+
+FAULT
+
+OFF
+
+ON
+
+-':- 'T£. 5T ¢. ffJS5"E b
+
+P.IOC TURNS ON
+INIT INDICATOR
+
+FAULT CODE s 21 OCTAL
+
+T> 1/2 SECONDrvH~ rVl
+I
+
+.
+
+PI 'nVlrY
+
+~Gffr
+l> if4\
+
+TEST 1 - TEST BOAR 0
+FAil?
+AND BANK SWAP BITS
+IN P,IOC CSR 1£<)T «fG~, E£
+TEST 2 - TEST FIRST
+lKW OF PROGRAM
+MEMORY
+
+FAIL?
+
+TEST 3'- FINO GOOD 8 KW
+CHUNK OF PROGRAM
+MEMORY
+
+FAll?
+
+TEST 4 - LOOK FOA LOAD
+DEVICE. LOAD 8 BOOT
+BLOCKS
+
+...- OFFLINE
+TAPE
+
+SYSTEM
+TAPE
+
+FAIL?
+
+...
+
+-
+
+STATE
+
+OFF
+
+-
+
+INIT
+
+FAULT
+
+ON
+
+ON
+
+'~
+
+INIT
+
+~
+
+OFF
+
+ON
+
+ON
+
+FAUL" CODE 11 22 OCTAL
+
+-
+
+STATE
+
+INIT
+
+FAULT
+
+OFF
+
+ON
+
+ON
+
+FAULT CODE 11 23 OCTAL
+
+~
+OFF
+
+-
+
+INIT
+
+~
+
+ON
+
+ON
+
+....
+
+Ct'1J. £5 ~/J
+
+HSC50 Boot Flow (ROM Portion)
+
+3-6
+
+C r(~
+._
+rA-ILL'~~
+
+FAULT CODE := 22 OCTAL
+
+IV) 5f> L,iGHr
+
+HSC System Initialization
+
+l.'$L' /fi..L,5(
+
+____ 'S s E- PAGE 1
+~ (,vIO O'.)T>
+
+@, 4. 00/
+
+Detail of HSC50 Boot (ROM Portion)
+•
+
+All of the tests shown on the HSC50 Boot Flow diagram are run from ROM on
+P.ioc.
+
+• The starting address is 173000; test being run is found at address 172340.
+•
+
+During these tests, all Ks are initialized (red lights on).
+
+• TestO
+-
+
+Tests address modes, single and double operand instructions, BRANCH,
+JMP, RTS, and JSR.
+
+-
+
+Does R1 through R6 and adder tests.
+
+• Test 1
+-
+
+Sets and clears bank swap and board swap bits in P.ioc eSR.
+
+• Test2
+-
+
+Does moving inversions test on beginning 1KW efProgram Memory (this
+is area reserved for trap vectors).
+
+-
+
+Attempts the bank swap if necessary.
+
+-
+
+Does not implement board swap feature.
+
+• Test3
+-
+
+Attempts to find contiguous 8KW chunk in Program Memory.
+
+-
+
+Moves the base of the 8KW chunk, if necessary, until the upper limit of
+157777 (top of bank) reached.
+
+-
+
+Uses the 8KW partition to load either the omine P.ioc test or the InitP.ioc
+tests.
+
+3-7
+
+HSC System Initialization
+
+Detail of HSC50 Boot (Cont.)
+•
+
+Test4
+-
+
+Checks for presence ofTU58 controller.
+
+-
+
+Checks for presence of mounted media with RT-11 boot block.
+
+-
+
+Reads first 8 blocks into Program Memory starting at address 04000.
+
+-
+
+If error 23 occurs, enter uODT (press BREAK key) and examine M.prog
+locations 400 to 412 as follows:
+HWcode
+400
+402
+404
+404
+410
+412
+
+SWcode
+--------I
+
+CSR
+177520
+
+UNIT
+
+0
+
+SWdesig
+000:
+
+I
+I
+I
+I
+I
+
+177520
+
+1
+
+001:
+
+177530
+
+0
+
+002:
+
+177530
+
+1
+
+003:
+
+177560
+
+0
+
+177560
+
+1
+
+------------------------------------
+
+,,1774xx - Self-Test Failed
+1770xx - EOT Encountered
+1750xx - Hard Read Error
+1740xx - Bad Unit:#
+.~ 1734xx - No Cassette Mounted
+-- 1724xx - Write Protected
+1674xx - Data Check Error
+1600xx - Seek Error
+1574xx - Motor Stopped
+1500xx - Bad Op Code
+1444xx - Bad Block iF
+
+HSC System Initialization
+
+3-8
+
+o - no error
+1 - NXM Trap Accessing CSR
+2 - Sync Sequence Failed
+3 - Self-Test Failed
+4 - No Boatable Image
+5 - Checksum Error In Packet
+6 - Timeout On Transmit Ready
+7 - Timeout On Receive Done
+10. - Overrun or Framing Error
+11 - Unknown Packet Type
+
+Detail of HSC50 Boot (Cont.)
+•
+
+Sequence orLED action during the ROM portion ofHSC50 boot is as follows:
+All OCP lights turn off.
+All modules turn on red LED.
+P.ioe Run indicator (yellow) dim (instruction tests).
+IN1T light on OCP comes on.
+TU5S yellow "Tape In Motion" LED on.
+IN1T light off and State indicator on solid.
+
+•
+
+OCP fault code displays:
+OCP INOICATOIIS
+
+WEX OCT .IN"' .....
+
+DESCIU""ION
+
+fIORT ~0CE5S0"
+
+B I~AuuIIONI.' EI 0 0 .
+..
+
+~~%t;~
+
+01
+
+Ot
+
+02
+
+02 'lJOOTC-'
+
+OJ
+
+03
+
+00011
+
+01
+
+10
+
+0 10G0
+
+ot
+
+I 11
+
+Q 1001
+
+0"
+
+12
+
+0 t~IO
+
+'.1 LUln
+
+11
+
+21
+
+1 0001
+
+MEMC"Y MODULE ''''ILUIIE
+
+12
+
+Z2
+
+I 0010
+
+13
+
+2l
+
+, 001' il.tf~;j~i:f.:
+
+15
+
+2S
+
+1 0101
+
+1II00ULi "AlLUII~t
+O-'-SIC-DAl"A"O'~'-NNE'"
+
+MOOULI F"'lLU",r
+TAH O"'TA C""",NIL
+MOOULI! 'AU.UREt
+'NST"UCTl~ CACHI ",OILIM
+
+IN 110 CONTIIOL
+
+' 'OC!SSO' ·
+
+110 aJ ..TIIOL 'ROCISSO"
+
+MOOUU
+
+I
+
+00001
+
+'~~':::r;:":1':>
+
+~Z~~~;
+t:~m[:;}·:
+
+iJiti
+».:".:.~;':"'.:.:~
+
+m~~
+
+~1t~
+
+MISSING 'IUS REOUI "10
+
+NOWORKII!tG 1t.sD1.I(..STI.
+OR K.CI
+".IOOT D\MING lOOT
+
+SOFTWAAE DETECTED
+INCCNSlSTEIIICY
+
+'NC:O""ECT VERSION 0' MICROCOO£.
+• TH£51 A'll THE SO-CAI.LEO SO" OR NON-'ATAL ERIIORS.
+"POSSIBI.E MEMO"Y MOCHJLElCQNTIIOLLEA ON HSC10
+
+f
+
+3-9
+
+CX-MI
+
+HSC System Initialization
+
+--...
+
+"r
+( a )
+
+SYSTEM
+
+TAPE
+
+TURNS lNIT INDICATOR OFF
+TURNS STATE INDICATOR
+. \ONSOUD
+
+I
+OUTPUTS TO TERMINAL.
+INIPto-t-800TING
+L.OAOS REST OF INIPIOC
+
+«1)
+
+1
+RUNS INITPIOC - WHICH
+INITS REQUESTORS AND
+
+FAULT CODe DEPENDENT ON FAILURE (2)
+
+FAILli ~
+
+GETS THEIR STATUS
+
+ON
+
+!!!!!
+
+~
+
+OFF
+
+ON
+
+I
+L.OADS OPERATING SOFTWARE
+WHIL.E CONTROL AND DATA
+MEMORY ARe TESTED BY
+HIGHEST NO. REQUESTOR.
+STATE INDICATOR BLINKS AT
+1/2 SECOND INTERVALS
+
+I
+P.lOC TESTS REMAINDER OF
+PROGRAM MEMORY, ANO
+CREATES SAD MEMORY
+L.INKEO l.IST
+
+L
+TURNS ON ".ioc
+GREEN L.ED
+
+I
+STARTS OPERATING SOFTWARE.
+• SL.INKS STATE INDICATOR AT
+ONE SECOND INTERVALS.
+OPERATING SOFTWARE HERALD ell
+
+FAULT CODE DePENOENT ON F~ILURE
+FAIL?
+
+STATE
+ON OR OFF
+
+!!!!!.
+
+~
+
+OFF
+
+ON
+
+I
+OPERATING s/w WIL.L. NOT
+PROMPT UNTIL. REQUESTEO BY
+CTRL/Y. THE PROMPT I$;
+
+HSCSO
+
+>
+
+CX052A
+Sheet2of4
+Sheet 3 of4
+
+HSC50 Boot Flow (System Tape)
+
+HSC System Initialization
+
+3-10
+
+1
+
+Detail of HSC50 Boot (System Tape Portion)
+•
+
+Position of Fault switch on OCP is saved.
+
+•
+
+Program outputs ''INIPIO-I- Booting".
+
+•
+
+INIPIOlNI loaded from TU58 and run.
+
+• INIPIO.IN1 tests the internals of the P.ioe (as OFLPIO did) and also does thefollowing:
+
+•
+
+-
+
+Rewinds TU58.
+
+-
+
+Releases the !NIT line to the K.ci so that it will test itself and then be able
+to establiSAvirtual circuits.
+
+-
+
+Releases the !NIT lines for all other Ks so they can run their
+microdiagnostics.
+
+-
+
+Selects a K to test Control Memory.
+
+-
+
+Tests remaining Program Memory.
+
+-
+
+Builds suspect and disabled memory lists.
+
+-
+
+Examine saved position of Fault switch and proper copy or~CT used.
+
+Any errors during the above operations will display a fault code on the OCP.
+
+3-11
+
+HSC System Initialization
+
+cp
+o
+
+OFFLINE
+TAPE
+
+TURNS INIT INOICA TOR OFF
+TURNS STATE INDICATOR
+ON SOLID
+
+I
+LOADS REST OF OFFLINE
+P.ioe TESTS (OFLPlO) (1)
+
+I
+
+NO FAULT CODE (2)
+FAIL~
+
+RUNS OFFLINE P.lOC TESTS
+(OFLPIO)
+
+-
+
+STATE
+
+ON
+
+I
+
+- INIT
+
+FAULT
+
+ON
+
+OFF
+
+ERROR TYPEOUT OR
+HALT AT 400
+
+LOADS OFFLINE DIAGNOSTIC
+LOADER (OOL)
+
+I
+TURNS ON P.ioe
+GREEN LED
+
+1
+STARTSODL
+BL.INKS STATE INDICATOR
+OOL HERALD TO TERMINAL
+
+L
+
+>
+
+•
+
+OOL PROMPT ODL
+WAITS FOR OPERATOR COMMAND
+ROTATESOCP LAMPS FOR TEST
+
+I
+OOL FEATURES
+6 TESTS
+
+/ BUS
+MEM
+MEM BY I(
+I( TEST SEL
+OCP
+REFRESH
+
+11 CONVENIENCES
+SIZE
+HELP
+@
+
+LOAD
+START
+SET DEFAULT
+SHOW DEFAULT
+SET RELOCATION
+EXAMINE
+DEPOSIT
+REPEAT
+I
+
+I
+
+CX·OS2B
+
+Sheet4of4
+
+HSC50 Boot Flow (Omine Tape)
+
+HSC Syste,m Initialization
+
+3-12
+
+Detail of HSC50 Boot (Offline Tap'e Portion)
+•
+
+Eight boot blocks previously loaded (in ROM portion of boot) now used to load
+Offline P.ioc (OFLPIO) tests.
+
+•
+
+OFLPIO tests the following on the P.ioe module:
+-
+
+Remaining PDP-I! instructions DIV, MUt, XIR, SXT, and SBC.
+
+-
+
+Memory Management Unit (:MMU).
+VO page registers.
+
+-
+
+Internal interrupts and trapso
+P.ioc parity generation and checking.
+
+-
+
+Control windows.
+
+-
+
+C Bus interrupts, C Bus lock cycle, C Bus address and data lines (no
+Control Memory access).
+
+-
+
+D -Bus address· and data lines {no-I}-ataM-emory access).
+
+•
+
+OFLLDR.SAV (Omine Diagnostic Loader) is loaded from TU5S and run.
+
+•
+
+Note that none of the Ks are allowed to complete initialization and no memory
+is tested (except 8KW of Program Memory).
+
+•
+
+Format of the error message will be as follows:
+OPIO)OO:OO Tlxxx EIlXX u-ooo
+(text string describing error)
+MA - <2Z-bit address of failing location)
+EXP - < data expected>
+ACT - (data actually found)
+
+•
+
+At the ODL> prompt, ~e amine loader rotates a light pattern through the
+OCP while waiting for operator input.
+
+3-13
+
+HSC System Initialization
+
+~:'!'!!~~~. . .-
+
+=~~c:.:OCI'UOl'"
+INOITI. . . . ." MIlO
+_we
+110 IIUIII'IG ,..,
+
+T'MISn..
+
+I.....
+
+".AI~
+
+.".. . Ott ".....,.,
+I . . . . '~' ..u.
+
+111M • . ,
+
+I'''''''''
+QAr,. . . . . ,.
+
+MTICT'ID. 'AU\.r
+IS 22 MIlO,,,,,,,,
+1..0"U.1I0II
+
+'AU\, T' • D; oo::uM OIII\," I '
+
+IOTM DthVU 'A'\,
+
+HCS70 Boot Flow (ROM Portion)
+
+HSC System Initialization
+
+3·14
+
+Detail of HSC70 Boot (ROM Portion)
+•
+
+•
+
+J-ll micro tests A through C accomplish the following:
+
+-
+
+Exits from uODT.
+
+-
+
+Checks for existence of Program Memory.
+
+-
+
+Checks for console terminal.
+
+TestO
+-
+
+Tests address modes, single and double operand instructions, BRANCH,
+JMP, RTS, and JSR.
+Does Rl through R6 and adder tests.
+
+• Test 1
+
+•
+
+Sets and clears bank swap and board swap bits in P.ioe CSR.
+
+Test2
+-
+
+Does moving in versions test on beginning lKW of Program Memory (this
+is area reserved for trap vectors).
+
+-
+
+Attempts bank swap if necessary.
+
+-
+
+Does not implement board swap feature.
+
+• Test3
+-
+
+Attempts to find contiguous 8KW chunk in Program Memory.
+
+-
+
+Moves base of8KW chunk, ifnecessary, until upper limit of 160000 (top of
+bank) reached.
+
+-
+
+Uses this 8K.W partition to load either the omine P .ioc test or the Ini t P .ioe
+tests.
+
+3-15
+
+HSC System Initialization
+
+Detail of HSC70 Boot (Cont.)
+•
+
+•
+
+/"5
+
+Test4
+
+,~ G\V ~
+
+DtLO~?~
+-pr
+coPt:-f mi("r$
+
+r
+
+~ ~"
+
+-
+
+Tests the RX33 controller logic on Memory module. I
+
+-
+
+Tests four floppy disk controller registers for stuck bits.
+
+-
+
+Checks DMA operation.
+
+Test5
+-
+
+Checks for presence ofRX-33 via drive ready bit in RX33 interface register
+on Memory module.
+
+-
+
+Sends recalibrate command to floppy.
+Verifies recalibration took place.
+
+-
+
+Loads the first eight blocks from the diskette into 8KW parition found in
+Test 3.
+
+-
+
+Iferror 23 occurs, enter uODT (press BREAK key) and examine M.prog
+locations 400 to 410 as follows:
+400
+402
+404
+406
+410
+
+Contains controller error code
+RX33 address being accessed, if applicable
+Expected result
+Actual result
+Drive error code, byte-encoded where:
+drivel/driveO = high-bytellow-byte
+
+HSC System Initialization
+
+3-16
+
+Detail of HSC70 Boot (Cont.)
+-
+
+Error code will be in either 400 or 410 (not both):
+Code
+
+1
+2
+3
+4
+5
+6
+7
+10
+11
+12
+13
+14
+15
+16
+17
+
+NXM occurred while accessing RX33 registers
+Bi t stuck in registers
+Force mode interrupt did not occur
+DMA test mode hardware error occured
+DMA address counters were wrong after transfer
+Incorrect data found after DMA test operation
+Data parity was bad after DMA test operation
+Drive not ready (no diskette or door open)
+Hard error occurred on recallverify
+Track 0 bit was not set after recal
+SEEK command timeout occurred
+Seek error occurred
+READ SECTOR command timeout
+Hard error occurred on read
+Nonbootable image is first word
+
+3·17
+
+HSC System Initialization
+
+?
+2A
+
+S"STE"
+DISKETTE
+
+~ IhITLEDTURNEOOFF,
+STATE L.EO TURNED ON
+501,,10. HSC CONSOLE OIP
+IN1PlQ-I-100TING;
+LOAD REMAINDeR OF
+INI"o.INI
+
+i
+
+•
+•
+
+I=AULT· 21 OCTAL
+
+'N'PtO I'IiRFO.1IIS
+IhSTRUCTION TESTS AND
+...VUTESTS
+
+FAil
+
+J sr~n 1m f!!w.I
+1
+1
+a
+1
+
+1
+
+~ IfIIlPIO LOADS
+IfIIICAC,\ND
+
+TA ANSFE AS CONTROL
+
+~
+
+~ INICAC rEsrSCAOtE:
+IF CACHE FAILS.
+FLAG I=AILURE TO INIPIO
+
+•
+
+I!!J INlptO INITS ALL
+REOUeSTOR!!) A"O GETS
+THEI'" SfArus
+
+.-
+
+~ J-11 TESTS PROG MEM;
+HIGHEST REQUESTOR
+NUM8ER TESTS CONTROL
+AND DATA MEMORY
+
+.-
+
+~ IN'PtO LOADS EXEC;
+INIPIO TURNS ON
+GREEN LeD ON THE
+P oj PAOOULE
+
+•
+
+~ '''''IPIO TRANSFERS TO
+
+Exec START STA TE
+LIGHT BLINKING AT 1:2
+SECOND INTERvALS
+
+•
+
+I!!.J EXEC RUNS SIN.;
+SIN. LOAOSAND
+'NrnALIZES REW....ING
+SlWMOOULES
+
+=AUl T • 22 OCTAL
+fA'l J STATE lli!.! FAULT
+I
+1
+0
+,
+
+I
+
+FAULT" 2JOCTAL
+FAIL -.J lli!l 11!!.! FAULT
+·1 I
+0
+I
+
+I
+
+FAIL
+
+-
+
+ST A TE I!!!! E.!.W.!
+1
+SOLID 0
+ON OR
+OFF
+
+'T'OTALMEMORY FAILURE
+,.. CON TROL OR OATA
+
+FAULTOCCURSIFaOOT
+DeVICE HAS ERROR W"EN
+LOADING Exec
+
+\'lOST REMAINING FAULTS
+,,"miCA Te: SUf r t-AUl rs
+
+F AUL T coDe DEPENOENT ON FAILURE
+STATE INIT FAULT
+
+FAIL
+
+SOLiD OFF ON
+ON OR
+OF'
+
+.-
+
+~ SINI TRANSFERS
+COMPLET!L.Y TO eXEc.
+STATE L.IGHT BLINKS
+AT 1 SECONO INTeAvALS~
+OUTPUT OPERA riNG
+SOFTWA"! HERALD
+
+FAIL
+
+-
+
+SA:'IAE AS ABOVE
+~T::
+
+AFTER !'HE OpeQATING
+SOFTWA~E HEAAL.O. OTHeR
+fNI":ALIZATlON MeSSAGES
+MAV BE i=lEPORTEO
+
+CX·94S8
+Sheet 3 of4
+
+HSC70 Boot Flow (System Diskette)
+HSC System Initialization
+
+3-18
+
+Detail of HSC70 Boot (System Diskette Portion)
+•
+
+Position of Fault switch on OCP is saved.
+
+•
+
+Program outputs ''INIPIO-I- Booting".
+
+•
+
+INIPIOlNI loaded from RX33 and run.
+
+•
+
+INIPIO.IN1 tests the internals of the P .ioj (as OFLPIO did) and also does the
+following:
+
+•
+
+-
+
+Loads INICAC from the diskette that is run to test cache.
+
+-
+
+Releases the !NIT line to the K.ci so that it will test itself and then be able
+to establish virtual circuits.
+
+-
+
+Releases the !NIT lines for all other Ks so they can run their
+microdiagnostics.
+
+-
+
+Selects a K to test Control Memory.
+
+-
+
+Tests remaining Program Memory.
+
+-
+
+Builds suspect and disabled Memory lists.
+
+-
+
+Examines the saved position of Fault switch and proper copy ofSCT used.
+
+Any errors during the above operations will display a fault code on the oep.
+
+3-19
+
+HSC System Initialization
+
+OFFLINE
+DISKETTE
+
+TURNS INIT INDICATOR
+OFF; TURNS STATE
+INDICATOR ON SOLID
+
+ST A TE
+ON
+
+!.WI f!!YJ.I
+ON
+
+OFF
+
+ERROR TYPEOUT OR
+I-IAI.T AT 400
+LOADS OFFLINE
+DIAGNOSTIC LOADER
+(OOL)
+
+STARTS OOL. BLINKS
+STATE INDICATOR: 001..
+HERALD TO TERMINAl.
+
+001. PROMPT 001..
+WAITS FOR OPERATOR
+COMMAND. ROTATES OCP
+LAMPS FOR TEST
+OOL FEATURES
+
+urnl
+BUS
+!\tEM
+
+MEM BY I(
+K TEST SEL
+
+OCP
+REFRESH
+
+CACHE
+RX13
+
+11 CONvENIENCES
+SIZE
+
+"4EI.P
+Ii'
+LOAD
+START
+SET OEFAUI.T
+SHOW DEFAULT
+SET RELOCATION
+EXAMINE
+DEPOSIT
+REPEAT
+
+CX-!M&C
+Sheet 5 of 5
+
+HSC70 Boot Flow (Omine Diskette)
+
+HSC System Initialization
+
+3-20
+
+Detail ofHSC70 Boot (Offline Diskette Portion)
+•
+
+Same as HSC50.
+
+• Eight boot blocks previously loaded (in ROM portion of boot) now used to ioad
+Omine P.ioj (OFLPIO) tests.
+•
+
+OFLPIO tests the following on the P.ioj module:
+-
+
+Remaining PDP-I! instructions DIV, MUL, XIR, SXT, and SBC.
+Memory Management Unit CMMU).
+
+-
+
+1'0 page registers.
+
+Internal interrupts and traps.
+-
+
+P.ioj parity generation and checking.
+
+-
+
+Control windows.
+
+- C Bus interrupts, C Bus lock cycle, C Bus address and data lines (no
+Contro-l·Memoryaeeess).
+•
+
+D Bus address and data lines (no Data Memory access).
+
+OFLLDR.SAV (Omine Diagnostic Loader) is loaded from RX33 and run.
+
+• Note that none of the Ks are allowed to complete initialization and no memory
+is tested (except 8KW of Program Memory).
+•
+
+Format of the error message will be as follows:
+OPIO>OO:OO T#xxx Elxxx u-ooo
+<text string describing error>
+MA - (ZZ-bit address of failing location>
+EXP - (data expected>
+ACT - <data actually found>
+
+•
+
+At ODL> prompt, the omine loader rotates a light pattern through the OCP
+while waiting for operator input.
+
+3-21
+
+HSC System Initialization
+
+HSC OFFLINE DIAGNOSTICS
+
+HSC Offline Diagnostics
+Lesson Introduction
+This module discusses the omine diagnostics. These diagnostics are run while the
+HSC is offline to the rest of the cluster. The omine diagnostic media contains a
+skeletal operating system called the Omine Loader. The HSC cannot be running its
+normal operating system while the amine Loader is running, and therefore will not
+respond to the CIt SDI, or the STI buses.
+
+Lesson O.bjectives
+1. Describe the uses of the amine Loader software.
+2. List the commands which exist under the ODL> prompt and explain the use
+of each.
+
+3. List the six offline diagnostics and describe the use and execution of each.
+4. Describe the steps in booting the Omine Loader.
+
+ClfIW(Y£ IttP£ - lifT iNt T
+
+Lesson Outline
+I.
+II.
+
+m.
+
+Overview
+Commands
+Diagnostics
+
+4-3
+
+HSC amine Diagnostics
+
+HSC Omine Diagnostics
+
+4-4
+
+Offline Diagnostics
+• Test modules internal to the HSe.
+•
+
+Can only be run by booting the HSC using the omine tape/diskette; this runs
+the Oftline Diagnostic Loader (ODL) instead of CRONIC.
+
+• The HSC must be oftline (online switch out).
+•
+
+Booting to the aDL> prompt takes 30 seconds on the HSC70, and
+approximately 2 minutes on the HSC50.
+
+•
+
+While ODL waits for a request, a rotating pattern is continually passed
+through the indicators on the acp.
+
+•
+
+Available commands under ODL>:
+HELP
+EXAMINE
+DEPOSIT
+REPEAT
+SET/SliOWDEFAULT
+
+LOAD
+START
+SET RELOCATION
+SIZE --- L \;<E mrrz, SiZ~R•
+
+Available commands under aDL > that initiate testing:
+
+TEST CACHE
+TEST BUS
+
+TESTMEM
+TESTMEMBYK
+TEST REFRESH
+TESTOCP
+TEST RX (HSC70 only)
+TESTK
+
+4-5
+
+HSC Omine Diagnostics
+
+Convenience Commands Under ODL
+HELP
+
+Supplies an abbreviated list of all commands that the
+Omine Loader recognizes.
+
+EXAMINE
+
+Allows the user to examine the contents of any
+location in HSC memory (Program, Data, or Control)
+using a 22-bit address.
+
+DEPOSIT
+
+Allows the user to modify the contents of any location
+in ase memory (Program, Data, or Control) using a
+22-bit address.
+
+REPEAT
+
+Allows repeated EXAJIfiNE or DEPOSIT commands.
+
+SET/SHOW DEFAULT
+
+Allows the user to set or show the number base (octal,
+decimal, or hex), or the data length used by ODL:
+
+LOAD
+
+Allows the user to load a program into HSe memory
+without starting it.
+
+START
+
+Starts the last test loaded into HSe memory.
+
+SET RELOCATION
+
+Loads a relocation register with a base address that is
+then added to address values used with EXAMINE
+and DEPOSIT commands. All subsequent EXAMINE
+and DEPOSIT commands use this base as a relocation
+value.
+
+@
+
+Allows execution of indirect command files located on
+the tape/diskette; no commands are available at this
+time.
+
+HSC amine Diagnostics
+
+4-6
+
+Size Command
+• Identifies available HSC memory.
+• Determines type of requester in each slot.
+• Initiates ROM-based self-tests on each K. The tests are:
+K.sdi
+0-2911
+1- 2901
+2- D bus
+3 - C bus
+4 - PROM parity
+5 - HSC memory
+6-RAM
+7 - SERDESIRSGEN
+10 - Partial SDI
+
+•
+
+0-2911
+1- 2901
+2 - D bus
+3 - C bus
+4 - PROM parity
+5 - HSe memory
+6- RAM
+7-SERDES
+10 - Partial STl
+
+0-2911
+1- 2901
+2- D bus
+3 - C bus
+4 - PROM parity
+5 - HSC memory
+6-RAM
+
+7-PLI
+10-PILA
+- 11- Link
+
+T~t-#-3-iS-ll-ot run OD the SIZE command (i.ti$nJll on. the TEST MEM BY K
+
+command)
+• Test #11 for K.ci will fail ifno CIPath is present.
+
+4-7
+
+HSC amine Diagnostics
+
+Size Command Example
+ODL)SIZE
+HSC50 DFL Syst..
+Rea.
+
+Status V.lue
+
+001
+OOZ
+003
+004
+005
+006
+007
+
+111
+OOZ
+002
+377
+377
+377
+377
+
+RESPONDING
+
+Sizer
+Meaning
+Failed test all
+K.sd1
+K.sdi
+ElIPty requestor
+Eillpty requestor
+Eillpty requestor
+Eaapty requestor
+
+!S!Q!!
+
+ADDRESS
+RANGE
+
+Progru
+Data
+Control
+
+00000000 - 00777777
+14000000 - 14377777
+18000000 - 18377777
+
+DECIMAL
+~
+
+~
+
+0131072
+0065538
+0065538 .
+
+001Z8
+00064
+00064
+
+HSC50 OFL Diagnostic Loader. Version Vl10
+Radix • Octal. Data Length-Word. Reloc-OOOOOOOO
+DOL)
+
+HSC amine Diagnostics
+
+4-8
+
+Interpreting Requestor Status
+Bit 7
+
+Parity (ignore it).
+
+Bit6
+
+Indicates how to interpret bits 0 through 5.
+
+Bit 5:0
+
+Bit 6 SET indicates that the K in the corresponding
+backplane slot has failed one of its initialization tests.
+Bits 0 to 5 contain the failing test number.
+.
+Bit 6 CLEAR indicates that the K in the
+corresponding backplane slot has passsed its
+initialization tests. Bits 0 to 5 contain a code that
+identifies the type arK.
+
+1
+2
+3
+
+=K.ci
+=K.sdi
+=K.sti
+STATUS CODE
+ONE B·BIT BIT
+
+- - - CODE 2 OCTAL
+CHARACTERS
+FAI LU RE FLAG
+PARITY
+
+(.
+4-9
+
+HSC amine Diagnostics
+
+ODL Test Commands
+TEST CACHE
+
+Tests cache logic and functionality of on-board cache
+on P.ioj (HSC70 only).
+
+TEST BUS
+B\01
+\)\ttG--
+
+B ES'" feR.
+~,rr£Nr
+I
+
+f~&~S
+
+TESTMEM
+
+Creates Control and Data bus contention among
+selected requesters; at least two requesters needed to
+run test; CTRUC to return to oflline loader.
+
+Tests memory from P.ioclP.ioj; allows selection of
+memory area to test; only test for Program Memory;
+takes time (32klhour). (14k F-5 \J \' 'i"'6 ~ l1 ~S ..
+
+TEST MEM BY ~.~~
+
+Commands a K (K.sdi, K.sti, K.ci) to do memory
+'./" L_~_~ testing; only Control or Da.ta Memo~ tested; fastest
+t-. ,!,
+-~Wiy~mory.
+_ ,
+··---·r,_.
+
+17; L;
+
+TEST REFRESH
+[,
+
+Finds memory problems related to refresh; all three
+HSC memories tested (some static RAM failures
+resemble refresh problems).
+
+TESTOCP
+
+Checks operation ofHSe lamps and switches.
+
+1$~STRX
+
+Diagnostic and exerciser for memory board (M.std2)
+and RX33 drive (HSC70 only).
+
+~S.T . K
+
+Commands a K to perform internal microdiagnostic
+self-test (ROM-based); allows selection of specific K to
+test; only individual tests can be selected; test #5
+actually TEST MEM BY K test; use SIZE command to
+do all tests.
+
+HSC Omine Diagnostics
+
+4-10
+
+HSC SYSTEM OPERATION
+
+HSC System Operation
+Lesson Introduction
+This module discusses the HSC Operating System, also known as the Colorado
+Rudimentary Operating Nucleus for Intelligent Controllers (CRONIC) .
+
+During troubleshooting, the engineer may encounter a system crash on the HSC.
+Therefore, system error messages and crashes are also covered in this module, as
+well as ODT and uODT.
+Lesson Objectives
+
+-----*
+@
+1. Describe what ODT and uODT are.
+
+2. Describe how ODT and uODT are used.
+
+3. List the available commands under the operating system and describe each'
+one.
+4. Analyze a system crash and replace the failing FRU.
+
+Lesson Outline
+
+I.
+
+n.
+m.
+IV.
+V.
+VI.
+\TIl.
+
+The HSC Terminal
+HSe Commands and Messages
+The System Configuration Table
+uODT
+HSCODT
+HSe Processes
+Crashes
+
+5-3
+
+HSC System Operation
+
+HSC System Operation
+
+5-4
+
+Operating the HSC From the Console
+•
+
+Once CRONIC is up and running, the HSC functions as a mass storage
+controller requiring minor operator intervention .
+
+• The HSC ignores console input until the operator types CTRUY (or CTRUC),
+which produces the prompt:
+HSC)
+
+• This prompt is called the Keyboard MONitor prompt (KMON).
+
+• The BREAK key halts operation ofHSC and returns an @ symbol indicating
+the HSC has been put into uODT state.
+a. From the @ symbol, the only means of returning to nonnal operation is to
+type "P" (proceed).
+b. The secure/enable switch will disable BREAK, but will also buffer it on the
+P.io board.
+Her SPf1C£ £It~ Sp-V£+ML 7t'VJe5
+c. The best way to disable BREAK is by using Set-up of console terminal.
+•
+
+Holding the INIT swi tch in and typing on the console will echo the characters
+typed back to the console (loopback test).
+A l- 5 (!) I2-ifB DoTS ffs
+
+c/
+.e
+
+5-5
+
+HSC System Operation
+
+HSC Console Commands
+•
+
+RUNunit:name
+-
+
+Initiates an inline diagnostic or utility.
+
+-
+
+Unit is the load device aD which the program resides.
+
+-
+
+Example:
+RUN DDl:DKUTIL
+
+• SET <paramater> - changes an attribute under the SETSHO utility.
+•
+
+SHO <paramater> ... shows the present state or an attribute under the
+SETSHO utility.
+
+•
+
+The DIR unit:
+
+-
+
+Outputs a directory oCthe load medium specified by unit.
+
+-
+
+If unit is not specified, the default is the device used for the" last boot.
+
+-
+
+Legal units:
+
+DXO: or DXl: for HSC70
+DnO: or DD1: for HSC50
+LB: or SY: for device used for last boot
+
+• PURGE
+-
+
+Removes all cached programs from Program Memory.
+
+-
+
+Not related to cache memory of HSC70 .
+
+• EXIT
+-
+
+DumpsuseroutofKMONprompt.
+
+~AME
+
+Performs the same function as CTRUZ.
+
+HSC System Operation
+
+5-6
+
+~s
+
+1/~1~{)Ur
+
+RF/~~ ~o ReS/~
+
+C>1v'
+
+1< f ~b,
+
+HSC Console Commands (Cont.)
+•
+
+The following input control characters are acceptable on the HSC console:
+
+CTRLty or CTRUC
+CTRUG
+
+CTRL'O
+CTRLIU
+. CTRUS
+
+CTRL'Q
+CTRL'Z
+DEL
+•
+
+Abort operation, get the system's attention
+Input a change of test parameter
+Kill output line
+Kill input line
+
+XOFF
+XON
+Exit
+Delete last input character
+
+Output messages from the console have a warning or severity code:
+
+Q = Inquiry
+I = Information
+
+F = Fatal error
+W = Warning
+
+=Error
+S =Successful comJ:'leti tion
+
+E
+
+5-7
+
+HSC System Operation
+
+System Configuration Table
+•
+
+Contains information about the HSC configuration that must be preserved
+from boot to boot.
+
+•
+
+Located on system tape/diskette (SCT.lNI).
+
+•
+
+Set to default values by holding Fault switch in during an INrr.
+
+•
+
+Some of the parameters that are contained in the SCT:
+SYSTEMID
+SYSTEM NAME
+FRONT PANEL (secure/enable switch position)
+BOOT DATE AND TIME
+CRONIC VERSION
+SECTOR SIZE
+AUTOMATIC DIAGNOSTICS
+
+•
+
+The SETSHO utility is used to change or view contents of the SeTo
+
+Vfi,\5 V5, x.
+$-7'$£T
+
+-/IMr=.
+
+f~
+
+_
+
+frN'f (lJoD/z:.
+
+( tJ
+
+C G()STc e
+
+S~T5 ftLL
+tJO f)E5 Tn 1
+51!-M ~
+
+HSC System Operation
+
+5-8
+
+Iift1E .Q
+
+HSC ODT and uODT
+•
+
+•
+
+Occasionally, the console may display two prompts other than the usual
+Y~\10N prompt:
+-
+
+An asterisk (*) indicates HSC ODT state.
+
+-
+
+An @ symbol indicates a uODT state.
+
+HSCODT -
+
+N£UI~IZ
+
+uStb I
+()
+
+-
+
+A subset ofRT-ll ODT.
+
+-
+
+Entered by typing CTRLIP (with ODT enabled under SETSHO), or after
+HSe crashes (with DUMP_BPT enabled under SETSHO).
+
+-
+
+Software~related -- used to examine and format data structures in the
+Control and Data Memory.
+~.
+
+-
+
+Exists as a file on the load device.
+rr
+
+•
+
+Can be exited by typing ";P".
+
+.
+S&'M l (otCJtJ
+
+))
+
+.
+
+p ~
+
+HSCuODT
+-
+
+Entered by pressing the BREAK key.
+
+-
+
+Hardware-related -- used to examine and deposit Control Memory.
+
+-
+
+Disables MMU so it only accepts lS-bit addresses.
+
+-
+
+Can be exited by typing the letter P.
+
+5-9
+
+HSC System Operation
+
+HSC Processes
+
+EXEC
+
+Acts as the priority scheduler for all"other processes
+attempting to use the HSC CPU.
+
+DISK
+
+The MSCP server for the HSC; directs and oversees all
+I/O for all a~ched disk drives.
+
+TAPE
+
+The TMSCP server for the HSC; performs all
+tape-related functions within the HSC.
+
+ECC
+
+Error Correction Code; performs error correction on
+data being moved from disk to host.
+
+VTDPY
+
+A utility that displays overall HSC system operations
+on a video terminal.
+
+BACKUP
+
+Usedrordisk-to-ta~ backups. p,li clsJU9L
+". v I
+PDEStJ'T l<rtcl.v Ii &~'l,.T n&£$ i
+IJ lJCk()f S (J/Jt-,_o
+
+VERIFY
+
+Checks disk format. DS /)F
+
+DEMONIPDEMON
+
+Diagnostic Execution -Monitor; controls error
+handling in the HSC.
+
+DUP
+
+Diagnostic and Utili ties Protocol server; allows host
+to act as a console terminal.
+
+POLLER
+
+Used to continuously poll other-CI nodes to detect
+transitions in the cluster configuration.
+
+SCSDIR
+
+Provides other CI nodes with infonnation about which
+processes are available for outside use.
+
+LOADER
+
+Allocates space for system processes, utilities, or
+diagnostics in memory.
+
+HOST
+
+Opens virtual circuits, starts connection start-up
+protocol, and provides services to SYSAPS for
+connection maintenance.
+
+'t.f'c (\ctl,,-
+
+HSC System Operation
+
+5-10
+
+HSC INLINE DIAGNOSTICS
+
+HSC Inline Diagnostics
+Lesson Introduction
+This module discusses the inline diagnostics. These diagnostics are run in
+conjunction with the operating system. The HSe is still able to process CI, SDI, and
+STl communications while inline diagnostic testing is in progress.
+
+Lesson Objectives
+1. Run each of the inline diagnostics.
+2. Explain the use of each inline diagnostic.
+3. Interpret any error received while running an inline diagnostic.
+
+Lesson Outline
+I.
+II.
+ill.
+IV.
+
+Introduction
+DUP and Demand Diagnostics
+Periodic Diagnostics
+Automatic Diagnostics
+
+6-3
+
+HSC Inline Diagnostics
+
+HSC Inline Diagnostics
+
+6-4
+
+InlineDiagnostics
+•
+
+Different from amine diagnostics because they can be run without taking the
+HSe amine (CRONIc.... be up and running).
+,MVsr
+
+•
+
+Does not interfere with the normal operation ofHSe.
+
+•
+
+Located on a utility tape (HSC50) or on the system diskette (HSC70).
+
+•
+
+Device (tape or disk) being tested must be in an available state.
+
+•
+
+Can be started four ways:
+_ Ondemand(fromconsole) ~> ~UtJ
+-
+
+DUP
+
+-
+
+Automatic diagnostics
+
+-
+
+Periodic diagnostics
+
+IF
+
+6-5
+
+H~c
+
+bbl: iLE-K£~
+
+bE-fF-.Crs A-I'J £f2R-DR...
+
+b to) ~JNG-
+
+AJ(l«'~1I1L
+
+oPElllJ-nDA,'.
+
+HSC Inline Diagnostics
+
+Inline Diagnostics Initiated on Demand or from DUP
+• Inline diagnostics are initiated fton demand" by typing CTRUY at the HSC
+console and using the RUN < wag name> command.
+• Diagnostic and Utilities Protocol (DUP) cannot be used to run inline
+diagnostics if the SecurelEnable switch on the HSC is in the Secure position.
+•
+
+DUP can be started on any VAX node using the following commands:
+S MeR SYSGEN
+SYSGEN) CONNECT FYAO/NQADAPTER
+SYSGEN) EXIT
+$SET
+
+~
+,------
+
+HOST/HSC~
+l(
+I
+c '/ \ . ~ ,P-I
+
+HSCSO)
+
+..-
+
+I ()
+
+I AJ OIl>
+
+LOG-
+
+~ IV)
+
+I-) 5C
+
+~CI' ~~
+
+I
+
+VA-- X /"\
+IV
+
+• Once the Hse prompt appears, the following inline diagnostics can be started:
+ILRX33 (HSC70 only)
+
+-
+
+a. Verifies data can be written/read from diskette.
+b. Contents of block 1 read and saved; three different data patterns are
+written to and read from block 1; ori~nal contents are returned to
+_
+block 1.
+U5£- SCJC-f1-TcH ~U?I IN Li-t~
+ILTU58 (HSCSO only)
+
+-
+
+a. Initiates self-test ofTU58.
+b. Reads and saves physical block 1, writes and reads several data
+patterns, then writes and reads back original contents.
+-
+
+----~
+
+,.-------_
+
+(
+
+ILMEMY - tests data buffers that have been removed from service
+(previously placed on the Disabled Buffer Queue) and displays results on
+terminal.
+.____------------
+
+----- ~----EQ ~ \:J P It> LVLfCK _ '(~
+V
+
+..
+
+l) 1"\0'5,
+
+~ bvr CoIIbfJ) ON It 5 C/ > \J ~) s lCTS Ifo
+To U(-.r 7"
+7GT,lfo> 5Lio LoAD
+LO€Ji< fo(L
+b uP
+(r
+HSC Inline Diagnostics
+
+6-6
+
+bv~
+
+NO'
+
+PC)
+
+c;£TStj'O
+
+> ~'£T Lefth j)v p
+
+r;X11
+
+~ /'J It B L,l£ I2-F isC-CJ T J
+
+*~~&T
+
+/
+
+Hltu(
+
+Inline Diagnostics Initiated on Demand or from DUP (Cont.)
+- ILDISK
+a. Isolates problem to disk drive, snr cable, or K.sdi module.
+b. Selects drive to be tested by unit number, or requester and port.
+c. Checks SDI connection, commands drive to do internal drive
+diagnostics, and commands drive to do read and write tests to
+diagnostic cylinder area.
+
+- ILTAPE
+
+b. Executes function~l test of tape transport
+
+- ILTCOM - checks to see that tapes generated on one tape drive can be read
+on another tape drive (compatibility) ..
+
+- ILEXER
+a. Tests multiple disks and tapes.
+
+~ D£~T~~f~! i)~
+
+b. Issues random READ, WRITE and COMPARE commands to selected
+drives.
+
+6-7
+
+HSC Inline Diagnostics
+
+J
+g
+
+Inline Diagnostics Initiated Periodically
+•
+
+RUD when the system is performing little or no YO.
+
+• Can be enabled/disabled using SETSHO utility.
+•
+
+Run at specific time intervals that are defined under the SETSHO utility.
+
+• The following diagnostics are available:
+
+- PRMEMY
+a. Tests control bus transceivers, data bus transceivers, and parity
+detection.
+b. Successful completion of test transparent to user.
+e. Failure causes HSe crash.
+
+-
+
+PRKSDI
+
+a. Runs a single microdiagnostic on any Disk Data Channel module
+(K.sdi) not busy at the time.
+b. Different microdiagnostic runs with each successive call to this routine.
+c. Successful completion of test transparent to user.
+d. Failure causes HSC crash.
+-
+
+PRKSTI -- same as PRKSDI, but for any Tape Data Channel module.
+
+HSC Inline Diagnostics
+
+6-8
+
+Inline Diagnostics Initiated Automatically
+• Two inline diagnostics are run without any user intervention:
+-
+
+n.ME~{
+
+a. Initiated when parity errors occur in data buffers during normal system
+operation.
+b. Buffers that fail test are put on Disabled Buffer Queue.
+-
+
+ILDISK -- initiated automatically when an unrecoverable disk failure
+occurs.
+
+• Can be enabled/disabled under the SETSHO utility.
+
+6-9
+
+HSC Inline Diagnostics
+
+HSC AS A DSA CONTROLLER
+
+HSC as a DSA Controller
+Lesson Introduction
+This module discusses the Digital Storage Architecture (DSA) as it pertains to the
+HSC Storage Controller. It is important to understand DSA in order to use some of
+the utilities. Knowledge ofDSA is also very helpful when troubleshooting problems
+relating to mass storage devices in a cluster environment.
+
+Lesson Objectives
+1. Describe the basic difference between Digital's older architecture and DSA.
+
+2. Define and describe the different types ofMSCP used in a cluster
+environment.
+
+3. Define and describe SDI, STI, DSDF, and ANSI.
+4. Discuss where each of the above is used in a cluster.
+
+5. Describe how this relates to troubleshooting in a cluster.
+
+Lesson Outline
+I.
+fi.
+
+m.
+IV.
+
+DSA in General
+Responsibili ties
+DSDF
+SDK
+
+7-3
+
+HSC as a DSA Controller
+
+HSC as a DSA Controller
+
+7-4
+
+DSA in General
+• In the Digital Storage Architecture (DSA) family, responsibilities have been
+redistributed.
+•
+
+Management of 1'0 operations has been moved from the host to the controller.
+
+Ei2.e( . Df:.T€c..r
+et-
+
+C0 ~«.tZG-T
+() PTi/Yt tz-q TlbtJ
+
+etC..
+
+7-5
+
+HSC as a DSA Controller
+
+DSA in General (Cont.)
+• MSCP (Mass Storage Control Protocol) defines a standard set of operations
+that DSA controllers perform.
+• MSCP defines the responsibilities of:
+- The host.
+-
+
+The protocol used between the host and the controller.
+
+- The controller.
+• TMSCP is the MSCP for tape control~ers.
+• SDI (Standard Disk Interconnect) is the protocol defining the relationshi p
+between a DSA controller and a disk unit, as well as the signals found on_the
+cable connecting the two.
+• STl (Standard Tape Interconnect) is the protocol defining the relationship
+between the controller and the tape unit, as well as the signals found on the
+cable connecting the two.
+•
+
+DSDF (Digital Standard Disk Format) defines the layout and format of any
+disk attached to a DSA controller.
+
+• +,SI defines the format of any magtape unit attached to a DSA controller.
+
+•
+
+HSC as a DSA Controller
+
+7-6
+
+• SOl
+
+o
+
+CI
+
+m
+
+e
+
+,,--- ----- ... - ----,
+1
+
+,
+I
+
+16--.
+I
+
+,~-----~----~.-~
+SHADOW
+UT
+
+DUAL
+~RnD
+
+RA
+SE"'ES
+D"'VES
+CX-t11A
+
+7-7
+
+HSC as a DSA Controller
+
+Non·DSA Devices
+•
+
+I/O management is performed by the VO driver host software.
+
+•
+
+Controller hardware responds to bits in registers set by the I/O driver.
+
+•
+
+One I/O operation involves multiple reads and writes to the controller
+registers (CPU time).
+
+•
+
+Controller hardware provides a data path with little buffering.
+
+•
+
+Gontroller has no decision-making power.
+
+•
+
+Examples of non- DSA devices:
+Disks
+
+Controllers
+
+RM05
+RL02
+
+Mass Bus Controller (MBA)
+RX211
+
+RP06
+RK06
+RK07
+RX02
+
+RK611
+
+HSC as a DSA Controller
+
+RLII
+
+7-8
+
+HSC as a DSA Controller
+
+.
+
+caNTROUER
+HARDWARE
+
+HOST
+SOFTWARE
+
+I
+
+USER' ,
+
+I
+
+I
+
+ala
+
+I
+
+I
+
+1/0 DRIVER ,
+
+,
+
+-
+
+1/0 BUS
+
+REGISTERS
+
+.--
+
+~ DAISY CHAIN EO
+
+l
+
+a
+G
+i
+
+C
+
+BACKPLANE
+
+l
+
+CX·316A
+
+7-9
+
+HSC as a DSA Controller
+
+DSA Devices
+•
+
+JJO management resides primarily in the controller software entity called the
+MSCP Server.
+
+• The host MSCP cl~ driver sends packets of information to the MSCP Server
+over a logical connection.
+•
+
+Actual delivery of the packets is bus-dependent (CI, UNIBUS, Q) and is
+handled by the port driver software.
+
+•
+
+A typical data exchange between host memory and a mass storage media on
+any DBA subsystem involves the following:
+-
+
+The host class driver sends the MSCP packet to the controller requesting
+an exchange.
+
+-
+
+The host is now free to perform other tasks - the requested transaction ~s
+considered outstanding.
+
+-
+
+The controller performs disk head positioning, buffering of data, and
+transfer of data to host memory.
+
+-
+
+The host receives the MSCP end message from the MSCP Server (through
+the port driver), indicating exchange has been completed.
+
+•
+
+Controller essentially lightens word load of CPU.
+
+•
+
+Sample DSA devices:
+Disks
+
+Controllers
+
+RASO
+RASO
+
+UDA50 - VI\,} I ~l'~
+KDA50- ~ Bus
+
+RA81
+RA82
+RA70
+
+KDB50 '- 13 BV5
+HSC c·r ~vs
+
+HSC as a DSA Controller
+
+.
+
+r
+
+7·10
+
+OSA
+HOST SOFTWARE
+
+HSC50S0FTWARE
+
+USER
+
+010
+..
+
+MSCP
+CLASS
+DRIVER·
+
+PORT
+DRIVER
+
+~-.
+
+------- -CONNECTION
+
+VIRTUAL
+--. ------CIRCUIT
+
+--~
+
+MSCP
+SERVER
+
+PeRT
+DRIVER
+
+HOST BUS
+
+CX-317A
+
+7-11
+
+HSC as a DSA Controller
+
+DSA Devices (Cont.)
+•
+
+Each host CPU needs one Disk Class Driver for all DSA controllers and disks
+attached to it.
+
+•
+
+Each host CPU needs one Tape Class Driver for all tape DSA controllers and
+tapes attached to it.
+
+•
+
+MSCP commands received by the controller can be queued and rearranged fo.r
+best throughput.
+
+•
+
+Format of the MSCP message is the same for all controllers, regardless of the
+bus that carries the message.
+
+•
+
+A non-DSA disk can be used as a DSA disk via the MSCP Server, which
+performs the necessary translation to DSA protocol; this feature is only
+available in a clustered environment.
+
+• The DUP (Diagnostic and Utility Protocol) is a system application-level
+protocol used by a host to direct diagnostics on an HSe; it is implemented as a
+class driver on the host and as a corresponding server on the HSC.
+
+HSC as a DSA Controller
+
+7-12
+
+HOST
+HSCSO
+
+CONNECTION
+~-~-.--
+
+CONNECTION
+
+VC
+
+.-.----~
+
+CI
+
+UDASO
+
+--- --
+
+. VC
+
+UNIBUS
+
+MASS SUS CONTROLLER
+
+MASS BUS
+
+HAROWARE
+LOGIC
+
+CX·311A
+
+7-13
+
+HSC as a DSA Controller
+
+DSA From the Host View
+... Sees controller as a slave that can perform 110 operations specified by the
+MSCP.
+•
+
+Expects to receive an MSCP end message for each MSCP command it
+generates.
+(SV I"r ;1.. It tJT€ £,1) M~ ~ slfcrES
+
+•
+
+Aborts the I/O operation if the end message is not received within time-out
+period.
+
+•
+
+Accepts unexpected MSCP Error and MSCP Attention messages from
+controller.
+
+•
+
+Views a mass storage unit as one of two classes:
+-
+
+Disk Class -- all RA drives
+Tape Class -- all TA drives
+
+•
+
+Views data on these storage devices as one contiguous string of logical blocks.
+
+•
+
+Does not see media geometry such as physical cylinders, tracks, and heads.
+
+•
+
+Does not see the revectoring process that occurs when a bad block is
+encountered during a read operation.
+
+• Is totally responsible for file structure and file protection.
+
+HSC as a DSA Controller
+
+7-14
+
+DSA From the Controller View
+• The controller performs the following upon receiving an MSCP packet from
+the class driver:
+-
+
+Decodes the MSCP command from the host.
+
+-
+
+Queues the operations.
+
+-
+
+Performs seek and rotational optimization.
+
+-
+
+Transfers data to/from the mass storage unit.
+
+-
+
+Performs error checking, error handling, and error correction.
+
+-
+
+Revectors bad blocks.
+
+- Transfers data to/from host memory.
+-
+
+Sends MSCP End :message back to the host upon completion of the
+operation.
+
+-
+
+Sends MSCP Error or Attention message back to host.
+
+• Controller is not responsible for knowledge of file structure, data protection,
+or access restrictions.
+• Interfaces with disk units only over the SDI bus and tape units over the STI
+bus.
+• Continually monitors its connected units, noting their type, operating
+characteristics, and status.
+• Responsible for translation of Logical Block Number (LBN) to a physically
+addressable sector on disk unit.
+
+7-15
+
+HSC as a DSA Controller
+
+DSA From the Unit View
+•
+
+All disk units that are designated RA use an SDI cable and SDI protocol to
+communicate with the controller.
+
+•
+
+All tape units that are designated TAn use an STI cable and STI protocol to
+communicate with the controller.
+
+•
+
+All units have a unique unit number within a system (unit plug).
+
+•
+
+All units support dual porting.
+
+•
+
+All disk units use Digital Standard Disk Format (DSDF).
+
+•
+
+All tape units use ANSI format.
+
+HSC as a eSA Controller
+
+7-16
+
+DSDF Overview
+•
+
+A disk is divided into five basic areas, according to LBN:
+-
+
+Host Application Area (user space)
+
+-
+
+Replacement Control Table (ReT)
+
+.&E~~vTG~
+
+Replacement Block Area
+
+•
+
+-
+
+Format Control Table (FCT) -
+
+-
+
+ContrQl1~ Diagnostic RJW Area
+
+b () tv (> T &£ T
+
+fLE f' L-~C£D - ifl1<s
+
+q CtJ PI £5
+
+Each area is composed of blocks, the names of the blocks change according to
+what area the block falls within:
+
+LBN
+RBN
+·XBN
+DBN
+
+PBN
+
+Logical Block Number (user space and ReT)
+Replacement Block Number (Replacement Block Area)
+Extended Block Number (FeT) ,
+Diagnostic Block Number (Diagnostic Area)
+Physical Block Number
+
+us
+
+..f
+. LBN
+
+LBN
+
+"XSN- DBN
+
+. .. .
+
+CX-323A
+
+7-17
+
+HSC as a DSA Controller
+
+DSDF Overview (Cont.)
+• The following paragraphs are brief descri ptions of the five sections that
+compose a Digital Standard Disk Format:
+-
+
+Host Application Area - the largest area containing data blocks for use by
+normal host operating applications, as well as system operating software.
+This is the normal working area of the disk and where system and user
+files are stored.
+
+- RCT
+a. These tables record the location of all revectored logical blocks and the
+status of each replacement block on the unit.
+b. There are four copies of the table in the ReT space, each copy is
+organized in ascending order with an entry for each RBN of the unit.
+Each copy is stored on a different surface.
+c. The bad blocks listed in the RCT come from one of the following sources:
+-
+
+Previous format
+
+-
+
+Factory format information (found in the FCT)
+,.'t~Vd MeAir
+
+Dynamic BB~done by VMS
+Replacement Block Area
+a. Contains replacement blocks that are used to replace logical blocks in
+the host applications area.
+b. Is the last block on each track.
+c. If an RBN goes bad, another RBN may be used to replace it.
+
+HSC as a DSA Controller
+
+7-18
+
+DSDF Overview (Cont.)
+-
+
+FCT
+
+a. Contains the physical locations of the blocks found to be bad by the
+scanning process at the factory.
+h. Contains assorted information about the HDA such as media serial
+number, date of most recent format, number of times formatted,
+location of manufacturing-detected bad blocks, and indication as to
+whether the FCT is valid.
+_ Controller Diagnostic RJW Area -- contains blocks devoted to controllerresident diagnostic purposes; addressable by DBNs. DBNs are visible only
+to the controller and are used only when diagnostics are executed by the
+controll~r. DBNs are not replaced by RBNs when they become defective.
+• The illustration below combines the physical and logical disk characteristics,
+showing how they relate to each other:
+
+I
+
+·RCT
+
+OGS--.
+I
+
+-
+
+:
+
+\
+
+0
+S
+
+HEAD 11
+
+HEAD 9
+
+I
+
+0
+
+I
+
+I
+
+HEAD 7
+I
+
+E
+R
+
+HEAD 5
+
+A
+
+HEAD 3
+
+:
+
+·
+
+:
+;
+I
+
+I
+I
+
+;
+
+.,
+
+.
+I
+I
+
+:
+
+I
+
+I
+
+I
+
+;
+
+I
+
+I
+
+I
+
+.
+I
+
+I
+
+HEAD 12
+
+I
+
+I
+
+I
+I
+
+HEAD 10
+
+I
+I
+
+r
+
+HEAD B
+
+HEAD 6
+
+r
+
+··
+: ;
+
+I
+
+I
+
+I
+I
+I
+
+I
+I
+
+HEAD 4
+
+~
+
+: :
+
+HEAD 2
+
+I
+
+N
+
+I
+
+I
+
+I
+
+I
+
+0
+l
+
+E
+
+I
+
+I
+
+I
+
+I
+I
+
+I
+I
+
+I
+
+f
+
+I
+I
+I
+
+I
+
+-
+
+I
+
+I
+
+I
+
+r
+
+I
+
+S
+P
+
+I
+
+I
+
+f
+
+HEAD 0
+
+NOTE
+
+I
+
+I
+
+I
+
+~
+
+I
+
+I
+
+-~-
+
+-
+
+I
+
+I
+
+I
+
+I
+
+,
+r
+
+"I !
+
+I
+I
+
+HEAD 14
+
+J
+
+HOST APPLICATION AREA
+
+I
+
+I
+
+I
+
+HEAD 1
+
+I
+
+I
+
+:
+
+I
+
+S
+S
+Y
+
+I
+
+I
+
+N
+
+!
+
+I
+
+~
+
+I
+
+T
+
+I~
+
+HOST APPLICATION AREA J
+
+I
+
+I
+
+:
+
+I
+
+OGB.
+
+HEAD 13
+P
+
+Fa l~~~Al tGB
+
+I
+
+I
+I
+
+~
+DISK MEDIA
+
+'---
+
+SE RVO H EAD
+OGB: OUTER GUARD BAND
+1GB 2 INNER GUARD BANO
+
+HSC as a DSA Controller
+
+CX-l049A
+
+7-19
+
+HSC as a DSA Controller
+
+DSDF Overview (Cont.)
+• The smallest addressable physical element on any disk is a Sector.
+•
+
+From the host's viewpoint, a sector is a logical block.
+
+•
+
+A sector contains 512 bytes of data.
+
+SECTOR
+PULSES
+
+M
+
+n
+
+•
+n
+
+SECTOR 1
+
+SECTOR 2
+
+SECTOR 0
+
+I,
+
+-i I..
+
+BI.OCK
+
+~~~
+
+,-
+
+~
+
+SECTOR 57
+
+I-
+
+.,
+
+Iii BLOCK mme BLOCK 111----------- mil BLOCK I
+•I
+
+I•
+
+IMeEODED
+SERVO
+
+n
+
+I--_ _ _ _.......
+
+. I
+I,
+
+~
+
+-f ~
+
+.
+
+~~
+
+n•
+
+.
+
+~-
+
+..
+'" '" .;
+_ - '" '"
+
+-- -
+
+-
+
+_
+- - -
+
+- - _
+
+--
+
+~-- ~~~~.~
+-~~
+
+I
+
+HEADER
+SYNC
+HEADER HEADER HEADER HEADER
+COpy 1 COPY 2 COpyl COpy 4
+AND
+TIMING
+
+,
+
+....
+
+....
+
+....
+
+" .... ....
+
+" ....
+
+"
+
+.....
+
+'" ....
+
+..... ....
+
+.....
+
+" .... ....
+
+DATA
+SYNC
+AND
+TIMING
+.....
+.....
+.....
+
+.....
+
+.....
+
+.....
+
+.....
+
+DATA
+
+512 8-8rT 8~TES 116-8rT MO
+
+I
+
+.....
+
+.....
+.....
+
+E
+
+-.j
+
+...
+
+"
+BI..OCK NUMSER
+(28 arTS)
+CX-l343A
+
+HSC as a DSA Controller
+
+7-20
+
+.
+
+DSDF Overview (Cont.)
+•
+
+Each LBN sector can tains four basic par+&.S:
+HEADER
+
+There are four copies for each sector. Each copy contains 32
+bits: a 28-bit LBN preceded by a 4.bit header code. The
+header code is used by the controller to identify the type of
+logical block that is being read and whether or not this block
+has been revectored. Two of the four header copies must
+match before a "header compare" succeeds.
+
+DATA
+
+The application-specific information recorded on the disk by
+the host.
+The I6-bit Error Detection Code that is used to detect errors
+caused by problems internal to the controller. On the HSC,
+the EDC is computed when data is fetched from the host,
+then recomputed and checked when data is written to the·
+disk.
+The I70-bit Error Correction Code. It is the last thing
+calculated and written to each sector, and the last thing to be
+recalculated at the end o-f-eachseGtorread._Th.us, the ~ew
+value is compared with that initially written on the disk and
+the type of error that results will enable the Read Solomon
+algorithm to find and correct up to 80 bits. The ECC is used
+to detect media-related problems (corrupted or deteriorating
+platter).
+
+7-21
+
+HSC as a DSA Controller
+
+Bad Block Replacement
+•
+
+Defects on the disk storage media cause sectors (blocks) to become un usable.
+
+•
+
+Bad Block Replacement (BBR) is the replacement of a bad logical block (LBN)
+with a good replacement block (RBN).
+
+•
+
+Once a block is replaced, attempted accesses to that block are ftrevectored" to
+the replacement block.
+
+•
+
+Revectoring process executed by controller and is invisible to host.
+
+•
+
+Important terms:
+Bad Block Replacement
+
+The process of moving data from a bad sector
+to a good sector and rewri ting the header of
+bad sector to indicate that this has been done.
+
+Revectoring
+
+The process whereby access to a bad block is
+re-routed to the replacement blocko
+
+•
+
+Bad blocks in the RCT, FCT, and DBN areas are not replaced. The RCT and
+FCT contain four redundant copies of information to provide bad block
+protection.
+
+•
+
+The 4-bit header code is the means by which the controller determines a
+logical block's availability.
+
+•
+
+Two types of replacement:
+
+Primary Replacement
+
+When the selected RBN resides on the same
+track as the block being replaced.
+
+Nonprimary Replacement
+
+When the selected RBN resides on a track
+other than the one containing the bad block
+being replaced.
+
+~'1 b
+
+BLoC}( R-E fL/tC£ lit tEl(} r
+
+I. E;;;---£f/.iL€>R.'5 Tliltr F-X.Cffi> "-t/LIZS IfN,b
+2.
+
+3-
+
+L(..
+
+~.
+
+Jr
+
+~I
+
+Mo V~b To £cTI Ofl,\G-rIVAL 8L<d( 1,-/ f;./ i£$i";;O.
+iF BAP -N£ItIe..~5T RdN IsrdI,;Wl),
+}t)- "P(("INlIt (l..V" ,f5JdJj:b RI3N AT eND e,f' TteftCi(
+B~)- Nt£.i<..T CLc-S~"$T 'sC<.PtJbftl<.t''' r<./3AJ
+
+t> /)1,4
+
+C l..b YL 13;\3
+
+\:fO~T~ - HEtlbCI<. '5cT Ie Ci':~I1':, "!iT/{rel~.
+
+. - Ct.-v. . t> ATtf
+
+II"
+
+wits
+
+HSC as a DSA Controller
+
+v.u(.c(ll!..t=.c.T/lB~ -
+
+7-22
+
+~bC /lv,;~([i£P -
+
+I
+
+It -
+
+..
+
+T
+
+'F~f!c£b tE'ltRJ::R rt./t(J ,>'e
+
+SDI Overview
+• The SDIISTI interface cable consists offour lines: RTCs, RTDs, COMMAND or
+WRITE DATA, and RESPONSE or READ DATA.
+
+CONTROLLER
+SOl CABLE
+RTCS
+
+RTOS
+
+COMMAND
+
+OR WRITE OAT A
+
+RESPONSE
+
+OR READ DATA
+
+«. TGS - R ~It L. Ti 1'1 6
+
+Co I./trre LL~/EfZ- s ,-;frE
+
+1<TbS - t<EAL-
+
+bRI ~'e- <; TFtJE
+
+TiM£
+
+7-23
+
+CX-322A
+
+HSC as a DSA Controller
+
+SDI Overview (Cont.)
+•
+
+The Real-Time Controller State (RTCS) line passes infonnation about the
+controller to the drive.
+
+•
+
+For an SDI connection, the format of the RTCS burst is:
+
+----
+
+DISK
+
+DR{VC
+
+f p t x f x I xl x ~x f X ' 1 ' 0
+
+I
+
+0' 0
+
+10 1 0 1 0 1 0 J 0 I
+
+I
+
+I
+
+I
+
+.. PREAMB lE (EIGHT ZEROS)
+SYNC (1)
+RECEIVE R READY
+
+l
+
+WRITE GATE.•
+.. READ GA TE
+... INIT
+-
+
+UNuseO·
+
+-
+
+PARITY
+
+.- UNUSED
+
+CX-l334A
+
+•
+
+.........
+
+For an STI connection, the format of the RTCS burst is:
+
+'I I
+l
+
+- - - _ . PREAMBLE (EIGHT ZEROS)
+
+READY
+, ,-,--------------1-.~ :::~I~~R
+KEEP GOING
+CLOCK SLOW
+
+----------------------------------_ INIT
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - UNUSEO
+
+--------------------------------------~ UNUSED
+'---------------------------------~. PARITY
+CX-1334A
+
+HSC as a DSA Controller
+
+7-24
+
+SDI Overview (Cont.)
+•
+
+The Real-Time Drive State (RTDS) line passes information about the drive to
+controller.
+
+•
+
+For an SD! connection, the format of the RTDS burst is:
+
+-----I....
+'---_ _ _ _ _ _ _ _ _-1~
+..
+
+PREAMBLE (EIGHT ZEROS)
+SYNC (1)
+
+'--_ _ _ _ _ _ _ _ _ _ _-.... RECEIVER READY
+L.-_ _ _ _ _- - - - - - - _ _ . - ATTENTION
+
+____________________--I-..
+L -_ _ _ _ _ _ _ _ _ _ _ _ _ _ _.
+-.
+
+~
+
+READIWRITE READY
+SEcrORPU~E
+
+'--_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _--.-- INDEX PULSE
+'--_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _....... AVAILABLE
+L..-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _.... PARITY
+
+'- fb fi- r I3J 11~;v
+CX-1335A
+
+•
+
+For an STl connection, the RTDS line is really the Real-Time Formatter State,
+and can change depending on whether the formatter is in the available or
+online state; an example in the on-line state is:
+
+5!+out..-j) 8£.TIt Pc
+
+----I..
+
+PREAMBLE (EIGHT ZEROS)
+
+~~----------- SYNC (1)
+....-'\--~~----------- RECEIVER READY
+-------~"""::--------- ATTENTION
+
+READIWRITE READY
+SECTOR PULSE
+
+~-------------------.. INDEX PULSE
+AVAILABLE
+- - - - - - - - - - - - - - - - - - - - - - - - . . ... PARITY
+
+CX-l335A
+
+HSC as a DSA Controller
+
+7-25
+
+HSC as a DSA Controller
+
+SDI Overview (Cont.)
+• On the Write/Command line, there can be one of two types of information:
+-
+
+Write data to disk
+
+-
+
+SDI command to disk
+
+• SDI commands are either Levell or Level 2.
+•
+
+Levell commands need no response from the drive on ReadlResponse line:
+
+16 BITS
+
+----.1.4----
+
+-...1
+
+16BITS _ _ _
+
+MSB
+FRAME CODE
+
+LSB
+FRAME DATA
+
+o0
+
+o0
+SYNC FRAME
+
+CXO-1321A
+
+LEVEL 1 COMMANDS
+
+FRAME DATA
+
+SYNC CHAR
+
+SELECT GROUP
+
+GROUP /I
+
+SYNC CHAR
+
+SELECT TRACK AND READ
+
+TRACK 1#
+
+SYNC CHAR
+
+SELECT TRACK AND WRITE
+
+TRACK /I
+
+SYNC CHAR
+
+SELECT TRACK AND FORMAT
+ON INDEX
+
+TRACK #
+
+SYNC CHAR
+
+FRAME CODE
+
+FORMATON SECTOR OR
+INDEX
+
+SYNC CHAR
+
+DIAGNOSTIC ECHO
+
+SYNC CHAR
+
+CXQ·1328A
+
+HSC as a DSA Controller
+
+7-26
+
+SDI Overview (Cant.)
+• SDI Level 2 commands require multiple-frame transmissions from the
+controller.
+•
+
+Level 2 commands also require a response from the drive on the
+ReadlRespflDse line.
+
+I~
+
+1681TS
+
+• I4
+
+MSB
+
+LEVEL 2 COMMANDS
+
+I
+
+•I
+
+16 BITS
+
+LSB
+
+I
+
+FRAME DATA
+
+SYNC CHAR
+
+START
+
+OPCODE
+
+SYNC CHAR
+
+CONTINUE
+
+MESSAGE)
+DATA
+
+SYNC CHAR
+
+END
+
+CHECKSUM
+
+SYNC CHAR
+
+FRAME CODE
+
+CXO-1323A
+
+7·27
+
+HSC as a DSA Controller
+
+SDI Overview (Cont.)
+•
+
+All four lines of the SDI interface are used to implement a drive operation.
+
+•
+
+A sample Levell command sequence (Select Track and Write) is given below:
+
+CONTROLLER
+CHECK DRIVE RCVR
+READY IS ASSERTED
+FROM DRIVE
+
+DISK DRIVE
+__ RTDS
+
+WRT/CMD DATA
+
+SEND SOl SELECT TRACK
+AND WRITE REAL-TIME
+COMMAND t.-C\.ic: £.. I
+
+DRIVE RCVR READY
+
+RECEIVE SYNC CHARACTER
+
+- DECODE CONTROL FRAME
+
+NEGATE DRIVE RCVR READY
+CONTROllE R DETECTS
+TRAiliNG EDGE OF SECTOR
+PULSE
+
+__ RTDS
+
+READ AND COMPARE
+SECTOR HEADERS
+
+-
+
+ASSERT 501 WRITE GATE
+WHEN HEADER MATCH IS
+FOUND
+
+SELECT TRACK (HEAD)
+SEND SECTOR PULSE
+
+READ/RESP DATA
+
+RTCS
+WRT/CMD DATA
+
+CONTROllER SENDS WRITE
+DATA
+RTCS
+NEGATE 501 WRITE GATE
+
+ENABLE READ CIRCUITS ON
+TRAILING EOGE OF SECTOR
+TO SEND SECTOR HEADER
+DETECT 501 WRITE GATE
+- ASSERTED
+
+--
+
+ENABLE WRITE CIRCUITS
+AND WRITE DATA
+DETECT 501 WRITE GATE
+NEGATEO
+DISABLE WRITE CI RCUITS
+ASSERT DRIVE RCVR READY
+
+CX-666A
+
+HSC as a DSA Contro Her
+
+7-28
+
+HSC UTILITIES
+
+HSC Utilities
+Lesson Introduction
+
+This module discusses the utilities that run under the HSC Operating System.
+Some are considered maintenance utilities while others are considered operational
+utilities.
+The maintenance utilities are most often used to verify hardware. The operational
+utilities are operator-oriented tools for the integrity of data.
+The HSC50 has these utilities split between two separate TU58 tapes; the HSC70
+has all of these utilities on the same RX33 floppy.
+Lesson Objectives
+
+1. List the HSe utilities and describe the function of each.
+2. Discuss how each utility is executed.
+Lesson Outline
+
+L
+ll.
+
+m.
+
+Introduction
+Hardware Utilities
+Software Utilities
+
+8-3
+
+HSC Utilities
+
+HSC Utilities
+
+8-4
+
+HSC Utilities Overview
+•
+
+Run with the CRONIC operating system up.
+
+•
+
+Located on either the system tape or the utilities tape.
+System tape
+
+Utilities tape
+
+SETSHO
+
+VERIFY
+
+COpy
+
+FORMAT
+BACKUP
+RESTORE
+
+DKCOPY
+PATCH
+RXFMT
+
+DKUTIL
+V'TDPY
+•
+
+Can be divided into two general categories:
+-
+
+Hardware-related
+
+-
+
+Software-related
+
+8-5
+
+HSC Utilities
+
+Hard ware-Related Utilities
+•
+
+•
+
+VERIFY
+
+-
+
+Checks integrity of disk structure (DSDF).
+
+-
+
+Only reads disk; no bad block replacement or formatting done.
+
+-
+
+Use before and after formatting.
+
+FORMAT
+
+-
+
+Formats selected drive with 512-byte sector size.
+
+-
+
+Destroys user data.
+
+-
+
+Knowledge ofDSDF (RCT, FCT, DBN, etc.) important to avoid destro~ng
+pack.
+
+• DKUTIL
+-
+
+Displays disk structure and disk data.
+
+-
+
+Can be used as a VERIFY utility.
+
+-
+
+Can execute manual Bad Block Replacement (BBR).
+
+•
+
+RXFMT -- formats and verifies the proper operation of the RX33 diskette.
+
+•
+
+VTDPY
+
+-
+
+Displays the process activity within the HSC.
+
+-
+
+Only functions on a video terminal.
+
+HSC Utilities
+
+8-6
+
+Software-Related Utilities
+•
+
+•
+
+SETSRO
+-
+
+Allows user to examine and alter HSe operating system parameters.
+
+-
+
+Accesses the System Control Table (SCT).
+
+BACKUP - copies data on a disk drive to a tape drive as ~ backup c'?E v., PHYS fqJL
+DD£'"')
+
+{(Ir"f;l ItJ 20.H;~i~'"
+
+_. RESTORE
+
+•
+
+-
+
+Performs a restore of data that has been backed-up.
+
+-
+
+Does a read from magtape to disk only.
+
+Lj TIfP£~·
+
+6t'rCi<VP5
+C?/v't-Y
+
+PATCH -- used to modify system and utility files on a load device during a
+software patch.
+
+• COpy
+
+•
+
+-
+
+Performs backup of one load medium to another load medium.
+
+-
+
+Takes 5 minutes on an HSC70 and 20 minutes on an HSCSO.
+
+DKCOPY - copies the" contents of one disk drive to a similar disk drive (RA8!
+"FA- s rto RA81, for example).
+
+8-7
+
+HSC Utilities
+
+

@@ -1,0 +1,11035 @@
+lATHE MATERIA~ HERE IS IS FOR I"fOaYA!lo~ PUR?OSES OjLY AND IS SUBJEcT TO CHA~G~ WITHoUt NotIcE.
+IASSU~ES
+
+NO R~SPONSr3ILI7Y FOR A~Y
+
+ER~ORS
+
+DiGITAL EQOtp~~Nr CO~?daATION
+
+WHICH HAY APPEAR H~R~IN."
+•••••
+
+FIELD MAINTENANCE PRINT SET •••••
+
+TABLE OF CONTENTS
+IB-DD-SC008-AA
+E-UA-SC008-AA
+K-PL-SCOOS-AA
+E-AO-70-18554
+K-PL -70-18554
+AU-70-18555
+PL-70-18555
+B-DD-SC008-AB
+IE-UA-SC008-AB
+~K-PL-SC008-AB
+
+IE-AD-10-18171
+: K-PL -70-18771
+IE-AO-70-18717
+IK-PL-70-18117
+I D-UA-54-llt2 i 6
+IK-PL-54-14216
+: a-BD-5 tl_ t 4216
+ID-CS-54-14216
+;C-UA-70-18530
+IK-PL-70-18530
+IA-PS-36-18845
+IA~PS-36-18806-01
+
+lA-PS-36-19211
+IA-PS-36-19264-01/16
+ID-S5-74-25712-00
+:D-55-74-25772-01
+IA-SP-37-00669-0-0
+ID-IC-SCOOB-O-2
+
+STAR COUPLER & CAB ASSY (AA)
+STAR COUPLER & CAB ASS! (AA)
+STAu COUPLER & CAB ASSY (AA)
+DOOR ASSEMBLY FRONT
+DOOR ASSEMBLY FRONT
+REAR DOOR ~~SEMBLY SC008
+REAR DOOR ASSC~BLY SC008
+
+STAR t6UPLER EXPAN0ER
+STAR COUPLER EXPANDER
+STAR COUPLER EXFANDER
+STAR COUPLER ASSY (BOX)
+STAR COUPL;rl ASSY (BOX)
+FRONT PANEL ASSY SCODB
+FRONT PANEL ASSY scooa
+STAR COUPLER ~ODULE
+STAR COUPLER MODULE
+STAR COUPLER MODULE
+STAR COUPLER MODULE
+8/16 JUMPER CABLE
+8/16 JUMPER CABLE
+LABEL, NODE 8-16
+LABEL, CONFIGURATION PATH CI780
+LA9EL, CAUTION BEND 21D!1
+LABEL, NODE 10
+PAN, STAR COUPLER
+PAN, STAR COUPLER
+PACKING INSTRUCTIONS AA & AB
+STAR SYSTEM !NT2RCONNECT
+
+~.--------------------------~
+I
+
+UNIT VARIATIONS.
+
+I
+
+I
+
+•I
+
+SC008-AA
+
+I
+
+:---------------------SeOG8-AS
+
+I
+
+~
+
+I
+
+:\
+I
+
+,
+
+I
+
+I
+I
+
+,
+
+FIELD MAINTENANCE
+PRINT SET
+MP01370
+DIGITAL EQUIPMENT
+CORPORATION
+
+I
+
+:--------------------!--------------------I
+J
+
+I
+
+I
+
+1
+
+I
+I
+J
+
+I
+
+I
+
+I
+
+SC003-A
+
+I
+
+:----------------------I
+
+I
+
+:-------------------I
+I
+
+:----------------------:----------------------I
+I
+
+I
+
+i
+
+---------------------
+
+USED ON O?TION/MODEL
+
+DRN.
+
++--S~C~0;~O~8~~~~~~~-+1 M.
+
+:DATE
+BAPTISTE! 2/10/B2
+I
+
+:~C~HK~'D~-----~~D~AT~E~----~~~--
+
+R. NUEBLINGl 2/10/82
+-------------------- IIPROJ.
+,
+IDATE
+
+~~~~~_I~~-------------E~G.
+
+I
+
+- - - - - - : R. N!.iEBL1NG: 2/10/82
+
+I
+
+I
+
+I
+
+I
+
+:
+
+:
+
+I
+
+: - - - - - ' f I E L D S::~'J.
+~=~f
+I B. LOVETT
+
+,
+
+~'=""D"'!""AT=[~·-·------
+
+2/10/82
+
+1 OF
+i
+:------------------------------------------------------~---~~~~~~------- ,
+d i g i t a 1
+I
+•
+I
+ITITLE:
+I
+I"THIS DRAWING AND SPECIFICATIONS, HERE!N, ARE THE PROPERTY OF DIGITAL EQUIP~2NT CORPORATION II scaoa FIELD MAINT. PRINT SET i
+I
+II
+lAND SHALL NOT BE REPRODUCED OR COPIED UR USED IN WHOLE OR IN PART AS THE BASIS FOR THE
+I
+I
+CODS !NUHBE.R
+REV ,I
+SIlS
+IMANUfACTURE OR SALE OF ITEMS WITHOUT WRITTEN PERMI33IO~.
+I
+I
+,II $COO8:.A·-1
+Te
+B
+:COPYHIGHT 9 1982
+DIGITAL EQUIPMENT CORPORATION.p
+I
+" ,1I
+i
+i
+IDIST.
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+---l..
+I
+
+----
+
+S~~~T
+
+..
+
+I
+
+-r- ul
+
+..
+
+.. ·: ...~.~H
+
+(":: ............ {r,.... "'·' ........ t-----~~
+
+,,~
+
+·s
+
+,.~-- ··''''hi} m
+
+'i~'I-'I-~ 7;··ff±"~ti':9·
+
+~ ......."....." 775""'9'
+
+J
+
+eft·, '""is'
+
+....
+
+"3
+
+.....-wC~....... , . ' a
+
+5"
+
+• ..,;' .,~.'*-.--.¥+.
+
+ro,
+
+-'--..:--::i.--........_ _ _ _ ~. . :
+
+3.---·· .. · : .!,: ..............._ '.....L;.:;;"-. .........
+-._.'_."....
+- ....
+
+;)
+
+1
+
+,
+•
+
+I"THE ~Ar~SIAL H~~ZIJ IS FOa I~FC~~lTICN PU~?aS£S ONLY AND :3 SUBJECT TO CHANGE WITHOUT NOTICE.
+
+,- - .. -
+
+RZSPC:1SI3ILITY FOR AT!
+
+I
+I
+I
+
+I
+I
+I
+I
+
+e
+
+:UI r\P?EAa
+
+,
+
+••• DRAYIHG DIRECiOR! •••
+
+I
+I
+I
+
+i
+
+I
+
+.I
+
+VAH
+
+• ,
+j•
+•
+i•
+•
+•
+•
+:>'1 •
+•
+.
+•
+•
+•
+
+.'
+<.
+
+0,-
+
+•
+
+I
+I
+
+.I
+I
+
+TITLE
+
+t\.
+
+I
+I
+I
+I
+I
+
+_________ t __________________________
+__
+~'fAR
+
+/
+
+,
+
+I
+
+---------!---------------------------t
+
+I
+-----1---------------
+
+I
+l
+
+--------_1------_--_-----------I
+
+1
+
+---------,--------------------------I
+I
+
+~
+
+"
+
+..
+
+0
+
+/
+
+.-
+
+',,:.
+
+~
+
+•
+
+'.
+
+-:t.
+~ ~
+
+?
+
+.,.
+~
+
+...:'
+
+~
+
+1:.•
+
+~-
+
+"
+
+if
+
+.<
+
+~.
+
+--
+
+~ -.r
+~.
+
+•
+•
+•
+•
+•
+• .•
+•
+•
+
+-:::<...;
+
+~.
+
+~:i
+
+~
+
+-'
+
+!"""o-
+
+"
+
+~
+~
+
+....
+
+'
+
+~~
+
+,
+
+~.'
+
+:!'""
+
+•
+
+~
+
+:;!'..
+
+~:,(,'"
+";>.
+
+\-'~.
+
+--
+
+,
+....' . ,
+
+;.
+
+i
+!t
+
+.'
+
+~
+
+~
+
+?
+
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+
+,
+
+•
+•
+•
+•
+•
+~
+
+I
+I
+
+---------,---------------.----------------------,--------------------------I
+
+....-r.. -
+
+.'
+
+)
+
+---------,---------------------------seaa8-AA !STAR COUPLER & CAB ASSY (AA)
+---------:---------------------------scaD8-AS :EXPAND£R,
+COUPLER
+
+.
+
+"
+
+:
+
+e
+
+,
+
+UNIT VARIATIONS
+
+t
+
+f
+
+..::
+
+DIGITAL EQUrpME~T C03PORATION
+
+I \~S!l'~':S ~o
+E:1~O!tS ~iHrCH
+E:::~=:!N."
+___________________________________________________________________________________________________________
+t
+~
+
+, USED ON OPTION/MODEL
+I scaos
+
+. l~~NiAPTISTE
+
+~---T-----------------------------------------------I
+
++-__-+_______________________________________________ ,
+I ___
+__
+___
+__
+___
+____
+__
+-
+
+I
+:
+I
+
+IDAT~J10/82
+
+PROJ. ENG.
+R, NUEBLING
+
+._,
+
+,~
+
+2/10/82
+~~~-----------
+
+DATE
+
+~;
+
+Y'
+
+.:..,
+
+·
+
+I
+
+I
+
+I
+
+'I"
+
+TW
+- '--
+
+r
+
+~Y".
+
+2/10/82
+
+I
+I
+tH. WARSHAW
+2/10/82
+t _ _......_--:._______________________________ jl_ _..::S~H~E.:;:.ET:......::.....;;:.O:..F__=2:.___ i
+d 1 g 1 tal
+I
+ITITLE:
+I"THIS DRAWING AND SPECIFICATIONS, HEREIN, ARE THE PROPERTY OF DIGITAL EQUIPMENT CORPORATION 1
+lAND SHALL NOT BE REPRODUCED OR COPIED OR USED IN WHOLE OR IN PART AS THE BASIS FOR THE
+I STAR COUPLER & CAB ASS!
+'MA~UFACTURE OR SALE OF ITEMS WITHOUT WRITTEN PERMISSION.
+COPYRIGHT 6 1982
+, SIZ~ I CODE INu~BER
+REV
+iDIGITAL EQUIPMENT CORPORATION.
+I
+B t DO ISC003-AA-O
+A
+I
+I DIST.
+i
+I
+I
+I
+
+"
+
+-'"
+7.... ·
+
+!____________ IPROD.
+'::"~~--- '="''':'':''':i:---------DATE
+
+;
+
+;
+
+.. -
+
+D-A~TE~-----------
+
+~~~~~-
+
+I
+I
+
+.-
+
+-;. ':
+
+I
+
+CHKID
+H. NUEBLING
+
+I
+
+:
+
+.
+
+"
+
+..
+
+.,
+
+..
+
+~
+
+,
+
+,'-'-
+
+---~--..--.....-
+
+t_. . . ,. . . ·.
+
+___·:Dt_.,.._·_____...• ...:.C_.._5.....-..:..............·.tr.·_-. .··_t
+. ..;;..,.'__-....10'.......'._......_ _..,.. ........ ..
+
+_ _ _ _ _IIiIII';.-·.....c_.MJ....
+M_._~·_z=
+
+~ ___
+........
+_. __
+.. _ _ _ _,.:.,.-_ _ _
+.. "_*__
+
+~.
+
+...w< .......... .:.i-. + ..... ~
+c
+
+at
+
+~.~~ .......
+
+-"I. ••
+
+. .:;"""
+
+<.}
+
+i DRAWING
+
+~:)
+
+0
+
+,
+
+f)
+
+~
+
+0
+f
+j
+
+j 0
+'j
+..I 0
+
+1
+
+_i
+
+i 0
+~
+
+~
+
+1
+I
+
+~
+
+:~
+
+•,
+
+•
+•
+li •
+•
+j•
+•,
+f
+
+-j
+
+1
+
+!
+:t
+
+l0
+
+•
+•
+
+~
+
+10
+
+NUMBER
+
+i
+
+I
+I
+I
+1--1~~~~~-p_I~~~~~.-~~~~~-----, 1 lE-UA-SCOOd-AB-O ISTAa COUPLER 1 CAB A~Y (AA)
+ElM
+I_I
+I
+10-1o(D-7425755-0-0 I-;JOliGH, CADL::, SIDE
+M
+1
+'_I
+I
+I
+ID-IA-74zs164-0-0 ITSOUGH, CABLE, REAd
+M
+'_I
+I
+I
+; C-i1D-7425774-0-0 I CLAMP, CABLE
+H
+;_1
+J
+I
+ID-~D-7425876-0-0 IBldCIET, DOOR SUPPORT
+H
+I_I
+I
+I IC-MD-7425881-0-0 IBRACKET, DOOR HINGE & EHD PANEL
+IM
+I
+_I
+I
+.C-IA-7426003-0-0 IBRACKET, DOOR LOCK MTG.
+I H
+1_'
+I
+I
+I
+10-104D-71425775-0-0 ;TRIM, REAR BASE
+I H
+I
+I
+I
+I
+'---iD-IA-7425761-0-0·"'CaOSSBAR, TROUGi'A STAR COUPLER
+I M
+' ___ I
+I
+I
+I
+lO-MD-7422244-o-o IBRACi<i:T, RE ..~R VENT SUPPORT (SINGLE) I H
+,_,
+I
+I
+,
+lC-MD-7422221-0-~ IBRKT, DOOR HINGE/END PA~EL LOCK
+I H
+I_I
+I
+,
+I
+IC-HD-7422272-0-0 IPIVOT BRKT BorTOM REAR PANEL (RT)
+1M
+I_I
+I
+I
+I
+IB-MD-7425882-0-0 IBRACKET, DOOR LOCK
+I H
+'_I
+I
+I
+lB-HD-1ij25001-0-0 BRACKET t DOOR LOCK (B)
+I H
+
+,_!
+
+,
+I
+i---IA-PS-3618806-0-0
+I
+I
+1-IA-PS-1212972-0-0
+
+;
+I
+1---;A-PS-3619211-0-0
+
+1-----1
+I
+
+IC-MD-7422222-0-0
+
+1_____ '
+
+I
+ID-IC-SC008-0-2
+'-----I
+I
+I
+
+I
+
+LABEL CONFIGURATION PATH CI780
+
+SPRING, RECEPTACLE FASTENER
+LABEL,
+
+CAUTION BEND RADII
+
+E
+M
+
+ElM
+
+=
+=
+=
+
+II
+II
+
+to
+.,..
+;
+
+~
+
+;'
+
+\,
+
+t-
+
+......
+:,J
+
+"'
+
+,
+
+•
+
+·
+•
+
+it;···
+.;
+~.
+
+'~'-
+
+I~D-~I~A--~7~~2~5~7~1~2--0~-~O~ PAN, STAR COUpLER
+
+"-'-------
+
+I
+
+I I_I
+
+II
+
+I
+
+11~I~E-~A~D~-~7~Ol~8~1~7~1-~O~-~O- STAR
+
+SYSTEM INTERCONNECT
+
+I
+I
+I
+
+I
+
+II
+
+I
+
+ELECTRO/MECHANICAL
+
+.'·
+·•
+•
+
+I
+
+10-IA-7ij25776-0-0
+
+IdiilS;iltlalll
+
+"
+
+I 1_____ 1
+
+I M
+,
+I H
+I
+I K
+
+;,
+
+ELF-CTRICAL
+
+MECHANICAL
+
+__
+
+I H
+
+1-----1
+
+I
+I
+,_____ ,
+I
+I
+I
+I
+,ITYPE:
+I
+
+o
+
+DRAVIHG NUMBER
+
+DOOR LOCK
+
+BRACKET,
+STAR
+
+;
+DESCRIPTION
+~
+I
+I
+I
+I
+I1~la-DD-SC008-Aa-O
+I
+I~~~~~~~~~________ I~~
+;EXPANDER, STAR COUPLER
+IEIM
+I
+I
+I
+I
+1-'
+I
+1-I
+I
+1-=-=-:~~~~~,:,",!!:,,::~~~_ _ _ ~~
+1~IC-AD-7018770-0-0 ITERMINATOR STORAGE ASS!
+ElM
+I
+I
+I
+' - I C-HD-7425874-o-o ';I:"BR~I~cmK~::T=--:H':"lIltrxG-C~O~N'!"!"lN:--:=-:ST=-::O~R:-:A-,;G':=r"E---- H r
+1 I
+I
+1---,----I'
+rI
+,o:--~_~~_....,.... ~
+!I!"'P"!I_....-.~~-----I
+11-q-;0-AD-7013S41-0-0 BNcI CABLE SUS ASS!
+ElM
+; I_J~~~~~__~ ~~_~~~~~~~_ _ _ _ ~!':--_
+II
+IA-PS-3616073-0-0 LABEL, ID W/COPY VERTICAL
+M
+II
+1
+11-1------I1 I
+1151~D--:U":"':A~-"'::'B':':"NC~I=---:O~-~O-- BNCl CABLE ASSEMBl.Y
+E/M
+II
+I
+; ,-;------II
+I
+1115-I~D--A~D--~7~O~18~5~5~4--0~-~O~ DOOR ASSEMBLY FRONT
+II
+i
+11-1------II
+I
+11-'-I~E--A~D~--'~o~18-'~1~7-~O~-~O- FRONT PANEL ASSEMBLy
+ElM
+II_;~~~___~~
+--- ElM
+II
+ID-UA-s414216-0-0 S'TAR COUPLER MODULE
+
+1
+
+DESCRIPTION
+
+COUPLER ASSEMBLY
+
+ENCLOSURE, STAR COUPLER
+
+ElM
+
+.,
+
+'i
+
+M
+
+::---I~D-~M~D~-~7~42~5~7~5~9-~O~-~O- BRACKET,
+
+HaUNTING ENCLOSURE
+H
+;:
+I
+11-1------I
+II
+I~~~~~~_,:__ ~~~~_=_=~------_- _~_
+I
+11-g-IE-AD-7018555-0-0 DOOR ASSY REAR
+M
+I
+II
+I
+I
+11-' ~B-~H~D--~7~42:-=2~6;"':"1~9-~O::--~0- PIN, PIVOT
+I
+I '_I
+I TITLE:
+S-H-E-ET 2 OF 2',' sr ZE
+CODE! NUMBER
+REV
+,I STAR COUPLER &
+B
+DD ,.SCOOS-A!
+A
+I
+I
+•
+I CAB ASS!
+
+-----'1'"':.'
+""------------.:----=-------'---+
+
+•
+
+·-.
+;
+
+TVv'
+
+'V
+
+~
+
+Ott"'"
+.-.
+
+_.--_--....-
+
+...............
+......-- ..--.............
+....
+..---.............
+,. -----".
+
+.....
+
+.-~.-----..,...
+
+NOlES:
+
+.".---..--~
+
+~
+
+...
+
+t
+
+SwlYEL CASTERS ArtE AT t:'R()IeT r;y; (.AI •
+
+l. HOlE bZ IS AT TOP Cf THE F'RA"( YERTICAL.
+1. CA8 WilL ee: A:!~HBlEO WtrH All U-NUr RErAlf.J[RS
+ClIEt! W) Z60> Bono,", OR r~ ("Blf [lIT t HA'IHUH
+COHPlltt£hr CONFIGURATIO.I. ALL r.THER HAR~
+
+J
+
+It.
+
+J
+
+TO BE 5UPPUED WITH t'PANSI:>H ItIT.
+ITEMS l'fl1Z.ZZ~1,2a21OTO eE ADJUSTED AT ASSY
+
+rOR DOOR LOCK AUC".aoPlEHT.
+II.
+
+II
+
+EIIPAJtSl)N: STAR C':XJPLER '551 LOCAJlOtI" DECAl.<S)
+AFPI.ICATlJN P~R SYSTE" Ct)flt:'lCUAATlON- SEE SHeT It.
+
+RErER TO INTERC~(T DRWG
+
+D-IC' CI18:)-0 ·1.
+
+b. HARDwARE SuPPl:ED wtlH liE" 1.
+
+H
+
+7. TOAOUE SCREw TO
+
+H
+
+~l"/Lfi
+
+8.
+
+TORQUE ITE'" '10 TO 10 IN/lIS TO PA(W[NT DIHPlING OF
+fAa.
+
+ct
+
+ITEI'IS lQ.21.*>.11.18 ARE lOOSE PIECESCNOT MOUNTED
+TO CAl).
+
+Ya
+
+SH
+
+SHEET ..
+
+F
+
+f
+
+E
+
+E
+
+I
+
+\
+
+D
+
+~--TO
+
+IQ.E c;q
+
+c .
+
+c
+
+,. CAUTION! OFr SHEET PARTS LIST
+• REFER TO K-PL- SC008-AA-DBP (ZZ&llA)
+
+•
+
+-
+
+...
+=- --.........
+
+27(QTfl)
+
+---.. ...
+....
+
+Z7(QTY 111)---""""-' ~
+I7(QTYe.)
+
+FRONT VIEW
+
+5
+
+t ~- ..
+1
+
+.,~_.,
+
+-
+
+__________,________~2
+
+----
+
+..
+
+.
+
+' ......._~_
+
+1.-.:~ :4iit-~ ..,:~.<'f}~';;-""",
+
+..
+
+• ~'.
+
+" .. •. ~ . • .T'" ......
+
+C'"!"
+
+;.,
+
+~"""""""'~
+
+."
+
+J
+
+"=#J.~~
+
+___ _
+
+_ _ _ _..;.4_ _ _ _...&._ _ _ _...:.3_ _ _ _.....L_ _ _ _-=.2_ _ _ _...L._ _ _ _"";"_ _ _
+
+~
+
+J
+
+H
+
+E
+
+:)If
+
+"'~-~~:~~i
+~~
+
+I
+
+20
+
+(OlY6)20
+
+O::---ZC}QTY 2)
+:/
+
+~.
+
+.~-
+
+'
+
+~
+
+:.,.
+
+,. "
+
+",~
+
+~,!=' (A 8
+
+R£ AR
+
+6
+
+•
+
+i·
+
+27 REF
+USE HOWA FAOt1
+ITEM 20
+
+I'
+
+II
+
+I
+
+t
+
+i
+
+.....
+
+•
+
+OPTlC»IAL fOEAR COOR MOUNTING
+
+fOR ToPOr (A&ItET (ABU: [III
+
+REI'1IlYU.DISCAAD ITEMS 1b&20
+
+REAR VIEW OF (AB
+
+.~~~--=--~~!-~.~---,------~------~--------,-~----~--------T--------r--------r-______~--____~~------~==~~~:d
+
+~':I'i:'V"
+
+~
+
+....___
+8
+
+__
+
+...._____...
+
+'-
+
+.
+
+,.
+
+.,;;.......,.;~...............
+
+.r............. IlI1/o.,j+....
+- _ _......
+1......_ _ _....
+
+~~~~
+
+5
+
+6
+
+......~·.2'· ...... ·..-~~ -
+
+..
+
+.
+
+.,.,..~.....,-~~
+
+.....
+
+2
+
+3
+.:...
+
+EXISTWu
+WITH S·.'STEM AA
+
+GO'
+
+.
+
+i~ oJ
+
+0-7 ::'0-7
+~~
+
+"
+0-7 i::: 0-7
+
+8 ofoOJEl5 I"CiLE PA TH
+
+fiG. I
+
+j
+8-N:)C£.!C\W. PA hi
+
+It
+
+A
+0-7
+
+00
+Oil
+
+0-7
+
+r-,'~r"
+
+·8-1'I·00.&-1't.
+
+[!]
+0-7
+
+0·7
+
+A
+00
+00
+
+j
+
+L_..J 00 L_..J
+
+\~u. BENO AADU
+
+\'0 .. ".0 HIN
+
+0-7
+
+"
+
+F"lG.2
+
+Ib N.:IOE/SINGLE PATH
+
+,~ 0-7
+
+rs:,S'l
+
+00 f8:~
+L_..J 00 L . .J
+
+,~
+
+II
+
+ra:l~
+~~~
+L.._-l
+
+FIG. It
+~1E:
+
+!A{
+
+0 0 L.~
+
+FIG. 1
+
+2'+ REF
+
+f
+.
+
+C:.:::JDESIGNATES DECALS
+SlPPLIED WITH E-AO'SCOOB
+
+fiREF
+If PLACES
+
+MAX
+
+SEE S,","EETI FOR f'CtJNTING HOlt LCCAH
+STAR (I)UPL.ER ASS'; PART OF
+
+EXPANSION KIHSCOO8-ABl.
+
+TERMINATOR STORAGE ASSYS SlPPLIED
+WITH ~Cf:R S -AR Co..'PLER
+
+SEE SECT..A-A SHT.;
+
+VIEW B-B (CAB REAR)
+EXPANSION & CE:CAL APPLICATION &
+SUGGESTED CA alE ROUTING
+It; NODE
+SIDE & TOP PAfoi£LS
+
+REMOVED FOR
+
+(lA~ITY
+
+-=17 CQTYZ>
+~JTE: [NSTAll OVER TRl~
+USlt~
+
+--- 8
+
+7
+
+5AI1E HOWR.
+
+J..
+
+~
+
+I
+
+;
+
+:)
+
+)
+
+".'
+
+PAR r s
+
+~
+j
+
+DJCUMENT NUMJER
+
+P()F:T NJMBEF\
+
+DESCF~IPTION
+
+1
+
+1
+
+2
+3
+4
+
+E-Av-7018771-0-0
+E-UA-H9542-F[J-0
+E-UA-H9544-LA-0
+E-UA-H9544-AA-0
+E-AIr-7016534-0-0
+D-AD-7018554-0-0
+
+7018771-00
+
+2
+
+STAR COUPLER ASSY (BOX)
+40- FRONT LOADI~G CAB FRAME (H95
+TOP COVE~,SINGLE WIDTH FRONT LOA
+40-END PANEL,GREY FftAME,DARK BRO
+THIS ITEM IS NOT USED ***
+FRONT DOOR ABBY (SC008AA)
+REAR DOOR ASSY SCOOS
+TROUGH,CABLE,SIDE
+TROUGH,CABLE,REAR
+CLAMp· CABLE
+BRACKET,DOOR SUPPORT
+BRACKET,DOOR HINGE & END PANEL L
+THIS ITEM IS NJT USED ***
+BRACKET,DOOR LOCK MIG.
+TERMINTOR STORAGE ASSY
+TRIM,REAR BASE
+CROSSBAR,TROUGH STAR COUPLER
+BRACKET,REAR VENT SUPPORT (SINGL
+BRKT,DOOR HINGE/END PANEL LOCK
+PIVOT BRKT BOTTOM REAR DOORCRH)
+PIVOT BRKT BOTTOM REAR DOOR L.H.
+BRACKET, DOOR LOCK
+BRACKET,DOOR LOCK (8)
+LABEL,CONFIGURATION PATH CI7BO
+SPRING,RECEPTACLE FASTENER 1/4 T
+RETAINER, U-NUT, 10-32
+SCREW,TRUS,PHIL,SEMSI0-32X .500L
+SCREW,TRUS,PHIL, 1/4-20X
+1/2
+NUT,KEP
+10-32X 3/8 AF
+LABEL,CAUTION BENP RADII
+
+»
+
+3
+
+4
+5
+6
+7
+8
+
+4
+t
+
+•
+1
+1
+
+f •
+
+I
+
+"
+
+'1
+
+I
+
+J
+~
+
+i
+:; ~
+f
+
+9
+
+10
+11
+
+11
+
+."
+•
+,
+.l-i
+
+24
+25
+26
+27
+28
+
+!!
+
+.. "; .~ .. ~
+..
+
+,
+
+I
+
+;
+
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+
+23
+
+~
+
+j
+
+10
+
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+
+~
+
+.-- ~i
+
+6
+
+12
+
+~
+
+i
+
+~
+
+...J
+
+7
+8
+9
+
+.j
+~I
+
+SH~E
+
+QU,fti T I fY F'ER
+fiA
+f'-iC
+
+LINE ITEM
+
+l
+f, 3
+.,
+
+LIS T
+
+29
+
+28
+29
+
+30
+
+30
+
+H9542-FD
+H9544-LA
+H9544-AA
+
+E-AD-7018555-0-0
+D-MD-7425765-0-0
+[1- IA-7425764-0--0
+C-M[l-7425774-0-0
+D-MD-7425876-0-0
+C-MD--7425881-0-0
+C-IA-7426008-0-0
+C-AD-7018770-0-0
+[\-MI)-7425775-0-0
+[I-IA-7425761-0-0
+D-MD-7422244-0-0
+C-MD-7422221-0-0
+C-MD-7422272-0-0
+
+/
+
+SEE NOTE
+B-MD-7425882-0-0
+B-MO-7426007-0-0
+
+A-PS-3618806-0-0
+A-F'S-1212972-0-<i
+
+A-PS-3619211-0-0
+
+***
+
+7016534-00
+7018554-00
+7018555-00
+7425765-00
+7425764-00
+7425774-00
+7425876-00
+7425881-00
+1218633-00
+7426008-00
+7018770-00
+7425775-00
+7425761-00
+7422244-00
+7422221-00
+7:'22272-00
+74222"72-01
+7-125882-00
+7426('07-00
+3618806-01
+1212972-02
+9007786-00
+9009700-00
+9006056-03
+9006565-00
+3619211-01
+
+***
+
+1
+1
+1
+
+2
+
+r At
+
+OF r.:-12
+
+VARI4TION
+
+~
+
+~
+
+2
+1
+1
+2
+
+1
+1
+6
+1
+4
+1
+
+1
+1
+6
+1
+
+2
+
+2
+
+1
+1
+1
+
+1
+
+•
+•
+
+1
+
+e
+
+\.
+
+2
+
+0
+
+REF REF
+F:EF REF
+
+•
+
+1
+
+1
+1
+1
+1
+
+2
+83
+54
+8
+8
+1
+
+1
+1
+1
+1
+i
+
+~
+
+2
+83
+
+0
+
+54
+
+•
+
+8
+8
+1
+
+!
+
+!ENG!
+
+ECO NUMBER
+
+!REV !SECTION A OF A
+
+J.SULLIVAN
+
+,--_!_--------------_!_-_
+.. !_----------------------!---! INITIAL
+!A
+!SECTION. VARIATION INDEX CHK'[I!
+!
+
+!
+
+!
+
+!
+
+![lll!GIIIT!A!L
+
+DATe:: 09'-JUL-81
+
+! _________________________ _
+
+-----~!---!---!---!---!---!---!---
+
+PARTS LIST
+
+TITLE
+
+CAJ AA,AC
+
+_________________________ _ DATE: 09-.JUL-81
+
+[BJ
+
+DES.ENG.!
+
+eCJ
+
+DOCUMENT NUMBER
+!RESP.ENG.!
+R.NUEBLING
+.DATE:
+09-JUL-81
+! __________________________ ! ________________ SIZE!CODE! NUMBER
+
+R.ROCHA
+
+•
+•
+•
+
+STAR COUPLER & CAB. ASSY (AA)
+
+I
+
+G.NORTON
+
+DATE: 09-JUL-81
+
+.}
+
+CD]
+
+·1
+
+!
+
+CE]
+
+J
+.J
+
+,
+
+!
+
+M.WARSHAW
+
+!DATE: 26-JAN-82
+
+REV
+
+!
+
+K
+
+!
+
+PL ! SC008-AA-DBP
+
+!
+
+! Z2617A.PLS
+
+!
+
+A
+
+!_-----_._-----------------_!_------------------!----!-----------------!-----!ASSEMBLY NUMBER:
+!TOP DOCUMENT NUMBER:
+! FILE NAME!
+!E[lIT *
+
+CFl
+!
+
+!
+
+!MFG.ENG.:
+
+!E-UA-SC008-AA-O
+
+!
+
+!B-DD-SCOOS-AA-O
+
+3
+
+,--_!_--------------_!_--_!_----------------------_!_-------------------------!--------------------------!------------------!------THIS DRAWING AND SPECIFICATIONS HEREIN, ARE THE PROPERTY OF DIGITAL EQUIPMENT CORPORATION AND SHALL NOT BE REPRODUCED
+I
+
+OR COPIED OR USED IN WHOLE OR IN PART AS THE BASIS FOR THE MANUFACTURE OR SALE OF ITEMS WITHOUT WRITTEN PERMISSION.
+COPYRIGHT (C) 1982. DIGITAL EQUIPMENT CORPORATION •
+.
+
+----------------------------------------------------------------------------------------------------------------------------------
+
+.•
+
+"
+•
+•
+e
+
+J
+
+~.t.
+
+,.
+
+•
+•
+
+---~-~~~---------------------------------------------- -------._---------------------------------------------------------------------
+
+seoor)
+REVISION HISTORY
+!BASIC PART NO:
+!_________________________
+! ________________________ !DRN:
+
+7
+
+•
+
+4
+
+1
+6
+
+6
+
+-
+
+~
+-;"I'___-
+
+~~
+
+_ _ _ _"'"':'"'_ _ _; . . -_ _ _
+
+~--------
+
+...
+
+·-·~1----
+
+.. -.........
+
+I;..·. . . .-
+
+~
+
+n.m-....,ro-_____
+I ~,..._----------__:-"'!"""':'-..~. ~ ~~~.r-~.~ ~.- ~ ~ .~;::...-..;!.'":..;..-:.;...,;..~,.",;.
+
+..
+
+"'='_
+
+..... ..
+
+,.~~,
+
+•
+
+ALirC,-:,)TELI
+
+8'(
+
+F'RTL5T.1P(44)
+
+F'fiRTS
+
+SHEEr A2
+
+lIS T
+mJt"l~li 1T'(
+
+ITEM
+
+31
+32
+
+31
+32
+33
+34
+3S
+
+BLANK
+
+36
+
+SEE NCHE
+SEE NOTE
+SEE NOTE
+
+33
+
+-. -1
+
+34
+
+35
+
+36
+37
+38
+39
+40
+41
+42
+43
+44
+4S
+46
+47
+!
+
+48
+
+{
+
+49
+
+'1~
+
+.,
+
+DOCUMENT NUMBER
+
+LrN~
+
+37
+38
+39
+40
+41
+42
+43
+44
+4S
+
+PART NUMBER
+
+7422222-00
+7016703-02
+7016703-00
+9006664-00
+9006(}?4-03
+7426225-01
+7~126224-0 1
+9006070-02
+9008965-00
+3617674-00
+4700045-00
+3619264-17
+
+~-MD-7422222-0-0
+
+8-AD-7016703-0-0
+B~AD-7016703-0-d
+
+BLANK
+
+46
+
+47
+48
+49
+
+/
+
+9010156-00
+9007651-00
+H9544-HB
+3618845.-01
+3618845-02
+
+DESCRIPTION
+
+~)~
+
+THIS ITEM IS NOT USED ***
+BRACKET,DOOR LOCK
+STOP DOOR 1.62
+STOP DOOR (REAR)
+HASHER, FLAT, .437 on x .218 ID
+SCF:EW,TRUS,PHIL,
+10-32X
+5/8
+flF-:ACKET r CABLE COVER MTG
+COVER,CABLE EXIT
+SCREW,FLAT,PHIL,
+5/16
+lO-32X
+NUT, STOP, S.S. 10-32 X 3/8 X 1/
+lABEL,SERIAL & POWER,UNIl.IERSAL
+WRENCH,ALlEN HEX.-5/32, 2-lG
+LABEL,SET IJAR 01 THRU 16
+*** THIS ITEM IS NOT USED
+SCREW,HEX,SLOT,SEMS 10-32X .500L
+WASHER, LOCK, EXTERNAL TOOTH tl0
+KIT OF 4 LEVELERS
+LABEL,NODE 9-16
+lABEL,NODE MARKER -B-
+
+***
+
+***
+
+OF A2
+
+"
+
+AC
+
+1
+
+1
+
+2
+2
+
+2
+2
+
+11
+
+11
+
+•
+•
+
+•.
+•
+•
+'\'
+
+8 1'2
+2
+2
+1
+1
+REF REF
+REF REF
+3
+2
+2
+2
+1
+2
+5
+5
+1
+0
+0
+
+~
+
+F'ER VAfUATIOH
+
+,
+
+:"!":
+
+c. ,I
+
+•
+
+\,
+
+5
+5
+
+•
+•
+
+1
+
+1
+1
+
+'1l
+
+'1
+
+•
+
+"=>
+"
+
+.I
+
+\
+
+50 NOTE:
+51 NOTE:
+
+)
+
+ITEMS 21,36,37,42,&47 IN~ICATES LOOSE ITEMS (NOT MOUNTED ON CAB)
+FOR AD i AD VARIATION SEE PART3 LIST SC008-AS
+
+•
+
+•
+•
+•
+•
+"
+
+~
+
+,-
+
+•
+
+,!
+
+!
+1
+!
+!!
+T rTLE
+! D ! I ! G ! I ! T ! A , l !
+STAR COUPLER & CAB. ASSY (AA)
+!SECTION A OF A
+!'
+!
+,---,- __ ! ___ I ___ ' __ - I - __ ' ___ I ______ ------------------- _________________ ! ___ ~ _______________ !
+
+-1
+J
+.;
+
+.;
+
+"a
+
+REV
+
+!
+
+!
+
+K' PL , SCOOA-AA-DBP
+
+, A
+
+•
+
+,----,----,------------------,------,
+
+e
+
+9
+
+~
+
+,
+
+!SIZE!CODE! DOCUMENT NUMBER
+
+.;
+
+. 'i'
+~)
+
+..~. . . . . . . . . .~. . . . . . . . . .~..........................~. . . . . . . . . . . .~~
+. . .• .~~......................
+~aa
+~~~~~~
+. •
+• PQ
+• 3 . .~~as
+WAS . . . .
+WliaCil
+we.. w . .~~~
+
+".......,..
+
+e
+
+~
+
+7PIPl";~';":"'....
+
+7
+
+8
+
+6
+
+5
+
+4
+
+3
+
+NOTES:
+19
+
+18
+
+I. L~~A T': 'GROtlNt) ()£CAI.." (ITEM 12)
+APPPIj}(lMAT£LY AS
+
+S':"OWN.
+
+2, 27 INCH POUNDS IJF TOR()U£ TO 8£
+U:£D W ....£,.iMO:.JI.ITN.G GllCUN!) STRAP
+i ITEI''' 7) TO STANDOFF USING THE
+SCiUW(IT£J..f 8)AND
+'N.4Sk£R (IT£MZOJ.
+
+D
+
+j. i'~':'RK
+
+D
+
+PART PER DEC STD 178.
+
+6
+. DEC
+
+/
+
+DES(RIPTICN
+
+PIN
+
+W/C \i£NTILATIJN SLOTS
+wITH VENTIL~TICN SLOTS
+
+7015")":-\- 01
+
+c
+
+c
+37.44
+REF.
+
+I I
+
+DETAIL -A"
+SCALE:NONE
+
+8 REF.
+
+l;~-J-.
+
+B
+
+L~\==~I
+)001.---\-------19.00
+
+a
+
+SEENOTEl-/
+
+C~UTION: FOR PARTS LIST REFER
+
+8
+
+iG K-PL-70IgSS4-0-D8P(Z244Lj)
+
+-tl
+
+R £ F . - - - - - - - -.......
+
+ITO! 110.
+
+\-SEE }JOTe I
+
+II
+
+I--"--"--L...-i
+OUANi'ITY a
+
+5U.-~
+QJALr.'Y
+
+(N
+
+Y"~I ..nON
+
+1IIA~=~i""4.
+
+•
+
+$':: PAATS (.I.!T
+I OF
+
+6
+
+5
+
+4
+
+3
+
+1
+
+I
+
+AUTOMATED BY
+LINE ITEM
+1
+
+3
+
+5
+
+LIS T
+
+QUANTITY PER VARIATION
+
+DESCRIPTION
+
+1 O-IA-7018S43-0-0
+BLANK
+
+7018543-00
+
+FRONT DOOR WELDMENT
+THIS ITEM IS NOT USED ***
+***
+SPRING, COMPRESSION .31900Xl.S40
+*** THIS ITEM IS NOT USED ***
+FASTENER,
+GROMMET,RETAINER
+POLYETHELENE
+RING,RETAINER
+FOR .243
+GROUND STRAP
+SCREW,SEMS,PLAIN SLOT
+10*** THIS ITEM IS NOT USED ***
+LABEL. ADH 8ACI<, MYLAR CAP
+FRONT DOOR WELDMENT W/SLOTS
+8JSHING, SNAP
+PIN,DOOR HINGE
+RING,RETAINER EXTERNAL FOR .219
+SCREW.SEMS HEX
+10*** THIS ITEM IS NOT USED **:.t<
+FILTER,AIR FOAM
+030PPI
+STRIP
+WASHER ,FLAT
+SST
+
+6
+7
+
+6
+
+8
+
+8
+
+1216225-01
+
+BLAN1(
+
+1~12972-06
+
+1 12972-03
+9008500-00
+1213756-12
+900004Q-38
+
+7
+
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+
+TS
+
+PART NUMBER
+
+4
+5
+
+4
+
+PAR
+
+OOCUMENT NUMBER
+
+2
+3
+
+2
+
+PRTLST.3P(44)
+
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+
+BLAN/(
+
+3613272-00
+7018543-01
+1219010-00
+7426147-00
+9009273-02
+9010156-00
+9007651-00
+1211255-10
+7413707-04
+9006664-00
+
+O-IA-7018543-0-0
+8-MD-7426147-0-0
+
+00
+
+SHEET Al
+
+01
+
+1
+\
+
+1
+
+1
+
+1
+1
+1
+1
+1
+
+1
+1
+1
+
+1
+1
+1
+1
+1
+1
+2
+1
+
+OF Al
+
+,
+
+\"
+
+1
+
+1
+1
+1
+1
+
+\
+
+1
+
+1
+1
+
+-----REVISIoN-HIsf6RY------8AsIc-PARf-N5~-7618554----- ------------------------y----------------T------T---T---y---y---T---y---T----
+
+DRN:
+P. TOUSIGNANT !DATE: 10-JUN-81 !
+! 0 ! I ! G ! I ! T ! A ! L
+"
+'"
+I
+,
+I
+I
+I
+--------------------------!----------------!TffCE-·---'--PARTS'Cfsi---'---'--:::!-INITIAC-------- X03- SECTION~-VARIATION-IN~EX CHI('D:
+A. ROCHA
+!DATE: 10-JUN-81 !
+---!INITAL
+A
+(A] 00,01
+__________________________ !________________
+DOOR ASSEMBLY FRONT
+RS 7018554-TW001
+B
+RB H9544-E-ML005
+C
+(B]
+DES. ENG. : G.NORTON
+!DATE: 10-JUN-81
+R.B H9544-E-ML006
+0
+,I
+-----------B5cUMENf-NOMBER-------(C]
+RESP.ENG.: G.NORTON
+!DATE: 10-JUN-81
+ENGT---EC5-NOMBER---YREV- SECTfoN-A--OF-A---------
+
+--------------------------"----------------
+
+(D)
+
+(E]
+
+I
+
+------------------------------------------I
+
+MFG. ENG. :
+
+M.WARSHAW
+
+!DATE: 10-JUN-81
+I
+
+(F]
+
+!
+I(
+
+!
+I
+
+PL
+
+7018554-0-D8P
+
+! D·
+I
+
+ASSEM8CY-NOM8ER~----------!Tap-BBcOMENT-NOMBER~-·---- -FI[E-NAM~7--·----!EBlf-#
+
+E-AO-7018554-0-0
+!E-UA-SC008-AA-O
+Z2444D.PLS
+9
+I
+---·--~THIS-BRAWfNG-AND SPECIFICAfIONS-HEREIN~-ARE THE-PROPERTY-OF-OIGITAC-EQUIPMENT-EoRPoRAfroN-ANo-SHAlC-Nof-SE-REPR050CEO----OR COPIED OR USED IN WHOLE OR IN PART AS THE BASIS FOR THE MANUFACTURE OR SALE OF ITEMS WITHOUT WRITTEN PERMISSION.
+COPYRIGHT (C) 1983. DIGITAL EQUIPMENT CORPORATION"
+I
+
+I
+--------------------------------------------------~--- -----------------------------------------------------.-----------------------
+
+_ _ _5_ _ _ _ _1: _ .
+
+8
+
+.4
+
+3
+
+2
+
+.........
+
+--~--~~"'""--...o!"..
+....
+---=--..:. _
+__
+.. --c...
+•
+....
+.. -.--o..i .....
+......
+:.~
+
+~
+
+<-.""I_~,,-=-=---=
+
+II :;':E5
+
+~~-:.-·.-.<-AIII.=.
+
+3t ........
+
+..-.c..._-,. ........
+
+=-.--..... ~::
+
+T -
+
+~
+
+~' ' ' -' ' '-' ' ':' -=-' ,
+
+r:-::r.
+..., ".=,- '._ _"7=-")
+-._
+"""'."...;"lV' _ _
+•
+_.-"oJ
+... l ...,'(.r:AS <;,..,c...'.
+2. 'i,:; ,'AJ; ;;,:,_~,CS ':; ~:;; J. ... E TO 5:: t,;SfD
+
+:.;..,. .... ~:...-=--"'Or
+
+' •
+
+~
+
+-~.,A
+
+--'
+
+t
+
+'~;..I~" ~Y . . ~i;:-.~ G~:_",,) S~~~~iT::N1IT:
+
+I
+
+....'0 LO.r: .....A;, .. ::~' :r~~eto:~)
+
+J
+
+5 •.:.:-.,:;,:;-;:- LIS!',", .,:,. ~ SC~wC!TE:-l 6)
+
+H
+
+H
+
+4
+S...ALL CIACf' SfR,I:-'::'
+
+TO E£ r-()U'lT::O Ism
+GROOVE OF PIN,
+
+F
+
+F
+
+12
+
+\
+/
+
+2 REF
+
+DETAIL'S'
+
+~120REF
+
+DETAIL'O
+
+SCALE:VI
+
+SCAlE VI
+
+E
+
+-1A
+
+I~
+
+~A
+
+II
+II
+
+I
+
+IV
+
+I
+
+,!
+
+I
+
+IiII
+
+I
+
+D
+
+--\
+
+/
+
+I
+
+~8
+TI'
+SEE NOTE Z
+
+litREF"
+
+8f
+
+7~
+
+7 REF
+
+I
+
+I
+
+II
+
+SECTION (-(
+
+')
+
+~ !
+
+U:
+
+[
+
+c
+
+l
+
+I REF
+
+~
+
+II
+
+Ii
+
+10
+
+D
+
+-------r; ______
+
+l,
+
+SCALE: 1.11
+
+SEe: :\oOTE Z
+
+/-:-<-------"'.J-~SEE
+.
+C£WL'O
+
+c
+
+Ig,OO REF-
+
+/-SEE NOTE I
+
+b
+
+B
+
+CAJJTION: OFF SHEET PARTS LIST
+SEE K-PL -70tS')')')-C -)BP (Z2,)81)
+
+..::,.
+
+-
+
+.
+
+----.,-------. . ---. ·. ·---6------
+
+'.'.,,- -5--'--" - -.. -... _ _ ..
+
+,... . . .
+~
+
+----.----~.~
+
+- .
+
+-~- -¥-,.~--.-.------
+
+"
+
+'~'-------
+
+. ---'--
+
+.AUTOMATED BY PRTLST.3P(Lf'1)
+LINE ITEM DOCUMENT NUMBER
+1
+
+.,
+j
+
+L..
+
+'-#
+
+Lf
+
+5
+
+S
+7
+
+«
+
+8
+q
+
+10
+11
+12
+13
+
+1
+
+2
+
+E-IA-70185~2-0-0
+
+3
+Lf
+
+5
+5
+
+7
+8
+
+q
+10
+
+11
+12
+13
+
+B-MD-7~22S1q-O-O
+
+PART NUMBER
+
+7018542-00
+'3008111-00
+H~~lb225...;OB
+121fJ223-00
+1212g72-0&
+3513272-00
+1213750-12
+C30101SS-00
+1212g72-03
+g008500-00
+'3007551-00
+742251g-rr:!
+
+qOOgbl1Lf-O~
+
+PAR T 5
+DESCRIPTION
+REAR DOOR UELDMENT
+
+8USHING~SNAP,NYLON
+S~RING6 INGE' 1.5LfLG
+
+LIS T
+
+CHt:'~T
+w
+,'- __ I
+
+QUANTITY PER VARIATION
+
+Al OF Al
+
+00
+
+3/8 MGTHOLE
+
+PIN DO R HINGE
+FAStENERHQUA~ER TURN WlRECESSED
+LABELOAD SA .',MYLAR CAP
+GROUN STRAP
+SCREW HEX SLOT SEMS 10-32X .500L
+GROMM~T HALF FOR l!~ TURN FASTEN
+RING RETAINING .SOO 0.0. X.'123
+WH5HER~ LOCK, EXTERNAL TOOTH =10
+PIN PI lOT .
+E-RiNG,EXTERNAL FOR 015
+
+1
+
+2
+
+1
+1
+1
+1
+1
+1
+
+1
+1
+
+1
+1
+
+....:J
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-~~~.~~~~~.-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+REVISION HISTORY
+
+!SASIC PART NO: 7019555 !
+! !
+!!!!!!!!
+'DQN·
+5 C~ARTIER
+IDAT~· l~-MAY-Ql I
+, 0 I I I G1 I I T I AI L I
+Ei,G!' ECO NUMBER !REY !SECTION A OF A .
+. !.~~:'''''''''''''~~'';'''''~''+-~+-''~''~~+=!+-'''';~~''''~''~~;''~!~~''''~~!~f-f-!;-f-~!~~fo!~f-f-!~f+L~~fo!f-~;-i
+~~f-!~fo~~~~fo~f-~~fof-~fofo!f-~"fo!fo~f-~"~f-f-~f-f-f-~-.~f-~~~~~~~!
+!
+!TITLE
+PARTS LIST
+___ I INITIAL
+!A !SECTION. VARIATION INOEX'CHKtD:
+R.J. RILEY
+!DATE: lq-MAY-Bl !
+!
+! CAJ 00
++-~"""+-"~""~""~"fo~fofo~fofo~~~fo!~~"~fofo~fo"fo~fo~"~fo!
+DOOR ASSY REAR
+I
+•
+I
+I
+·
+· raj
+DES.ENG.:· G.NORTON
+!DATE: lQ-MAY-81 !
+~"~~"fo""~fo~f-~~~f-~~"~~~~""fo!·~~~~fo+-~~f-f-~~~~!~~~~f-~~f-~~"~~~~~~fofof-~"~~"fof-f-~"f-~f-~
+!
+!
+DOCUMEHf NUMBER
+reI
+RES? . ENG.: G. NORTON
+! DATE: 1g-M.QY-81 ! ~~f-f-~~~~~~~f-~f-~fof-fo~~~fo~fof-f-~~~f-f-++fo
+J
++-"~f-~""fo"""~fo"fo~~f-~~f-f-~~fofo!~"f-f-~fo~"~~~~~f-~fo!SIZE!CODE! NUMBER
+REV
+COl
+•
+I
+I
+I
+I
+. t
+[El
+!MFG.ENG.: M.WARSHAW
+!DATE: 19-MAY-81 ! K ! PL ! 7018555-0-0BP
+A
+.I
+!"f-~~fofo"fo~fo~~~fofof-~f-f-fof-f-f-~f-~!f-fof-fo~~~f-~"~f-fo~~~!f-f-f-fo!f-f-f-f-!f-f-f-~~~~f-f-f-~f-f-f-f-f-f- f-f-~f-f-ffFJ
+!ASSEMBLY NUMBER:
+!TOP DOCUMENT NUMBER:
+! FILE NAME:
+EDIT #
+.
+!E-AO-7018555-0-Q
+!E-IA-70185~2-0-0
+! Z2581.PLS
+11
+f-fof-!~~fofof-~~~f-fo~~f-f-~~ ~f-fofo fo~f-~f-~"fofof-~~fof-~f-f-f-f-""f-+-~!~~f-fofof-f-f-~f-"~f-f-~f-fofofof-fofof-f-f-f-!f-~f-~f-fof-f-"~~~f-~~"fo~"f-f-f-f-f-~f-!f-f-f-~~~~~f-f-f-f-~~"f-f- f-f-fof-~f"THIS DRAWING RND SPECIFICATIONS HEREINA ARE THE PROPERTY OF DIGITAL EQUIPMENT CORPORATION AND SHALL NOT 8E REPRODUCED
+OR COPIED OR USED IN ~·JHOLE OR IN PART HS THE BHSIS FOR THE MANUFRCTURE OR SALE OF ITEMS WITHOUT WRITTEN PERM!SSrO~L
+,..
+t"t"tOVOT~UT (("
+lQQ~
+nT~TTOI
+t:()IITPMI='NT ('fjQPr)QOTT(,)N
+~~~~~~~~~~~.~~~~~~~~~~~~~I~~~-~~~~~~~~~~~~~~~~~- ••
+
+H
+
+I .'
+
+i HT:l~ M.U~.UAL hZ]~!:i ls FO~ I.,iO.iaA7ICM PUR?~JZS O;JLl A.~iD IS SUBJECT 10 CH.\~lGZ WITHOUT :lOrrCE.
+
+1AS3;JHZS ;!O fiZ:3~e::SIBILIT! FOR AJlY :?:RJOaS !(HICH MAY .~P?~A:t fEREI:l.:t
+6) __ ~
+
+I
+
+f
+
+_~.
+
+_--_0
+
+• .._ 1
+l
+
+...., _.,._, '_ .. _
+
+_'._~
+
+_ .•._ _ :.
+
+".:. ' .. '.
+
+.... " , . .,
+
+•
+
+_..
+
+_ . __
+
+...' -- ..... -. -
+
+.. - -'
+
+...
+
+DRAlII!!G DIRECTORY"·
+
+II_ _ _ _U_N...
+IT_V_A_R_IA_T_I_O_N_S_ _ _ _ _ _ _ _ _ II
+
+~:.-
+
+1I_ _Y_AR_ _ If____T_I_T_L_E_ _ _ _ _ _ _ _·1I
+
+"'--'.'" ....
+
+" II
+•
+
+e -,
+
+1
+I
+
+o
+
+It \
+
+.-'
+
+: sca08-AS iEX? ANDER, S1l& COUPLER
+~
+1'----1------------,
+________ 1__________________________ ,
+
+II
+
+I
+,
+' ________
+1__________________________ 1I
+
+.1
+1
+It
+
+'.
+
+I
+.
+I
+
+I
+1
+I
+, ________ , _ _ _ _ _ _ _ _ _ _ _ _ _ _ ,
+
+I
+I
+
+II
+
+1I________ 'I__________________________ 1I
+
+II
+
+II
+
+1I________ I' __________________________ I,
+
+1I
+
+1I_ _ _ _ 1I _ _ _ _ _ _ _ _ _ _ _ _ _ 1I
+I1
+. lI
+II
+
+1I
+II
+
+_/
+
+I
+
+II
+
+. . . ~~
+
+"-'. "."
+
+.1
+I .
+I
+
+. - . . ." "- -" . -' . .-_._. "
+.
+'.. ': ___ .:' . ~~:-, . ....
+_ .....:' .... - '" .
+
+~
+
+• -:. Ir- . - - -. --.- .-". . . _._--._ ......_. .- - '-..~.
+
+•
+
+!
+I
+
+',1I
+
+•
+•
+
+DIGITAL EQUIPM~~T COR?OaATrON
+
+~,
+
+. -'---"-.;:. '.
+
+-. II
+_. :. . ,
+" - " . ' . '., -1 -. :. ... . ....
+
+I
+
+"------------,
+l----l------------t
+, _____ , _ _ _ _ _ _ _ _-..........____ ,
+
+.-
+
+,
+
+...
+1'1 OPTIOn 14
+I
+I scaoa
+
+1M. BAPTISTE i 2/10/82
+
+I
+I
+
+I
+
+i
+I
+
+~i--~~I=--------------------------------------------I--------~'----------I~C.~Hk-f~D------I~DA~T=E~----------1
+
+I
+I
+I
+
+I
+I
+I'
+I
+t
+
+,
+
+I
+
+r
+
+I
+
+I
+
+I
+
+I
+
+I
+I
+I·
+I
+I
+
+I
+I
+I'
+,
+I
+
+I
+
+I -
+
+I
+
+.- . . -- ..
+
+E
+
+t
+
+I
+
+lR. HUEBLING I 2/10/82
+
+I
+
+_________ ,__________ ,
+.
+1_____-----------1
+I
+IPRoJ. ENG • I~Aif.:
+'I I
+IR. NUEBLING I 2/10/82
+________ ,
+I
+I
+I
+
+I
+
+•
+
+I
+.. '.
+.'
+I
+I
+I
+I
+--"!:!"Sh~'::~:'~·T!"-1 OF
+2
+-I
+--:i~g~i~t-a~l-I
+I----~~~--------------------------------------------~----~~~~--~----ITITLE:
+I
+l~rHIS DRAWING AND SPECIFICATIONS. HEREIN. ARE THE PROPERTY OF DIGITAL EQUIPMENT CORPORATION
+I EXPANDER STAR COUPLER
+,
+JAND SHALL NOT BE REPRODUCED OR COPIED OR USED IN WHOLE OR IN PART AS THE BASIS FOR THE
+I
+I
+I MANUFACTURE OR SALE: OF ITEMS WITHOUT WRITTEN PERMISSION. COPYRIGHT 0 t 982
+t-S~I::-:Z:-::E~I-c~O~D""='E~1r~1U~;1~a~ER~-.....,r-""'='R~EV~'
+',DIGITAL EQUIPMENT CORPORATION.
+I
+B I· DD tSC008-AB-O
+A t
+
+e
+
+1--
+
+IDATE
+I 2/10/82
+
+---r-a
+
+t
+
+•
+
+'.
+
+.
+
+'i
+
+'
+
+o ~~'" ~.~
+
+e-
+
+-.
+
+~.
+
+"
+
+~.
+
+I~~--_---I
+
+IPROD.
+1M. WARSHAW
+
+1DIST •
+
+\
+
+I
+-. f·
+
+I
+
+,
+
+•
+•
+
+,
+
+..•
+
+A .. '"
+,.,r -
+
+~
+
+!----T---~-----------------------------------I---------I-------------------~~---I.--~~~-----------I
+I USli'D Ou
+"I 00 L
+I DRN.
+I DATE
+I
+
+I
+
+•
+
+,
+
+.\.
+
+~
+
+I
+,I
+
+I
+.I
+
+~.
+
+::
+
+l
+
+:
+
+:
+,
+1_____
+' _ _ _ _ _ _ _ _ _ _ _ _ _ _ 1I
+
+1
+I
+, . - - I.: ---- :;
+
+.:
+
+.-
+
+1
+
+1
+t
+
+TW
+
+!
+I
+
+I
+
+I
+
+••
+•
+o
+
+~
+~~.:
+
+.;
+
+.
+
+..• C ......... M.
+
+·.iI't& ... ,rj~~'_
+
+-
+
+at
+
+.2,'" it:>AJfl· .. ,
+
+'k"
+
+.•
+
+•
+
+~N·
+
+)-'
+
+ct·
+
+6"5 ...
+
+.
+
+~
+
+.
+
+..
+
+,~
+
+..,..-..... .,.........;r.;·C.,-- ... - e 77:-'.. '-' -...
+
+-_. . .
+
+t
+
+!
+
+i i
+• -
+
+j ..~
+
+i
+
+DRAilING HUMBE~ I
+DESCRIPTION
+1-·
+I i , DRAWING HUMBER
+--- -- t - I -- .- - -- - ..- - _. - -0. I
+- - ----- - - .
+--- . .-- -- -'- ." - . I -.. t t - - I
+I
+I
+I
+-,
+1
+II
+1r
+1
+~~~~~~~~-----,
+I 1 IE-UA-SCOOB-AB-O IUPAijDill.
+STAB COU?LEli
+ElM
+I
+!
+'_I
+I
+f I_I
+I
+I- - IC-PS-3018a4s-o-o ILAa~J )lODi.: 3-10
+H
+II
+I
+I
+!
+'~l
+.
+.
+I
+11_1
+I
+,
+t· IC~?S-3618d45-0-0 tUBZL. JODE MARKER 1 8 1
+H - II
+I
+I
+o __._, - J
+II
+I; 1
+' _ II
+II
+jU
+
+I
+
+1
+
+J
+
+18
+I
+
+'-1---.---- ---------------
+
+-- I
+
+1
+
+I
+
+II
+
+I
+
+,-,
+
+I_I
+I
+2 IE-AO-7018771-0-0 IST!R COUPLES ASST ( B O X ) "
+
+1
+
+J•
+
+•
+
+j:
+10
+
+1.
+
+•
+•
+•
+•
+j•
+'0
+
+I
+I
+I
+/
+,-iD-IA-7425776-0-0 IE1iCLOSURE, STAR COUPLER
+I
+I
+I
+l-iD-MJ-742S759-0-0 IBRACKET, MOUNTI~G ENCl.OSURE
+
+;-;
+I
+I
+
+H
+
+l H
+
+I
+
+1'-,'
+I
+I
+1-'
+I
+I
+,-,
+
+I
+I
+I - :I -
+
+I
+
+~
+
+I
+
+I
+I
+i
+1
+.
+1
+- 1
+-
+
+8-
+
+...
+
+..
+
+it
+
+1--------------
+
+:t
+
+1-:
+I_I
+
+1-------------1_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ __
+
+1
+II
+' _-I'
+, 3 IC-AD-7018770-0-0 ItERH1HATOR STORAGE ASS1
+I
+I
+I
+,-,C-MD-7425874-o-o IBRACKET MTG COliN. STORAGE
+;
+I
+-I
+
+II
+I H
+I
+H
+I
+
+I
+
+'
+I II
+'---I
+f
+I
+,-,
+fl_l
+
+,1_ _ _ _ _ _ _ _ _ _ _ _ __
+I
+I
+I
+,_-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 1
+
+1--------------
+
+I
+
+i: -
+
+I
+
+"_I
+
+I
+
+1
+
+-" -.--
+
+,I ~___~~~~------I
+~.
+,: - I
+I11_1
+I I '
+, _ _ _ _ _ _ _ _ _ _ _ _ __ f
+I 4 IC-AD-2018530-0-0 18/16 JUMPER CABLE
+IE/M 'I
+I
+I
+I
+1 I
+I
+r
+II
+I
+I
+I
+,-,
+I
+I
+II-l'
+I
+I
+r
+J
+I
+!! I '
+I
+,-,
+I
+I
+11-1
+I
+I
+I
+I
+I
+I
+II
+I
+I
+I
+1-'
+I
+1'-'
+I
+I
+1_'
+I
+11_'
+I
+t
+I
+I
+1
+11
+I
+I
+I
+'1_ 1
+I,
+11_1
+t
+I,
+i
+,I
+TITLE:
+I SHEET 2 OF 2 'I SIZE
+CODE II NUMBER
+;TYPE: E = ELECTRICAL
+Idlilililtlallf I EXPANDER,
+B
+DO
+scoa8 AS 0
+I
+I
+H = MECHANICAL
+I 5TA1I COUPLER
+r
+I
+- I
+ElM = ELECTRO/MECHANICAL
+,' _ - I.'
+
+\.
+
+I
+1-------------I
+
+Ir
+
+I~i
+
+~-
+
+1
+J
+II
+
+'_I
+
+I __ .0'
+1 •.
+
+f
+
+DESCRIPTION
+
+-
+
+:~I
+
+•
+
+.
+o
+
+1 !:)
+
+-
+
+•
+
+F-
+
+TW
+
+.,
+
+.
+
+~~
+
+-----:--- -
+
+'.J
+
+X
+
+~ a-1 "
+
+4 ~::;:-
+
+I
+
+,-: I::J'JAl. f'.:. ~i'1
+I! "- -'"---
+
+:10
+
+_
+
+x
+
+x:.
+
+H
+
+H
+
+x
+X
+
+x
+X-
+
+II ~2
+I
+
+I
+
+i
+
+q;:c
+
+i
+
+C; C!;.Tf If)
+
+-~~" 1~:=====~___F[_G~'~7 -':~":S:~:~~__'_
+
+F
+
+B--"
+
+!
+
+-.erE
+
+!
+
+F
+
+_____
+
+SEE NOTE2
+
+/
+3
+
+E
+
+E
+
+SEE NOTE 2
+
+I~
+
+1/1 ~'---'I
+II
+
+r
+II
+
+c
+
+VIEW A-A
+
+c
+
+LeCATf APi'",<- AS SHOWN
+
+o
+
+(AUT! ON; OFF SHE
+
+ET PARTS LIST
+
+REFER TO K-PL-SCO
+
+08 -AB-DBP (Z'3'14IA)
+
+SEE PARTS LIST
+".
+
+~-----
+
+l _______
+
+7_. __ _
+
+6
+
+!
+
+5
+
+...
+
+3
+
+__ .___ .1.. ___.__ .... ___
+_
+I
+
+~UTC~ATED
+
+_,
+
+BY
+
+PRTLST.3P(44)
+
+PAR T S
+
+LIS T
+
+SH:::ET Ai
+
+OF Al
+
+QUANTITY PER VARIATION
+AS
+AIl
+
+LINE ITEM
+
+OOCUMENT NUMBER
+
+PART NUMBER
+
+DESCRIPTION
+
+1
+2
+3
+4
+5
+6
+7
+8
+
+E-AD-7018771-0-0
+C-AD-70I8770-0-0
+C-PS-3618845-0-0
+C-PS-3618845-0-0
+
+9
+
+9
+
+C-AD-7018530-0-0
+
+10
+11
+12
+13
+
+10
+11
+12
+13
+
+7018771-00
+70i9770-00
+3613845-01
+3618845-02
+9009700-00
+9006664-00
+9006074-03
+3618806-01
+7018530-00
+3619211-01
+3617674-00
+3619264-17
+9007786-00
+
+STAR COUPLER ASSY (BOX)
+TERMINTOR STORAGE ASSY
+LABEL,NODE 9-16
+LABEL,NODE MARKER -SSCREW,TRUS,PHIL,SEMSI0-32X .SOOL
+WA~H~R, Fl~r, .437 OD X .218 10
+SCREW,TRUS,PHIL, 10-32X
+5/8
+LABEL,CONFIGURATION PATH CI780
+8/16 JUMPER CABLE
+lABEL,eAUTION BEND RADII
+LABEL, SERIAL & POWER,UNIVERSAL
+LABEL,SET VAR 01 THRU 16
+RETAINER, U-NUT, 10-32
+
+_f
+I
+
+1 a
+
+1
+
+....,
+
+j
+
+i
+
+3
+
+]•
+.t
+
+-4
+
+5
+6
+7
+8
+
+•
+
+•
+
+•
+•
+
+•
+1•
+•
+•
+
+14 NOTE:
+
+1
+1
+1
+1
+
+2
+2
+2
+2
+
+4
+8
+4
+8
+4
+8
+1
+1
+REF REF
+1
+1
+
+1
+2
+
+1
+
+2
+
+8
+
+16
+
+\,
+
+FOR AA & AC VARIATIONS SEE PARTS LIST SC008-AA
+
+-.~
+
+REVISION HISTORY
+!BASIC PART NO:
+SC~08
+!
+!
+_________________________ , ________________________ !DRN:
+H. DARAKJIAN
+!DATE: 18-NOV-Bl !
+D , I ! G ! I ! T
+A ! L
+ENG!
+ECO NUMBER
+!REV SECTION A OF A
+! __________________________ ! ________________ ' ______ ! ___ ! ___ ! ___ ! ___ ! ___ ! ___ ! __ _
+___ ! ________________ l ____________________________ !
+TITLE
+PARTS LIST
+~
+
+INITIAL
+
+fA
+
+SECTION.
+VARIATION INDEX!CHK'D:
+M. S~PTrSTE
+!DATE:
+10-NOV-81
+CA] AB,AD
+! __________________________
+,_________________
+
+cal
+CCl
+
+[DJ
+
+!---
+
+DES.ENG.:
+
+G. NORTON
+
+EXPANDER, STAR COUPLER
+
+!DATE! 18-NOV-81
+
+--------------------------!---------------RESP.ENG.: R. eASABONA
+
+~
+
+DOCUMENT NUMBER
+
+'£tATE: 18-NOV-81
+SIZE!CODE! NUMBER
+
+[El
+
+MFG.ENG.:
+
+[Fl
+
+ASSEMBLY NUMBER:
+!E-UA-SC008-AB-0
+
+V. ADAMETZ
+
+DATE: lB-NOV-Bl
+
+K
+
+I
+! PL
+
+,
+
+! REV
+
+! SCOOB-AB-DBP
+
+! A
+
+! Z3341A.PLS
+
+!
+
+----!----!-----------------!------!
+TOP DOCUMENT NUMBER:
+! FILE NAME:
+!EDIT I!
+B-DD-SC008-AB-O
+
+6!
+
+----!------------------------!-------------------------- --------------------------!-----------------!------!
+ITHIS DRAWING AND SPECIFICATIONS HEREIN, ARE THE PROPERTY OF DIGITAL
+CORPORATION AND SHALL NOT BE REPRODUCED
+E~LlIPMENT
+
+• !---------------------------------------------------------------------------------------------------------------------------------!
+!
+
+OR COPIED OR USED IN WHOLE OR IN PART AS THE BASIS FOR THE MANUFACTURE. OR SALE OF ITEMS WITHOUT WRITTEN PERMISSION •
+COPYRIGHT (e) 1982. DIGITAL EQUIPMENT CORPORATION •
+
+t·
+
+=::z .....- =t-"-"
+
+8
+
+6
+
+- ... ........
+__
+.......- ... P.t--... ........
+..c:~.01&
+
+_ _----.
+..
+
+5
+
+,.
+r
+
+2
+
+3
+
+~
+
+~;oTES:
+
+=---~_
+
+___ . • _u"-c
+
+~''''-'''''-;_-U
+
+"'
+...,.,.- ...... -.,.....c-... ,,-.A.
+.,..... - •............
+' " ! ' -... -··~·=_=__
+
+I
+
+KIL.....,....~-.:.r
+
+p'£",! 5 "7";) :E :. TT~('"'e:O TO
+
+IF::(£:'£
+
+Tf:l,U.'SM! r
+
+;"'C (C""'E(TCR5 2 il1~U 7.
+
+J
+
+H
+
+H
+
+F
+
+F
+
+\.
+
+E
+
+o
+
+)
+
+o
+
+o
+
+~.
+c
+
+7
+
+c
+
+7i-£F
+Cloa.! IN THIS LOCAT!o,'l
+FeR SJoj[PPING ONLY,
+
+2
+
+OFF SHEETS PARTS LIST
+SEE
+
+K-PL-7018771 -O-DBPCZ26I11A)
+
+A
+--"-"....
+
+SEE ""R~S I.IST
+
+.5
+
+--~-
+
+_____ ~ _____ .. _ _ _3_______ .__. _ _ _ _.:2_ _ _ _ _ _ _ _ .~.• L. ____. _ 0.'_. __ .
+
+"'---~l
+
+.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-~
+
+·t
+
+·t·
+
+'1'
+l'
+
+'f'
+
+..,..
+'1'
+
+:
+
+..,..
+
+C') .. --1
+
+:U :I: ·t·
+
+"to
+
+..,..
+
+-t·
+~
+
+'r-
+
+.,-
+
+'r'
+
+0:) - ...J 0 1\ lfl..l: (I.) ru .......
+
+r'" ·t· _., ·t· .'":' ·t·
+
+(~'.)
+
+rTI Ti -tl::.J :..:.:.~: ·t-
+
+'T LT.l ·t·
+"to
+-t· P I -t· If> 'T'
+
+:r l'
+
+:D
+
+~~~~~
+
+- ...J
+
+'1 (J"'"
+
+~~~~~
+
+.-"4 ::U1'
+
+·t· -"~ .. 'f-
+
+~~
+
+·t·
+
+CJ
+
+'T'
+
+..,..
+
+·t·
+·t·
+
+·t·
+cn ·t·
+
+-=-;: 'T'
+
+E~~
+:r -T 1 -to
+C:) t-it·
+ro~
+mD~
+~~
+<--=-- .... ·t·
+
+C) 'T'
+
+'T'
+'T'
+
+~
+~
+~
+
+........
+
+m. 0
+
+~
+
+'-I
+
+m
+
+0
+
+.............
+
+~G~m~
+·t- -U
+1"
+
+t· ~l:J:O-
+
+...... "to
+
+Z
+
+'T'
+
+~nD~~
+
+---I",
+
+:z......
+
+·t·
+
+'1'
+'1
+
+t"~
+
+~~mD~3
+
+I ll1"t"1
+.t" ._. :1::. rTJ ·t· D (f) 'T' C')
+'t·
+to
+..,.. f.::,J rrl ..,.. •
+·t· .......--1"1.1 -r I :3: -to rrl
+l' .. D lfJ:::U ·t· - •.J OJ 'T. ::z
+
+~ro
+O ..... Dr~~
+-t ru., --0 -t· t - -< ..,.. •
+
+..,...
+
+c.) rl 1 l' CO
+
+..,.. ••
+
+"T'
+~.n :T) ·t· - .. J:::?: -t,t C I
+I '1 .. ···H.:t
+
+~~
+l' rq
+
+'T' (J')
+
+~rDO~
+
+1'00
+·t· ::r:
+t· :n
+l ' E:
+
+"CD~~
+..,.. t"-f C) :1) ·t·
+
+l'
+'1"
+
+..... ~~r·l·
+
+-t· --I
+
+'r'
+
+k~
+
+l'
+
+..,.. ••
+·t·
+
+·t· c:
+-to rq
+
+'T' J.=
+l' (J
+
+l' 0:)
+
+·t· r '
+
+·t· --i
+
+'r'
+
+·t·
+·t
+-t
+·t·
+
+·t·
+
+'1'
+T
+
+-to
+
+.t"
+..,..
+
+l'
+
+t·
+·t
+
+~
+
+~m
+
+~~
+
+..,.. t - I
+·t· :z:
+
+'T. 0
+
+·t· 2:
+
+~0
+l'
+
+.....
+
+~
+
+'T'
+"t.
+
+l'
+
+~
+
+'T'
+~
+
+~ rT1
+
+- ..C:-u -t. U.J
+
+.,..
+
+I
+
+: ITI:D 'r' I :z -to 0:)
+:.:;~ --~ ·t· c.:) c
+.,. ..tJ) ...... '1"
+3: -to
+(~~~)
+
+"t-
+
+1:.-::.z ·t·
+
+-t·
+--f T) ·t·
+::-T: ::-;;: ·t·
+C) Cl .,C:
+·t·
+... ..1
+
+---IU) ·t·
+
+"to :1.)
+·t· - t
+
+'T' --~
+
+..,.. "'''1
+
+'T'r'l
+
+'T' ••
+
+·t·
+
+-to
+
+'T....-
+
+..... 'T' ""J
+
+'T' ••...J
+l' I
+
+·t· I
+·t· L....t
+·t· C:::
+
+..,.. (_I
+
+'T' c:..-.;
+
+·t· :z
+
+'T.
+
+I
+..,.. (0
+
+-to ...-
+
+rr'l ·t·
+
+en -to
+
+·t·
+
+1",.1 'T.
+rq ..,..
+
+·t
+
+'T'
+'T.
+
+• _. • • - . - · t · · t "
+·t·
+c> ..,.'
+·t·
+·t· -n
+C> ·t·
+··r·
+
+:r:t·
+·t· r-'
+CJ ·t·
+'T.
+ED-t
+~
+m~.,..
+:'f.:Jr--·_·_·_·_·_·_·_·t·
+·t·
+... -. r'- ·t·
+'r'
+-I
+·t '-... , "'1 ..,.. - .•]
+~z~rut-4""C
+
+·t·
+
+:"'2: ... 0
+
+·t·
+·t·
+
+eTOT
+~ -t. c . . ·t·
+·t· :z ·t·
+~ -i -t-
+
+T
+
+..... rm~o
+..-4 fT1 -t· U")·· ·t- I
+urn ·t
+·t· 0
+LO:::U ..,..
+·t· G:,
+t'-. c) t
+·t· -tJ
+
+·t·
+'1'
+
+. ,.
+
+·t·
+
+~
+
+.,.
+
+'1'-
+
+·t·
+.....
+
+·t·
+'T.
+
+~
+~
+
+1'-f
+-t. f11
+
+~ru""DZ~~
+
+3~
+
+c) C) l'
+
+-r'
+
+•
+
+..,.-
+
+2C~
+
+('::. ·t·
+
+~
+
+CD ..... c:..: ·t·
+
+~Tm~
+~.,..
+
+'T. :z ·t·
+·t
+'T.
+.,..
+
+·t- rD ·t·
+t· rr'l -to
+~:::o.,..
+
+... ' ' ' ' '
+
+rn • _. - • - . -. _. _. - ...
+CJ ·t·
+rrl ·t·
+.,..
+O'T'D
+·t·
+t-4 -to
+. r' ...- ~ T
+~w
+
+.,..
+
+~
+
+#~
+
+c::
+:z .t"
+
+..,..
+
+~~
+
+rq ...
+.::: 'r'
+
+~
+
+~o
+'T. ::tJ
+..,.. ::.;.~
+'T. ••
+
+...- -'..J ~1) d) ".() - •. ) ......) ..... J
+
+t."'10CJOOOOCl
+C.>ODO...-c.:)OC:)
+
+~
+
+~
+
+.r.:
+
+-r.:
+.......
+
+..,.. :D
+·t· - t
+'T. Pl
+
+·t· ••
+·t·
+
+·t· ~..,.. .".J
+'f' I
+
+·t '-~
+
+1"
+'T'
+
+.'T.. .
+
+c) o:):c: tn (r, 0] ,f"'l
+
+..,..
+~
+
+>( -O.,.,:Z 2: :::, rq
+
+P]:C:::::7':O~
+
+:::r.:> :0·
+
+:1) :~:::
+
+rTu-'", .•
+
+Cr
+
+::u D -0 "TJ r: lJ") r-
+
+.,.
+
+t· •
+~n
+
+·t·
+
+·r·
+
+p", rr1 ",) JTl n
+
+'T. I
+
+~:C::Z:::Z--t
+
+'r'
+
+·t·
+
+-t.
+
+·t·
+
+·t·
+
+::0
+
+.....
+
+--c
+
+:2:
+
+~
+
+c)
+
+·t·
+
+'T'
+
+"t. :D
+
+·t· -~
+'r' ,'q
+·t· ••
+
+·t·
+·t· ...-
+
+'T. - ...J
+·t· I
+
+c:.:
+..,.. :z
+
+- I 'T.
+
+r--'r
+
+-lJ
+
+r-"
+m
+
+::::0
+~
+
+)<r,,,o
+
+CJ
+
+cP
+0:;0 0:)
+:>< I
+tn
+t.Jt.JC
+• rU .•.... ;l.:)
+rU >< 0:) rq
+
+-
+
+.. I
+
+1--4
+
+In
+--t
+
+a )".)(,0
+
+t-4 ..-tn
+
+~
+
+..,..
+
+Or\.)
+
+r
+
+·t·
+·t·
+
+1"
+l'
+
+C',
+
+..,..
+
+...-
+
+t--
+
+ru nJ ..r: CI"' ..I: r'tJ ...... ..-
+
+C)l~-::
+C).P
+
+'1'
+
+-.,
+
+·t·
+
+-i
+
+-1'
+
+~ -I
+
+·t·
+
+-or:
+
+-t·
+
+. ,.
+
+-I
+
+'1'
+
+"T.t
+PI
+~.U
+
+j:;
+
+'1-
+
+rrl..,.·
+"to
+
+:z
+
+0
+
+·t·
+-to
+·t·
+
+t-4 ·t·
+
+D
+
+r-
+
+:::::
+
+1'0
+
+(',j
+
+.... J:3: I ITI I.:::: U')
+lJ1 "J :z -O~)
+c) ru r) r C)
+
+~
+
+~
+
+",,{J
+
+t-4
+
+If)
+
+'T.
+..,..
+
+..... ~
+
+-0
+--i
+
+::zr-" -l:t{)t-... ~-.I(")-C
+
+'T' ..-.
+'r' rTl
+
+T~
+·t· -f
+
+:u
+.......
+
+"-I
+
+~
+
+-t
+rrl
+
+:(J
+
+......
+
+'T'
+
+·t·
+
+:1:1
+
+.,.
+..
+
+c)
+
+._._._.t-
+
+(")1'
+0
+TO
+
+C:
+
+fl"1
+
+'T' In
+
+--c l'
+
+:J:)
+
+::u:n
+:z
+
+........ ("~ 1-·f.··4-·iT:O T)
+1,,, .1 ,
+" ' 1 ' •.• : lit JI
+LD .....
+:.::~
+li )
+
+·t· D
+
+CJ
+
+Ci '-t ::0'" .... rq (J)
+CjC~'"
+-o-O---iC:-U
+
+..,..
+
+'t. CD
+
+:.:0
+
+U:J
+
+rq
+
+·t·
+-to
+
+·t
+
+'r'
+
+·t· I
+..,. CO
+
+--~
+
+-..",.
+
+E
+::::
+
+U1
+C)
+
+7. ....... (f)::O :1.) x) (') ('"J
+
+..,..
+·t·
+
+c::
+
+U,
+
+:u
+......,
+
+:z cp ::r: rq rfl c) ,- :z
+
+C:o ..... :1:'> (") c) ::u
+
+..,..
+
+'t· c._~
+·t·
+
+"t.
+'T' z
+·t· I
+
+"T.J
+
+x:.
+
+l'
+
+'--i
+
+t-t
+
+·t·
+·t• _. - • - ·t·
+·t·
+'1'
+Tt--4
+T
+""\'J .,.
+'T'
+
+~:
+
+:::c)
+:n. _. - . - ..,..
+:n:.o 'T.
+., .
+m -I~~ ~
+In -t·
+'T'
+• _. _. - ·t·
+l'
+G]"'"" .....
+"to
+U"J 'T.
+-t"
+--i' - • _. - 1'-
+
+U1
+Pl
+
+3
+
+r-c::
+
+r.....
+
+....-t
+
+...
+
+"t....
+-T' - t
+·t·
+
+.,..
+
+T
+
+·t·
+
+.,.
+'T'
+
+1'''''
+
+."
+
+-U
+
+:.0
+
+l'
+.....
+
+.....
+
+·t·
+
+L.)
+
+-7
+
+[J.J
+
+rq
+
+• _. -. - ·t·
+
+~
+
+...::.
+
+::z ::0
+
+·t·
+
+'1"
+·t·
+
+lfJ
+
+--i
+
+-".
+
+-to CO ·t·
+·t· - .. J ..,..
+
+·r·
+'T'
+'r-
+
+1'0
+
+·t·
+
+·t·
+
+t-I ·t·
+
+--i
+
+r'
+
+-f
+
+::.0
+
+'t .....l' t'T.
+'f'
+'1'
+..,..
+OJ· - ........ _. _. - ..... _. - • - • _. - • _ ........ 1-
+
+::0 ·t· A
+
+rrl
+
+:z
+
+f'Tl
+
+·t·
+
+'T.
+
+fTHI"J ·t·· :Tj 'T. ...:'U
+'t. -0:3:"'" I
+
+'1'
+
+:z
+
+·t· I
+'T' CD
+'T' t -
+
+.,..
+
+·r·
+
+.,..
+
+~~
+'T. ~
+
+..,.. t-i
+·t· LO
+
+l'
+
+TO
+
+·t· ::-D
+
+('11 -t- :-_::~ ·t·
+
+·t·
+
+-to D
+
+~
+
+l'
+
+("11 C) . t· (T''- ..,. . ..-.
+:z ---i ..,.. CJ rrl ..,.. a)
+·t· LJ 1
+'f' - .... J
+
+·t·
+
+~
+
+.t"
+
+-T' ::0 ,'1'1
+'r' C) C) 't . ...-to I)
+C) -r CJ c= ·t· - ... J
+l' -CC::')(.::; ..,.. c')::::t -t I
+..,....-t ""'l'n -t. en r.. 1 ~
+·t· CJ
+-n'f' I :z -to c=
+·t· :.::::..-.. ' ::'-_1 'T' :z::. - I '1" :z
+
+...
+
+t· :~
+
+·t· •
+
+... ••
+
+·t·
+
+-to
+·t·
+
+'T. •
+
+~2
+
+-t. ••
+..,. c)r-- _. -It· lno -t.
+
+..,.. ::ULnrr, 'T. D
+1 -(J ::I~):;';~ -t· I 0
+
+'T.
+·t
+
+~
+·t·
+
+·ft·
+
+1'0
+
+..,..
+
+l' /~
+
+·t···
+-t CJ
+·t· • •
+
+'f'
+
+.....
+Ot-i ..... m-f~O
+·t· C) :::O"U ·t· I ( j ·r· D
+'r' C.
+::;.: ·t· C":"U 'r' • .....,
+
+·t·
+
+TO
+
+'r I.:
+
+'to •
+·t· ••
+
+·t· G')
+
+-0
+S
+-.:...
+:U
+
+I
+
+............. C)C)CI '1.) r~)t­
+{,(l U ) () '\ .. 1") tr 'lfl U 1(0
+0'\ 0'1 cr,' .... . ) C'J •... J .....J ....J
+LJ (,,) 0'" 0 -....J lfl •.•-J t(,.) c ) -t: t - ...- UJ 0'" .'•. J
+I I I I I I I I
+
+r., ·t· "to
+·t·
+·t·
+..,..
+,q c=._
+..,..
+-to
+..,..
+...... _ .... _._._._ ..................... _._ .... _ ....
+
+T' ::::..:: c::::
+'T. ,Tl::O
+
+..,. :z
+
+:.z
+
+'T'
+~0
+'T' •
+
+~z
+'T- G)
+
+·t· :1:0:::
+
+·t·
+=:: ...... ..,..
+·t- rr, c: L"") -to
+..,.. l2::o -q t--4 ·t-
+
+to
+
+'T' •
+'T. frl
+
+·t· •
+-to r'1
+
+'T. ::0
+'t. •
+
+·t· D'· -t.:::o
+
+..,.-
+
+"t. IJ
+
+'T • -. - of ._< 1 t - 3 ·t· 3:
+.t" (;") I
+'T. I CO ·t· •
+
+~t-i~o~om~z
+"to --i
+' I ·t· 1·::;O"t·:n
+
+TO
+
+·t· P1
+
+...... ::
+
+C:>
+
+CJC)O
+1
+
+CD
+
+C)
+
+(=-.
+
+I
+
+C~,
+
+{~"J
+
+,,I
+
+ru C) C) C) C) -C -'=: c.:)
+
+t· I- t (f)
+:::!: -t-t. - •.J ..,..
+·-t (''')
+T>·t
+C"J ·t·
+l' ... ..,..
+·t· :1: -~ :Tl ·t·
+rq 'tott·
+·t --i .:::C P 1 ·t·
+>c:
+l'
+·t·
+'T.
+,to
+'-'-1
+._._.-.- .... _ .... _._ .... _._._ ................ _ -t.
+
+-to C) O:I:C 'T.
+
+:-:::
+
+- .•.J - •.) -.•.•
+U-'-'Jt"DO" ...·J
+
+ODD
+
+PI
+
+"-
+
+::z ..,..
+
+:1..: t·
+':J rq ..,..
+
+l' -<
+
+I
+
+.-f
+
+...... <',1) ·t·
+
+~
+l'
+"t.
+
+I
+
+Dn~o~~~
+~-4 ~ ·t· ~ ·t· ....... t.
+t--f ·t·
+l' C) ..,..
+ao~o~
+~
+OZ~2~~~
+~
+~D~
+
+:Xl C )t·
+:::. 'T'
+
+..,..
+
+G,)
+
+-i
+
+Pl
+
+...-. rq 'T' rq ·t· I> -t-
+
+'T' D ·t· ~"(I ·r·
+-.,,-:: ·t·
+·t· -- i ·t
+:r~) 'T'
+..,..
+·t·
+:TJ 'to C) 'T'
+t-i~~~o~
+:r:> 'T'
+1" •• -t.
+--i -t. D 'T'
+'r'
+t-i~
+~~~
+0~
+1'O~
+::. t·
+·t· .._ -to
+
+-to
+·t·
+·t·
+
+n.ln.)"'(f1U-1C()
+
+0
+
+~~w~rn~
+
+2M~
+
+~
+
+-L.: ..l:O
+
+OJ
+
+C)
+
+~
+
+·t·
+
+l:-_JJ:)O
+
+(Jl
+
+C)
+
+t·
+
+.-..... -rl .......... _. -. _. -. _ ................ - .... - . - • _ . _ . _ -t.
+
+I
+J.j
+
+I I 1
+•....J -.J -.J
+
+t:>
+.......
+
+.t·
+
+-to
+
+.,..
+
+I
+
+C.J
+I
+
+c::.:-z ·t·t·
+'T' C) -t'
+:::(J ~-) "to
+-t.
+-t. :..u ·t·
+~
+~~~
+c.: :r) .....
+_. _. - .... _. - • - • -. _. _ ......... -.~- • _ -,.t.
+\(~f) =: ·t:r.) ·t· :.:n ·t·
+-t'
+'T' r"l ·t·
+
+,
+::t: ......
+
+C1CJr.,
+
+I
+
+.--i
+
+Irq C) t·
+
+:.i.~
+
+-~
+
+"-I l' C) ..,.. t--I ..,..
+T> ·r·
+
+fii
+
+.--.
+
+c) U) ·t·
+'T'
+~O~
+
+C';,
+
+·t·
+-t-
+
+·r·
+
+--i .t' (') ·t· (I") "to
+
+.·-f -t"
+
+-t-
+
+·t·
+~
+
+-t"
+
+;::.; .t" rrl .y. t~~ 1'-
+
+-7
+
+(() .',.J (1" lfl-t: (I.) n..> ....-
+
+'r I'1"1t·
+·r· ..,.. - ·r·
+
+t-'-I ·t·
+
+-r-
+
+·t-
+
+c:
+--I
+(~~,
+_....
+
+......·-c
+;,
+
+·t·
+
+·t·
+
+:D
+
+r-'
+
+l'
+
+r, ·t- {;~:; 'r'
+'T'
+.-.-.-.-.-.-.-.-.-.-.-.-~-.-.-.-~
+~
+.,.
+-t·
+t· ::0 l'
+
+~
+..,.-
+
+'T'
+~
+
+I "to rTI ·t·
+I ·t· -~: .. '1"
+
+'r' :0
+
+_/
+
+. _. _. - . ,.
+·t·
+'T.
+Tr l '
+l'
+
+tn
+-1"
+
+j'r:j
+If}
+--i
+
+..::DC)
+-Tl
+
+T
+
+:n
+
+·-·-·-·-·-·-·~'···-·-·~·~·~·-·-·-·~·~·-·~·-·~·t
+./
+
+..
+
+t-·
+
+I
+
+I
+
+8
+_..... .....
+
+---
+
+_)nt..~
+
+_~;.e
+
+__
+
+:s
+
+j
+
+5
+
+6
+
+•
+
+=___......
+
+~-~~-~
+___
+• ., ;or....... .... _ _ _ :..::---_-_ ......
+
+-,
+t\CiC':
+
+..... -.~-...... - • ..... - . . ...~A=- . . .
+
+..
+
+............. -~-~
+
+I. 'I<~ -:; 1.'.0 1oOA;""'Ef6 S<J""U::D W:-H <;4142;:; - J::
+
+~· .... t'~... ~~~
+
+Y:=t~~
+
+'.'~~:;
+
+r~
+
+l cTlLES.
+
+J
+
+J
+
+H
+
+H
+
+4(QTY22}
+
+F
+
+F
+
+\,
+PIN 1_ _
+
+~
+
+E
+
+E
+PIN I
+
+o
+
+o
+o
+
+o
+
+o
+
+D
+
+~
+
+o
+
+a
+c
+
+o
+
+o
+
+c
+o
+
+--
+
+1<
+
+B
+
+--
+
+r-
+
+·-·-·-·-·-·-.-.-.-.-.-.-._._._o_._._._._~
+
+I -t'''''l ·t'
+I ~:z 't·
+
+'t'
+·t·
+
+o_.-._._._._._o_._._._._o_o_._._~
+
+~
+
+i"
+
+-,
+
+~
+
+1~0~
+
+',..
+l'
+
+1" AI 1"
+l' n'l 1"
+·t <;;:: 'f'
+
+·t,
+t-... 1"
+
+Z ·t·
+
+::: t-
+
+~
+
+~~
+
+~~m~~~
+
+~~
+
+~~o~~~
+
+I~
+
+~~n~w~
+
+:0 ·t'
+
+} Ul 1'"
+l'
+no l'
+
+1'C~
+
+D
+
+l'
+, ~'1:: l'
+
+j q
+
+l'
+
+~ ::t 1" ::t: 1"
+1" OJ ·t· ... -. 1"
+l' ""'1 1" tf) 1"
+
+t-'i:U 1"
+
+~1'
+~~1"~~
+~2~
+~
+1'01'
+~01'
+l'
+~~1'
+~
+l'
+1'~1'
+'l'·~::O.".-."'."".-.-."'.-.-.-.-.-.".-.-._1'.
+1en:z 1"
+:0 l' :u 'r1"
+
+1" rrl ·t·
+1'<1'
+
+nlO l'
+
+o
+
+~
+
+W1'
+'--0- ..... _. -. -. _. _. -. -. -. _.
+
+Zn1l'
+
+(""') 1"
+
+.-.
+TJ
+
+:,::.::~ l'
+
+~~1'
+
+-.
+nl
+~
+
+-
+
+~~1'
+
+,-.
+CJ
+~
+
+tI,
+
+,..-,
+("')
+
+r-,
+
+~
+
+-
+
+r-- ("") l'
+~1'
+O~l'
+~O1'
+
+21'
+
+.,~
+
+~l'~~m1'
+
+fT1 l' ".., l' :I:> t·
+DC) l' C) l' tn l'
+-~1'~~~1'
+
+r-1
+
+~l'~l'n1'
+
+rq
+
+.::0 f'
+·t·
+....... l'
+1" ",J ,.
+(.::> 1". ,t L'J l'
+
+-:u n1 l'
+~~1'
+
+21'
+
+I
+
+2t
+
+1'~1'
+
+........ l'
+:-z l'
+CJ l'
+
+1 ",J l'
+
+l'ro~
+
+l'
+
+..,.
+
+..,.
+
+:0 l'
+
+1
+
+t-- l'
+
+1" .... ,J l'
+
+ml"
+l'
+~
+X l'
+1
+t,
+._.-._._._ ..... _ .... _ . - . _ . _ . _ . _ . _ . - ....... 1
+~1'fT1D1'3
+1'~
+1'0
+~o
+1'0
+l'
+~?m:x: l' I to 1" ...."
+1'r'l
+l' r'l
+.. ::I:
+l' :{J
+l'
++~ ('11 ..,. :0 U1 l' c>
+·t· ltl
+l' If)
+·t· A
+1:Z
+T
+~~1'
+
+rl:fT1l'
+
+--;
+
+a.n::o ..,' ...·UTI '1' :z
+'J
+0 1" o r '1' ...~
+r"
+-'U"" ~ -< l''1' •••
+c') Pl ..,. 00
+:t.1::O 1'" ...·12: 1
+\
+~ 1'" --c: l'
+• ---I -< '1' -"J::C l' ::c
+:~
+1'"
+o:J..,"
+
+"ill 0 l' C:::U''1 1'" ::::
+l
+"-1..,' I ::;t:J..,.:o
+') :3:
+·t' 0 ' · 1':::0
+DO 1"
+..,. Ln
+
+0-
+
+'1' :r:
+l' :0
+..,. ~
+l'
+
+'Z~ l'
+
+f:: G") l'
+
+q
+
+" ,'...... 1"
+.. T, -f l'
+ni, C,")-Di , 1"
+l'
+-;: (-:-.:
+l'
+• ~ ::0 fT1 l'
+..': f1"1 G:) l'
+
+"T'
+1-
+
+l'
+
+1'"
+..,.
+
+l' G~
+
+1" •
+
+'1' ••
+,..
+
+-t· :0
+
+l' •
+l' :z
+l' C
+l' rn
+1" OJ
+1·rl' ........
+l' :z
+..,. Ii)
+l'
+1l'
+'1'
+l'
+
+-t· C'>
+l' 0
+'f ••
+'1'
+'f'
+
+1- ...~
+l' •
+l' :z
+1" (',.:)
+l' ::0
+l' -t
+l' 0
+
+1·...
+l' CJ
+
+l' ••
+l'
+l'
+
+·t· ••
+
+1
+
+1
+l'
+..,-
+
+·t· CJ)
+
+.. c.o
+
+l'
+·t·
+·t'
+
+.
+
+1
+'
+'
+n, -
+
+'t·
+'1'
+
+·t· :r.
+
+l'
+l'
+
+l' ;0
+
+l'
+"T'
+
+-t. ~
+
+1" t--'i
+l' fT1
+l'
+., :.:U
+
+f . ,.
+
+,•
+
+t· •
+
+t:o
+
+t· ......
+
+.
+
+·t
+
+T'
+l' ( " ' ) t -
+
+l' :.0
+'f' "'1.1
+'1' -t
+
+·t· Ul
+l' - t
+l' rn
+
+1
+l'
+..,
+l'
+t
+l'
+
+,t,
+l'
+
+1
+l'
+1
+1't· ::.::
+l' •
+
+l' :z
+1"
+·t·
+
+1
+'1'
+
+l'
+
+-t·
+
+c> ...... l' fT1 ~ l' C)
+-:•.:.::0 -0 l' I 0 l' :0
+-)
+::3: l' D -0 1'" ~
+o lfl fT1 l' CJ '1' fT1
+n I):Z l' I CJ l' ••
+~r~1'"~O..,.
+
+D fll
+
+r)
+
+1" 0
+
+n
+
+l' . -
+
+("') ..,. ~ C ..,. -~l
+
+-H.J 0
+
+.,. co 3:..,'
+
+I
+
+~~~1'~fT11'"~
+~
+~1'~:Z1'"C
+
+1" 0
+
+..,. :1:)
+..,. ~
+l'
+
+l' ••
+
+1'"
+1'" . l' -'~l
+l' I
+1'~
+
+. :0
+
+l' 0
+l' :0
+
+fT1
+
+l' "..1
+l' ••
+
+, . -i
+
+'. •
+
+1'"
+
+~t t--
+
+l' .....,J
+·t· I
+
+l' t--o
+'1' ...,-)
+'f' I
+
+1'"C
+
+1'"~
+
+:z
+
+1'C
+
+:z
+
+l'C
+1" :z
+
+': P"l D ..,. C) 2: ..,. 03
+
+l' OJ
+1' .....
+
+~ t
+
+~O l' ..... -11·
+
+-co l' I
+
+.... I
+
+~--I1'IC~"'"
+
+: .J ....... l' 03: l'
+
+c::> -t.
+.,::z 1"
+
+·f·
+'1'
+
+I
+
+""0
+:::0
+
+to
+
+.J: ...r=
+
+:z
+
+r
+
+(,J
+4-
+
+'tn....t=
+
+c:
+
+lO
+
+ruU"
+I I
+(::>0
+
+"'(1
+
+00
+
+l'
+
+-U
+
+r-
+
+t--i
+
+:E:
+t-i
+
+-i
+
+...-••.•. J
+
+1.0
+._'.J
+
+-.
+
+I.D
+
+"oJ"
+
+"t~
+
+,1 rn l' :0 Z
+
+:z..,.
+
+1'~
+
+1" .....
+:n '1' ~~.J
+l' lJ:3:'r- I
+
+• .. 1 fTl 1'"
+
+U
+
+~~~rm~o
+
+'~fTl l' Ul··
+r , l "U l'
+
+<
+f
+
+f 1::U 1"'
+I (:::0
+
+j
+
+r' )
+
+0
+
+l'
+l'
+
+2C~
+
+·t- I
+
+·t· C)
+·t· cr.)
+·t· -1]
+l'
+1'"
+
+fTl"t31'"
+
+::u 1" rrl l'
+·t· :z '1'
+
+.r- -; ..,.
+~
+
+l'
+l' :z ,t,
+
+·t· C
+
+·t· :3.: 'to
+·t· lJJ ·t·
+.r- fTI t·
+1~~
+
+("") l'
+l'
+~
+rYl' - ' - • - • _. _. - • - '1'
+C~J ·t·
+rrl "T'
+l'
+
+l'
+
+1"'
+
+01'D
+
+'t-(T'
+
+....... l'
+- i -,.
+'1'
+
+~
+
+#~
+
+t·
+
+·t·
+
+~~
+
+rry 'f'
+<: l'
+·t·
+
+l'
+'t·
+
+·t·
+~
+
+l'
+
+·t·
+l'
+
+r-'
+:0
+
+00
+
+(;-)
+rq
+
+:::::=
+m
+r-
+
+-<
+
+J... I
+
+CJCJOO
+
+c:
+3
+
+OJ
+f11
+:0
+
+t-4
+
+--i
+
+r.-)
+...:...
+
+::z:
+Ul
+
+...a.::
+t--
+
+-l:
+
+n.>
+
+.. -.
+
+cr'
+
+:E: :z ""0 to
+:oc!O-t
+It)-t2::O
+::J:.. .• :::0
+fT1
+(f)
+:;JJ nl-l ("")
+)<:l:>O
+
+::x::
+
+r
+
+n
+
+Xl
+......
+
+-0
+-f
+
+~
+
+G:.>r'1
+
+:z
+
+\)
+
+..
+
+(;1
+
+::oc:
+."0
+
+n,
+;-r.::
+
+0
+
+0
+
+m
+
+c::u
+
+-0
+
+D
+
+0
+
+:::tJ
+
+..... '"T.J
+",:z
+r ::::c
+- i t-- f'11 c::>
+
+_.j
+
+. ru r'c
+
+"'•. ::1)0
+0".,.........
+C)
+",
+
+If)
+
+c~O:I
+
+......
+
+oru
+
+r
+
+0)<
+
+In
+
+:z:
+
+1'"
+
+.......
+
+·t·
+
+-t
+
+fT1 l'
+
+:::::-::
+
+I
+
+-t
+
+:z
+
+1'"
+
+C·.)
+
+fTl
+
+I
+
+c)CJ~O
+
+::0
+
+l'
+
+-'1
+
+·t'
+
+l'
+
+..,.
+
+l'
+
+l'
+'t'
+
+r- ..,.
+
+l'
+'1'
+
+'1'
+l'
+• _. _. - l'
+~
+
+1'"
+
+1'" 0
+
+..,-
+
+l'
+l'
+
+l'
+l' .....
+-U 't·
+
+·t·
+·t·
+
+n
+
+-~J
+
+-n
+
+:0
+
+1 ......J
+
+...... 1"
+--t l'
+
+'-0
+
+~""'-·-·Jtn
+
+ruru...r.: ...c
+..... ...--ru ........
+...o...oU1-C
+t-t-- ...··Jru
+.'-J
+....J . ru ....... ruCT'
+
+·t' I
+
+1'"t--
+
+-4
+
+-C
+-C
+
+"..1
+(::J
+
+-i
+
+C)
+0
+~
+
+l'
+
+[0._ .... _ ....... _ ........ _ .... _ ..... _._ ... 1'fT) l'
+If) 1"
+l'
+--t ..,.
+l'
+
+:z
+
+--
+
+rOfU
+
+l'
+
+:1.1
+
+::u
+
+-0
+
+l'
+'1'
+·t·
+
+1
+
+::0 l' A
+....... 1"
+l'
+• • l'
+t'-J l'
+l'
+1::::Z: 1'"
+1'"
+fTl 1
+l'
+' 0 l'
+• _. -. _. - l'
+l'
+1"
+1"
+C) l'
+1"
+: U1 .,..
+1" -0
+C'.) 1'l'
+T""
+l'r
+C)~
+1'"
+:; I,) 1"
+l'
+(Tl 1~
+l] r · _ ..... _. _. -'. -. - 1"
+1'"
+, "f"- "T'
+'f'
+·t·
+·t·
+i,
+l'
+l' -..,J
+a ·t,
+.,':z 1'" ru ...... 1" CJ c: l' 0 ·t·
+,", C") '1' U" r l' . :3: l' (") 1"
+-~ l' on, l' co
+(0 l' C
+l'
+
+t
+
+-t
+
+L..J
+
+l'
+l' ~
+
+l'
+
+t
+1"
+"~:O l'
+
+f
+
+I
+
+:3:
+OJ
+fTl
+
+ltl
+
+.
+
+c,
+
+1'"~
+
+~t--
+
+"'-Jt--
+
+.J:
+
+--I
+
+:z
+c::
+
+l'
+'1'
+l'
+l'
+
+l' OJ
+1'"~
+
+ru ......
+-".Jru
+
+~
+
+l' CJ
+l' --I
+l' f T I
+
+l' :z
+1" I
+-t· OJ
+
+I
+
+.'.,Jlf1
+
+lt1
+
+1C
+l' ::z
+'1' I
+t· eel
+
+·t·
+
+-<.
+
+'1'
+'1'
+
+l' ••
+
+~~
+
+fTl
+
+OJ
+
+·t·
+
+·t :0
+
+~
+
+•
+
+CJ
+
+>CCT'
+LJ
+
+·t'
+
+1" ~
+
+0
+0
+
+~
+
+rrl
+
+·r·
+l'
+
+,
+l'
+l'
+c::._._ ....... -._ ..... _.-.,.-._
+....l'_._._.-.-.1-
+
+~
+
+fT1
+:3
+
+:0
+
+c::
+::t
+
+o
+
+l' •
+1" fT1
+1" :z
+
+......
+
+DD
+t
+
+-
+
+l' •
+l' 'Tl
+l' :z
+
+~
+c)
+
+C)
+
+::3:
+
+ru
+
+1" -0
+
+I
+
+c:;
+
+:3:
+
+....... c::
+
+",
+
+f'Tl
+
+Lp
+l' OfT11' •
+. ~ ... -0 l' I :::r l' ""'1
+
+I
+
+......
+
+...ru
+
+:z.
+
+:::0 ~ 0
+....... l' "
+:0 ....
+-t
+
+.J:LJrt.) .....
+
+:0
+
+2
+(''1
+~
+
+'00
+
+l'
+l'
+l'
+l'
+1 0 l'
+l' o. t
+
+Dl'
+
+:n:::o ..,
+to
+
+C)
+
+--i
+
+:r:
+
+l'
+
+-l: (,.) ru.-
+
+:z
+
+1'D1'~l'
+.<~
+1'~~
+
+:r: l'
+'n rrl 1"
+
+D-
+
+l'
+
+t'
+_a_. _.l'_. _....
+_ l'
+
+"'i (;1 1"
+
+. ',.
+
+·t·
+
+0 0 l' 0 l'
+l'
+OZ"1' ~= l' ""0 ·t·
+l'
+l'Dl'
+
+fT1D l'
+
+U1
+
+1" C::J l'
+
+r- l' ::z 't- :z l'
+
+c:.~
+
+~
+
+('0
+
+o.Jru ..- .......
+
+ac
+
+aD
+-i
+
+-<
+
+-0
+
+m
+::.u
+~,.
+
+:D
+:u
+.....
+
+:0
+.-t
+
+.......
+c-,
+:z
+
+, - • _. - ·t·
+
+:0
+
+1'-
+
+0 _,-,-
+
+~1'
+~ l' G)
+
+(;1 l'
+
+• _. -
+
+t·
+
+1'"
+.,.'
+0 -
+
+r~
+
+....... l' .......
+
+'to
+l'
+
+l'
+
+·t·
+
+'t·
+
+to
+
+--i' - • _. - ·t·
+
+'r- - i
+
+t·
+
+rq
+P1
+
+to l'
+
+·t
+
+.-0_.l'
+
+1"
+
+'to
+
+l'
+'t'
+'to
+
+:1::
+
+~
+
+-
+
+:D
+
+l' : D f '
+
+.
+
+• - • _. - ·t
+"t'
+·t·
+l' ,_.
+..,.
+
+CJ
+-'''1
+
+~
+
+~
+
+..,...,.
+..,...,.
+-._._.-._._._._.-._._._._._._._.-._._._._..,.
+
+:0
+t--
+
+8
+
+II
+
+..
+
+6
+
+_I
+
+I
+
+2
+
+3
+
+5
+
+l
+
+1,.qOREF-----------------------------------------------------------~l
+
+L'
+
+o
+
+\
+o
+
+SIDE I
+
+l!
+
+x
+X
+
+/
+
+..
+
+..
+
+AJ.lS
+
+-
+
+X
+
+i,
+
+)(
+
+:
+!
+
+c
+
+[=l
+I ..)(
+
+~~
+
+I
+1·+ + + + I?
+
++ + + + 4
++ + + +
+n
++ + +,.t.
+13 + + + +" 1
+II"
+
+i!
+
+I
+_<~.:. 3
+
+C
+
+1
+
+!
+I
+
+x
+
+I
+
+IX.: "I
+
+I
+
+2(QTY~
+
+x ..
+
+I
+
+'I
+71 + \~+ +J'
+
+SEE
+
+81 + + + + 2
+
+NOTE'
+
+I
+
+I
+
+x .. I
+
+I' .~. 1
+
+I
+
+4 + +
+
++ + 16
+
+I
+
+I
+
+X
+
+.~~ · xl
+
+Ix
+
+\x .
+
+++-
+
+l!
+
+-
+
+C
+X
+
+I
+
+~:: xl
+
+7.70
+
+REF
+
+~~
+
+:T
+Lf'
+
+~.
+
+2~1+ +Til+ + 8
+
+1++++7
+
+8
+
+f
+
+--
+
++ + + +
+T2
++ + + +
+
+i!
+
+~
+I~:~
+
+.
+
+"'-
+
+~
+~~
+
+~
+~:J
+
+~
+I~:~
+
+r--
+
+1
+II
+~
+
+NOTESt
+
+I
+. ;.
+
+2
+
+8 AT SPOT ON THREADED SHAfT
+TO FACE BOTTOM I EFT QI: MODULE
+POSIT! ON Of CONN fOR plerCR! AI
+f)!RmsES ONl V O,(TlIAL PQS!T!QN
+AS NOTED
+
+'w
+
+SIGNATURES
+
+III I ,I
+Idl i 191 ita I
+
+DATE
+
+;
+
+~~~;ci-:-~t·1£ .&.l.
+
+w
+
+nECH.ENt.?C.A>,'" O.P.· .. 31>EC.SI TITlE
+PRO.J.ENC • .k-. 1l'~'N~ !DR.:'II
+STAR COUPLER
+PROO. -"I..::::t. iLk ...t.r.,..,.
+~""-iI
+seAL E 2: I
+s I ZEjCOOEj
+NUMBER
+IRE~
+
+t!I
+
+~
+
+::r::
+
+~
+rrl,.;5TEF'~~E._+I_+:-i;-V..::;::OOSS==::::::::::::;STEP;:;;;;_=..lL=n=_~Tn£S~:---_f1
+~ J .. X RXIS
+STEP..lL- TIMES
+I (,)
+
+ETCH REV.
+
+l
+
+SHT. I
+
+OF I
+
+:~f1
+
+° IUA I C;414216-0-0 I A
+
+l'OT H1J*:R RS5Y. S-DD-,,)4 i 4216 - J
+
+A
+
+'-'-'-'-'-'-')-'---'-'-'-'-'-'-'-'-'-'-'-.
+-t·
+t
+I -1' rrl ·_·_-t
+·r
+t·
+
+-t··
+·t·
+
+-r -:"T
+
+t
+I t ,:-:; 1
+l'
+~
+~
+t
+'1" :::0 ·t·
+'--4 t·
+'r' ITI ·r·
+•. :;:- "t.
+'T' ."..- 'r'
+I
+
+I .
+
+U
+
+.-.-.-._.-._.-.-._.-.-._._----.t
+
+'1'
+
+~
+l'
+
+·t: '1"
+C· "-"1 t-
+
+t
+
+-to
+
+·t·
+-t"
+.t'
+1"
+
+;~:;
+
+:u :C. t·
+
+C) tr) 'T'
+(:J
+'1"
+
+'1"
+
+" .... ·u ·r·
+
+~
+~
+
+.J~{'.l' I.. H
+
+·t· C) ·t
+
+J
+
+.r Ed 1" .... ~. 'T'
+~M~~T
+~~~~~
+t'
+~o~
+
+,.. I
+
+I·:
+
+~E~-~
+t· "':r 'r :r .,..
+
+T' ::u l'
+
+·t·
+
+,1.~J.'
+
+,
+
+- i
+
+III
+
+lu
+
+D~~~
+~m~
+~<~
+~
+T
+
+t
+~
+~
+~
+"T'
+
+en
+I
+'::)
+
+t
+
+2m~
+
+~~~~OOT
+m~m~Dt
+
+C:J
+
+'r-
+
+E~ -to ,... ... ,....,r-·',....,,....' ... -,.·· ... '-,r.... '-............ .-.C) l' (') l' Ln l'
+
+~'J.
+
+-........ _............. _. -- ... _. -.-._1 _. -. _._
+
+nt
+
+t
+
+I·····
+
+I
+
+I~~z3r~~x~MoomD~~~~~T
+L - / I'--i l' I-·t .,. ("") l'
+rot
+O~OT
+~
+mD~
+OZ~2t~T
+--t .,.
+o· .,.
+'r' :0 t·
+Ol'--i~
+<tDT~t
+~o~
+Dt
+t~T
+:z l'
+::0 1
+l'
+l'
+~~t
+I'--iTOtZT
+Z
+T
+Dt~tOt
+
+t
+-to
+'1"
+
+~
+~
+
+t
+
+t
+t
+
+'r-
+
+-1 l'
+
+I
+·t·
+~mt
+
+l' ••
+~tDt
+
+T
+~nD~T
+to~mt
+
+O~
+Z~
+
+~~-1I'--i~
+
+t~
+
+TI'--i~
+
+-t·
+
+~-1::r:mt
+
+:n
+
+~~
+..,.. ITI
+~w
+l' ' ]
+
+t· •
+
+l' UJ (.n::::o ..,.. ~ (jJ .,. 2 t · f Tl
+
+~oo
+
+O~Lr~0
+
+'T' ru., -0 l' I-- -<. l' •
+OrTJ -t· ...l:
+l' ••
+l'
+:::O~ t· ru:z "to
+
+-t·
+
+~~ ....... c~
+~1'--i-1~t~3:~3
+·t·
+·t· I 0:) l ' •
+
+to
+
+,-):c
+
+·t· I'--i fTl C .. ·t· C) ITI ·t· E
+
+~-1
+~1'I~tD
+'1" I) 3:
+l' CJ·· 1':;0
+
+l' r DO l'
+~
+21'--it
+·t· fT1 C 0 ~
+
+l' (.I)
+
+tCD~~
+~~ODt
+t-o~r~
+~3C
+~
+
+~
+~
+~
+l'
+
+tI
+
+l' :0
+
+1'0~1--t~
+
+TE
+
+trTJ:::OrTJ1'
+
+T
+
+~o
+~n
+~o
+l' f11
+l' I :
+1- :u
+t~
+~~
+~2
+1" -,..~
+'r- ..
+1" ITI
+1" C J ' f '
+
+l' :Z
+
+1- ••
+
+l' •
+
+"to ••
+l'
+
+1..,..
+
+t· ••
+
+t·
+t
+
+·t·
+~
+
+~2
+.,. C)
+
+~
+1'~
+
+'1' •
+'T. :z
+
+1'C
+1" f11
+1" OJ
+
+1'r
+'r- I--t
+t2
+
+1'0
+l'
+1
+~
+
+~0
+
+t:::O
+"t •
+l'
+
+-t·
+t
+
+Til
+
+·t·
+~
+
+l'
+1'~
+,t •
+"t C.
+
+~
+~
+l'
+
+.,.. IT1
+1" OJ
+
+1" :'''0
+-r- C)
+
+1 (J"l
+'T. IT\
+
+"tl'
+
+·t· ......
+
+·r· TJ
+
+t·
+
+1"
+
+~0
+
+~o
+~
+
+~
+~
+l'
+
+~
+
+~r
+
+1'2
+
+r-
+
+~~
+
+~r
+
+t
+
+l'
+
+l'
+
+l'
+l'
+1"
+
+t:T.J~rTJ~
+
+'r' LJ D:Z t·
+tor-1..,.
+l'
+t:T.Jf11
+1'D a t
+l' -1 <::.0 0 "t.
+tl'--i~:::01'
+
+~t
+t:Z~01'
+·t·
+"-i:::O ..,..
+
+1'0
+
+or'
+
+·t·
+
+·t·
+
+l'
+
+'r
+
+·t·
+·t·
+~
+
+l'
+
+t
+
+-t·
+t
+
+t
+
+'f"
+
+:fT1D l'
+3: -1 "t.
+
+WI'--i1'
+
+<::.o"t.
+
+EZ1'
+l'
+
+I--t
+
+-j:O "t.
+
+tM
+
+1f11
+
+trTJ
+
+OT
+OtO
+
+l'
+
+1'0
+
+T
+to
+
+0
+
+"to ••
+
+C1~
+
+~D
+
+~~
+~
+
+~
+
+1
+
+t
+
+t
+
+l'
+
+~
+
+~
+
+:z l' OJ
+
+"t. I
+'1 OJ
+
+'T. I
+l' 0]
+l' r U
+
+l'
+
+I
+
+·t·
+
+l' ru
+
+l'
+"t.
+
+-11'2
+·t· I
+
+C
+
+l' nJ
+
+~:z
+
+·t· ru
+
+~:z
+.,. I
+
+..,.. 00
+"t. ru
+t
+
+1'~
+
+~2
+
+1~
+
+tZ
+
+.r- co
+
+t
+t
+rn·_·-·_·_·-·_·_·_-_._._
+.... __ ._._
+f111'
+3t
+
+~~
+
+l'
+
+~
+
+~T
+
+:::O1'~
+
+I--tt
+
+~
+
+r····.J l'
+
+l'
+l'
+
+f111'
+
+t
+
+C)
+I'--i
+
+-t·
+
+(J")
+
+•• l'
+
+• _. _. - • - l'
+l'
+l' 'U
+
+~ U1 ·t·
+
+('") '1'
+c) l'
+
+I~
+1'r O~
+ED l'
+l'
+rTl ..,..
+:ur·_·_·_·_·-·-.- l'
+t---ir" ..,.
+·t·
+~
+tN~t~
+
+~21''''''''1'--i~~
+
+f1101'rur~~
+:Z~ t ~1~11·...l:
+tW
+~ru
+~mtD:Z~1--
+
+I, ·r· (P
+I
+
+U1 AJ "t.
+
+1--t01'
+
+·t· lD
+
+l'
+
+-to
+
+t
+
+t
+
+·t· I
+
+l'
+-l"
+'f'
+
+t
+
+1'~
+·t I
+
+TD
+
+.'4 rTJ .,. Ul"
+
+·t
+
+T
+
+tD
+
+t~
+
+'1" IJ:'~ ·t·
+
+Z:::OtrrTJtD
+~~~
+
+to
+1'~
+
+·t·
+
+·t·
+
+:z.: C: l'
+
+l'
+
+l'
+l'
+
+~ "to
+
+r~
+
+fTl ..,..
+'T'
+
+~
+
+C)
+
+• - •••• -
+
+·t·
+
+l'
+
+tl--t
+
+~
+
+:0'-,-,- '1-
+
+:utZt
+
+:::0
+
+~~0
+
+·t· - i -to
+·t·
+·t·
+
+t
+
+~
+
+U-) l'
+'f'
+• - • _. - 'r-
+
+t2t
+l' C t·
+
+rt
+...... l' ~
+
+'T' tTJ l'
+
+--t. _ .••• - ·t·
+
+1'3~
+
+TrTJ~
+
+·t :.ot
+
+W~
+
+t
+-,.
+t
+
+r-
+
+~
+
+l'
+·t·f'
+• - • - . - l'
+'f --I
+
+rTl' _. _. - • - • - • - • - 'T
+'T'
+-t·
+·t·
+CJ t·
+m t·
+l'
+·t·
+1" :D
+1·t·
+CJ .,. I)
+:-'0 t·
+l'
+·t·t·
+·r·
+...-t 'rIT' 'r'r• - • _. - '1"
+·t·
+--/ ·t·
+<: l'
+.r'r
+-t·
+7' ru·f'
+·t
+· t · r - r-"
+·t·
+
+t·
+t·
+._--._.-._._._._.-._._._-_._._._._._--._--.#
+
+'T'
+
+1
+
+1.1 J
+
+33
+J.~)
+GJ(iJ~:.O
+
+.... -4t-f7.C'
+
+'"
+
+:-2:: 2: (:-)
+
+rr1l"q
+:-'U:{)-U
+
+...
+
+•
+
+ru.l.:
+
+(6 1
+
+III
+
+:::: :l:'':-I
+:[":VL~ :.
+
+JIJ
+["ulurUt··.·
+
+I.'
+
+1.':1
+
+CJ'- .
+"I)
+
+1'1
+'1)
+
+:1.
+
+:1.1
+:1 .
+
+I"
+
+'1
+•
+
+I
+
+t': .
+
+_ ... ···i~·-t
+
+l •. l'··. t-I
+-i-·IL .•
+
+. .I.-IUlu
+
+In
+
+-n
+/II
+'1\
+PI
+
+'.1.J
+111
+
+t
+
+r'
+
+m:ut
+
+C·C)::?L'D
+
+<::Jc::.rT'1c>
+
+l'
+
+uJ l' 3: l'
+
+~1'rTJt
+
+:n
+
+r-- :1:
+.......' ...........
+
+~TJ Xl
+
+t
+
+..,..
+1
+l'
+'T'
+
+..,.. CJ ·t
+
+~t
+
+.1 J
+
+~
+
+..,..
+1"
+
+LJ
+
+I.~ J
+
+l'
+
+l'
+
+0
+C
+
+"1
+
+~
+
+l' CJ
+
+:ZtO~
+
+.-...
+
+l'
+
+• - - .... - 1~
+
+-0
+
+~
+
+:::-'0
+
+C1'Ot
+3:1'C1'
+
+...... -1
+1'1'1
+.. i --l
+'-'1
+rrl rr\1-- c··,
+
+(
+
+:n
+"'1
+
+..,..
+
+l'
+·t·
+
+'r-,..r·r·
+'T'
+1
+
+• (') ·t·
+
+1'--i1'
+
+.--t
+D
+
+...........
+
+U)
+
+t·
+
+'r' I
+
+l'
+·t
+l'
+
+'r
+-r'
+t·
+'r-
+
+to
+
+~
+
+I -r-:<c)
+
+C'
+
+If!
+
+l'
+l'
+
+t:o
+
+C:> CJ 'rr'::"t·
+
+(J 0
+
+to
+
+1'm
+
+':....
+
+t
+t
+
+l' \
+
+::rJ
+
+.,.
+
+l' ••
+
+"'-11
+
+1-
+
+1'D
+
+IZ1'
+
+fTllT1 "t..
+
+~rTJ
+l' ••
+
+t
+
+l'
+
+,--
+
+C)
+In If) C:::-.J I j
+"U"U :1./::<
+
+~
+
+:Z~D
+
+1'~
+
+1'~
+
+~l.l:U-
+
+1"
+
+3: l' I
+
+m~~
+
+1'~
+
+.,.. _.
+
+,.,co
+
+rrJrfJ:zr"
+
+t
+
+~~
+·t· I
+
+·t·
+
+·t·
+
+'r- ••
+
+I I I I
+LJC1C)C]
+C:) C) C.I C::~J
+
+E: E: :;:: t-'"
+
+'r-r'
+
+l' •
+'1- G')
+~D
+
+-~:('.)...DUl
+
+TJ ~ (-j r~-:l
+
+~
+
+l'
+.,..
+
+···i
+
+..
+c·
+
+CjC)(~::lJ
+
+l'
+
+l'
+t·
+
+T,
+
+:0
+
+~
+l'
+~
+t·
+t·
+
+:z
+
+~c
+
+T
+
+l'
+
+~
+
+:n
+
+l.D ... .u~IU
+d)U:J~" J .....
+
+~~t
+l' nJ "to
+t~t
+~~~
+·t·
+'T'
+
+·t· :z: rrl 0 l'
+'f"
+l'
+·t·
+·t·
+1- - i
+C· .... • .... • ... • ... • -. _. r- a - . _ . . . . - - _ . _ . _ . - . - - . . . T
+01'--i1
+~1'O
+~O
+1'0
+1'0
+to
+1'n~-o~
+OtD
+tD
+tD
+~D
+TD
+-to c~ 3 l'
+IJ l' ~
+'T' -~
+·t· -1
+·t· ~
+..,.. _.j
+
+t
+l'
+l'
+l'
+
+.,.1::
+
+:-n
+
+••• 04 ... , .• "" ............ . .
+
+--.. J -.J -... J -l~
+
+t
+T
+·-·-'-'-'-'_._-_._._._._._._._._._.-t
+
+t
+~,
+~-1~OD~3
+..,.. C') OJ:C..,.· I LO l' "
+~-DmtC~t0
+·t·
+(.I)
+l'
+fTl t· •
+l' .............. ~ l' I 3: t· rTJ
+
+·t·
+
+. ,
+
+I"
+-I)
+
+UJ
+1'1
+
+'1]
+
+~~t
+
+OT
+mt
+>< l'
+t
+
+t
+
+T0 D t
+l' ::r: --:-i:::O 1"
+
+l'
+
+• f
+~ ~.:::
+
+t: .•
+
+""~"'-·""-UI
+
+(P (1' II.) CJ
+
+t~t
+t~t
+
+~
+~~
+=~ l'
+
+Zt
+
+'1" ::0::0--
+
+t·
+
+- i
+
+(::::::. ~ 1" '--' '--' ...... 0 -............... " ....... _ ....... '-_........
+
+T
+t
+
+-to
+
+'"
+
+~j)
+
+, 'I
+
+W7~
+mo~
+~
+~T
+
+0
+
+,
+
+/
+
+I
+III
+
+.. ,~
+
+T
+~
+~~~
+(:: D • -. - • - ..... _. - .... - ...... - • - ..... - .... - ... 1~
+.t.
+
+t
+~
+-to
+
+I, J
+
+r.. J
+I
+
+02t
+::tJ G) '1'
+
+t
+t
+
+,1
+
+1'1
+
+r' -t· '-7 'T' -:-" 1-
+
+OE~
+~~
+
+·t-
+
+I
+I
+,II
+
+I
+
+I
+
+t rq ., ..:. 'T'
+
+J:; -T'
+
+~O~
+
+'1'
+t
+·t·
+'1'
+
+III
+I
+
+-.,~ 'T' ( ) t - (.f) l'
+
+rll I::. ·t·
+
+1"
+
+~I J
+
+.-.- t t· c) -t- .. ···t -t-
+
+"'-It·
+
+-to
+
+-J - ( ,J I I II
+
+,
+
+1
+
+I
+
+1'1
+( .J
+
+!II
+II I
+
+t- ...
+....
+
+I
+
+:1:
+
+I. I J
+
+. ,
+
+.1.
+
+<. •
+
+I IJ
+
+: II
+
+'"
+. I
+
+.1 .
+
+'1\
+
+1'"
+~
+
+I."
+I
+
+-
+
+8
+
+TAANSM I T NODE e
+
+8 -UAT
+POJER
+SPLITTER
+
+TRANSMIT MODE I
+
+c
+
+TRAHSMIT NODE 2
+TRAHSrlI T tm£ '1
+TRANSMIT NODE It
+TRANSMIT NODE 5
+TRANSMIT tIOO£ £.
+TRANSMIT NODE 7
+
+-~
+
+'3
+
+6
+
+7
+
+I'IOOI.A.J:IIlIT'!' I
+Sln !"CRT
+
+MOOI.JLM I TY It
+SLn POI\T
+
+2"'H,a .. ~ ...;! sa I a I J
+~
+
+1ltJl:.l:lil/si i
+
+/
+
+8-uAT
+Pma
+
+RECEIve: HOOE Q
+RECEIVE NOOE 1
+
+I~;;.~ I ~ §12~~
+
+COMBINER
+
+"'ECE I VE ItOOE: &
+RECEIVE NODE 7
+
+IT'!' ~
+
+c
+
+MOOLILAR I TY 5
+
+~
+
+iHlAT
+f'O.I£R
+SPLITr.:R
+COI'IBlNER
+
+r--- RECV 9-7
+
+2-UAY
+POIJER
+
+SPLITTER
+COI'1lIHER
+
+I'KJOULAR ITY '3
+
+/1OOlUIR IT'!' &
+
+r-- RECV 8-15
+
+TRANS 8-15
+
+I
+
+6.
+
+j
+
+STAR COUPLER
+BLOCK DIAGRAM
+
+B
+
+AI
+
+STAR COUPLER
+BLOCK DIAGRAM
+REV.
+
+A
+
+!--(
+
+7
+
+6
+
+--------1--------------1- -,-----
+
+'3
+
+'3
+
+2
+
+~,
+
+__________________
+8
+
+~
+
+?
+
+________________
+
+~
+
+0
+
+________________
+
+~
+
+'V
+
+__________________L -________________
+
+~
+
+'3
+
+________________
+
+121.z.!
+
+___
+
+~_~_~~
+
+1:";:2"1";1~:3!~i
+__
+
+~~
+
+~_~~~
+
+----
+
+----!
+
+__________- - - - -
+
+)
+D
+
+D
+
+ITLE:
+
+STAR
+
+COUPLER
+REV.
+
+A
+
+I
+
+7
+
+........ 1
+
+c
+
+6
+
+5
+
+L
+
+....n
+
+91
+
+o
+
+all
+I
+
+a
+
+/
+
+c
+
+c
+
+2(QTY2)
+
+-~
+
+~---2.0NOM.J
+~-------------12.00 +
+
+.s
+
+8
+(AUTI~r
+
+SEE OFF SHEETS PARTS LIST
+K-PL-7018C;,O-Q-DBP (Z244IA)
+
+DESCRIPTION
+
+PNfrNO.
+
+CAAWlNGNO.
+
+UNLESS OTHERWISE SPECIFIED ::lIMENSIONS ARE IN INCHES
+
+AND THE FOLLOWING TOLERANCES APP\..Y (PEA DEC STO 114}
+~--------~------~
+
+DlaEGRIC
+
+TRIM DIMENSIONS
+~""""''---''--t
+
+~
+a:
+
+OUANTITY
+
+lD
+
+!!l :Ii
+% J
+Z z
+
+DO NOT SCAlE DRAWING
+
+52 0
+
+CIl
+
+~
+
+OYI!II
+
+~O
+
+12.11
+
+4.11
+
+10
+
+1: OS
+
+1:.
+
+1:.1112
+
+1: .011
+
+~IRO~4~~~---p---=~ 8116
+
+>
+
+A ~ Ii
+...
+
+1:.1
+1:.02
+
+.xxx. 1: .005
+
+" V~:.t.TION
+
+~
+
+.lC.
+
+.xx •
+
+OYER
+1.2
+TO
+
+REMOVESURRSAND
+BREAK SHARP CORNERS
+
+0
+
+w
+
+JUMPER CABLE
+
+IilATERIAL
+
+a:
+
+SEE PARTSL[ST
+
+w
+~
+
+FINISH
+
+A
+
+-')1'-1__
+
+~~~Ir-I
+
+0
+
+DRC 1000
+
+-4
+
+3
+
+t
+
+I
+
+2
+
+1 Tw
+
+.:.'"' .,., ... -
+
+)
+
+AUTOMATED BY
+
+J
+~
+"I
+1
+
+.
+
+I
+
+j
+
+.,.
+~
+
+-
+
+1
+:1
+I
+
+1
+
+J
+
+\
+
+:4
+
+LINE ITEM
+1
+
+PRTLST.3P(44)
+
+F'
+
+DOCUMENT NUMBER
+
+1
+2
+3
+
+2
+3
+
+LIS T
+
+SHEET Al
+
+(fESCRIF'TION
+
+9107531-00
+
+CABLE,COAX, 1 COND,21AWG,50 OHM ~ CONN,COAX
+lLINE PLUG TNC CRIMP
+LABEL,ID W/CUPY VERTICAL
+
+3616073-00
+
+OF A1
+
+QUANTITY PER VARIATION
+
+PART NUMBER
+
+1218647-00
+
+I
+
+ART S
+
+O()
+
+1
+
+2
+1
+
+•
+2
+
+j
+~
+
+-,
+
+~
+
+1
+
+/
+
+-j
+
+•
+
+.)
+
+•
+j
+
+-'
+--'
+
+..
+.;
+
+-,
+
+-.
+
+•
+~
+
+REVISION HISTORY
+
+-,
+..
+
+!BASIC PART NO: 70165 4 0
+
+!!
+
+! ! ! .!
+
+!
+
+_________________________ ! ________________________ !DRN:
+R.J. RILEY
+!DATE! 16-APR-82 !
+! D ! I ! G ! I ! T ! A ! L !
+ENG
+ECO NUMBER
+REV !SECTION A OF A
+! __________________________ ! ________________ ! _______ ! ___ ! ___ ! ___ ! ___ ! ___ ! ___ ! ___ !
+____________________ ! ________________________ !
+! .
+!TITLE
+PARTS LIST
+!
+
+INITIAL
+
+A
+
+!SECTION. VARIATION
+(AJ 00
+
+IN[tEX!CH~~'D:
+
+- -- R.J. f\ILEY -----;DATE: 16-APR":a2 ! -8/16
+- ----! __________________________ t ________________ !
+JUMPER
+
+(BJ
+
+!DES.ENG.: R. NUEBLING
+lDATE: 16-APR-82 !
+!--------------------------!----------------!---------------------------------!
+!
+DOCUMENT NUMBER
+!RESP.ENG.: R. NUEBLING
+DATE! 16-APR-82 ! ____________________ -------------! ________________________________________ !SIZE!CODE! NUMBER
+I REV
+
+eCJ
+
+,
+
+....i.:..
+
+! !
+
+!
+
+:)
+
+CABLE
+
+•
+•
+•
+•
+,-
+
+(DJ
+
+!
+
+!
+
+(EJ
+
+!MFG.ENG.:
+
+M. WARSHAW
+
+!-------------------------!ASSEMBLY NUMBER:
+
+)
+
+CFJ
+
+!C-AD-7018530-0-0
+
+A
+DATE: 16-APR-82 ! K ! PL ! 7018530-0-DBP
+----------------!----.!----!----------------EDIT t
+! FILE NAME:
+TOP DOCUMENT NUMBER:
+4
+! Z2441A.PLS
+
+------------------------!-------------------------- --------------------------!----------------!---!----------------THIS DRAWING AND SPECIFICATIONS HEREIN, ARE THE PROPERTY OF DIGITAL EQUIPMENT CORPORATIGN AND SHALL NOT BE REPRODUCED
+OR COPIED OR USED IN WHOLE OR IN PART AS THE BASIS FOR THE MANUFACTURE OR SALE OF ITEMS WITHOUT WRITTEN PERMISSION.
+COPYRIGHT ee) 1982. DIGITAL EQUIPMENT CORPORATION •
+
+J
+
+I
+I
+.----------~------------------------------------------ -----------------------------------------------------------------_._--------_.
+
+l
+
+;
+
+)
+
+.
+
+~_ _t""'_ _ -:..... ,_~-........
+
+_~~---------.-.
+
+I.lIIII!r.-...
+L
+
+... ....-.-.-.......----...
+
+'N-------ar..I!l~,-- -~-
+
+.......n -..
+- ...
+
+~)
+
+-------~-~
+
+= . . . . . . .. - . .. . . . . . . . . . .
+, ............
+, . . . . .lIIIftIIld
+. . .....
+a _.....
+
+··T,..·S :;"''''''NG A)C) SPECl'ICJ>,T~ HIIIEIH, AAf Tl4I
+~TY OJ DIGIT-"&. EQlMMiNT COIfiQIIATICIN AND
+SHAU. ~ • ~ OIl CQl.<ID OIl USID IN WHOLJ
+011 IN P_'ilT .r.5 T'iE ~ iOII THI ~ OIl s.toU:
+OJ , ....MS Wf"!'<.llT
+PfJIM'SSION.
+COf"'n!:G<T
+OIGITA&. ~1I'Ml'NT CQUlCaATICN"
+
+-,TTtN
+
+elf" .
+
+~I·------------------------------------------Iaoo
+
+-#- .
+
+~I
+I
+8.69
+
+I
+
+I
+I
+
+II
+t
+
+I
+
+-t
+
+I'¥oll FIRST USED ON
+DRN.
+~----~~~----~----~
+
+O.K.z
+
+AMT. TO STOCK ______~-~ ___ .
+BY ________ _
+. DATE __.k~_?.::_t!.._______
+INSPECT~D
+
+flU! NO. DK-J·l41111-w.9·H I7t
+
+NEXT HIGHER ASSV_
+
+0- MO-7425772-0-o
+SCALE
+
+I
+
+SHEET
+
+('I'
+
+1
+
+U
+
+aL
+
+PACKAGING INSTRUCTION
+
+IREV
+
+TITLE
+
+I
+
+',ri.
+
+PLACE THE DOOR HINGE BRACKET (71t-22221-00 (ITEM 11'+»
+AND ONE (1) LEFT HAND PIVOT BRACKET (7~-22272-01 (ITEM
+liS}) INTO THE REGULAR SLOTTED CARTON.
+
+7.
+
+WAD AND PLACE FOUR (It) FeET OF
+INTO CARTON •
+
+;.f
+
+;l~
+",'
+
+8.
+
+CLOSE AND SEAL THE REGULAR SLOTTED CARTON USING TWO (2)
+FEET OF CARTON SEALING TAPE.
+
+)~
+
+~~~
+
+,
+
+c;lIj
+':R~
+
+9.
+
+PLACE THE REGULAR SLOTTED CARTON ON THE PALLET DECK
+INSIDE THE CABINET. SEE FIGURE 2.
+
+~ill
+
+-
+
+10.
+
+STRAP THE CARTON TO THE CABINET DECK FROM FRONT TO BACK
+USING EIGHT (8) FEET OF STRAPPING (99-0513 .. -00 (ITEM
+16}).
+
+REFER TO OFF-SHEET PARTS LIST K-PL-3700669-0-DBP, REY A
+
+11.
+
+PLACE TWO (2) ALLEN WRENCHS ( .. 7-00045-00 OTEM 117»
+INTO A POLYETHYLENE BAG (99-06557-01 UTEM 129»
+AND
+STAPLE IT TO THE REAR DECK OF THE PALLET.
+
+12.
+
+PLACE A POLYETHYLENE BAG (99-05128-08
+THE CABINET.
+
+13.
+
+SET UP TUBE (99-06761-05 (ITEM 13» AND PLACE OVER THE
+CABINET SO THAT THE FLANGED FLAP FACES DOWN.
+
+17-00669-01
+
+I
+
+I
+
+USED ON
+
+'PACKAGE TYPE I
+
+, Al 'SC008-AA!-AC
+
+17-00669-02
+
+,I CUSTOMER
+
+,,
+
+, ASSEMBLY
+I
+
+PARTS LIST 37-00669-01
+
+PACKAGING INSTRUCTIONS 37-00669-01
+STEP
+
+PR~CEDURE
+
+A~TlSTATlC
+
+8UBBLEWRAP
+
+I CABINET
+
+,
+,
+
+I CUSTOMER
+,, Al 'SC008-A8/-AD
+I
+
+--
+
+-
+
+REMARKS
+
+If
+
+I
+
+I
+
+FIGURES 1 AND 2
+
+(ITEM 12)
+
+OVER
+
+1.
+
+ROLL CABINET (SC008-AA OR SC008-AC (ITEM 11) ) ONTO
+PALLET (99-06691-03 UTEM lit» AND BOLT DOWN THE FOUR
+(It)
+BRACKETS (7 .. -26524-01 {ITEM 13l})J
+(REFERENCE
+E-AD-7016995-0-0 {ITEM 136}).
+
+1~.
+
+2.
+
+SET UP REGULAR SLOTTED CARlON (99-05111t-01 (ITEM IS})
+USING TWO (2) FEET OF CARTON SEALING TAPE (99-05729-00
+{ITEM 19}).
+
+PLACE CORRUGATED PAD (99-069)6-01 (lTEM '35}) INTO THE
+TUBE ON TOP OF THE CABINET.
+
+15.
+
+WRAP ONE (1) COYER, CABLE EXIT (71t-26221t-Ol (ITEM llO»
+USING
+(6)
+SIX
+FEET
+OF
+ANTISTATIC
+BUBBLEWRAP
+(99-06200-01 (ITE" 112» AND PLACE INTO REGULAR SLOTTED
+CARTON.
+
+PLACE THE TWO (2) RAMPS (99-06937-10 CITEM '20}) SIDE
+SIDE ON TOP OF THE CORRUGATED PAD SO THAT THE METAL
+GUIDES FIT INTO THE SLOTTED AREA OF THE PAD.
+
+16.
+
+SET UP AND PLACE THE SELF LOCKING CAP (99-06761-01 (ITEM
+'5» ONTO THE TUBE.
+
+17.
+
+STRAP DOWN THE CAP AND TUBE USING TWENTY-EIGHT (28) FEET
+OF
+POLYESTER
+STRAPPING
+AND
+TWO
+(2)
+ANGLEBOARDS
+(99-06185-11t {ITEM 17».
+
+.~,
+
+d
+
+,
+i
+,,--,
+
+VARIATION
+I
+PAU
+'REY
+
+tUggz
+
+in
+tz
+
+.I
+
+LEGEND
+
+lH~
+
+'.1
+
+DATE
+6.
+
+ASSY SC008 STAR COUPLER
+
+~U
+
+il,
+
+CONTINUATION SHEEr
+
+PACKAGING INSTRUCTION
+TinE
+PKG
+
+DIGITAL EQUIPMENT CORPORATION
+MAYNARD MASSACHUSETTS
+
+~
+3.
+.~
+It.
+
+WRAP EACH OF THE TWO (2) CABLE COVER MTG. BRACKETS
+(71t-26225-01 (ITEM Ill})' IN THREE (3) FEET OF ANTISTATIC
+BUBBLEWRAP.
+
+5.
+
+PLACE THE! FOLLOWING ITEMS
+(99-06557-35 (ITEM 113}):
+
+.~
+
+INTO
+
+ITEM
+
+DIGITAL PART
+~
+
+16
+
+90-06071t-03
+
+SCREW,
+
+36-19261t-17
+
+LABEL, NODE, 10
+
+/
+
+DESCRIPTION
+
+~"./7J2
+
+9.~u.:u
+
+nus, PHIL 10-32 X 5/8
+
+I
+
+SHEET
+
+':. ': "II,
+
+"f
+
+t·'
+
+INSTRUCTIONS 37-00669-02
+
+PROCEDURE FIGURE 3 AND It
+SET UP THE REGULAR SLOTTED CARTON (99-06927-01 {ITEM
+127» USING TWENTY-EIGHT (28) INCHES OF CARTON SEALING
+TAPE (99-05729-00 (ITEM 19».
+
+2
+
+~iOO~9-0-0
+
+-
+
+1.
+
+It
+
+I S'ZEA ICODE
+INUMBER
+PA
+
+JrKU I~
+/.I!J ,""'.5- k. ..,., ./
+
+:~~~~
+
+PACKAGJN~
+
+BAG
+STEP
+
+~
+
+18
+
+A POLYETHYLENE
+
+;;
+
+,
+
+8'
+
+i
+
+OE
+
+JR~V
+
+I
+
+1
+
+c
+
+, :.,
+
+;,
+
+CONTINUATION SHEET
+
+PACKAGING INSTRUCTION
+TITLE
+PKG
+
+I-----------------.-------.-----~----
+
+,,'.n
+
+. - -. . - . -.
+
+2.
+
+PLACE A STAR COUPLER ASSEMBLY (70-18771-00 (ITEM 121»
+ONto THE CORRUGATfD/POLYETthLENE LAMINATE (<)9-06928-01
+(ITEM 122» WiTH THE PLASTIC BRACKETS FACING UP.
+
+3.
+
+WRAP THE STAR COUPLER ASSEMBLY IIITH fHE LAMINATE AND
+PLACE IT INTO THE REGULAR SLOTTED CARTON,
+
+It.
+
+PLACE ONE Cl) EACH OF THE FOLLOW ING ITEMS INTO A
+POLYETItYLENE BAG {99-06557-h (ITEM 123:> AND PLACE IT
+INTO THE REGULAR SLOTTED CARTON.
+ITEM
+"NUMBER
+
+OIGITAL PART
+NUIOiBER
+
+DESCRIPTION
+
+21t
+
+36-1881t5-01
+
+LABEL, NODE, 9-16
+
+25
+
+36-1881t5-02
+
+LABfL, NODE. MARKfR "8'
+
+"l6
+
+36-18806-01
+
+LABH, eONFI'URAT10N PATH CI780
+
+19
+
+16-19211-01
+
+L.ABh, CARTON BEND RADII
+
+5.
+
+PLACE ONE (1) TERMINATOR STolAGE ASSY (70-18170-00 (ITEM
+'30}) INTO A POLYEHTYLENE BAG (99-06SS7-1 .. (ITEM 123) )
+4ND PLACE IT INTO THE ReGULA~ SLOTTED CARTON.
+
+6.
+
+PLACE THE FOLLOWING ITEMS INTO A POLYETHYLENE BAG
+(99-06557-01 (ITEM 129» AND PLACE IT INTO THE MEGULAR
+SLOTTED CARTON.
+
+ITfM
+
+DIGITAL PART
+
+DE seR 1PTl Ot!
+
+~~
+
+32
+
+90-09700-00
+
+SCREW, TRUSS. PHIL. SEMS
+10 - 32 X .SO
+
+16
+
+90-06071t-03
+
+SCREW. TRUSS. PHIL
+10 -32 X .63
+
+90-0666~-OO
+
+WASHER, FLAT .1t37 0.0.
+.218 1.0.
+
+x
+
+It
+
+7.
+
+CLOSE AND SEAL THE REGUL~tl SLOTTED CARTON
+TWENTY-EIGHT (28) INCHES OF CARTON SEALING TAPE.
+
+8.
+
+PALLETIZE USING GENERAL PURPOSE PALLET (99-06199-00
+(ITEM 128) PER FIGURE It.
+UNITIZE BY USING FOUR (~)
+ANGLEBOARD (99-06185-0S (ITE~ .31t» AND FOUR (~) PIECES
+OF POLYESTER STRAPPING (99-05731t-JO {ITEM 1&».
+
+I
+"
+
+~
+
+11.,,1 10 HI ~"'iJ III
+
+l'IIZE-,COOE]NUM8Elf"
+
+I A 1PA
+
+. ..
+
+~
+
+US I NG
+
+I"EV''''
+
+!>1006"9-o~~1
+
+A
+SHEET _ 2___ OF.. 7 ...
+
+4
+
+,
+
+2
+
+3
+
+PACKAGE DIMENSIONS. WEIGHTS
+& PlASTIC PACKING MATERIAL
+
+9.00 LBS. 4.02
+;:::..&::.p
+2
+2[;~,
+........,v
+LENGTH
+IN. ........
+WIDTH 15.00
+IN. 3S1
+,..,.- .....,
+HEIGHT 8.50
+iN.
+CUBE 1.62 CU. FT. C.OS
+
+KG.
+
+WEIGHT
+
+o
+
+13
+
+o
+
+METRIC
+
+USA
+
+;' ~
+
+~
+
+j
+
+MM
+MM
+
+~
+
+MM
+
+'.J
+
+CU.M
+
+DENSITY 6 LBS.lCU. FT. E9
+
+KG/CU.M
+
+*PLASTIC 25%~~I -%Tw p~
+
+TYPE
+
+*% VOLUME (EXPANDED)
+
+~--IIREF
+
+0/0 WEIG~ (U~~PANDED)
+
+c
+
+c
+-~
+
+1----8
+
+o
+
+9
+
+I
+
+C
+
+B
+
+FIGlJRE I
+3700669-01
+CIk
+
+G, G yo R.J::E
+
+CHIC'O.
+
+j. SA 2. R.
+
+>-
+
+oa: a:
+w
+
+A Iii
+
+1lU.ENG.
+
+ID
+
+G. LARS e N
+
+- :2
+l:
+;:)
+
+% %
+
+Q
+
+8
+
+~ III
+
+it
+a:
+
+..r.:.,~,,:~:-:
+
+·-~e.~-;~
+
+~
+
+...._ENG.
+
+G. LAR.SEN
+
+WG.ENG.
+
+NON c=
+
+D411l,!az. ~--------...
+ooet.:MENT NUNBaI
+
+NEXTHIGHIiFI DOC.
+
+III
+
+~
+
+c-rr
+
+r
+
+2
+
+1
+
+1
+
+2
+
+PACKAGE DJMENSIONS. WEIGHTS
+& PlASTIC PACKING MATERIAL
+
+D
+
+METRIC
+USA
+KG.
+WE'GHT 300.00 LBS. 136.
+MM
+LENGTH 42.00
+IN. 1067
+MM
+WIDTH 29.0C
+tN. 737
+
+I
+
+o
+I
+
+.:)
+
+MM
+HEIGHT 52~OO
+IN. 1321
+CU.M
+CUBE 3c.ES CU.FT. 1.04
+DENSITY ~ lBS.lCU.FT. 131
+KG/CU.M
+*PLASTIC -0/0 f~I - %'Tw TYPE
+*% VOLUME (EXPANDED)
+0/0 :WEIGHT (UNEXPANDEO)
+
+3
+
+c
+
+11.---- IREF
+~.'
+
+c
+SEE"-F/GURE I"
+
+8
+
+FIGURE 2
+3700669-01
+
+31
+3'REF
+
+37
+
+38
+39
+
+~
+
+a::
+
+.
+
+40
+
+>-
+
+DfIN.
+
+0tIC'0.
+
+I
+
+-
+
+41
+
+A t;~ ffi
+ID
+
+42
+43
+
+% .~
+
+z z
+
+0
+
+0
+iii g
+
+DATE
+
+44
+
+~
+
+~..
+
+NElCTHlGHBlDOC.
+
+a
+ORe IllS
+,·-;.r·:'r
+
+,~-,
+
+4
+
+. .. . . ",., _. . . . "- . , . .,. . <O.T"... .
+
+~;'r··'
+
+3
+•. ~h .••' · -:<'. ':-, " '.. ':"
+
+2
+........
+
+1
+
+4
+
+1
+
+2
+
+3
+
+PACKAGE DIMENSIONS. WEIGHTS
+& PLASTIC PACKING MATERIAL
+
+D
+
+USA
+
+METR'C
+KG.
+WEIGHT 14.00 LBS. 6.35
+MM
+IN. 575
+LENGTH 22.63
+~1M
+WIDTH i4J;3
+IN. 371
+MM
+HEIGHT 8.75
+IN. 222
+CU.M
+CU.
+FT.
+CUBE 1.67
+.05
+DENSITY 8lBS./CU. FT. ~2e KG/CU.M
+*PLASTIC 5%f-%T
+~I
+w
+24REF -
+
+RE.
+
+TYPE
+
+*0/0 VOLUME (EXPANDED)
+% WEIGHT (UNEXPANDED)
+
+25REF
+26REF
+
+c
+
+c
+
+\9REF
+
+-~
+
+22 ---...;::;;~
+
+o
+o
+I
+
+B
+
+FIGURE 3
+3700669-02
+FO~ OFF SHEET PARTS LIST SEE
+DIIIII.
+
+DA"-
+
+K-PI.:-3700669-0-ce
+
+TITLE ,
+
+,
+
+DA"Af.V.
+
+A
+
+1&1
+
+~
+
+, "
+
+Q
+
+\
+
+'>RC 1118
+
+~--
+
+f
+
+~-------~-------------,---------------=--------------~----------------~------------~------~~~------~~~~~1-J
+1
+2
+r
+r
+1
+-~-' ~
+
+f'" -- ____~~~ ... ~_?'=~= ,'_~__ t . -,_____ ,.
+
+4
+
+1
+
+2
+
+3
+
+~
+VJ
+""'-J
+
+oo r-------------------~
+
+PACKAGE DIMENSIONS, WEIGHTS
+& PlASTIC PACKING MATERIAL
+
+6);
+61",
+
+.
+
+(.OJ:!
+
+5 CA~TONS PER TIEP4 TIEPS HIGH
+
+o
+I
+
+o
+
+o
+
+METRIC
+
+USA
+
+KG.
+WEIGHT 320.0 LBS. 145
+MM
+IN. 12 t9
+LENGTH 48.00
+MM
+IN. 1066
+WIDTH 42,00
+MM
+HEIGHT 40 00
+to"
+CU.M
+CUBE 46.66 CU. FT. 1-32
+KG/CU.M
+DENSITY . 7 LBS./CU. FT. 112
+
+'N.
+
+1
+
+/
+
+·PLASTfC 9 %
+
+fl
+
+%;
+
+P.E,
+
+TYPE
+
+·0/0 VOLUME (EXPANDED)
+0/0 WEIGHT (UNEXPANDED)
+
+c
+
+_~c
+
+o
+o
+
+~1---28
+
+I
+
+a:m
+
+"'(.{)
+
+B
+
+I<.£)
+o
+
+o
+
+"r<)
+
+FIGURE 4
+3700669-02
+FOR OFF SHEET PARTS LIST SEE K-PL-3700669-0-DBP
+~
+
+DIIN.
+
+D4T1!
+
+TITLE
+
+CtIK'D.
+
+D4ft
+
+7KG~
+
+Dl&ENO.
+
+D4ft
+
+dig i t
+
+a:
+>a:
+
+A 0to mffi
+2
+X ::l
+
+ASSY_-_£CQ08
+_
+
+STAR COUPLER A
+
+IIEIIP.ENO.
+
+Z Z
+
+~ 8
+UI
+
+DOCUMENT NUMBER
+
+~a:
+
+UI
+
+~
+
+0
+
+4
+
+DR<: Jl18
+-.~
+
+r
+
+3
+
+2
+
+1
+
+I
+i
+
+!
+
+I
+
+8
+
+5
+
+6
+
+T
+
+2
+
+3
+
+4
+
+....".., .........-.o.uc:~-Ol4~ ''-:''"lI0II.
+
+~~. ;:~~~~~;;.:~~
+
+()IIt .... ,.~ ..
+
+--.s ........ s..s=s"!ill~ ......... II'..:-~~:".IIIs....!
+
+~.?"EY!.-~
+
+~ .. ~::;.;;;
+
+..
+
+.-na~:'$SOOI
+
+::'O..... iO..I.~ .. :::~ ..::OW-
+
+I
+
+.,.-- ::~'::'ST Ie 3=f':'C;<C:TS
+'. (ESSEmIAL TO I'SC,-t.f::
+\
+(CvP~ER FROM CtBINET)
+r-PLASTI(
+. w4S:"'ER
+
+o
+
+o
+
+I
+
+,I
+
+c
+
+DETAIL A
+SCALE:NCN~
+
+r-DTE: Ct.BLE SHIELD IS AT RF
+
+DETAIL 8
+
+GROUND evE TO BYPASS,
+BUT NOT AT DC GROUND
+DUE TO SHOLDER wASHER.
+
+SCALE; i'<ON E
+NOTE; ONLY ON::: PAT:-t
+SHOWN FOR
+
+CAUTION: DO NOT DEFEAT ISCLATICN AT
+
+SIMPLIC TTY.
+
+THE 8ULi<H=:AD CONNECTOR (DETAIL A)
+OR AT THE STAR COUPLER (DETAIL 8).
+
+DESCRlP'TIOH
+
+.~
+
+I
+
+ORAWiNGNO.
+
+PART NO.
+
+UN' ESS OTHERWISE SPECIFIED DIMENSIONS ARE I~ INCHES
+NlO~ THE FOLLOWING TOLERANCES APPI.Y (PeR oe" STO 1loll
+
+REMOVE BURRS AND
+BREAK SHARP CORNERS
+MATERIAl..
+}
+
+FINISH
+
+8
+
+I
+
+7
+
+I
+
+6
+
+,
+
+5
+
+f
+
+I
+
+4
+
+I
+
+,
+;
+
+,
+
+(
+
+3
+
+(
+
+i
+
+\
+
+.
+
+ll~-+
+
+i
+
+

@@ -1,0 +1,685 @@
+INSTALLING AND RUNNING THg CI EXERCISER SOFTwAPE (AV-T637B-TE)
+
+INSTALLING AND RUNNING TH€ eI EXERCISER
+
+SOFT~ARE
+
+CONTENTS
+
+--------
+
+1.0
+2.0
+2. 1
+2.2
+2.3
+2.4
+2.5
+3.0
+4.0
+5.0
+
+Page 2
+
+PAGti:
+
+ABSTRACT • • • • • • • • • • • • • • • • • • • • • •
+PREPARING TO RUN THE CI ~XERCISER • • • • • • • • •
+Process Quotas And privileges • • • • • • • • • •
+System Resources • • • • • • • • • • • • • • • • •
+~odifyinq the System Parameters
+•••••••••
+SCS system 10 • • • • • • • • • • • • • • • • • •
+polllnq Interval • • • • • • • • • • • • • • • • •
+IN5TALLI~G THE CI EXERCISER SOfTWARE • • • • • • • •
+LOAOI~G THE eI EXERCISER SOFTwARE
+•••••••••
+RUNNING THE CI EXERCISER • • • • • • • • • • • • • •
+
+APPENDIX A
+
+SYSGEN PARAMETERS
+
+APPENDIX B
+
+PROCESS QUOTAS AND PRIVILEGES
+
+3
+3
+3
+3
+3
+4
+4
+
+4
+5
+6
+
+INSTALLING AND
+1.0
+
+~UNNING
+
+THE CI EXERCISER SOFTwARE
+
+Paqe l
+
+ABSTRACT
+
+The eI Exerciser is an online tool used to detect errors within a eI
+cluster and 1solate a oroblem to a specific node. The software cackage
+cons1sts of a user mode diagnostic that runs under the
+diagnostIc
+su~ervisor, a controller class driver, and a responder class driver.
+When running the exerciser in a cluster, at least one node must be a
+controller:
+any or all of the nodes can be responders. The controller
+sends commandS to the responder, the responder takes the specified action
+and returns res~onsel to the controller.
+In this manner, the controller can
+syste~aticallY Check out the cluster and isolate any oroblems to a
+speci~ie
+node.
+user
+
+All error crintouts are made at tne controllinq node(s)1
+inte~face to the responder.
+
+2.0
+
+PR~PARING
+
+2.1
+
+Process Quotas And Privileges
+
+TO RUN
+
+T~g
+
+CI
+
+there
+
+15
+
+no
+
+EX~RCISER
+
+When runnInQ the eI Exereis~r, the user must have specific privileges and
+quotas.
+The reouired values can be qiven to an account by running the
+authorIze crogram. The privileges and quotas must at least meet the minimum
+Shown in apcendix B.
+
+2.2
+
+System Resources
+
+Tne SYSGEN utilIty can be used to modify the parameters speeified below.
+Since most are non-dynamic, the system must be REBOOTED before the new
+parameters values take effect.
+IT IS STRONGLY RECOMMENDED THAT THE SYSTEM MANAGER BE
+MODIFYING THE SYSGEN PARAMETERS ANO REBOOTING THE SYSTEM.
+
+'2.3
+
+NOTIFIEn
+
+BEFORg
+
+Modifv1nq The System Parameters
+
+The CI Exercise~ (and associated drivers) reouire a certain amount of system
+resources.
+speci~ically,
+the values for nonpaqed pOOl, IRP count, SRP
+count, LRP count, scsconncnt and scsbuffcnt should be increased before
+loading and running the exerciser. AppendIx A shows how to calculate tne
+- reauired values. The CIEPARA~S command file will mod1fy tnese v~lues for
+you.
+DO ~IOT RUN THIS COMMAND FILE WITHOUT FIPST NOTIFYING THE SYSTEM
+~ANAGER.
+There 15 a second command file that can be run to put these sysgen
+values back to the values prior to running the CIEPARA~S command file, it 15
+called CIEPARRST. It CIgPARA~S is run m~re than once, CIEPARRST will only
+return the values to the last set. Remember that once the sysgen oarameters
+are cnanged, rebooting will not restore them to there oriqinal values.
+If
+CIEPARA~S
+is run twice without runnino CIEPARST, the values must be chanoed
+m~nually.
+Refer to aocendix A to calculate the a~ount by which CIEPARAM~
+will change the sysqen parameters and for instructions to execute th@
+
+INSTALLING AND RUNNING THE eI EXERCISER SOFTWARE
+
+Paqe 4
+
+command files. CIEPARAMS and CIEPARST command files are put
+sysmaint area by tne Installation proceedure explained below.
+
+into
+
+the
+
+The cluster configuration is important i~ modlfYi~Q tnese parameters.
+Controller/Responder nodes require ~reater increases to the parameters than
+R.sponder nodes, and larqer clusters require qreater Increases to the
+parameters than small clusters.
+Refer to appendix A for a table t~at shows the addItions that should be
+made to the. system parameters as a functIon of node type and cluster
+configuration.
+
+2.4
+
+SCS System 10
+
+Each node In the CI cluster must have a unique, NON-ZERO SCS system
+Identification. This parameter 15 strictly I software entity used by the CI
+software to distinguiSh between nodes in the cluster, and should not be
+confused wIth the system conflquratlon register.
+The SCS System 10 is
+modified by the sysgen ~arameter SCSSYSTEMIO. If more than one nOde in a
+cluster has th@ same SCS system 10, the diaqnostic will NOT run correctly.
+
+2.5
+
+PollinQ Interval
+
+The interval at which the eI port drIver polls should be kept at 15 seconds
+or less.
+This restriction helos avoid excessivefy lonQ timeout intervals
+which can occur it an error is detected by the exerciser.
+The polllnq
+interval is eontrolled by the sysqen parameter PAPOLLINTERVAL.
+
+3.0
+
+INSTALLING
+
+TH~
+
+CI EXERCISER SOFTwARE
+
+The CI Exerclser software resides on floppy dis~ (AS-T637A-TE) tor a
+CI780 or on TUSS (aE-T645~-Dg) tor a CI750. Installinq the software sImply
+involves executinq a command procedure on the medIa ~hlch copi@s the
+aooro~riate
+flles into the SYSSMAINTENANCE area.
+To install the CI
+exereiser software on a VAX do the followings
+Log into the field serv1ee or system manaq@r account
+Remove the console media from the console devlce
+Insert the CI Exerciser media into the console
+•
+
+Mount the CI Exerciser media by typ1nq
+
+"~OUNT
+
+~jev1ce
+
+CS1 CIE"
+
+Note:
+If the attemQt to mount the CIE media fails due to no device, then
+the eonsole must be connected usinq sysgen. Type the following and
+then continue the installation:
+S MCR SYSGEN
+SYSGEN> CONNECT CONSOLE
+
+INSTALLING AND
+
+RUNNI~G
+
+THg CI EXERCISER SOFTWARE
+
+Page 5
+
+SYSGEN) EXIT
+Perform the installation by tyoinq
+
+"~CS1:(CIEJCIEINSTAL"
+
+Dismount the CI Exerciser media by tyoing "DISMOUNT CSt"
+Remove the CI Exerciser media from the console device
+Reelace the console medla in the console device
+The latest version ot the Diagnostlc Supervlsor Should also be put Into the
+sysmalnt area and used to run EVXCI.
+Diagnostic supervisor media is
+included In the installation ~lt.
+
+4.0
+
+LOADING THE CI EXERCISER SOFTWARE
+
+Before runninq the CI exerclser, a second command procedure must be
+executed to load the appropriate class driverCs) into nonpaoed pool. This
+~rocedure, CIELOAD.CO~, prompts the user as to Whether tne node Is to
+be a
+controller or just a responder, and loads the driver(s) appropriately.
+Running the controller in a node will cause moderate degradatlon of sYltem
+performance, while runnlnq just th& responder will have lesl of a degradinq
+effect.
+The drivers must be loaded each time the system is rebooted.
+the drivers, oerform the followinq steps:
+
+To
+
+load
+
+Establish CMKRNL orivllege by typing "SET PROC/PPIV=C~KR"
+necessary 1f the system ~anaqer account is heina used)
+
+(Not
+
+Loa into the field service or system manager account
+
+Load tne software
+
+by
+
+typing
+
+"~SYSS~AINTENA~CE:CIELOAD"
+
+INSTALLING ANO
+5.0
+
+RU~NING
+
+THE CI EXERCISER SOFTWARE
+
+PaQe 6
+
+RUNNING THE eI EXERCISER
+
+Once the CI class dr1vers have been loaded on the sy'tem, the responder
+1s ready to part1cipate 1n cluster test act1vity. The followinq addit10nal
+commands must be issued toru~ the controller software. Note that an ATTACH
+and SELECT command must be issued for each port that is to be tested.
+For a CI780 •••
+S RUN ESSAA
+OS> LOAD EVXCI
+OS) ATT CI780 SBt PAAO tr br port_number
+OS) ATT CI_NOOE PAAO node_name VAX780 port_number
+OS> attaCh additional Qorts •••
+OS) SELECT PAAO
+OS) select additional ports •••
+OS> 5T
+For a CI750 •••
+S RUN ECS~A
+OS) LOAD EVXCI
+OS> ATT CI750 ~UB PAAO slot br port_number
+OS> ATT CI_NOOE PAAO node_name VAX750 ~ort_number
+OS> attach add1t1onal ports •••
+OS> SELECT PAAO
+OS> select add1tional ports •••
+OS> ST
+~ote:
+
+If running the qenerate activity test, test 20, control C may take up to
+30
+seconds to resoond. when the DS promot is returned, the desired action may
+be taken.
+
+Note:
+Only one controller should run either th~ qener~te activity test (test 20'
+or the monitor performance counters test (test 21) 1n 8 cluster at one time.
+A hele facil1ty is also available with the eI Exerciser.
+Type "HELP
+EVXCI" to find the topics for which help informat1on 15 ~va1lable, and "HELP
+EVXCI topic" for 1nformation about a particular top1c.
+
+APPENDIX A
+SYSGEN PARAMETERS
+
+Below are two table, the first for nodes that are to be controllers
+responders and the other for nodes that are to be only responders.
+A controller node must be ~ responder. The values are calculated by
+first deter~ininq the max1mum number of controllers and responders
+th8t will be running in the system.
+Then plug in the values and
+determine the a~ount to increase tne parameter.
+~nd
+
+C = maximum numoer of controllers 1n the cluster.
+R
+
+= maximum
+
++ add
+
+* multiply
+
+~umber
+
+of resoond@rs 1n the cluster.
+
+SYSGEN PARAMETERS
+
+Page A-2
+
+Value to add to exlstlnq parameter
+
+Parameter
+
+-----------+---------------------------------------NPAGEDYN
+
+29k
+
++
+
+( 2.5k
+
+* r
+
+hytes
+
+-----------+---------------------------------------SRPCOUNT
+
+66
+
+( 2 • R )
+
++
+
++
+
+( 5
+
+* C )
+
+--_._------+-------------------------_._-----_.----IRPCOUNT
+
+(
+
+8 •
+
+R
+
++
+
+(
+
+8 •
+
+C )
+
+-----------+---------------------------------------7 * R
+
+LRPCOUt\fT
+
+2 • C )
+
++
+
+---------._+---------------------------------------SCSCC'lNNCNT
+
+*R
+
+( 2
+
++
+
+C
+
+-----------+-.-------------------------------~-----SCSBUF'F'CNT
+
+2
+
++
+
+2 • C
+
+-.---_ ... --+---------------------------------------Table 1
+
+Controller I
+
+R~sponder
+
+Node
+
+C = maximum number of controllers in the cluster.
+R = maximum number of resPonders in the
++ add
+
+• multiply
+
+clust~r.
+
+SYSGEN PARAMETERS
+
+Value to add to ex1st1nq parameter
+
+Parameter
+
+---------_.+---------------------------------------NPAGEOYN
+
++
+
+Sk:
+
+2.5k:
+
+* C ) byt@s
+
+-----------+---------------------------------------SRPcaUNT
+
++
+
+66
+
+R
+
++
+
+( 5
+
+*C
+
+-----------+---------------------------------------tRPCQUNT
+
+(
+
+*R )
+
+4
+
++
+
+9
+
+*C
+
+~---------.+---------------~-----------------------LRPcaUNT
+
+*R
+
+( 2
+
++
+
+( 2 * C
+
+-----_._._-+---------------_._--------------_ .... _-SCSCO"lMCNT
+
+R
+
++
+
+c
+
+-----------+---------------------------------------SCSBUFFC~IT
+
+2
+
+* c
+
+-----------+---------------------------------------Table 2
+
+C = maximum
+
+num~er
+
+~es~onder
+
+Only Node
+
+of controllers in the cluster.
+
+R = maximum number of resoonders in the cluster.
++ add
+
+* multiplY
+
+SYSGEN PARAMETERS
+
+F:xamPle suppose one controller node 1s be1nq run 1n a three no~e cluster, with
+three nodes be1nQ selected tor test.
+Then, the tollowinq
+increases should be made to the sysqen p~ra~eters:
+
+811
+
+=
+
+C
+1
+R :: 2
+
+In the controller/responder node:
+•
+
+NPAGEDYN
+SRPCOUNT
+IRPCOUNT
+LRPcatJ~T
+
+SCSCONNCNT
+SCSBUF"FCNT
+
+29k + (2.'5 •
+
+1)
+
+::I
+
+66 + (2 • 2) + ( 5
+(9
+(8
+1)
+• 2) +
+(1 • 2) + (2
+1)
+(2 • 2) + 1 ::I 5
+2 + (2 • 1 )
+4
+
+•
+•
+
+31.51( bytes
+
+1)
+•= 24
+
+:I
+
+75
+
+= 16
+
+=
+
+The follow1nq increases Should be made to the sysqen parameters 1n the
+two resoonder nodes:
+51(
+
+(1
+
+IRPCOUNT
+LR?COUNT
+SCSCONNCNT
+SCSBUFFCNT
+
+•
+
++ (2.5
+1 ) = 1.51< bytes
+1 ) ::I 1
+2) + (5
+(4
+2) + (8
+1 ) = 16
+1) = 6
+2) + (2
+(2
+2 + 1 ::I 3
+(2
+1) = 2
+
+~PAGEDYN
+SRPCOU~T
+
+•
+
+••
+*
+
+••
+•
+
+APPENDIX B
+PROCESS QUOTAS AND PRIVILEGES
+
+The followl~o 1s ~ table of minimum and tyoical process quotas and
+orivileqes needed to run the eI exerciser.
+These values can be
+modified by running the Author1ze program.
+Authorize has a help
+facility to aid in ~akinq any necessary Changes.
+PRIO:
+PRCL~:
+
+ASTLM:
+FNQLM:
+TQEL~:
+
+4
+2
+10
+20
+100
+
+BYTLM:
+65000
+PBYTLM:
+0
+JlSDEFAULTI 150
+'~'SaUOTA :
+1024
+w5EXTENT: 1024
+
+MIOLM:
+
+1000
+
+D!OLt-A:
+
+1000
+
+FILLM:
+20
+SHRFILLM:
+0
+cpu.
+no l11'1"1t
+
+Pr1v11eQes
+CMKRNL,DIAGNnSF,LOG_IO,PS~AP~,PHY_IO
+
+

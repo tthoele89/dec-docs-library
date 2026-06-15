@@ -1,0 +1,2045 @@
+"THE MATERIAL HEREIN IS FOR INFOiMATION paR~OSES oNLY AND IS SUBJECT TO CHANGE WITHOUT NOTICE.
+
+DIGITAL EQUIPMENT CORPORATION
+
+ASSUMES NO RESPONSIBILITY FOR AN( ERRORS WHICH MAY APPEAR HEREIN."
+
+••• **
+
+FIELD MAINTENANCE PRINT SET
+
+*****
+
+TABLE Of CONTENTS
+B-DD-SC008-AA
+E-UA-SC008-AA
+'K-PL-SC008-AA
+E-AD-70-18554
+K-PL-70-18554
+AD-70-18555
+PL-70-18555
+
+STAR COUPLER & CAB ASSY (AA)
+STAR COUPLER & CAB ASSY (AA)
+STAR COUPLER & CAB ASSY (AA)
+DOOR ASSEMBLY FRONT
+DOOR ASSEMBLY FRONT
+REAR OOOR ASSEMBLY SC008
+REAR DOOR ASSEMBLY SC008
+
+,B-DO-SC008-AB
+IE-UA-SC008-AB
+IK-PL-SC008-AB
+IE-AD-70-18771
+IK-PL-70-18771
+IE-AD-70-18717
+IK-PL-70-18717
+\0-UA-54-14216
+IK-PL-54-14216
+IB-BD-54-14216
+ID-C5-54-14216
+\C-UA-70-18530
+IK-PL-70-18530
+IA-PS-36-18845
+IA-PS-36-18806-01
+IA-PS-36-19211
+'A-PS-36-19264-01/16
+D-SS-74-25772-00
+D-SS-74-25772-01
+A-SP-37-00669-0-0
+0-IC-SC008-0-2
+
+STAR COUPLER EXPANDER
+STAR COUPLER EXPANDER
+STAR COIJD',ER EXPANDER
+STAR COUPLER ASSY (BOX)
+STAR COUPLER ASSY (BOX)
+FRONT PANEL ASSY SC008
+FRONT PANEL ASSY SC008
+STAR COU?LER MODULE
+STAR COUPLER MODULE
+STAR COUPLER MODULE
+STAR COUPLER MODULE
+8/16 JUMPER CABLE
+8/16 JUMPER CABLE
+LABEL, NODE 8-16
+LABEL, CONFIGURATION PATH CI780
+LABEL, CAUTION BEND RADII
+LABEL, NODE 10
+PAN, STAR COUPLER
+PAN, STAR COUPLER
+PACKING INSTRUCTIONS AA & AS
+STAR SYSTEM INTERCONNECT
+
+UNIT VARIATIONS
+SC008-AA
+SC008-AB
+
+FIELD MAINTENANCE
+PRINT SET
+MP01370
+DIGITAL EQUIPMENT
+CORPORATION
+SC008-A
+
+USED ON OPTION/MODEL
+
++--S~C~O=0-8~~~~~~~-+
+
+DRN.
+IDATE
+M. BAPTISTEi 2/10/82
+CHK'D
+DATE
+R. NUEBLING 2/10/82
+
+I
+
+I
+
+I~P~RO~J~.~E~N=G-.---
+
+- - - - - : R. NUEBLING
+
+DATE
+2/10/82
+
+----------- --------------_I~~~~~I~~-------------If'IELD SERVo :DATE
+I
+
+SHEET
+
+-O~F~~------
+
+I
+
+I
+
+I"THIS DRAWING AND SPECIFICATIONS, HEREIN, ARE THE PROPERTY OF DIGITAL EQUIPMENT CORPORATION
+lAND SHALL NOT BE REPRODUCED OR COPIED OR USED IN WHOLE OR IN PART AS THE BASIS FOR THE
+IMA~UFACTURE OR SALE OF ITEMS WITHOUT WRITTEN PERMISSION.
+ICOPYRIGHT @ 1982
+DIGITAL EQUIPMENT CORPORATION."
+~
+
+_______________________________________________________________________________________________________________
+
+I B. LOVETT
+
+2/10/82
+
+d i g i t. a 1
+TITLE:
+SC008 FIELD MAINT. PRINT SET
+
+II
+
+,,
+I
+
+I
+I
+
+~S~IZ~E~~C~O~D~E-T,IN~U~M~B~E~R~-----~R~E~V~1
+
+B
+DIS T .
+~
+
+TC: SCOOtJ-A-1
+
+I
+
+_______
+
+I
+
+~~~I---~
+
+-rJl/
+
+A!
+--;-..---;-!
+___
+__
+_____ L
+~
+
+~
+
+I
+
+-----.~-.-".---1---,..""....,-..L-----'_._----a.-..-----L------L--_ _,
+
+r
+
+7
+
+LEGE~~C
+
+J
+
+J
+
+7 lOT'!' 81
+
+,~SEE DETAIL B
+
+2
+
+6
+
+/ \
+
+H
+
+(OTY
+
+\61
+
+1
+
+H
+
+A
+
+E ;.(SHT 21
+
+3
+
+8 REF
+
+DET.A I L 0
+
+4 I:JTY 81
+
+5 IOTY 81
+E
+
+tONLY ONE SHO'INI
+
+8 (ory 61
+~IC
+
+o
+
+;0
+
+0
+
+0
+
+@
+TRANS 0
+
+0
+
+@
+PEC'of 0
+
+0
+
+~RATH
+
+©~
+
+0
+
+I,
+
+@
+
+o
+
+D
+
+o
+
+0
+
+I
+
+I
+
+"
+l"""NS
+
+'''NS ,
+PATH B
+
+A.
+
+(0\
+-'I
+
+I
+
+@
+
+c
+
+o
+
+0
+
+j
+
+~:"
+
+o
+
+!
+
+RECV 0
+
+SCC04-A
+0
+
+«5)
+
+i
+
+REC'I 1
+
+o
+
+-=E}J c
+
+L
+
+RE'""
+
+o
+
+I
+c
+
+i
+o!,
+
+LAYER .4 : FC~MAT SHT 2
+LAYER '3 :'NORl< SLiT 2
+LAYER.2
+FURMAT L~YER
+LAyER'1
+
+PLOT
+
+,A, T:
+
+WORK LllvER
+
+t. 00
+
+C,A.UT!ON:OFF SHE:::T PART'S LiS':' E>:S-S
+SEE K-PL-7022133-D-Q~~
+I TWOSi
+
+J
+
+-"
+
+--.--r-r-.-----==:=::=----!-=:7.::::-;;:;---,"""-;-,;,·~:.~·f~i
+
+~~ ~~~!~ ~'E~~~il~T; ~ ..~C!~~N~.S.
+
+,~
+
+: :i:<;
+• :~ ! ,<,'
+
+I~ r~l
+- ,~,
+
+.
+
+~
+
+----~.-~-.--~--------=.,-------
+
+~--~.~"~'""-~-'>-
+
+6
+
+.......- - - ... ~~...,..."....----.-, ~~ .... ".,~~,,-.;. ...,.-.
+
+~
+
+4
+
+7
+
+J
+
+J
+
+H
+
+H
+
+VI,""'
+
+SUPPL'~D
+
+J
+
+2 REF
+>
+
+WITH
+
+6REF
+
+, , ! --=====-=-- _____ SUPPL I ED W: TH
+I
+
+i
+
+ITEM 4
+
+D:::TA[L 0
+DETAll B
+(TEM 7 NOT
+
+SHC~N
+
+SECTION E-E
+
+9
+
+0
+
+I,
+I
+
+I
+
+0
+
+rO
+
+\
+
+0
+
+0
+
+(<Q>
+
+<Q>
+
+RECV ;:'
+
+RECV 3
+
+RANS 2
+
+~
+
+0
+
+.0
+
+0
+
+<Q>
+0
+
+0
+
+0
+
+RANS 2
+
+TRANS
+
+~
+
+@
+0
+
+0
+
+0
+
+~
+
+i
+
+RECV 3
+
+I
+
+PATH A
+
+TRANS
+
+@
+
+ol
+
+@
+
+i'l'ECV 2
+
+0
+
+0
+
+0
+
+O(@
+
+0
+
+PATH B
+
+1°
+I
+
+0
+
+0
+0
+
+I
+
+J
+
+0
+
+i
+
+II
+
+SECTION C-C
+
+,;
+
+0
+
+ViEW A-A
+ROTATED 180·
+
+PLOT AT :
+•
+
+\l
+
+8
+
+7
+
+I
+
+6
+
+I
+
+I
+5
+
+4-
+
+-,
+
+I
+
+3
+
+I
+
+A
+
+1.00
+
+CXC\..IIIENl .. ......e£R
+
+iTi r,£
+STAR COUPLER I E~702.?=-O'D6V\ ~
+"-55':' •
+
+I
+
+2
+
+I 4
+
+NODi:: J is(
+I
+
+<!
+
+in"
+
+•
+
+I
+
+t:? 2-
+
+AUTOMATED BY
+
+PAM T S
+
+PRTLST.5R(55)
+
+LINE ITEM
+1
+
+1
+
+2
+3
+
+2
+3
+4
+5
+b
+7
+
+4
+
+5
+b
+7
+8
+
+8
+
+'3
+
+'3
+
+QTY
+
+TOP DOCUMENT
+
+PART NUMBER REV DESCRIPTION
+VARIATION REVISION LEVEL:
+
+E-IA-7431440-0-DBU
+E-IA-7431438-0-DBU
+D-UA-5417523-0-0
+A-PS-1700'3b7-0-0
+A-PS-1218b33-0-0
+A-PS-1220575-0-0
+A-PS-122413'3-0-0
+
+7431440-01
+71131438-01
+5417523-01
+1700'3b7-01
+1218b33-00
+1220575-01
+122413'3-01
+'3000049-24
+3b1'32b4-17
+
+A-PS-3b1'32b4-0-0
+
+~O:
+
+REVISION HISTO?Y
+
+!BASIC PART
+
+ECO NUMBER
+
+!REV !SECTION A OF A
+
+I
+
+1
+
+I
+
+INITIAL
+
+!'A
+
+!SECTION,VARIATIO>~
+
+' I
+
+INDEX !CHK'D:
+
+[AJ01
+
+1
+1
+1
+
+8
+8
+
+1b
+8
+b
+1
+
+C, SENECAL
+
+T
+!DATE: 25 OCT 84
+D
+G
+1
+I
+--- . - - ' ---_."---_.
+!TITLE
+PARTS LIST
+! Oil. TE: '3 FEB 85
+L. BOURGP,UL T
+STAR COUPLER ASSY
+
+--------------_._--_...I - - - - - - - - --
+
+[BJ
+
+!DES.ENG:
+
+A
+
+!RES=.ENG.: 8,
+
+--._-----_-...,,.,_._.I
+
+~QRIN
+
+'3 FEB 85
+
+t
+
+'
+
+i
+
+! 1"1 F G . ENG .:
+
+G,
+
+i
+ft
+
+~.~
+
+_ _ _ ."_. _ _ _ _ _ _ _ _ _ _ ., ___ •_ _ ~ __ •• _ _
+
+! :o.SS~~#3;_ '(
+
+;
+
+I
+
+._--------------_...
+
+- - - - ---
+
+....,- ..
+
+_
+
+- .. .. - .....-...
+'
+
+: C..:, --:,:: g F-::::S 8S
+
+J Aq V I S
+P_. ___
+
+~._~._
+
+.. _____
+
+~:>:S~,~~:
+
+!E-AD-7022~~3-0-JS
+
+,
+
+L
+
+DOC UME NT NUMB ER_____.______.__
+I
+! REV
+!SIZE!COOE!
+NUMBER
+._-----_. - - - - - - - - !----!----i-----------------!-----! Dtl, TE: :1 ~-C8 85
+! K
+! PL ! 70221 (::13-0--08;:
+I
+I
+. ------"--' ,._. ... - - - - ' - - - . _ - - ' --_"--_,,_-.,,.-_..__..--.,,- - -..- .i - - - ~DATE:
+
+8_ MORIN
+
+[C]
+
+L ,••
+
+OF A1
+
+...... ....
+
+' - - ' - - - - - - - - , - - ' - - - --_._-----------1---1
+
+VARIATION
+
+-----------_.-----
+
+--.
+
+70221g3
+
+1
+
+PE~
+
+J1
+A1
+
+PANEL, FRONT, SC·'·
+BRACKET,MTG. ,SC4 MODULE
+PC BOARD,4 NO~'~ STAR COUPLER
+CABLE ASSY W/CONN,'3"LG
+CONN,COAX
+TNC 50 OHM PLUG CRIM
+BUSHING,INSULATD MYLAR
+.5b lOX
+CONN,COAX
+TNC 500HMS
+SCREW,SEM3 PAN
+PHIL
+bLABEL,SET VAR 01 THRU 1b
+
+____._______,______.__._____ ! OR N :
+
+!ENG!
+
+SHEET A1
+
+S T
+
+L
+
+MIN
+
+,~._
+
+,, ______ __ . __ ._ .
+~,~
+
+'_~,
+
+-- .. _.... _..
+~ -iC':)
+
+: RELEASE DATE::
+
+_--_ ....-----_.-. ---- . -_.._-_._--
+
+13--;T8-35
+
+I
+
+~JC:~.:;'''~~~'I~T
+
+~E-AJ-7C22
+
+b'*1~~>'~3;==;=t:
+
+S3 O-D3J
+
+~
+
+FrLt~
+
+~
+
+T ~~ ::1 S 'I A , P!_ S
+
+N,O,v::=:
+
+I 'V I 0- 0- f:.ZSLlhS I' co II B
+
+I
+
+NO
+
+DRAWING NO.
+
+Of
+
+SHTS
+
+PART NO.
+S417S2'1-01
+
+IB-DD -1:)017£)72- 0 - 0
+
+I
+
+COUPl ER
+
+3008
+
+t.i38rmN
+
+3ZIS
+
+1
+
+._ _ _ _----.
+
+I
+
+IA
+
+DRAWING DIRECTORY
+
+I
+
+I
+
+'A I
+
+!I
+
+I
+
+I
+
+i
+
+I
+
+I
+
+I
+
+I
+
+I
+I
+
+II
+
+f
+
+I
+
+I
+
+I
+
+!
+
+Ii
+
+i
+
+II
+
+I
+
+I'
+
+i
+
+I
+
+i
+
+I
+
+I
+
+1
+1i
+I
+
+Ii!
+
+I
+
+I
+
+I
+
+REVISIONS
+
+DESCRIPTION
+4 NODE STAR
+
+J\3t.i
+
+i
+
+:
+
+I
+
+I
+
+II
+
+,
+
+'
+
+I
+
+i
+
+~
+
+I
+
+I
+
+I
+
+I
+
+!
+
+I'
+
+~I----------------~I--~I~.----------+l--------------------------~--~r---+~---+---+,---+r--~.--~--~;---!~I--~I~~i--~i--~I--~iL-~I--~!--~
+;
+I
+i
+I
+I
+!
+!!
+i:
+I
+!
+!
+i
+I
+I
+
+i
+
+I i
+
+l
+f,'
+
+i
+
+NOTES:
+
+I
+
+!
+
+i
+
+~!__~___.~,__~\~~
+I
+
+__
+
+I
+
+!
+
+;
+
+i
+
+!I
+
+i
+
+I
+
+I
+
+I
+
+I
+
+,I
+
+I
+
+~1~,hl~~~~~I~--~i,~~--~~~I--~!~I--~~I~!--~~1
+t
+
+II
+
+'
+
+~II~
+
+I
+
+i (§!
+
+I
+
+THIS DRAWING AND THE SPECIFiCATIONS CONTAINED
+HEREIN ARE CONFIDENTIAL AND PROPRIETARY. THEY
+
+\
+
+~~ro~H!~~~~~~IYN~TD~~I~~~~~~~~~N~~g~~~E~
+
+I
+!
+I
+
+I
+
+!
+
+j
+
+I
+
+'
+
+i I ! ~
+I:!! I
+~ <! I
+I I
+j!
+I I ! ;
+~~~~--~!--_;--_4--_4--_4~--_+i--_+--~--~,---~I--~li___~!i
+2·
+i
+I
+r
+I I
+!
+I
+I~ ~ t:;
+I
+I
+I
+I
+
+~
+
+L
+
+OR USED IN WHOLEOR IN PART AS THE BASISFORTHE
+MANUFACTURE OR SALE OF ITEMS WITHOUT WRITTEN
+PERMISSION. TH!S lS AN UNPUBLISHED WOPK PROTECTED UNDER THE FEDERAL COPYRIGHT LAWS.
+) '} 84-
+
+ORB 126C
+
+EN-Q1242-16-REVA(396)
+
+!
+
+Idl ·lgl·11 t lalll
+
+a;
+
+-:::::-
+
+I!I
+
+!
+
+t
+
+~
+
+I!
+
+!
+
+Iii
+
+DRN.
+DATE
+TiTLE
+~
+__S_''-I_i._?a_.~~_~
+_ _ _--1~3:.=.C...:..:;yc:.::.::'.II;.....'!i:L.:,r.---i
+
+,CHK'Dft'~~.(._~
+
+DATE
+
+I
+
+I~O-ES-.--'EN'-'!G'--.;-;
+!~'---~I~;-A~-~-S--...;..~_Cl----!l'
+j
+• ~ f;?~d1.~
+2- zl-i(' I
+RES~~.
+
+fR,.
+
+I
+
+-0 1Jt:V ~
+
+DATE
+f
+
+tMFG. E N G , ' ' ' '
+1
+G. TCcrif'i~
+
+I
+
+I
+
+~
+
+\1
+
+I
+
+L
+
+CCJ::::....L.:a....{w..IP~L.....E==-=-R-'-._ _ _ _
+
+I
+
+DOCUMENT NUMBER
+NUMBER
+
+.J B ' DO '417
+') !c2"JJ - 0 - 0
+
+t ~ -'<1-8~ I
+
+I
+
+r
+
+4 NnDc
+STAR
+j
+'\ ....J..
+,
+
+~ SIZE I CODE
+
+2 -ll-~S I
+
+IDATE
+
+!
+
+,I
+
+~SHEET
+
+I
+
+OF
+
+I
+
+I
+
+----j
+
+RAEV.
+
+5
+
+6
+
+3
+
+2
+COwPONE~r
+
+SIrE WlE.
+
+1 - - - - - - .. - _ . _ -
+
+o
+
+~
+
+UI
+Ie
+~
+
+i '
+
+rt
+n
+
+--_
+
+i 5.2.-0_ F.e.S. - - - - - . - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+,r JI+
+
+I~,\
+
+I
+
+(
+
+x
+
+"2
+
+"2
+
+,I®
+
+)
+
+I "2
+
+~/
+
+\
+
+a
+
+r;---z'l
+I
+
+...
+
+®
+1
+
+I®
+I
+
+0$
+•
+
+I
+®I
+
+,
+
+~----:.;
+
+~1
+02 I
+I®
+
+II
+
+++
+
+!®
+
+®!
+
+1
+
+'-::---;1
+2
+I Z oJ 1.5 ,
+I~
++
+Q;l!
+i
+I
+
+r~---;J
+
+I
+
+0]
+-10
+
+!
+Q:Ji
+
+I
+
+J
+
+i
+
+l.! ___ l-..J
+
+I' -l _ _ _ ZJ I
+
+( "2
+
+09
+Q;)
+
+-10
+
+r
+
+'2
+
+2
+
+Q;I
+l
+
+r;---z'l
+I 01+5 I
+I®
+
+I
+
+~.:
+
++~I
+
+!
+
+___' _ z.J
+
+G---;J
+I \..J11 I
+IG -10 QI
+I'"
+I
+, ?
+
+Z ,
+
+\ _ _ _ _ _ .---..../1
+
+-----------::---::---------_..2..: .•. _ =___~_-: ,\
+0
+
+,_._c•• _____-
+
+~::-:--;-~T t
+
+'i
+
+;;!..... ;:
+
+'" :: .......
+
+5i:.,.?
+
+r: ...£:;
+
+010
+
+~t
+
+1
+Q;)
+l
+
+Z.j14 l
+®
+1.
+
+-lot
+
+'!lj
+Z
+
+---_._-./
+
+rr--~
+I z,
+Ii w'
+LJ ~
+
+i ~i
+
+!-7---
+
+L;:~:~: ! =-='='=-=.:_=i=___;.-:;~~::..--=--= . '-:~~~________ -_l~;-.-===--=c- .
+9
+
+1
+
+....
+
+..
+
+6
+
+'" _ _ _ _ ,. __ ...._____ .
+,~
+
+~"_""
+
+__
+
+"'~
+
+~_~
+
+_ _ ..J
+
+~--.---.--
+
+... -... --.
+
+;'--.- _---... _..
+
+~~~-----~--.
+
+-- .-. -
+
+-~~-
+
+------
+
+.--~.----.-:---.-~--~--
+
+-.:--,..
+
+...-~~---..
+
+----~----.------::-.
+
+-"-"--- ---.--------"-_. __._---
+
+--_. -_.... _----- -.'_ -- ._-_._--- -... _ _,- "----",.
+..
+
+•..
+
+AUTOMATED BY
+LINE ITEM
+1
+2
+3
+4
+
+1
+
+TOP DOCUMENT
+
+1---
+
+5017522-01
+1217'37'3-00
+130'32'34-00
+1321573-01
+
+D-MD-5017522-0-0
+
+2
+3
+4
+
+REVISION HISTORY
+!ENG
+
+PAR T S
+LIS T
+MIN
+PART NUMBER REV DESCRIPTION
+VARIATION REVISION LEVEL:
+
+PRTLST,5R(55)
+
+DRILL & ETCH BOARD
+CONN,COAX
+TNC 50 OHM JACK PC a
+105.0
+.25 W ,10% RN55E-B 2
+348,0
+,25 W ,10% RN55E-B 2
+
+OF A1
+
+DESIGN~TG~
+
+A1
+
+1
+
+J1-J1b
+R1-R4.R21-R28.R45-R48
+R5-R20,R2'3-R44
+
+1S
+1;
+
+32
+
+!BASIC PART NO: 5417523
+DRN:
+
+ECO NUMBER
+
+SHEET A1
+QTY PER VARIATION
+01
+REFERENCE
+
+S,MANSOR
+
+!DATE: 03-0CT-84
+
+F,GAROFPLO
+
+:DATE: 10-0CT-84
+
+D
+
+.....
+
+G
+
+I
+
+A
+
+L
+
+!REV !SECTION A OF A
+
+I
+I
+---------------,----,----------------------INITIAL
+!A
+'SECTION,VARIATION INDEX CHK'D:
+
+[ A]
+
+!TITLE
+PARTS LIST
+4 NODE STAR COUPLER
+
+01
+
+[B)
+
+[ C]
+[ D]
+
+[ E]
+[F]
+
+( H)
+[ J]
+( K]
+[ L]
+
+[ f"1 ]
+[ N]
+
+DATE: 10-0CT-84
+DOCUMENT NUM8ER ________
+DES,ENG:
+STEVE BARBAS
+_________________________________________ !SIZE!CODE! NUMBER
+! REV
+;----!----!-----------------!-----RESP,ENG,: STEVE BARBAS
+DATE: 10-0CT-84 ! K ! PL ! 5417523-0-DBP
+A
+I
+,
+,
+------------------- -----------,-- ,--,------------ - - !MFG,ENG,:
+
+GARTH JARVIS
+
+!ASSEMBLY NUMBER:
+!D-UA-5417523-0-0
+
+DATE: 21-FEB-85 ! RELEASE DATE:
+TOP DOCUMENT NUMBER:
+8-00-5417523-0-0
+
+25-FEB-85
+
+FILE NAME:
+
+!EDIT #!
+
+! w:M227A, PLS
+
+4 !
+
+!
+
+"THIS DRAWING A~O THE SPECIFICATIONS CONTAINED HFREIN ARE CONFIDENTIAL AND PROPR:~TARY. THEY ARE THE PROPERTY OF DIGITAL
+!EQUIPMENT CORPORATION AND SHALL NO-I BE REPRODUCED OR COPIED OR USED IN WHOLE OR IN PART AS THE BASIS FOR THE MANUFACTUHE OR SALE
+OF ITEMS WITHOUT WRITTEN PERMISSION, THIS IS AN UNPUBLISHED WORK PROTECTED UNDER THE FEDERAL COPYRIGHT LAWS,"
+
+~------------------~------------------.-------------------r------------------nr------------------r------------------,-~~~------~~~r_----------------____.
+
+a
+
+7
+
+'3
+
+G
+
+PATH B
+
+PATH A
+JI
+
+R'5
+
+I
+
+I
+
+')'t8o
+
+:-
+
+Itl
+
+D
+
+~~
+
+ItS
+
+I~
+
+')'tao
+
+':"
+
+TI!1:IHS ee
+
+.J'5
+
+J4J
+
+'",
+
+'"
+
+:-
+
+-=
+
+I
+~s.1o
+':"
+
+':"
+
+1t7
+
+~zt.
+
+I
+
+~1o
+
+r~
+
+~~~
+
+I
+I
+
+R
+
+'"
+
+-=
+
+~~
+
+c
+
+J18
+
+I ...'"
+
+~L
+
+':"
+
+I
+
+TRAMS IB
+
+R9
+')'t80
+
+I
+
+~~
+
+Itll
+
+')'t80
+
+~L
+
+~L
+
+I
+
+-=
+
+ReV IA
+
+~i\,
+
+I
+
+~~
+
+I
+
+-=
+
+-=
+
+':"
+
+I
+
+I
+~
+
+I
+
+,
+
+I
+
+! I
+
+Jll
+
+J7
+
+-+-----1
+
+r~
+
+~
+
+II't
+
+~L
+
+19'30
+
+I!
+
+-=
+
+It 19
+
+')'t8o
+
+I
+
+TI'!~
+
+3e
+
+----:;;;-l
+~- ..
+
+'l'i8a
+
+~lo
+~~
+
+~
+
+~
+
+I
+
+~L
+,
+
+I
+I
+
+I!
+
+ReV ]A
+
+J8
+
+t ~~(j
+
+11"14
+
+l
+
+W
+
+')'1$(1
+
+l _ ......,
+
+1
+
+P ~ T HAC ~i D : 5
+
+ISO LA TE)
+
+~ RO~'
+
+PAT H B GND •
+
+oe _ _ _ _ _ _ _ _ ;._~-----~_.;~~- • •
+
+~
+
+'3
+
+,._ _ _ _ _ _ l._.""",'"
+
+7
+
+I
+
+I
+
+·ReV 28
+JI'5
+
+1~
+~,
+
+19'50
+
+')'teo
+
+':"
+
+~2'!Q
+
+I
+
+--r 1~-~
+L ~io
+1.
+
+f'i'J TE;
+
+I
+
+!
+
+t07
+
+~o
+
+It'"
+')'t8o
+
+-=
+
+II I
+!
+
+I
+
+T~ )A
+
+U
+
+Ci
+
+I
+
+~
+
+J/tV 2A
+
+~30
+
+~L
+
+I
+
+-=
+
+I
+
+l'th
+
+':"
+
+J/CV 19
+Jilt
+
+~
+
+I
+
+~~
+
+I!
+
+I
+
+I
+
+~"l3o
+
+-==
+
+~
+
+,~
+
+D
+
+I
+
+~1kI
+
+i
+
+J]
+
+-=
+
+l'tlkl
+
+R8
+')'t8o
+
+TItAHS llil
+
+,..
+
+':"
+
+It'll
+
+')'t80
+
+J/tv ee
+
+JI)
+
+~~
+
+•... --.---~~~~~~,
+
+I
+I
+
+I
+
+.H6
+
+-,---4:::')
+
+A.
+
+

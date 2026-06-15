@@ -1,0 +1,6143 @@
+CIXCD Interface User Guide
+
+Order Number EK-CIXCD-UG-003
+
+dighal equipment corporation
+maynard, massachusetts
+
+First Edition, May 1980
+Second Edition, October 1990
+
+The information in this document is subject to change without noe and should not
+be construed as a commitment by Digital Equipment Corporation. Digital Equipment
+Corporation assumes no responsibility for any errors that may appear in this document.
+
+The software described in this document is furnished under a license and may be used or
+copied only in accordance with the terms of such license.
+
+No responsibility is assumed for the use or reliability of software on equipment that is not
+supplied by Digital Equipment Corporation or its affiliated co .panies.
+
+Restricted Rights: Use, duplication, or disclosure by the U. S. Government is subject to
+resirictions as set forth in subparagraph (c) (1) (ii) of the Rights in Technical Data and
+Computer Software clause at DFARS 252.227-7013.
+
+Copyright © Digital Equipment Corporation 1990
+
+All Rights Reserved.
+Printed in U.S.A.
+
+The postpaid Reader's Comment Card included in this document requests the uscr’s
+critical evaluation to assist in preparing future documentation.
+
+The following are trademarks of Digital Equipment Corporation:
+
+BI KDM RSTS VAX FORTRAN
+CI KLESI RSX VAX MACRO
+DEC MASSBUS RT VAXBI
+DECmate MicroVAX RV20 VAXcluster
+DECUS NI RV64 VAXsim
+DECwnter PDP TA VAXELN
+DHB32 P/OS TK VMS
+
+DIBOL Professional ULTRIX VT
+
+DRB32 RA UNIBUS Work Processor
+EDT Rainbow VAX :
+
+KDB50 RD VAX C
+
+®Plexiglas is a registered trademark of Rahm and Haas Company.
+
+This document was prepared and published by Educatio-1l Services Development and
+Publishing, Digita! Equipment Corporation.
+
+Contents
+
+About This Manual xi
+
+User Information
+
+41 Introduction
+1.1 General Description ..... 0.0.0... ccc eee ee ee 1-2
+1.1.1 Components ........ 0.0... cece ee ce eee eet 1-2
+1.1.2 Features..... 0.0... . cece ee ee ee teens 1-3
+> 12 Specifications ......... 0.00. eee eens 1--3
+1.3 Physical Hardware Description ............... 0-000 eee 1-6
+1.3.1 CIXCD Module............ 0... eee eee eee ee eee 1-6
+1.3.2 CIXCD Header Card Assembly .................005- 1-7
+1.3.3. CI Bulkhead Cable Assembly.................-.0055 1-8
+13.4 dumpers........... 00. ccc cee eee eee teens 1-9
+2 Systems Overview
+2.1 VAX 6000 Family ......... 0.0.0. ccc ee eee eee eee 2-2
+2.1.1 VAX 6000 Cabinets ............. 0.2 cece 2-2
+22 VAX 9000 Family ............. 2.2 cee eee eee teens 2-4
+2.2.1 VAX 9000 Cabinets ............ 0.02 eee eee 2-5
+
+iv. Contents
+
+installation Procedures
+
+3 Site Preparation and Installation
+
+3.1 Operating Environment .........0..0. 0.200 e eee ee eee 3-1
+3.1.1 Physical Elements .......... 0000 cee cece eee ees 3-1
+3.1.2 System Environment and Grounding Elements ......... 3-2
+3.2 System Configurations .......... 0.6. eee eee eee eee 3-2
+3.2.1 VAXcluster Revision Levels .............-20 2 eee eee 3-2
+3.3. Unpacking and Inventory.............. 0002 c eee eee 3-2
+3.3.1 Unpacking the Shipping Boxes ................2005- 3-3
+3.3.2 Inventory ... 2.0... cee eee eee eee tenes 3-3
+3.4 Installation and Configuration...................00005 3-3
+3.4.1 Removal of the CIBCA Option .................00005 3-4
+3.4.2 Installation of the CIXCD Option.................... 3-9
+3.4.3 Updating the VAX 6000 Console Microcode ............ 3-11
+3.4.3.1 Determining the Need for Updated Microcode ........ 3-11
+3.4.3.2 Performing the Update ................02 eee 3-13
+3.5 Backplane Jumpers and Configuration Selection.......... 3-16
+3.5.1 CI Node Address ........... 200-0 eee eee ee eee eee 3-17
+3.5.2 Boot Time... 2.0.2... 0... ce eee eee ees 3-19
+3.5.3 Disable Arbitration .........-. 0.0.0. cece eee eee 3-20
+3.5.4 Extend Header. ........... 0-00 cee eee ee eens 3-20
+3.5.5 Alter Delta Time ...........0 0.0000 cece eee eee eee 3-20
+3.5.6 Cluster Size... eee eee 3-21
+3.5.7 Extend ACK Timeout............... 0.000: ee eens 3-22
+
+4 Verification and Acceptance Testing
+
+4.1 Diagnostic Verification .......... 0... cece eee eee eee 4-2
+4.1.1 Diagnostic Programs ............- 0200 eee eee eens 4~2
+4.1.2 Power-Up Self-Test ..........0 0c cece ee eee eee 4—3
+4.1.3 Preliminary Diagnostic Setup ..............-.-0- eee 4-4
+4.1.3.1 Loopback Connectors .........-. 0.0 c eee eee e eee 4—4
+4.1.3.2 Loading the VAX Diagnostic Supervisor (VDS) Program 4-5
+414  Repair-Level Testing ............. 0.00020 eee eee 4-7
+
+4.1.5 CI Functional Level Testing ................ 0.00065 4-9
+
+Contents v
+
+4.1.6 System Functional Level Testing ................... 4—11
+4.2 System Maintenance Tools ............. 0.0... cece eee 4-13
+Service
+
+§ Diagnostics
+
+5.1 CIXCD Self-Test/ROM-Based Diagnostics ............... 5-2
+5.11 0 XCDST...... ccc eee eee eens 5-2
+5.1.1.1 XCDST Tests ....0..0 0.0... ccc eee eee ees 5-3
+5.12 RBDs........ 0... cee eee eee eee eeees 5-8
+5.1.2.1 RBD User Interface ............. 0... eee e eens 5-9
+5.1.2.2 RBD Information Printout ...................0085 5-12
+5.1.2.3 Example of RBD Printout ....................08- 5~14
+5.2 Macrodiagnostics ............ 00.0 cece eee teen eee ees 5—14
+5.2.1 Repair-Level Diagnostic — EVGEA .................. 5~15
+5.2.1.1 Running EVGEA .............-. 2. eee eee e eens 5-15
+5.2.1.2 Event Flags ......... 0.0.0. c cece eee eee eae 5-17
+§.2.1.3 EVGEA Tests ..........- 0.2 c cece eee eee teens 5~18
+5.2.1.4 The MFG Section ........... 0.000 eee eee eee ees 5-19
+§.2.1.5 The EEPROM Update/Verification Utility ........... 5-19
+5.2.1.6 EEPROM Memory Map .................-00e000> 5~24
+5.2.1.7 EVGEA Error MessagesS................000 0s eee 5-26
+5.2.2 CI Functional Diagnostics — EVGAA, EVGAB ......... 5~-26
+5.2.3 Cluster Functional Diagnostic — EVGAC ............. 5-27
+§.2.3.1 Event Flags ............ 0.0 e cece eee eee teens 5-27
+5.2.3.2 Event Tracing ........... 00... eee eee eens 5-28
+5.2.3.3 Program Parameters ............ 0-0 e cess eee eees 5-30
+5.2.3.4 Support Files ........... 0... cee eee eee ee ees 5-31
+
+5.2.3.5 Program Tests .......... 0... cece cece eee eens 5-35
+vi Contents
+
+6 Functional Description
+
+6.1 Overview... . ccc ce eee eee tence eee 6-2
+6.1.1 XMI Responder ............. 0.0 cece eee eee eee 6-4
+6.1.2 | XMI Commander ............-..... cece ee ene ences 6-5
+6.2 XM Cormer ........ 2... cc ee eee eee ee ete eee 6-5
+6.2.1 XCLOCK .. 0... ccc ce eee cere eee eees 6-5
+6.2.2 XLATCH ...... 0... ccc cece eee teeter tees 6-6
+6.3 XMI Interface Logic and Data Movers...............-.+-. 6-6
+6.3.1 XMI Interface Logic.............. cece ee ee eee ee 6-6
+6.3.2 Data Movers ..........0: cece eect c eter eeeeee 6-7
+6.4 Port Microprocessor ............ 0.20 c cece ee ee eee eeee 6-7
+6.4.1 Processor Data Path........ 0.0.0.0. cece eee eee eee 6-8
+6.4.2 Port Microcontrol ........... 0.000 cece eee et eee ees 6-8
+6.4.3 Control Store RAMs/EEPROMS ...............-20008- 6-9
+6.4.4 Loca! Store... et ee eet ee eee teens 6-9
+6.5 CI Control Logic arid Packet Memory ............-.----: 6-9
+6.5.1 Packet Buffer Memory Organization ................. 6-10
+6.5.2 Memory Controller..............- 2 cee ee eee eee 6-11
+6.5.3 CI Wire Interface ......... 0... cece eee ee eee eee 6-11
+6.5.4 Cl Controller .. 0.0... 0. eee ee ene 6—11
+6.6 Ch Corner... ..... cc eee eee eee nee e eee 6-12
+6.6.1 Receiver Hybrid ............ 00. c cece eee e ee een eens 6-13
+6.6.2 CI Receive/Transmit Gate Array ............----565- 6-13
+
+A CIXCD Registers
+
+B EVGEA Sections
+
+G CGiusier Upgraaces
+C.1  CIXCD VAXcluster Minimum Revision Levels ............ C-1
+C.2 Quiet Slot Time Settings ...... 0.0... 0... cee eee ee eee C-3
+
+index
+
+Contents vii
+
+Examples
+
+3-1 SHOW CONFIGURATION With Old Microcode........... 3-12
+3-2 SHOW CONFIGURATION With New Microcode.......... 3-12
+3-3 Updating VAX 6000 Console Microcode ................. 3-15
+4-1 VAX 6000 Console Printout...............00- cee eee 4—4
+4-2 Trace Printout for EVGEA (One Pass).................. 4-8
+4-3 Trace Printout for EVGAA (One Pass).................. 4-10
+4—4 ‘Trace Printout for EVGAB (One Pass).................. 4-11
+4-5 Trace Printout for EVGAC (One Pass).................. 4-12
+5-1 Sample Printout of Exam Section ................+085. 5-24
+5-2 EVGEA Error Message ............-. 0c ceeceeeeeeee 5-26
+5-3 Sample Parameter File ............... 2. cece eee veee 5-33
+5-4 Sample Pattern File............... ccc eee eee eee eee 5-34
+5-5 EVGAC Pull Listing............... 0.0 ccc eee eee eee 5-36
+B-1 UPDATE Section .............. ccc cee ec teen eeneee B-1
+B-2 VERIFY Section, No Errors ...............00ceeeeeees B-2
+B-3 VERIFY Section, Errors... ...........- 022 cece eee eeee B-3
+B—4 RVERIFY Section, No Errors.............-0eeeeeeenee B4
+B-5 RVERIFY Section, Errors.............. 0c ee eeeeeeeees B-5
+B-6 REPLACE Section ................2. cc eee eee ccveees B-6
+B-7 RESTORE Section ............0.. 000s eee eee eeeeees B-7
+B-8 ERRORLOG Section ................0 eee ee eee eens B-8
+B-9 EXAMLOG Section .............. 2.0 eee ee eee ene B-9
+Figures
+
+1-1 Simplified CIXCD Adapter Connection ................. 1-2
+1~2 CIXCD Header Card Assembly ...............-..00.56. 1-7
+1-3 CIXCD-AA Bulkhead Cable ............ 0.0.00 eee eens 1-8
+1~4 CIXCD-AB Bulkhead Cable ....................--2008- 1-9
+2-1 VAX 6000 Cabinet ........ 0.0... ccc ee eee ee eens 2-3
+2-2 VAX 9000 Model 210 Cabinet............ 2... 0.0. e ues 2-5
+2-3 VAX 9000 Model 400 Cabinets..................00000% 2-6
+3-1 CIBCA Intermodule Cables ................ 22s cece eee 3-5
+3-2 CIBCA Cable Location. ............. 0.0: cee eee eee eee 3-6
+3-3 Node ID Plug Location.............. 0000. e eee eee eee 3-7
+viii Contents
+
+3-4
+3-5
+3-6
+3-7
+4~1
+4-2
+5~1
+5-2
+6~1
+6-2
+6-3
+A-1
+A~-2
+A-3
+A-4
+A-5
+A-6
+A-7
+
+A-8
+
+A-9
+
+A-10
+A-11
+A-12
+A-13
+A-14
+A-15
+A-16
+A-17
+A-18
+
+A~19
+
+A-20
+
+CIBCA Jumpers ........... 0.0 eee etc eee ene ees 3-8
+CIXCD Module Installed in Card Cage ................. 3-10
+The Update Position ............ 0... cece ee eee ewes 3-13
+CIXCD Jumper Pinning............ 0.0.0 eee eee eee 3~17
+CIXCD Acceptance Testing Flow Diagram............... 4-2
+Diagnostic Loopback Cable Connections ................ 4-5
+EEPROM Memory Map ...............c0-ceceeeeeees 5-25.
+Program Parameter Register ........... 0.002 eee eee ee 5-28
+CIXCD Simplified Block Diagram ..................44. 6~2
+CIXCD Block Diagram............... 0.202 e eee eee 6-3
+Packet Buffer Format ............0. 000 e cece eeeeeee 6-10
+XMI Device Register (XDEV) Offset = 00000............. A~-1
+XMI Bus Error Register (XBER) Offset = 00004 .......... A-2
+XMI Failing Address Register LWO (XFADR) Offset = 00008. A-9
+XMI Communications Register (XCOMM) Offset = 00010... A-9
+Port Scan Control Register (PSCR) Offset = 00014 ........ A~-9
+Port Scan Data Register (PSDR) Offset = 00018 .......... A-9
+Port Maintenance Control/Status Register (PMCSR) Offset =
+
+OU 0) (OS A-10
+Port Diagnostic Control/Status Register (PDCSR) Offset =
+
+00020. cc ee eee ee eee eee A-18
+Port Status Register (PSR) Offset = 00024............... A-18
+
+XMI Failing Address Register LW1 (XFAER) Offset = 0002C A~-18
+Port Queue Block Base Register (PQBBR) Offset = 01000... A-19
+Port Error Status Register (PESR) Offset = 01008......... A-19
+Port Failing Address Register (PFAR) Offset = 0100C ...... A-19
+Port Parameter Register (PPR) Offset = 01010 ........... A-19
+Port Serial Number Register (PSNR) Offset = 01014....... A-19
+Port Interrupt Destination Register (PIDR) Offset = 01018... A-20
+Port Interrupt Vector Register (PIVR) Offset = 01020 ...... A-20
+Port Command Queue 0 Control Register (PCQOCR) Offset =
+
+01028 2. eect eee e eee A-20
+Port Command Queue 1 Contro} Register (PCQ1CR) Offset =
+
+0) C02, © A-20
+
+Port Command Queue 2 Control Register (PCQ2CR) Offset =
+01080 2. ce ee eee ene e en nee A-20
+Contents ix
+
+A-21 Port Command Queue 3 Control Register (PCQ3CR) Offset =
+
+01084 2... ee ce ee ee eee ene eeas A-21
+A-22 Port Status Release Control Register (PSRCR) Offset =
+
+01088 2.0. ee te te eee eens A-21
+A-23 Port Enable Control Register (PECR) Offset = 01038C ...... A-21
+A-24 Port Disable Control Register (PDCR) Offset = 01040 ...... A-21
+A-25 Port Initialize Control Register (PICR) Offset = 01044 ..... A-21
+A-26 Port Datagram Free Queue Control Register (PDFQCR)
+
+Offset = 01048 2.00... ccc eee eee nee A-22
+A-27 Port Message Free Queue Control Register (PMFQCR) Offset
+
+= Q104C 2c eee eee teens A-22
+A-28 Port Maintenance/Sanity Timer Control Register (PMTCR)
+
+Offset = 01050 .. 0... ce ee eee tees A-22
+A-29 Port Maintenance/Sanity Timer Expiration Control Register
+
+(PMTECR) Offset = 01054 2.00... ccc eee eee A-22
+
+A-30 Port Parameter Extension Register (PPER) Offset=01058 ... A-22
+
+Tables
+
+D 1-1 CIXCD-AA Hardware Components ................005- 1-6
+1-2 CIXCD-AB Hardware Components .................... 1-6
+2-1 VAX 6000 Family ............. 2.0.0: eee 2-2
+2-2 VAX 9000 Family ........ 0.2... cee ee eee 2-4
+3-1 CI Node Address Table — True/Complement............. 3-18
+3-2 Boot Time Backplane Jumpers................-..--005 3-19
+3-3 Quiet Slot Time Backplane Jumpers ................... 3-20
+3-4 Cluster Size Backplane Jumpers ..................--5. 3-21
+4-1 CIXCD Diagnostic Programs ................. 00.000 ee 4-3
+4-2 VAXcluster System Maintenance Tools ................. 4~13
+5-1 Functional Microcode Test Failure Error Codes........... 5-3
+5-2 RBDCommands..................0 0. ce eee ener eee 5-10
+5-3 START Qualifiers ...... 0.0.0.0... cee eens 5-10
+5-4 RBD Control Characters .............. 00. eee eee 5-11
+5-5 EEPROM Update/Verification Utility Program Sections .... 5-20
+5-6 Trace Bit Field Definitions.................0.0 ee eee 5-29
+5-7 EVGAC Program Parameters..............00-0eeeeees 5-30
+5~8 Parameter File Structure ............ 0.000 ee eeeeeees 5~32
+
+C~1 Minimum Revision Levels ...................02+0000% C-2
+
+PAGE x INTENTIONALLY LEFT BLANK
+About This Manual
+
+This manual describes the CIXCD interconnect hardware option,
+
+which provides the parallel-to-seria! interface between two corporate
+interconnect bus architecture protocols: the XMI bus and the dual-path
+CI bus. Included in the manual are the installation procedures, as well as
+the testing procedures to determine if the option is working correctly.
+
+intended Audience
+
+This manual is intended for Digital Customer Service personnel, or
+customers who install and/or maintain tliis option. Such topics as
+installation and testing are covered in this manual. Digital personnel
+includes Customer Service branch-level engineers.
+
+Manual Structure
+
+This manual is divided into three main sections:
+
+User information
+Installation procedures
+Service
+
+The User Information section has two chapters: the CIXCD introduction
+that gives the option’s specifications, and an overview of the VAX
+systems that use this option. The Installation Procedures section has
+twe chapters: one on site preparation and installation and the other on
+verification and acceptance testing. The Service section has two chapters:
+a description of the CIXCD diagnostics, and a functional description of
+the CIXCD option. Also, there is an appendix with a description of all the
+visible registers.
+
+xi
+xii About This Manual
+
+Related Documents
+
+The following manuals can provide additional information about the
+
+CIXCD option and the XMI bus.
+
+Title Order Number
+CIXCD Technical Manual? EK-CIXCD-TM
+VAX 6000-400 System Technical User’s Guide’ EK-640EA-TM
+VAX 6000-400 Installation Guide EK-640EA-IN
+VAX 9000 Model 200 Installation Guide EK-92001-IN
+VAX 9000 Model 200 Hardware User Guide EK-9201U-UG
+VAX Diagnostic User’s Guide! EK-VXDSU-UG
+VAX Diagnostic User’s Guide Update! EK-VXDSU-U1
+VAX Diagnostic System User’s Guide! EK-VX11D-UG
+VAX Diagnostic Software Handbook’ AA-F152A-TE
+SC008 Star Coupler User’s Guide EK-SC008-UG
+CISCE-AA Installation Guide EK-CISCE-UG
+VAXcluster Service Reference Manual! EK-VCSRM-PK
+
+‘Available only to Digital Customer Service personnel] or licensed self-maintenance
+
+customers.
+
+User information
+
+This section of the manual contains user information regarding the
+CIXCD. Important information is included regarding the various
+systems that use the CIXCD.
+
+1
+
+introduction
+
+This chapter introduces the computer interconnect hardware interface
+options CIXCD-AA and CIXCD-AB. These options provide the interface
+between computer systems that use the high-speed XMI bus and the
+CI bus. Also included in this chapter are the physical description and
+specifications of the hardware.
+
+The sections inciude:
+¢ Generai description
+e Specifications
+
+© Physical hardware description
+
+11
+1-2 Introduction
+
+1.1 General Description
+This section describes the components and the features of the CIXCD.
+
+11.1 Components
+
+The computer interconnect interface, shown in Figure 1~1, is designated
+the CIXCD port adapter. It is an intelligent interface, residing on a single
+module, that connects the XMI bus to the high-speed CI bus.
+
+NOTE
+
+All modules that plug into the XMI bus are considered XMI “native
+adapters.” We will refer to the CIXCD as the CIXCD adapter, or as
+the port adapter.
+
+cixcd STAR
+omg PORT COUPLER
+ADAPTER
+2 n'2'6 O88
+
+Figure 1-1 Simpiified CiXCD Adapter Connection
+
+As a buffered communications port, the CIXCD adapter completes high-
+level computer communications, thereby reducing software processing
+overhead. This is accomplished with hardware that provides all of
+
+the necessary data buffering, address translations, and serial data
+encoding/decoding. The CIXCD uses queue structures provided under
+the VMS operating system to transfer packet messages and to initiate the
+transfer of blocks of data between the VAX host memory system and/or
+other nodes within the VAXcluster configuration.
+
+The CIXCD-AA adapter is made up of a single hardware module, T2080,
+a single header card assembly, 54-20225-01, and a single cable assembiy:
+either 17-02894-01 for the CIXCD-AA or 17-02894-02 for the CIXCD-AB.
+
+xm pus
+
+introduction
+
+> 1.1.2 Features
+
+e Resequencing dual path
+e  XMI bus design
+e Typical performance of up to 8 Mbyte/s
+e Parity on all internal buses and control stores
+¢ Updateable control store
+e Diagnostic loopback capability (both internal and external)
+e Data integrity through cyclic redundancy checking (CRC)
+e Round-robin arbitration at heavy loading, for each path
+e Contention arbitration at light loading, for each path
+¢ Packet-oriented data transmission
+® Immediate acknowledgment of packet reception
+* Operational modes:
+» — Uninitialized
+— Disabled
+— Enabled
+
+1.2 Specifications
+
+Ci General Specifications
+Priority arbitration
+Light loading Contention
+Heavy loading Round.-rebin
+Parity Cyclic redundancy check
+
+Data format Manchester-encoded serial packet
+
+1~4 Introduction
+
+Environmental Specifications
+Temperature
+Operating 10°C to 40°C (50°F to 104°F) ambient
+
+Storage/shipping
+
+Relative humidity
+Operating
+
+Storage/shipping
+Altitude
+Operating
+
+Shipping/storage
+
+Shock
+
+Electrical Specifications
+
+Power consumption:
++5.0 V at 5.9 A nominal
+-5.2 V at 1.8 A nominal
+-2.0 V at 0.5 A nominal
+
+temperature with a gradient of 10°C (18°F )/hr
+
+-40°C to 70°C (-40°F to 158°F) ambient
+temperature with a gradient of 20°C (36°F /hr
+
+10% to 90% with a maximum wet bulb
+temperature of 28°C (82°F) with a minimum
+dew point of 2°C (36°F) with no condensation
+
+5% to 95% with no condensation
+
+Sea level to 2.4 km (8000 ft)
+
+Maximum operating temperatures decrease by a
+factor of 1°C/1000 ft (1.8°F/1000 ft) for operation
+above sea level
+
+Up to 9.1 km (30,000 ft) above sea level (actual or
+effective by means of cabin pressurization)
+
+5 Gs peak at 7 to 13 ms duration in three axes
+mutually perpendicular (maximum)
+
+Maximum ripple:
+300 mV
+150 mV
+150 mV
+
+Introduction
+
+XMi Sus Specifications
+Bus characteristics
+Type Synchronous, pended
+Width 64 data bits
+Cycle time 64 ns
+Priority arbitration Modified round-robin
+Parity Even
+Data transfers Longword
+Quadword
+Octaword
+Hexword
+Transmission characteristics
+Bandwidth 100 Mbytes/s (for HW transfers)
+Length 17 inches
+Bus loading (maximum) 16 nodes
+» Ci Bus Specifications
+Bus characteristics
+Width Serial
+External length 45 m (147.64 ft)
+(maximun:)
+Data transfer rate 140 Mbits/s (maximum)
+Bus loading (maximum) 32 nodes
+Cable type Double-shielded coaxial
+(BNCIA-XX)
+Cable impedance 50 ohms
+1-6 Introduction
+
+1.3 Physical Hardware Description
+
+Refer to Tables 1-1 and 1-2 for an overview of the CIXCD hardware
+components. The CIXCD.-AA is used on VAX 9000 systems, while the
+CIXCD-AB is used on VAX 6000 systems.
+
+Table 1-1 CIXCD-AA Hardware Components
+
+Component Part Number
+CIXCD port adapter module T2080
+
+CIXCD header card assembly 54-20225-01
+VAX 9000 bulkhead cable assembly 17-02894-01
+Jumpers 12-14314-01
+CIXCD Interface User Guide EK-CIXCD-UG
+
+Table 1-2 CIXCD-AB Hardware Components
+
+Component Part Number
+CIXCD port adapter module T2080
+
+CIXCD header card assembly 54-20225-01
+VAX 6000 bulkhead cable assembly 17-02834-02
+Jumpers 12-14314-01
+CIXCD Interface User Guide EK-CIXCD-UG
+
+1.3.1 CIXCD Module
+The CIXCD module contains the following:
+¢ XMI interface logic
+° Packet buffer (PB) RAMs
+¢ Control store RAMs
+¢ Control store EEPROMs
+¢ Local store RAMs
+e Five gate arrays:
+— XMOV: data movers, XMI interface control
+— MCWI: PB memory control, CI wire interface and control ¢
+Introduction 1-7
+
+— MCDP: microprocessor, sequencer
+
+— CIRT (2): Manchester encode/decode logic, byte framer, shift
+register
+
+1.3.2 CIXCD Header Card Assembly
+
+The CIXCD header card assembly is made up of two connected parts: a
+header card and a plastic cover. The header card is a circuit board that
+provides active logic to convert the received CI signals to ECL levels. The
+CI bulkhead cables connect to the header card, which then is plugged into
+the XMI backplane. The plastic cover provides dual protection: it protects
+the components from other cables plugged into the XMI backplane and
+
+it protects the other cables from the components. It also provides a key,
+so the assembly can only be plugged into the backplane the correct way.
+Figure 1-2 shows the CIXCD header card assembly.
+
+MAL_€0712_ 90.RAGS
+
+Figure 1-2 CiXCD Header Card Assembly
+
+1-8 Introduction
+
+1.3.3 Cl Bulkhead Cable Assembly
+
+The CIXCD is connected from the XMI backplane, through the header
+card and the CI bulkhead cable to the CI bulkhead connector panel.
+The CI bulkhead cable is made up of four coaxial cables, each of which
+connects to the header card on one end and to the CI bulkhead connector
+panel on the other end. The CI bulkhead connector panel is mounted
+
+on the I/O panels of the cabinet (quad panel! size for VAX 6000 systems)
+and provides an EMI/RFI shield without compromising signal integrity.
+Figures 1-3 and 1-4 show the CI bulkhead cable.
+
+MA RoGe2 86 CPG
+
+Figure 1-3 CIXCD-AA Bulkhead Cable
+Introduction 1-9
+
+Q G/ :
+
+Se B Ta ea
+
+g
+
+Km B ~~"
+
+MA ROSes 20 C°G
+
+Figure 1-4 CIXCD-AB Bulkhead Cable
+1.3.4 Jumpers
+
+The jumpers are required to provide specific configuration information to
+the MCDP microprocessor. They are placed in zones D2 and E2 of the
+XMI backplane (refer to Section 3.5 for placement information).
+044006 6606860 6 O48
+2
+
+Systems Overview
+
+This chapter describes the families of hardware systems that can use
+
+the CIXCD interface. All these systems have the XMI bus as either the
+system bus or as an I/O bus.
+
+They include:
+
+e VAX 6000 family (model 200, model 300, model 400, model 500)
+© VAX 9000 family (model 200, model 400)
+2-2 Sysiems Overview
+
+2.1 VAX 6000 Family
+
+All members of the VAX 6000 family can use the CIXCD-AB interface. In
+this family there are four entries, each of which comes with many models.
+
+Table 2—1 shows the members of this family.
+
+Table 2~1 VAX 6000 Family
+
+Modei Members Model Members
+
+VAX 6000 Model 210 VAX 6000 Model 410
+model 300 model 400
+
+Model 220 Model 420
+
+Mode! 230 *4odel 430
+
+Model 240 Model 440
+
+Medel 450
+
+Model 460
+
+VAX 6000 Model 310 VAX 6000 Model 510
+model 300 model 500
+
+Model 320 Mode! 520
+
+Mode! 330 Model 530
+
+Model 340 Model 540
+
+Model 350 Model 550
+
+Model 360 Model 560
+
+2.1.1 VAX 6000 Cabinets
+
+All VAX 6060 systems use the same standard system cabinet. Figure 2-1
+
+shows the VAX 6000 family cabinet.
+2-4 Systems Overview
+
+2.2 VAX 9000 Family
+
+All members of the VAX 9000 family can use the CIXCD-AA interface.
+In this family there are two entries, one of which comes in many models.
+Table 2-2 shows the members of this family.
+
+Table 2-2 VAX 9000 Family
+
+Model Members
+VAX 9000 model 200 Model 210
+VAX 9000 model 400 Model 410
+Madel 420
+Model 430
+
+Model 440
+
+Systems Overview 2-5
+
+2.2.1 VAX 9000 Cabinets
+
+The VAX 9000 family of systems can have many different cabinet
+configurations, depending on model type. Model 210 has a unique set
+of cabinets, while modei 400 systems all use the same cabinet types, but
+with different configurations. Figures 2-2 and 2-3 show the different
+cabinets.
+
+° ieee} 0 ° ) ° ° ‘comm ° oon] o F
+a a. a | al --# s l. -s rs a oa - ele JT t
+rt . eo . a :
+— °o caap , ne
+CAGE
+(tA ene |
+t —— — m7
+|
+°
+r H 3
+SCU CABINET CPU CABINET 1-O CABINET
+
+@4 Boese tc
+
+Figure 2-2 VAX $000 Model 210 Cabinet
+
+2-6 Systems Overview
+
+—
+RE
+cano fi cano O9OO HOO" cand} icaro
+CAGE TA CAGE OHONOHO ‘COLOL OO (on CAGE FICAceE
+() ©) &) ©) OG) © el
+OFORORO DOP OVO
+a aa . a an
+108 CABINET CPB CABINET SCU CABINET CPA CABINET 104 CABINET
+OR 2698S GO
+
+Figure 2-3 ¥AX 9000 Mode! 400 Cabinets
+
+ET Ji dbdndudndacidedetedaaed
+
+Installation Procedures
+
+This section of the manual contains the information necessary to
+install the CIXCD option.
+
+3
+
+Site Preparation and installation
+
+This chapter describes the site preparations necessary for installation,
+and steps that must be followed to install the CIXCD option.
+
+The sections include:
+
+¢ Operating environment
+
+e System configurations
+
+® Unpacking and inventory
+
+° Installation and configuration
+
+® Backplane jumpers and configuration selection
+
+3.1 Operating Environment
+
+This section describes the system physical specifications that must be
+available to install the CIXCD option.
+
+3.1.1 Physical Elements
+The CIXCD option requires one I/O slot in the XMI backplane.
+
+There must be the equivalent of two available /O connector panel
+openings in the appropriate cabinet? to hold the CI bulkhead cable
+connector panel. For VAX 6000 systems, there must be one 102 mm x
+102 mm (4 in x 4 in) opening or two adjacent 51 mm x 102 mm (2 in x
+4 in) openings. For VAX 9000 systems, there must be one available I/O
+connector panel opening (4.2 in square).
+
+' All XMI slots are I/O slots, except slot 7 in VAX 9000 systems, slots 6-9 in VAX
+6000 mod. 300 systems, and slots 5-A in all other VAX 6000 systems.
+
+2 CPU cabi: ; for VAX 6000 systems, I/O cabinet for VAX 9000 systems.
+1
+3-2 Site Preparation and Installation
+
+3.1.2 System Environment and Grounding Elements
+
+Consult the appropriate system installation manual for information
+regarding system environment and grounding requirements.
+
+3.2 System Configurations
+
+The CIXCD option may be installed in many systems under many
+different circumstances. For VAX 9000 systems, it might be a new
+installation with the CIXCD option already installed, or it might be
+
+an existing standalone system being upgraded to add a CIXCD. For VAX
+6000 systems, you might have an existing unclustered system being added
+to a cluster, or you might have a clustered system being upgraded from a
+CIBCA option to the CIXCD option.
+
+For clustered VAX 6000 and VAX 9000 systems performing initial
+installation, since the module and hardware are already installed, go
+to Section 3.5.
+
+For nonclustered VAX 9000 systems being upgraded to a clustered system,
+begin the installation at Section 3.4.2.
+
+For nonclustered VAX 6000 systems being upgraded to a clustered system,
+go to Section 3.4.2 to start the installation.
+
+For clustered VAX 6000 systems, with the CIBCA option, being upgraded
+to a CIXCD option, start the installation at Section 3.4.1.
+
+3.2.1 VAXcluster Revision Levels
+
+Ensure that the CIXCD hardware and microcode revision levels are
+consistent with the revision level of the cluster, which must be at least.
+at the N1 level. Consult the VAXcluster Revision Matrix Document (K-
+RM-CLUSTER-V-0) for the latest information on N1. For the minimum
+acceptable revision levels, refer to Section C.1.
+
+3.3 Unpacking and inventory
+
+The customer is responsible for the actual movement of the equipment to
+the installation site. Ensure that all equipment for the CIXCD option is
+moved to the designated installation site.
+
+Site Preparation and Installation 3-3
+
+3.3.1 Unpacking the Shipping Boxes
+1. Locate and open the box marked “OPEN ME FIRST”. It contains the
+shipping/accessory list.
+
+2. Notify the customer of any opened boxes or cartons, and document
+this fact on the installation report.
+
+3. Check all boxes for external damage (dents, holes, or crushed corners).
+
+Notify the customer of all damage, and list all damage on the
+installation report.
+
+5. Open all remaining boxes.
+3.3.2 Inventory
+
+Check the shipment against the shipping/accessory list.
+
+2. Inspect the equipment for damage. Note any damage on the
+installation report.
+
+3. If damage is extensive, notify the Customer Service unit manager for
+instructions on how to proceed.
+
+4. Notify the Customer Service unit manager of any missing or incorrect
+items.
+
+5. Request that the customer contact the shipping carrier to locate any
+missing items.
+
+6. Request that the Customer Service unit manager check with the
+Digital Equipment Corporation Traffic and Shipping Department if
+the shipping carrier does not have the missing items.
+
+3.4 Installation and Configuration
+
+There are three separate procedures involved in the installation of the
+CIXCD option. Installations require one, two. or all three of the following
+procedures. Perform them in the order listed.
+
+1. Removal of the CIBCA option. This is required only on currently
+clustered systems that are upgrading to the CIXCD option. Refer to
+Section 3.4.1.
+
+2. Installation of the CIXCD option. This is performed on all
+installations. Refer to Section 3.4.2.
+3—4 Site Preparation and Installation
+
+3. Updating the VAX 6006 console microcode. This is required on any
+
+VAX 6000 systems with microcode that does not recognize the CIXCD.
+
+Refer to Section 3.4.3.
+
+3.4.1 Removal of the CIBCA Option
+
+This section describes the steps involved in removing the CIBCA option
+from VAX 6000 systems.
+
+CAUTION
+
+Use an antistatic wrist ground strap when you work on a VAXBI
+system with its covers removed or when you handle any VAXBI
+module. Do not remove any module from the card cage until you
+have antistatic packaging ready for it.
+
+1.
+2.
+
+Power down the system.
+
+Open the front door of the cabinet and ground yourself with the
+attached wrist strap.
+
+Open the Plexiglas doors to gain access to the modules.
+
+Remove the T1045 module and the adjacent T1046 module from the
+card cage, taking care to place each one in an antistatic package. Note
+the slot numbers.
+
+Open the rear door of the cabinet and ground yourself with the
+attached wrist strap.
+
+Checking for the correct slots, carefully remove the 51 mm (2 in) cabie
+(the outermost one, PN 17-01504-01) from section C of the backplane.
+Then remove the inner cable (PN 17-01504-02). Refer to Figure 3-1.
+
+Remove the internal CI bulkhead cables and the dummy connectors
+from sections D and E of the T1046 module slot. Refer to Figure 3-2.
+Site Preparation and Installation 3-5
+
+2 ZONE C
+
+ZONE OD
+
+YA
+
+ZONE E
+
+MIN > 20 INCH CABLE
+~ 17-01504-01
+
+WAR ROGSH 80 CPG
+
+Figure 3-1 CIBCA Intermodule Cables
+
+3-6 Site Preparation and instailation
+
+OumMy
+CONNECTORS
+
+ZONE C
+
+TA
+
+ZONE D ne |
+~ <I 8] Ci INTERFACE
+
+“uO
+BULKHEAD
+
+T1085
+
+na | TB
+
+ZONE E
+
+RB
+
+<= <@
+
+T1046
+
+eo @
+
+\ J
+
+Figure 3-2 CIBCA Cable Location wa_noese 90-026
+
+Site Preparation and Installation 3-7
+
+8. Remove the node ID plug from section A of the T1045 module slot.
+Refer to Figure 3-3.
+
+NODE ID PLUGS
+
+(o) oo oo000 (0)
+
+2
+mE:
+i—
+
+:Sfo] [o] [ol |[o
+00000000
+
+VAXBI BACKPLANE
+
+le
+p
+
+MR _X0668 90 CPG
+
+Figure 3-3 Node ID Plug Location
+
+9. Remove ail jumpers from sections D and E of the same slot. Refer to
+Figure 3-4.
+
+3-8 Site Preparation and Installation
+
+BOOT TIME 6
+
+EXT HEADER
+f EXT ACK TO
+
+CLUSSIZE 1
+CLUSSIZE 0
+
+Figure 3-4 CIBCA Jumpers
+
+ee
+oo
+eo
+ee
+&@
+Ls
+oe
+6e
+6e@
+ee
+@e
+oo
+90
+
+ee
+ee
+
+|
+
+|
+
+99 @9EC0
+
+er enamme
+
+SGEOGCOOEGGEGCCCOCGO
+
+Ooo oo0oces
+
+=
+
+SECTION D
+
+89
+oo
+80
+6°o
+@@
+68
+86
+806
+86
+eo
+ts
+oo
+®2o
+8a
+@0
+
+———
+
+COOSCSEGOSSOCOO
+
+2006000000008
+
+oo
+eo
+
+SECTION E
+
+Ss
+
+CNODE a2?”
+cnode a2® §
+CNODE A 2°
+CNODE A2‘
+CNODE A2?
+CNODE 42°
+CNODE a2’
+CNODE a 2°
+BOOT TIME 3
+BOOT TIME 2
+BOOT TIME 1
+
+VAXB! BACKPLANE
+ASSEMBLY
+
+NODE A 2”
+NODE A 2®
+NODE A2°
+NODE A2*
+
+NODE A23 46
+
+NODE A 2“
+NODE A2'
+NODE A 2°
+DELTA TIME 2
+DELTA TIME 1
+DELTA TIME 6
+01S ARB
+
+WA KO669 80 CPG
+Site Preparation and Installation 3-9
+
+» 3.4.2 Installation of the CIXCD Option
+
+This section describes the steps required to install and connect the T2080-
+00 module (CIXCD option) to VAX 9000 systems.
+
+CAUTION
+
+You must use an antistatic wrist strap when you work on any
+VAX system with its covers removed or when you handle any XMI
+module. Do not remove any module from its antistatic packaging
+until] you are ready to install it.
+
+1. Power down the system.
+
+2. Open the front door of the cabinet and ground yourself with the
+attached wrist strap.
+
+Open the Plexigtas doors to access the XMI card cage.
+
+Remove the T2080-00 module from the antistatic package and
+carefully insert it into an unoccupied module slot in the XMI card
+cage (I/O slots only).
+
+On VAX 6000 systems, you cannot configure the CIXCD in the
+
+center six slots (5-A) of the XMI card cage (the restriction for model
+> 500 systems is slots 6-9). This area of the card cage is covered
+
+by the arbitration daughter card, so the header card and CIXCD
+
+configuration jumpers cannot be installed.
+
+On the VAX 9000 systems, this restriction applies only to slot 7. All
+others are I/O slots.
+
+Figure 3-5 shows the T2C80-00 module installed in the XMI card
+cage. Notice the proper module orientation in relation to side 1 of the
+module. Side 1 of the T2080-00 module has the greater number of
+components on it, and should be facing to the right, when viewing the
+module from the front of the cabinet.
+
+3-10 Site Preparation and insiallation
+
+SLOT 11 (GIXCD)
+
+SLOT 8 (XJA)
+
+Figure 3-5 CIXCD Module Installed In Card Cage
+
+5.
+
+6.
+
+Close the Plexiglas doors and remove the wrist strap. Open the rear
+door of the cabinet and ground yourself with the attached wrist strap.
+
+Instal! the configuration jumpers into the I/O header in zones D2 and
+E2 of the slot containing the T2080-00 module (refer to Figure 3-7).
+
+Route the internal CIXCD bulkhead cables and install the /O
+bulkhead panel.
+
+Using a torque wrench (PN 29-27973-01), connect each of the CIXCD
+bulkhead cables to its corresponding coaxial connector on the header
+card (refer to Figure 1-2). The torque specification for this connector
+is 7-10 inch-pounds. The cables and their corresponding connectors
+are:
+
+TA- J6
+TB = J5
+RA = J4
+
+RB = J3
+
+Site Praparaticn and Installation 3-11
+
+9. Carefully insert the header card into the I/O headers in zones D1 and
+E1 of the slot containing the T2980-00 module. Side 1 of the card
+(with the cables attached) should be facing to the right as you view
+the backplane from the rear of the cabinet. The header cover is keyed,
+so the header card cannot be plugged in incorrectly. This also secures
+the header card to the backplane.
+
+NOTES
+
+1. Unlike the CIBCA adapter for the VAXBI bus, the CIXCD
+does not use “dummy” connectors.
+
+T+: he aur cover is keyed in such a way that the header
+card ue. i: valy St in DI/EL.
+
+3. The recommended quiet slot time for all nodes in clusters
+is 10. A quict slot time of 10 is required for ail clusters that
+contain a CIXCD. Refer to Section C.2.
+
+3.4.3 Updating the VAX 6000 Console Microcode
+
+Some VAX 6000 systems must have updated console microcode to
+boot th~ough the CIXCD. This section describes the steps required to
+determine if the update is needed and to perform the update.
+
+3.4.3.1 Determining the Need for Updated Microcode
+
+At the >>> prompt, issue the SHOW CONFIGURATION command. If the
+system does not recognize the CIXCD, then it needs updated microcode.
+Refer to Examples 3-1 and 3-2.
+
+NOTE
+The XMI device type code for the CIXCD ie 0C05.
+3-12 Site Preparation and Installation
+
+>>> SHOW CONFIG
+
+Type Rev
+1+ KA64A (8001! 89002
+2+ MS62A (4001) 0002
+4+ ??????? (0COS) 0621
+D+ DWMBA/A (2001) 0002
+E+ DWMBA/A (2001) 0002
+
+XBI D
+
+1+ DWMBA/B (2107) 0007
+5+ DMB22 (0109) 210B
+6+ DEBNA (410F) 0248
+
+XBI E
+
+1+ DWMBA/B (2107) 0007
+2+ KDB50 (Q10E) OFIC
+6+ TBKSO (410E) 0248
+
+>>>
+
+Example 3-1 SHOW CONFIGURATION With Oid Microcode
+
+>>> SHOW CONFIG
+
+Type Rev
+1+ KA64A (8001) 8002
+2+ MS62A (4001) 0062
+4+ CIXCD (OCOS) 0621
+D+ DWMBA/A (2901) 0002
+E+ DWMBA/A (2001) 0002
+
+XBI D
+
+1+ DWMBA/B (2107) 0007
+5+ DMB32 (0109) 2106
+6+ DEBNA (410F) 0248
+
+XBI E
+
+1+ DWMBA/B (2107) 0007
+2+ KDBS5O (O10E) OF1C
+6+ TBK5SO (410E) 0248
+
+Example 3-2 SHOW CONFIGI'RATION With New Microcode
+
+Site Preparation and Installation 3-13
+
+1. Locate and insert the update tape cartridge into the TK tape drive
+following these steps:
+
+a. Check that the tape drive LOAD/UNLOAD button is out and the
+power is on.
+
+b. Open the drive door by pushing the cartridge-release handle to
+the left.
+
+c. Hold the tape cartridge with the write-protect switch up, the
+arrow on the side of the cartridge pointing toward the tape drive.
+
+d. Insert the cartridge into the TK drive.
+
+e. Close the door by firmly moving the cartridge-release handle to
+the right.
+
+f. Depress the LOAD/UNLOAD button.
+2. Turn the lower keyswitch to the Update position. Refer to Figure 3-6.
+
+Update
+
+Halt
+
+Auto Start
+
+MA NOE! 90 CPG
+
+Figure 3-6 The Update Position
+
+314 Site Preparation and Installation
+
+3. At the >>> prompt, type the PATCH EEPROM command, and reply
+“Y” to the PROCEED? query.
+
+>>>
+>>> PATCH EE
+?6D EEPROM Revision = 2.0/4.4
+
+?6F Tape image Revision = 2.0/4.E
+
+Proceed with EEPROM update? (Y or N) >>> Y
+?69 EEPROM changed successfully.
+
+>>>
+>>>
+
+4. If the VAX 6000 system is a multiprocessor system, the new console
+microcode must be propagated to all other processors. At the >>>
+prompt, type in the UPDATE ALL commend.
+
+5. Check that the new microcode has been orrectly loaded into the
+system. At the >>> prompt, type the INITIALIZE command. Check
+the microcode revision level listed in the last line of the printout.
+
+6. The VAX 6000 is now ready to boot through the CIXCD.
+
+Site Preparation and Installation 3-15
+
+>>>
+>>> PATCH FF
+26D EEPROM aevisior ~ 2.2°74,4
+
+?6F Tape image Revision = 2.C/4,E
+
+Proceed witr EEPROM update? (Y ar N} >>> Y
+?69 EEPROM changed successfuily.
+
+>>>
+>>> I
+F E 3 ¢ B A 9 8 7 6 5 4 3.2 1 0 NODE 6
+A . iA . . . . . . P Pp A M P TYP
+Cs) * * . . . . . . + + * + + STF
+. . . . . . . . . E E . . B BPD
+. . . . . . * . . + + . . + ETF
+° . . . . . . . . E CE . . B BPD
+. . e . . . * . . * ° . « . + . XBI E +
+. . . . . . . e * . ° » Ai e ILV
+. . . . . . . ° ° . . « 32 * 32 Mb
+
+ROM = 3.1 EEPROM = 2.0/4,£ SN = AG@4.92189
+
+22D For Secondary Processor 4
+253 EEPROM revision mismatch. Secondary processor has revision 2.0/4.4
+
+22D For Secondary Processor 5
+253 EEPROM revision mismatch, Secondary processor has revision 2.0/4.4
+>>>
+a>>
+>>> U ALL
+>>>
+>>> fT
+F E D Cc 8 A 9 4 7 6 5 4 3 2 1 0 NODE 6
+A . A . * . e . . P P A M P TYP
+Q . + . . . ° . ° + + + + + STF
+. . . . . . . . . E E . . B BPD
+° . . . . . . * + + . . + ETF
+* . . . ° * ’ . . E £ . . B BPD
+. . . ° . . . . . + . . . + + - XBIE +
+. . . . . * ° . . . . - Al . TLV
+. . . . . . . . e . ° - 32 . 32 Mb
+ROM = 3.1 EEPROM = 2,0/4,E SN = AG84102189
+>>>
+>>>
+
+Example 3-3 Updating VAX 6000 Console Microcode
+3-16 Site Preparation and installation
+
+3.5 Backplane Jumpers and Configuration
+Selection
+
+To correctly configure the CIXCD, place the jumpers in the correct place
+in the backplane. The XMI bus backplane-pin numbering is the same as
+the VAXBI bus backpiane-pin numbering. There are 29 possible pins that
+may need jumpers on the backplane, in sections D and E of the backplane.
+The corresponding jumpers are denoted W1 through W30, with W9 being
+reserved. Refer to Figure 3-7 to determine which jumper corresponds to
+
+which backplane pin. Note that the jumpers are only placed in zones D2
+and E2.
+
+The functions that can be modified by jumper placement are the following:
+e CI node address
+
+¢ Beot time
+
+e Disable arbitration
+
+e Extend header
+
+e Alter delta time (quiet slot time)
+
+e Cluster size
+
+e Extend ACK timeout
+
+Site Preparation and Installation 3-17
+
+ZONE O ZONE E
+’ 2 ' 2
+46 (16 31 = Ot wt ‘ 4 16 it 2 oO! wie
+47017 32 = 02 we ay 17 32 = 02 W'7
+45 18 33 © 03 W3 48 18 33 = 63 wie
+COMPLEMENT TAUE
+ao 619 3 = 04 wa Ci NODE 4919 = 04 wi C!| NODE
+> ADDRESS & ADDRESS
+$0 20 35 @ 08 ws % 20 35 = 05 wo
+S12) 3% = 06 WS at i % = 06 wet
+$e. 22 377 = 07 w? $2 22 37 = 07 wee
+[ $3 23 enon jue J [ 53 23 a= C8 Wes
+$a 28 30 = 09 wa RESERVED $4 24 x» 08 Wea ‘
+55 28 40 = '0 wo OISABLE ARB % 28 4 = 10 Wes
+» BOOT TIME
+$6 6 aoe wit EXTEND HEADER 5S 26 Cl We6
+87. 97 42 @ 12 wr2 EXTEND AC- 7O 57 27 42 = 12 We7 J
+$8 28 43 = 13 wis 58 28 a3 13 wee
+ALTER
+$9 28 “w= 4 wie CLUSTER SIZE §@ 29 44 = 14 weo peurae
+1
+0 w a @ 15 Wis 6 Ww 4 — 5 W30
+@ CLUSTERS THAT HAVE A CIXCD INSTALLED MUST WAVE THE QUIET SLOT TIMES FOR
+ALL NODES SET TO 10
+MAW? Os
+
+Figure 3-7 CIXCD Jumper Pinning
+
+3.5.1 Ci Node Address
+
+The CI node address is obtained from the CIXCD port adapter module’s
+backplane slot, with both the CI node address and its complement
+configured exactly the same. To configure the jumpers for the node’s
+address, refer to Table 3~1 for the true-address and che complement-
+address configurations.
+3-18 Site Preparation and Installation
+
+Table 3-1 Ci Node Address Table — True/Complement
+True Address
+
+Ci
+Node Wié Wi? Wis W198 Wao Wal W22 W223
+Addr(10) El/3i Egs2 Eav33 Ews4 EN36 EG/36 E7/37 E838
+
+1) Out Out Out Out Out Out Out Out
+1 Out Out Gut Out Out Out Out In
+2 Out Out Out Out Out Out In Out
+223 In In Out In In In In In
+Complement Address
+
+6 |
+Node Wi W2 Ws W4 DS DG D7 DS
+Addr(10) DV3i Da/az Dae Dwse DWE Des D387 Dass
+
+0 Out Out Out Out Out Out Out Out
+1 Out Out Out Out Out Out Out In
+2 Out Out Out Out Out Out In Out
+223 In In Out In In In In In
+NOTES
+
+CI node addresses 224 through 255 are reserved for Digital
+Equipment Corporation.
+
+The address in the complement address field must be exactly the
+same ag the address in the true address field.
+Site Preparation and installation 3-19
+
+3.5.2 Boot Time
+
+The boot time is the length of time the port will wait after power-
+up to exit the uninit state. Refer to Table 3-2 for the correct jumper
+configuration. All jumpers out is the default configuration.
+
+NOTE
+
+The boot time is the maximum length of time the port will wait
+after power-up to exit the uninit state. In normal operation, the
+port will exit this state in conjunction with the virtual machine
+bootstrap (VMB) long before exhaustion of this timer. To ensure
+proper operation, al] jumpers must be left in the default (out)
+configuration.
+
+fable 3-2 Boot Time Backplane Jumpers
+
+W24 Was W2e W237
+Time E9 39 E10/40 EMi/al E12/42
+300 Out Out Out Out (Default)
+400 Out Out Out In
+300 Out Out In Out
+200 Out Out In In
+100 Out In Out Out
+000 Out In Out In
+‘900 Out In In Out
+1800 Out In In In
+1700 In Out Out Out
+1600 In Out Out In
+1506 In Out In Out
+3400 In Out In In
+0300 In in Out Out
+0200 In In Out In
+0100 In In In Out
+
+0000 In In In In
+
+3-20 Site Preparation and installation
+
+3.5.3 Disable Arbitration
+
+The disable arbitration bit, when set, defeats the normal arbitration
+sequence and allows the CI controller logic to transmit after waiting only
+one basic quiet slot (delta) time. The jumper that controls this bit is W10
+(D10/40).
+
+Jumper out = Allow normal CI arbitration (default)
+Jumper in = Disable normal CI arbitration
+
+3.5.4 Extend Header
+
+Jumper W11 (D11/41) controls the extend header bit that, when set,
+allows the CI controller logic to extend the number of bit sync characters
+in the header.
+
+Jumper out = Normal header (default)
+jumper in = Extended header
+
+3.5.5 Alter Delta Time
+
+These bits force the CE controller logic to increase the basic quiet slot
+delta time. Refer to Teble 3-3 for the configurations.
+
+Teple 3-3 Quiet Slot Time Backplane Jumpers
+
+Quiet W28 W29 Ws0
+
+Slot Count Ei2/43 E14/44 E18/45
+
+7 Out Out Out
+
+10 Out Out In (Required setting for
+CIXCD)
+
+Reserved Out In Out
+
+Reserved Out In In
+
+Reserved In Out Out
+
+Reserved In Out In
+
+Reserved In In Out
+
+Programmable In In In
+
+NOTE
+
+For clusters that have a CIXCD installed, all nodes in that cluster
+must have their quiet slot time set for 10. Refer to Section C.2.
+Site Preparation and Installation 3-21
+
+3.5.6 Cluster Size
+
+The cluster size bits cause the arbitration logic to arbitrate for more than
+16 nodes (which is the default). If any node in the cluster has a node
+number greater than 15, the appropriate cluster size must be indicated
+with these jumpers. Refer to Table 3—4 for the configurations.
+
+Table 3-4 Cluster Size Backpiane Jumpers
+wis Wi4 Wis
+
+Node Count D13/43ODa/44 0S DL V4
+
+16 Out Out Out (Default)
+32 Out Out In
+
+64 Out In Out
+
+128 Out In In
+
+224 In Out Out
+
+Reserved In Out In
+
+Reserved In In Out
+
+Reserved In In In
+
+3-22 Site Preparation and Installation
+
+3.5.7 Extend ACK Timeout
+
+The extend ACK timeout bit forces the CI controller logic to increase the
+
+timeout period for an ACK return. The jumper that represents this bit is
+W12 (D12/42).
+
+Jumper out = Short timeout (default)
+
+Jumper in = Long timeout
+
+NOTE
+
+A system with no jumpers would be configured in the following
+way:
+
+° CI node address = 0
+
+° Boot time = 1600s
+
+° Normal CI arbitration
+
+e Normal header
+
+e Quiet slot delta time = 7
+e Cluster size = 16
+
+e Short ACK timeout
+
+4
+
+Verification and Acceptance Testing
+
+This chapter describes the procedures to verify that the system is in good
+working condition. The sections include:
+
+e Diagnostic verification
+
+e System maintenance tools
+
+4-1
+4-2 Verification and Acceptance Testing
+
+4.1 Diagnostic Verification
+
+After completing the CIXCD installation, verify that the system works
+
+as it is supposed to. This section lists the steps required to test out the
+system.
+
+4.1.1 Diagnostic Programs
+
+There is a specific set of diagnostic programs used to determine if the
+CIXCD adapter is working properly. Figure 4-1 describes the testing
+procedure for the CIXCD, while Table 4—1 lists the diagnostic programs
+that must be run as part of this procedure.
+
+( START )
+
+| POWEA-UP SELFTEST |
+
+i
+
+REPAIR-LEVEL DIAGNOSTIC
+TESTING WiTH ATTENUATORS
+ATTACHED TO C! BULKHEAD
+CONNECTORS
+
+{
+
+FUNCTIONAL DIAGNOSTIC
+TESTING OF CIXCO LOCALLY
+
+!
+
+FUNCTIONAL DIAGNOSTIC
+TESTING OF CIKCO
+CONNECTED TO STAR COUPLER
+COMMUNICATING WITH OTHER
+CI NODES
+
+MR OK-2°2 89
+
+Figure 4-1 CIXCD Acceptance Testing Flow Diagram
+Verification and Acceptance Testing 4-3
+
+Table 4-1 CIXCD Diagnostic Programs
+
+Program Program Program
+
+Designation Level Title
+
+XCDST 5 CIXCD self-test
+
+EVGEA 3 CIXCD repair-level diagnostic
+EVGEB 3 CIXCD microcode update utility
+EVGAA 3 CI functional diagnostic 1
+EVGAS 3 CI functional diagnostic 2
+EVGAC 3 Cluster functional diagnostic
+EVXCI 2R CI exerciser diagnostic
+
+4.1.2 Power-Up Self-Test
+
+After a system power-up or reset, the CIXCD runs its self-test (KCDST),
+which provides logic level testing for the module. It is designed to provide
+coverage of > 95% of all possible “stuck at” faults.
+
+After successfully completing XCDST, the CIXCD turns on its yellow
+self-test LED. The pass/fail information is also available to the console
+
+terminal. To get the steps necessary to retrieve this information, refer to
+the VAX 9000 Model 200 Hardware User Guide.
+
+On VAX 6000 systems, there is console printout at power-up that shows
+the status of the system elements, including the CIXCD. Example 4-1
+shows a console printout in which the CIXCD is at node C.
+4-4 Verification and Acceptance Testing
+
+F E 5 c B A 3 a 7 6 5 4 3 2 1 8 NODE 6
+A A A M M M P P P P TYP
+fe) ° ° * + + STF
+. . E E D 8 BPD
+. . + . + + ETF
+E Cc B BPD
+
+. * * - + XBI 3 +
+
++ + . + * * XBI'E +
+A@ AS Az Al. . . . . iLV
+
+32 32 32 #32 =. . . . . 128M
+
+Example 4~1 VAX 6000 Console Printout
+
+In this system, the CIXCD is node C and it passed its self-test. This is
+shown by the plus sign (+) in the third row (labeled on the right side with
+“STF”). We can tell that nodes D and E are not CIXCDs because they have
+an “o” in the self-test row, which indicates that they did not run a self-
+test, and the DWMBA/A is the only option that does not run self-test. The
+notation for failing self-test is the minus sign (-). For more information
+about this printout, refer to the VAX 6000-400 System Technical User's
+Guide (EK-640EB-TM).
+
+4.1.3 Preliminary Diagnostic Setup
+
+Prior to running the macrodiagnostics, you must set up the system
+
+both hardware- and software-wise. The hardware setup requires the
+installation of CI bus loopback connectors; the software setup requires the
+running of the VAX Diagnostic Supervisor (""DS) program.
+
+4.1.3.1 Loopback Connectors
+
+Before running the diagnostics, make the following CI bus loopback
+connections on the CI bulkhead connector panel located at the back of the
+panel (refer to Figure 4-2).
+
+1. Using one of the attenuator pads (PN 12-19907-01) and two of the
+modularity cables (PN 70-18530-00), connect the transmit A to receive
+
+2. Perform the same connection for path B using another attenuator pad
+and two more modularity cables, connecting transmit B to receive B.
+Verification and Acceptance Testing 4-5
+
+MODULARITY CABLE
+PN 70-18$30.00
+
+ATTENUATOR PAD
+Pow 12-19907-01
+
+MODULARITY CABLE
+L. BN 70-18530-00
+
+A 20662 GO CPG
+
+Figure 4-2 Diagnostic Loopback Cable Connections
+
+4.1.3.2 Loading the VAX Diagnostic Supervisor (VDS) Program
+
+The level 3 diagnostics are stand-alone programs that require the support
+of VDS in order to run. Follow the steps listed below:
+
+1. Load VDS into physical memory from the console load device. This
+procedure can vary, depending on the type of system in which the
+CIXCD is being installed. (Refer to the applicable system installation
+manual for the VDS load and run procedures.)
+
+2. Identify che CIXCD adapter to VDS, specifying its node configuration
+parameters. The ATTACH/SELECT sequence of VDS varies according
+to the system.
+
+NOTE
+
+Before installing the CIXCD hardware, yor: should be familiar
+with the ATTACH and SELECT sequences wf VDS for the
+processor that is used.
+
+If VDS is loaded through a CIXCD, VDS assigns the designation
+PAAO to that CIXCD. Otner CIXCDs to be tested should be
+assigned other designations (for example, PABO or PACO).
+
+Be careful to avoid the command SELECT ALL under these
+circumstances, as it will cause PAAOD to be tested. (Not
+booting through the CIXCD allows you to use both the PAAO
+designation and the SELECT ALL command.)
+
+VAX 6000 example:
+
+Ds> ATTACH CIXCD HUB PABO C 5
+
+4-6 Veritication and Acceptance Testing
+
+VAX 9000 example:
+
+DS> ATTACH XJA HUB XJAO 0 8
+DS> ATTACH TIXCD XJAO PABO 3 7
+
+3. Select the CIXCD :dapter as the test unit, as follows:
+
+DS> SELECT PABO, XJAO
+4. Show the unit selected, as follows:
+
+DS> SHOW SELECT
+Verification and Acceptance Testing 4-7
+
+4.1.4 Repair-Level Testing
+
+The repair-level diagnostic for the CIXCD is EVGEA. You must
+successfully complete five passes of this program to satisfy acceptance
+testing requirements.
+
+1. Ensure that the diagnostics are accessible through the default
+load path during diagnostic acceptance testing. This might require
+changing diagnostic media in the current load-path device.
+
+2. Load EVGEA, as follows:
+DS> LOAD EVGEA
+3. Set the desired VDS control flags:
+
+e Enable printing of the number and title of each test before it runs.
+© Enable halting on a detected error.
+
+DS> SET FLAGS TRACE, HALT
+4. Start the diagnostic program.
+
+> DS> START/PASS:5
+
+Example 4-2 provides trace printouts for EVGEA.
+4-8 Verification and Acceptance Testing
+
+DS> st/pass:1
+
+. Program: EVGEA CIXCD Functional Level 3 Diag , revision 2 0, 25 tests,
+at 13:53:14.27.
+
+Testing: _PABO
+
+Test - 1 Scan Data
+
+Subtest
+Subtest
+Subtest
+Subtest
+
+-1
+~2
+- 3
+- 4
+
+Test - 2 PMCS
+
+Subtest
+Subtest
+Subtest
+Subtest
+
+Test - 3 PMCS RAM Memory
+
+-1
+- 2
+- 3
+- 4
+
+Scan
+Port
+Port
+Pécs
+
+Path Verification
+Data Register Loopback
+Scan Control Register
+Scan Shift Register
+RAM Data Path
+
+EEPROM region Checksum
+
+Backup region Functional Microcode Checksum
+Primary region Functional Microcode Checksum
+Backup region Self-test Microcode Checksum
+Primary region Self-test Microcode Checksum
+
+Test - 5 CIXCD Node RESET
+Subtest - 1 Run Self-test via XBER NRST - Check XBER status
+Subtest - 2 XMOV loads RAM from EEPROM - Check XMOV and RAM data
+
+Test - 6 Scan Visibility Bus CS Address Field
+
+Loading Microcode file EVGEA.BIN
+Test - 7 XMI Device (XDEV) and Port Serial Number Register (PSNR)
+
+Test - 8 ROM Based Diagnostic Interface
+- Power Up Self-test
+
+Subtest
+Subtest
+Subtest
+Subtest
+Subtest
+Subtest
+Subtest
+Subtest
+Subtest
+Subtest
+Subtest
+
+. End of
+
+DS>
+
+1
+2
+3
+4
+- 5
+6
+7
+8
+
+- 9
+
+run,
+time is 30-MAR-1990 13:54:13.34
+
+RBD
+RBD
+RBD
+RBD
+RBD
+RED
+RBD
+RBD
+RBD
+
+0
+2
+2
+2
+2
+3
+3
+4
+1
+
+Test
+Test
+Test
+Test
+Test
+Test
+
+1 + Port
+- Port
+- Port
+- Port
+- Port
+- Port
+
+Ne & Ww Mh
+
+Local Store Data Integrity
+
+Local Store Address Independence
+
+Lecal Store Literal Addressing
+
+Local Store TCB Base Relative Addressing
+Packet Buffer Data Integrity
+
+Packet Buffer Address Independence
+
+- XMI Commander
+
+- Verify CI jumpers
+
+- 10 RBD 1 - External Loopback on Path A
+- 11 RBD 1 - External Loopback on Path B
+
+0 errors detected, pass count is 1,
+
+Example 4-2 Trace Printout for EVGEA (One Pass)
+Verification and Acceptance Testing 4-9
+
+4.1.5 Ci Functional Level Testing
+
+With the CI bus cables and attenuator pads providing signal loopback,
+load and run the CI functional diagnostics EVGAA and EVGAB. You
+must successfully complete a minimum of five passes of each diagnostic
+program to satisfy acceptance testing requirements. Examples 4-3 and
+4—4 show trace printouts for EVGAA and EVGAB respectively.
+
+1. Ensure that the diagnostics are accessible through the default
+load path during diagnostic acceptance testing. This might require
+changing diagnostic media in the current load-path device.
+
+2. Load the EVGAA diagnostic program.
+
+DS> LOAD EVGAA
+3. Set the desired VDS control flags:
+a. Enable printing of the number and title of each test before it runs.
+b. Enable halting on a detected error.
+
+DS> SET FLAGS TRACE, HALT
+4. Start the EVGAA diagnostic program.
+
+DS> START/PASS:5
+5. After five successful passes of EVGAA, load and run EVGAB.
+
+DS> LOAD EVGAB
+DS> START/PASS:5
+
+6. Disconnect the attenuators from the ends of the CI bus cables in
+preparation for routing and connecting the cables to the star coupler.
+
+7. Route and connect the cables to the star coupler.
+
+NOTE
+For information on connecting the coaxial CI bus cables, refer
+to the SC008 Star Coupler User’e Guide.
+
+8. Repeat steps 2, 4, and 5 of this procedure.
+410 Verification and Acceptance Testing
+
+DS> st/pass;:.:
+
+«- Programs EVSAA - Ci Furctionai Part 1, Levei 3, revision 6.C, 17 tests
+
+at ..256272.89.
+Testing PABO
+Evert Flag 1 SET = wead C1 Microcode
+Event F.ag 2 SET = Print Queue Entries
+Event Flag 3 SET = REQID Loop Function in Test 1
+Testing Device PABC
+EEPROM Revision = 0020 Funcr:onas Revision = SOFC
+Test 1: Cluster Configuration
+Cisster Configuration for Path A
+
+erereasteteereeaeaneseeeeeeeeaasaesansd
+
+You CANNOT Differentiate between a C1 ’80, C1750, or a CIBCI remotely.
+{PS = Patr Se.ect, TP + Trarsm.t Path, RP = Receive Path)
+
+Noge vevice tard Soft Extended Port Path PTR
+Number Type Rev. Kev. Functionality Status § PP
+52 CcixcD cocci Coli OF FF 8120 (X) OK AAA
+oD HSC50 §0C1 €cO00005 (x) OK AAA
+
+C.uster Corfiguraticn for Path B
+ebeeeetetastatatenenanenseatstaseae
+You CANNOT Differertiate petween a CI785, C1750, or a CIC! remotely.
+{PS = Pate Seiect, TIP = Transmit Path, RP = Receive Path)
+
+Node Cevite kard Soft Fxtended Fort Path PTR
+Numper Type Rev. Rev. Functiona.ity Status SPP
+or TIMES coc. 869052 OFFF@1SS (X} OK BBB
+oD +S050 cock CSCCIGOT {KX OK BBS
+
+Noges NOT Listes Gt mot ex.st on C.cster
+
+Test 2: SFICKT wit Var.o.s Masks and M Val.es
+Tes" 3: SETCKT for racy Val.da Port
+
+Test 4: StTcCRT for ieva.is Pert
+
+Test 53) REQID Basic
+
+Test 63 REQ:ID With 6 Paccets or CGFE
+
+Test 7: Oatagram Oiscara
+
+Test 68: Resporse Queue Ava‘t.ac.e interrupt
+Test 9: Send Cat agrar
+
+Test 1.23 SNDMSS With No Virtca. Circul:t Open
+Test li: Send Message Crossing Page Bcurdary
+Test i2: Message Lergin Test
+
+Test i3: Packet Size Vio.ation
+
+Test 14: Send lcopback (SND!.8)
+
+Test i3¢ SNULB Ful. &.ffer on Patr A
+
+Test 16: SNDOLS3 Furi Butfer on Patr 8
+
+Test i7: SNDLB Autorma.ic Fatn Seiect:on
+
+»» Erg of ron, C errors detected, pass count is i,
+time .S CZ-APR-°99C 2.:558:36.4C
+28>
+
+Example 4-3 Trace Printout for EVGAA (One Pass)
+Verification and Acceptance Testing 4-11
+
+28> st /Passs.
+ee Programs FVSAB © Cl Faurctiona. Part i1, Leve. 3, revision 6.0, 12 tests
+as .eetoec4. 3
+
+Testing _PABO
+
+Evert Flag 1 SET = Load C! Microcode
+
+Evert: biag 2 SET «= Print yueuk Entries
+
+Event Fiag 3 SeT = Not ised By “ris Diagnostic
+Testing Cevice PABO
+
+EEPROM Revision <« 3026 Fumetionas Revision = COFS
+
+lest i: Send Data with Offset Combinations
+Test 2: Request Data with Offset Combinations
+Test 3: (Inva.iaate Trarsiation Cache
+
+Test 43 SNDMDAT in Erabied/Maintenance State
+
+Pert functlonaiity aoes not s-pport this test
+
+Test 5: SNDMDAT in Enabied State
+Port functionality does not s.pport ‘nis test
+
+Test 63 REQMDAT in Enan.eda/Maintenance State
+Port functionaiity does not support this test
+
+Test “: REQMDAT in Enabled State
+Port functionality does not support this test
+Test @: SEND RESET in Enabiea State
+Test 9: Queue Frotoco:
+Test 1.0: Buffer Read Access
+Test iit Suffer Write Access
+Test if: Write te Siopa, Suffer
+
+«. Era of run, O errers detected, pass count is i.
+cime is C2-APRe. 990 122C5347.394
+oS»
+
+Example 4-4 Trace Printout for EVGAB (One Pass)
+
+4.18 System Functional Level Testing
+
+With the CIXCD still connected to the star coupler, load and run the
+
+system functional diagnostic EVGAC. You must successfully complete a
+
+minimum of five passes of this diagnostic program te satisfy acceptance
+
+teating requirements.
+
+1. Ensure that the diagnostics are accessible through the default
+load path during diagnostic acceptance testing. This might require
+changing diagnostic media in the current load-path device.
+
+2. Load the EVGAC diagnostic program.
+DS> LOAD EVGAC
+
+4-12 Verification and Acceptance Testing
+
+3. Set the desired VDS control flags:
+a. Enable printing of the number and title of each test before it runs.
+b. Enable halting on a detected error.
+
+DS> SET FLAGS TRACE, HALT
+4. Start the EVGAC diagnostic program.
+
+DS> START/PASS:5
+Example 4-5 shows trace printouts for EVGAC.
+
+OS> st/pass:1
+
+es Program: EVGAC - CI Functional Exerciser, revision 1.1, 8 tests
+at 11:51:09,869.
+
+Testing _PABO
+
+Test 1: Local Configuration
+
+Test 2: Local Adapter Test
+
+Test 3: Datagram Test
+
+Test 4: Virtual Circuits Teat
+
+Test S: Message Test
+
+Test 6: Multiple Message Test
+
+Test 7: Write/Read Buffer Test
+
+Test 8: Activity Test
+
+~. End of run, 0 errors detected, pass count is 1,
+time is O2-APR-1990 11:55:53,804
+
+DS>
+
+Example 4-5 Trace Printout for EVGAC (One Pass)
+
+Verification and Acceptance Testing 4~13
+
+4.2 System Maintenance Tools
+
+In addition to the specified stand-alone diagnostics, there are some
+additional tools available to verify the CIXCD adapter. Table 4-2 provides
+a summary of the VAXcluster system maintenance tools.
+
+Table 4-2 VAXcluster System Maintenance Tools
+Tool Function
+
+EVXCI A level 2R multipurpose exerciser that provides local
+Cl interface functional! testing, as well as a means to
+determine the ability of VAXcluster nodes to reliably
+communicate using the CI bus.
+
+ERF The Errorlog Report Formatter. The user may create
+reports with the system errors catalogued in various
+1
+ways.
+VAXsim A VAX System Integrity Monitor utility program
+
+that monitors and filters errors as they are logged
+
+by the VMS operating system. The VAXsim prograri
+provides the user with a warning mechanism that
+quickly identifies an option that has either failed or has
+degraded operationally.”
+
+SHOW CLUSTER Allows the display of a large variety of utility
+information relevant to the configuration and operation
+of the VAXcluster system of which the host system is a
+member.
+
+SET HOST/HSC Allows a terminal on a host VMS system to effectively
+become an HSC50/70 terminal. The user can then
+issue any standard HSC50/70 commands and look at
+or control the HSC50/70 just as if it were a terminal
+connected directly to one of the HSC50/70 terminal
+ports.
+
+'For more information, consult the VAX/VMS Error Log Utility Reference Manual, (AA-
+7402C-TE).
+
+2For more information, consult the VAX System Integrity Monitor User Guide, (AD-KN80A-
+TD.
+
+3For more information, consult the VAX/VMS Show Cluster Utility Manual, (AA-LA46A-
+TE).
+
+‘For more information, consult the VAX/VMS DCL Dictionary, (AA-LA12A-TE) under SET
+HOST/HSC.
+
+Service
+
+This section of the manual contains service information regarding
+the CIXCD. It includes information about the self-tests, as well as
+information about the diagnostics, both ROM-based (RBDs) and
+macros. It also details the acceptance tests and procedures required
+as part of installation.
+
+0:9 6.40.0. 999 949 8 0108 66 448
+
+)
+
+Diagnostics
+
+This chapter describes the diagnostic programs that are used to test the
+CIXCD. The main sections of this chapter are:
+
+e CIXCD self-test/ROM-based diagnostics
+@ Macrodiagnostics
+
+5-1
+5-2 Diagnostics
+
+5.1 CIXCD Self-Test/ROM-Based Diagnostics
+
+The CIXCD self-test (XCDST) and the ROM-based diagnostic (RBDs) are
+microdiagnostics for the CIXCD.
+
+5.1.1 XCDST
+
+The CIXCD self-test is run automatically on a system power-up or XMI
+reset. It can also be run as RBDO, from the RBD user interface (refer to
+Section 5.1.2.1). The test, located in the CIXCD EEPROM, is designed to
+provide logic-level testing for the module, making sure that the CIXCD is
+fully operational. The testing is done under the contro] of the CIXCD port
+processor, using a bottom-up approach, meaning that each test executes
+only after all preceding tests have successfully completed.
+
+When XCDST runs automatically and fails, the indication is that the
+self-test passed (STP) LED on the module does not turn on, and the self-
+test failed (STF) bit 10 in the XMI bus error register (XBER) is set. In
+addition, an error code is written into the port diagnostic control/status
+register (PDCSR). The error code is the number of the failing test.
+
+NOTE
+
+The diagnostic tests are numbered in decimal (1-22), while the
+error codes are in hexadecimal (1-16). Be aware that, for example,
+error code 11 indicates a failure of test 17.
+
+There are additional tests, performed by the functional microcode, whose
+failure prevents the STP LED from turning on. In the course of loading
+itself into the control store RAMs, the functional microcode must test
+the Cl jumpers on the backplane to make sure they contain the correct
+information. If an error is found, one of the codes listed in Table 5-1 is
+put into the PDFLT field of the PDCSR. Note that bit <07> is always set
+by these codes.
+
+If no errors are found by either the diagnostics or the functional
+microcode, the code AO(hex) is put into the PDFLT field.
+
+Diagnostics 5-3
+
+Table 5-1 Functional Microcode Test Failure Error Codes
+
+Error Code Description
+
+81 Illegal cluster size value in jumpers.
+
+82 Node number does not validate. The node number given in the
+backplane jumpers is greater than the cluster size given in the
+jumpers.
+
+83 Quiet slot time is illegal. The slot time field in the backplane
+jumpers is an illegal value.
+
+84 Node and complement node addresses different. The node
+
+number and complement node number address fields in the
+jumpers do not match.
+
+5.1.1.1 XCDST Tests
+The tests that are performed by the XCDST are as follows:
+
+Test 1: Port Processor ALU Status and Branch Test
+
+Subtest i: ALU Z bit set, ALU NZ bit cleared
+Subtest 2: ALU NZ bit set, ALU Z bit cleared
+Subtest 3: ALU N bit
+
+Subtest 4: ALU C bit
+
+Subtest 5: LOOP COUNT ZERO condition
+Subtest 6: PDP RREG
+
+Subtest 7: PDP YREG <07:00>
+
+Subtest 8: PDP YREG <07:08>
+
+Subtest 9: PDP micro status register
+
+Subtest 10: Masked hranch bits <03:01>
+Subtest 11: Masked branch bits <03:02>
+Subtest 12: Masked branch bits <03>
+
+Test 2; ALU Arithmetic/Logical Function Test
+
+Subtest 1: ALU ADD function
+Subtest 2: ALU SUB function
+Subtest 3: ALU AND function
+Subtest 4: ALU OR function
+
+Subtest 5: ALU XOR function
+5-4 Diagnostics
+
+Test 3: General Purpose Register Test
+
+Subtest 1: GPR data independence
+Subtest 2: GPR address independence
+
+Test 4: Microsequencer Stack Testing
+
+Test 5: Internal Bus Loopback
+
+Subtest 1: PORT IB buffer through the X bypass and Y bypass
+Subtest 2: PORT IB buffer through the X MUX and Y MUX
+Subtest 3: PORT IB direct through the X MUX and Y MUX
+
+Test 6: Interval Timer Testing
+
+Subtest 1: Verify short interval
+Subtest 2: Verify long interval
+
+Test 7: Local Store Testing
+
+Subtest 1: Local store data independence
+
+Subtest 2: Local store address independence
+Subtest 3: Local store literal addressing
+
+Subtest 4: Local store TCB base relative addressing
+
+Test 8: Memory Control and Wire Interface Tests (
+
+Subtest 1: Mover A packet buffer address register
+Subtest 2: Mover B packet buffer address register
+Subtest 3: Port packet buffer address register
+Subtest 4: Memory controller register independence
+Subtest 5: Packet buffer data independeiice
+
+Subtest 6: Packet buffer address independence
+
+Test 9: Data Mover A
+
+Subtest 1: Data mover A byte count register (MVABCR)
+Subtest 2: Data mover A XMI address register (MVAADR)
+Subtest 3: Data mover A XMI next page register (MVANPR)
+Subtest 4: Data mover A register independence
+
+Test 10: Data Mover B
+
+Subtest 1: Data mover B byte count register (MVBBCR)
+Subtest 2: Data mover B XMI address register (MVBADR)
+Subtest 3: Data mover B XMI next page register (MVBNPR)
+Subtest 4: Data mover B register independence
+Diagnostics 5-5
+
+Test 11: XMI Commander test
+
+Subtest 1: Commander address A register (CMDRAAR)
+Subtest 2: Commander address B register (CMDRABR)
+Subtest 3: Commander XMI datal LO register (CDAT1LR)
+Subtest 4: Commander XMI datal HI register (CDAT1HR)
+Subtest 5: Commander XMI data2 LO register (CDAT2LR)
+Subtest 6: Commander XMI data2 HI register (CDAT2HR)
+Subtest 7: Commander register independence
+
+Subtest 8: Commander longword data transfer
+
+Test 12: XMI Responder
+
+Subtest 1: Responder data register
+Subtest 2: Responder offset
+
+Test 18: Data Mover Loopback
+
+Subtest 1: Hexword data transfer
+Subtest 2-16: Mover byte rotation
+Subtest 17: Page data transfer
+Subtest 18: Page boundary crossing
+
+2 Subtest 19: Next page empty interrupt
+
+Test 14: XMI Bus Error Register test
+
+Subtest 1: Commander TTO, NRR, and RIDNAK
+Subtest 2: Mover A TTO and CNAK
+Subtest 3: Mover B TTO and CNAK
+Subtest 4: Interrupt TTO and CNAK
+Subtest 5: XBER command NAK and NRR
+Subtest 6: XBER no read response
+
+Subtest 7: XBER read error response bit
+Subtest 8: XBER read sequence error bit
+Subtest 9: Commander write data NAK
+Subtest 10: Mover B write data NAK
+Subtest 11: XBER parity error
+
+Subtest 12: XBER node halt
+
+Test 15: XMI Device Register (XDEV)
+
+Test 16: XMI Failing Address Registers
+
+Subtest 1: XFADR data test
+Subtest 2: XFAER data test
+
+5-6 Diagnostics
+
+Test 17: Port Processor Internal Conditions
+
+Subtest 1:
+Subtest 2:
+Subiest 3:
+Subtest 4:
+Subtest 5:
+Subtest 6:
+Subtest 7:
+
+Stack overflow
+
+Stack underflow
+
+Control store parity error
+X MUX parity error
+
+Y MUX parity error
+Internal bus parity error
+AC_LO
+
+Test 18: MCWI Error Detection Logic
+
+Subtest 1:
+Subtest 2:
+Subtest 3:
+Subtest 4:
+Subtest 5:
+
+MCWI PORT_IB_H receive parity checker
+MCDP packet buffer read parity checker
+MCWI PB_OR_IB_DATA_H parity checker
+Mover A packet buffer write parity checker
+Mover B packet buffer read parity error
+
+Test 19: XMOV Error Detection Logic
+
+Subtest 1:
+Subtest 2:
+Subtest 3:
+Subtest 4:
+Subtest 5:
+Subtest 6:
+Subtest 7:
+Subtest 8:
+
+Data mover A register PB_OR_IB parity error
+Data mover B register PB_OR_IB parity error
+Commande: register PB_OR_IB parity error
+Interrupt controlier register PB_OR_IB parity error
+Responder register PB_OR_IB parity error
+
+Mover B packet buffer PB_OR_IB parity error
+Mover A byte parity error
+
+Mover B byte parity error
+
+Test 20: Interrupt Contro] Registers
+
+Subtest 1:
+Subtest 2:
+Subtest 3:
+Subtest 4:
+Subtest 5:
+
+Interrupt vector/interrupt priority level register
+Interrupt destination mask register
+
+Software initiated interrupt
+
+Send XMI error interrupt
+
+Send write error interrupt
+Diagnostics 5-7
+
+Test 21: CI Internal Maintenance Loopback
+
+Subtest 1: Verify CI jumpers
+
+Subtest 2: Loopback at CIC, path A
+
+Subtest 3: Loopback at CIC, path B
+
+Subtest 4: Internal loopback path A
+
+Subtest 5: Internal loopback path B
+
+Subtest 6: Internal loopback 4K packet
+
+Subtest 7: Swap true/complement node address, path A
+Subtest 8: Swap true/complement node address, path B
+Subtest 9: Internal loopback bad CRC, path A
+
+Subtest 10: Internal loopback bad CRC, path B
+
+Subtest 11: Internal loopback RX byte parity error, path A
+Subtest 12: Internal loopback RX byte parity error, path B
+Subtest, 13: Internal loopback TX byte parity error, path A
+Subtest 14: Internal loopback TX byte parity error, path B
+Subtest 15: Internal loopback invalid tail pointer, path A
+Subtest 16: Internal loopback invalid tail pointer, path B
+
+Test 22: MCDP Priority Interrupt Logic
+
+Subtest 1: Interrupt level disable
+Subtest 2: Interrupt level 7
+
+Subtest 3: Interrupt level 6
+
+Subtest 4: Interrupt level 5
+
+Subtest 5: Interrupt level 4
+
+Subtest 6: Interrupt level 3
+
+Subtest 7: Interrupt level 2
+
+Subtest 8: Interrupt level 1
+
+Subtest 9: Interrupt level 0
+
+Subtest 10: Interrupt priority encoder
+
+5-8 Diagnostics
+
+5.1.2 RBDs
+
+In addition to the tests that run automatically, there are additional tests
+stored in the CIXCD EEPROM space. These are the RBDs that can be
+run by calling up the RBD user interface.
+
+Once you have called up the RBD user interface, you can run the RBDs
+individually, getting pass/fail information from each test. RBD 0 is the
+
+XCDST, while RBD 1 through 3 are additional tests that can be run. The
+diagnostics are:
+
+RED 0 — Power-Up Self-Test (KCDST)
+
+RBD 1 — CI External Maintenance Loopback!
+
+Test 1: Verify CI jumpers
+Test 2: External loopback on path A
+Test 3: External loopback on path B
+
+RBD 2 — Port Local Store Exerciser
+
+Test 1: Local store data integrity
+
+Test 2: Local store address independence
+
+Test 3: Local store literal addressing
+
+Test 4: Local store TCB base relative addressing
+
+RBD 3 — Port Packet Buffer Exerciser
+
+Test 1: Packet buffer data integrity
+Test 2: Packet buffer address independence
+
+' Loopback connectors are required. Refer to Section 4.1.3.1.
+Diagnostics 5-9
+
+§.1.2.1 RBD User Interface
+
+The RBD user interface communicates with the console of the host device
+through the XMI communications register (XCOMM). It is made up of two
+main parts: the RBD parser, and the RBD commands. You can get to the
+RBD user interface by “Z”ing to the CIXCD node that you want to test.
+
+For VAX 9000 systems, type:
+
+>>>
+
+>>>Z 1A :1 is the XMI number,
+7A is the XMI node number of the CIXCD
+
+[ Use Ctril/P to exit Z-MODE |
+;Note that there is no prompt.
+
+For VAX 6000 systems, type:
+
+>>>
+>>>Z C 7;C is the XMI node number of the CIXCD
+
+743  Z connection successfully started
+C>>
+
+Then type the console command language (CCL) command TEST/RBD (or
+use the abbreviation T/R) and the interface returns with the RBD prompt:
+“RBDn> ”, where n represents XMI node number of the CIXCD under
+test.
+
+RGD Parser
+
+The RBD parser supports the minimum subset of commands that are
+required by the XMI RBD specification. It accepts either uppercase or
+lowercase command input, converting all input to uppercase before acting
+on it. The parser performs the command if it recognizes correct syntax,
+or it returns the bell character and a question mark if it sees incorrect
+syntax.
+
+RBD Commands
+
+The RBD parser supports three commands (START, QUIT, and
+EXAMINE), four control characters, and eight qualifiers to the START
+command. Only the correct abbreviations of the commands and qualifiers
+will be accepted by the parser. Table 5-2 describes the commands,
+Table 5-3 describes the qualifiers for START, and Table 5—4 explains
+the control characters.
+5-10 Diagnostics
+
+Tabie 5-2 RBD Commands
+
+Acceptable
+
+Command Format Description
+
+START n ST n This command starts the specified diagnostic
+(n).
+
+QUIT QU This command returns control to the CIXCD's
+functional firmware. After this command is
+issued, the module will be initialized and the
+command T/R must be issued to resume RBD
+execution.
+
+EXAMINE x Ex This command examines the contents at
+
+address x. X must be a hexadecimal number.
+
+Table 5-3 START Qualifiers
+
+Qualifier Name Description
+
+/LE Loop on test This qualifier causes the diagnostic
+to loop on the test where the first
+error is detected, with error reporting
+still in effect (if enabled). The loop
+can be terminated only by typing
+a Ctri/C, CtrV/Z, or Ctrl/Y. Upon
+interruption of the tests (by typing a
+control character), an error summary 18
+printed on the console terminal. Refer to
+Section 5.1.2.2.
+
+/HE Halt on error This qualifier causes the diagnostic
+to stop execution after the first error
+is detected. It reports the error and
+executes the cleanup code. CONTINUE
+ON ERROR is the default condition.
+
+AS Inhibit summary This qualifier causes the diagnostic to
+suppress the printing of the summary
+
+message on the console at the completion
+of the selected RBD.
+
+NE Inhibit error output This qualifier causes the diagnostic
+to suppress the printing of detected
+error reports on the console terminal.
+This qualifier is useful in combination
+with /LE. Error reporting is enabled by
+default. Refer to Sectien 5.1.2.2.
+
+Diagnostics 5-11
+
+Table 5-3 (Cont.) START Qualifiers
+
+Qualifier Name Description
+
+‘TR Enable trace test This qualifier enables the printing of the
+number of each test before it is executed.
+This condition is disabled by default.
+
+/BE Bel] on error This qualifier causes the diagnostic to
+send a bel! character to the termina!
+whenever an error is encountered. This
+is usefu) when the error printout is
+inhibited and the diagnostic is looping on
+an intermittent error.
+
+/P=n Pass count This qualifier allows the diagnostic to
+run multiple passes of each test (n is
+a decimal number). The default is one
+pass. If n = 0, the diagnostic makes an
+infinite number of passes, halted only
+by typing Ctri/C, Ctrl/Z, or Ctrl/Y on the
+console.
+
+/T=n{|:m] Test number This qualifier allows the user to invoke
+an individual test (/T = n) or a range
+» of tests (/T = n:m) (both » and m ure
+decimal numbers). The default is all
+tests.
+
+Tabie 5-4 RBD Control Characters
+Character Function
+
+Cu Running: Ignored.
+
+Parser: Disregard previous input.
+
+Ctrl/Z Running: Stop execution of diagnostic and execute cleanup
+code.
+Parser: Same as QUIT command.
+
+Cerl/C Running: Same as Ctrl/Z.
+PARSER: Same as Ctrl/U.
+
+Ctrl/Y Running: Stop execution of diagnostic and do not execute
+
+cleanup code.
+
+Parser: Same as Ctrl/U.
+
+5-12 Diagnostics
+
+5.1.2.2 RBD Information Printout
+
+When you run an RBD, it immediately prints a header line, and at the
+end of the test (either successful or unsuccessful), it prints a summary
+report. Additional information is also printed, if necessary. A trace
+message is printed if the trace qualifier is used, and an error report is
+supplied if the test detects an error.
+
+Header Line Format
+
+When a diagnostic is started with the ST n command, the first lire
+printed is a header line that consists of the test name followed Ly the
+diagnostic revision number. The revision number is of the form R.uu,
+where R is the major revision level and uu is the minor (or update)
+revision level. This line is only printed once and cannot be inhibited. An
+example of the format follows:
+
+Example:
+;XCD_ST 1.00
+Trace Message Format
+
+If the trace qualifier /TR is appended to the command string, the trace
+messages are printed in the following format:
+
+Example:
+
+; TO1 TO2 T03 TO4 TOS T06 TOT TO8 TO9 T10
+; Tll Tile
+
+At the beginning of each test, the test number about to be executed is
+sent to the console. It is preceded and followed by one space. Note that
+if it is the first entry on a line, a semicolon is sent first. When the end of
+the line is reached, a <CR><LF>; is issued and printing resumes. If the
+trace is interrupted by error or status messages, the next trace number is
+started on a new line. Since the test number is written prior to starting
+the test, the last number written will indicate the failing test.
+
+Self-Test Summary Report
+
+XCDST supports one level of summary. This information is printed when
+test execution is completed or terminated by a control character. The
+summary report line consists of a pass/fail indicator, followed by the XMI
+node number, XMI device code, and the pass count.
+Diagnostics 5-13
+
+Two examples:
+
+; F Cc OCO5 00000005
+and
+
+P B 0cas 00000007
+
+In the first example, the indication is that the test failed, while in the
+second, the test was successful. The device was node C in the first and
+node B in the second. In both cases, the 0C05 indicates the CIXCD, and
+they completed five and seven passes respectively.
+
+Self-Test Error Regoris
+
+XCDST follows the XMI standard for RBD error reports. It swoports three
+levels of error reporting, each one on a separate line. The three levels are:
+
+1. XMI information (same as the summary report)
+2. Error class/device type information
+3. Error specific information
+
+The level 1 error report line consists of the same four fields as the
+summary line: a failure indi-uior. the XMI node number, the CIXCD
+identifier, and a decimal pass count.
+
+The level 2 error report line consists of an error class, hard error (HE)
+or fatal error (FE), followed by the device under test, the unit number (if
+applicable), and the diagnostic test number.
+
+The level 3 report contains six fields of error specific information. The
+first field is the two-digit subtest number, while the remaining five fields
+contain eight hex digits each. The second and third fields contain the
+expected and actual data respectively. The fourth field (if nonzero)
+indicates a failing address. The fifth field is unused and will be filled
+with Os. The last field is the error PC.
+
+Example:
+F Cc ocoS 00000005
+HE XCD xX TOl
+
+07 $5555555 55555554 00000800 00000000 00000000
+5-14 Diagnostics
+
+This tells us that:
+
+e For level 1: diagnostic failed, the device being tested was node C, it
+was a CIXCD, and it completed five passes.
+
+° For level 2: a hard error occurred, the XCD was being tested, it failed
+in test 1.
+
+© For level 3: subtest 7 failed, expected data was 55555555(hex), actual
+data was 55555554(hex), the failing address was 800(hex), and the
+error PC was 0.
+
+§.1.2.3 Example of RBD Printout
+
+An example of an RBD being called in and detecting an error in a VAX
+9000 system follows:
+
+>>>
+
+>>> 2 04
+
+[ Use *P to exit Z-MODE  }
+
+T/R
+
+RBD4>
+
+RBD4>ST 0 /TR /HE
+
+;XCD_ST 1.00
+
+: T01 TO2 TO3 TO4 TOS TO6 TO? TvVB
+
+; oF 4 0co5 00000001
+; HE XCD XX TO8
+; 23 55555555 55545555 0000064C 00000000 00000000
+RBD4>
+
+5.2 Macrodiagnostics
+
+To test the CIXCD’s ability to function correctly, beyond the self-test/RBD
+level, there are additional macrodiagnostics availabie. Level 3 diagnostics
+include EVGEA (repair level), EVGAA and EVGAB (CI functional), and
+EVGAC (cluster functional). In addition, there is EVXCI, which is a level
+2R diagnostic, run under the VMS operating system. Only the level 3
+diagnostics are discussed here.
+
+Diagnostics 5-15
+
+5.2.1 Repair-Level Diagnostic — EVGEA
+
+EVGEA provides extensive testing of the CIXCD at the logic level and
+
+at the functional level. At the logic level, EVGEA verifies that the
+components are working correctly. At the functional level, EVGEA verifies
+that the CIXCD adapter is performing the error-free operations it is
+capable of performing.
+
+The functions tested include:
+© Being able to invoke XCDST and read the results
+
+e Calculating the checksum of the EEPROM code (functional and
+diagnostic)
+
+© Testing the read/write capability of the control store
+© Performing a function-level test for RAM memory
+
+Also, included in EVGEA is the EEPROM update/verification utility,
+which is accessed through the /SECTION qualifier of VDS.
+
+5.2.1.1 Running F¥YGEA
+
+Since EVGEA is a level 3 diagnostic, you must first load and run VDS.
+(Refer to the applicable system installation manual for the VDS load and
+run procedures.)
+
+NOTE
+
+If VDS is loaded through a CIXCD, VDS autcmatically assigns the
+designation PAAO to that CIXCD. Other CIXCDs to be tested must
+be assigned other designations (for example, PABO or PACO).
+
+Be careful to avoid the command SELECT ALL under these
+circumstances, as it will cause PAAO to be tested. (Not booting
+through the CIXCD allows you to use the PAAO designation and
+the SELECT ALL command.)
+
+Once you have successfully loaded and run VDS, attach and select all
+CIXCDs to be tested. Avoid using the SELECT ALL command when VDS
+is booted through a CIXCD. An example of the format follows:
+
+For VAX 6000 systems:
+
+CS> ATTACH cCIXCD HUB PABO c 3 7C is XMI node number,
+
+73 is CI node number
+OoS> SELECT PABO
+5-16 Diagnostics
+
+For VAX 9000 systems:
+
+DS> ATTACH XJA HUB XJAO O 8 is XMI number,
+is XMI node number
+is XMI node number,
+
+is CI node number
+
+DS> ATTACH CIXCD XJAOQ PABO 2 3
+
+wn OO
+
+DS> SELECT PABO,XJAO
+DS>
+
+EVGEA is divided into 12 sections that are individually accessible through
+the use of the /SECTION qualifier of VDS. The sections of EVGEA and
+their functions are:
+
+¢ DEFAULT — Tests the CIXCD with microcode loaded into the
+EEPROM
+
+° MFG — Tests the CIXCD without microcode in the EEPROM
+¢ RBD — Interfaces the user to the RBDs on the CIXCD
+e UPDATE — Updates the microcode in EEPROM
+
+° VERIFY — Verifies the microcode in the EEPROM against the load
+meaia
+
+e RVERIFY — Verifies the primary EEPROM regions against the
+backup regions
+
+¢ REPLACE — Replaces the backup region from the primary region
+¢ RESTORE — Restores the primary region from the backup region
+
+¢ ERRORLOG — Examines error log header information in the
+EEPROM
+
+° EXAMLOG — Examines error log entry information in the EEPROM
+
+e INIT_DCB — Initializes the error log data in the EEPROM from the
+keyboard
+
+e BAR_DCB — Initializes the error log data in the EEPROM from the
+barcode
+
+Diagnostics 5-17
+
+The diagnostics make up the DEFAULT section of EVGEA. You can run
+them by not using the SECTION qualifier, or by using the qualifier and
+specifying the DEFAULT section. The diagnostics test the CIXCD as if
+
+the EEPROM has been initialized with valid microcode. The DEFAULT
+section does not destroy any microcode data contained in the EEPROM,
+which limits the testing of the EEPROM data and addresses.
+
+The MFG section tests the CIXCD as if there were no valid microcode
+loaded, resulting in the destruction of any microcode that is loaded. The
+MFG section tests all addresses and data bits in the EEPROM. This
+section should only be run when the the UPDATE section has failed, and
+then you should run the INIT_DCB section to reload the module serial
+number and hardware revision. Run the UPDATE section again to load
+valid microcode into the EEPROM, and then run the diagnostics so tests
+that require valid microcode in EEPROM can be executed.
+
+The RBD section provides an interface to run the RBDs, while preserving
+the VDS environment.
+
+The other nine sections of EVGEA are not really diagnostics. They make
+up the EEPROM update/verification utility. For more information about
+them, refer to Section 5.2.1.5.
+
+CAUTION
+To execute the diagnostics or the DEFAULT, MFG, UPDATE,
+REPLACE, or RESTORE sections, the system must be in update
+
+e For VAX 6000 systems, the lower console keyswitch must be in
+the update position (refer to Figure 3-6).
+
+° For VAX 9000 systems, use the SET XMI_UPDATE/XMIm ON
+console command. For correct command syntax, refer to the
+VAX 9000 Model 200 Hardware User Guide.
+
+5.2.1.2 Event Flags
+EVGEA uses two of the VDS event flags. They are:
+
+© Event flag 1 — set enables the execution uf the CI external loopback
+subtests (test 8, subtests 10 and 11); clear inhibits execution
+
+¢ Event flag 2 — set inhibits loading of failing-test information into the
+EEPROM; clear allows loading
+5-18 Diagnostics
+
+§.2.1.3 EVGEA Tests
+
+EVGEA is a repair-level diagnostic designed to test the CIXCD for
+functional hardware failures. It uses a bottom-up approach, with each
+
+test running only after all preceding tests have run successfully. The tests
+are:
+
+Test 1: CIXCD Scan Data Path Verification
+
+Subtest 1: Port scan data register loopback
+Subtest 2: Port scan control register
+Subtest 3: Port scan shift register
+
+Subtest 4: PMCS RAM data path
+
+Test 2: PMCS EEPROM Region Checksums
+
+Subtest 1: Backup region functional microcode checksum
+Subtest 2: Primary region functional microcode checksum
+Subtest 3: Backup region self-test microcode checksum
+Subtest 4: Primary region self-test microcode checksum
+
+Test 3; PMCS RAM Memory
+Test 4: PMCS EEPROM Memory! (MFG section only)
+
+Test 5: CIXCD Node Reset
+
+Subtest 1: Run self-test using XBER NRST — Check XBER status
+Subtest 2: XMOV loads RAM from EEPROM — Check XMOV and
+RAM data
+
+Test 6: Scan Visibility Bus CS Address Field
+
+Test 7: XMI Device (XDEV) and Port Serial Number (PSNR)
+Registers
+
+' Since the EEPROMs have a lifetime of approximately 10,000 write cycles, this
+test is not run as part of the DEFAULT program section. It is in the MFG
+section and must be called out specifically.
+
+Diagnostics 5-19
+
+Test 8: ROM-Based Diagnostic (RBD) Interface
+
+Subtest 1: RBD 0 — Power up self-test
+
+Subtest 2: RBD 2 Test 1 — Port local store data integrity
+Subtest 3: RBD 2 Test 2 — Port local store address independence
+Subtest 4: RBD 2 Test 3 — Port local stare literal addressing
+Subtest 5: RBD 2 Test 4 — Port local store TCB base relative
+addressing
+
+Subtest 6: RBD 3 Test 1 — Port packet buffer data integrity
+Subtest 7: RBD 3 Test 2 — Port packet buffer address
+independence
+
+Subtest 8: RBD 4! — XMI commander
+
+Subtest 9: RBD 1 Test 1 —- Verify CI jumpers
+
+Subtest 10: RBD 1 Test 2 — External loopback on path A?
+Subtest 11: RBD 1 Test 3 — External loopback on path B2
+
+§.2.1.4 The MFG Section
+
+The MFG section is designed to be run by manufacturing on modules that
+do not yet have the valid microcode loaded. It tests the EEPROM and
+associated logic, including the ability to write to the EEPROM. The MFG
+section runs tests 1, 3, and 4. This section requires that the system be in
+update mode (refer to the caution at the end of Seci.on 5.2.1.1).
+
+5.2.1.5 The EEPROM Update/Verification Utility
+
+The EEPROM update/verification utility has nine separate sections in
+EVGEA: UPDATE, VERIFY, RVERIFY, REPLACE, RESTORE, INIT_
+DCB, BAR_DCB, ERRORLOG, and EXAMLOG. (These sections are also
+contained in a separate program called EVGEB, which is supplied to
+customers who do not have a diagnostic license.) The program sections
+and their functions are shown in Table 5-5.
+
+' RBD 4 is designed to be run only under the control of EVGEA. Do not run RBD
+4 standalone under any circumstances.
+
+2 Subtests 10 and 11 require CI bus loopback connectors (refer to Section 4.1.3.1)
+and are not run by default. To run these subtests, they must be enabled by
+event flag 1. Executing these subtests on a system connected to running cluster
+may cause unexpected errors.
+5-20 Diagnostics
+
+Table 5-5 EEPROM Update/Veritication Utility Program Sections
+Section Function
+
+UPDATE ' Initializes or updates the functional and diagnostic microcode
+from a file on the load media.
+
+VERIFY Verifies the functional and diagnostic microcode against a file
+on the load media.
+
+RVERIFY Verifies the functional and diagnostic microcode primary
+
+regions against the backup regions without the use of a file
+on the load media.
+
+REPLACE! Replaces the backup regions from the primary regions.
+
+RESTORE! Copies the backup versions of the microcode (both diagnostic
+and functional) into the main areas (refer to Figure 5-1).
+
+INIT_DCB Initializes the diagnostic control block (DCB) and error
+history from the keyboard.
+
+BAR_DCB Initializes DCB and error history from a bar code reader.
+
+ERRORLOG Examines DCB and error history header.
+
+EXAMLOG Examines DCB and error history entries.
+
+'Syssem must be in update mode. Refer to the caution at the end of Section 5.2.1.1.
+
+Update Functional and Diagnostic Firmware
+
+This section provides the user with the ability to load or update the
+firmware stored in the PMCS EEPROM. A checksum is generated for
+both the functional and diagnostic microcode and stored in the DCB,
+then the microcode is loaded to both the primary and backup EEPROM
+regions. After each region is loaded, it is reread and verified to be correct.
+
+Verify Functiona! and Diagnostic Finmware
+
+This section allows the user to compare the firmware stored in the
+EEPROM, in the primary and backup regions, against a file on the
+load media, to verify its integrity.
+
+Diagnostics 5-21
+
+Rverity Functional and Diagnostic Firmware
+
+This section provides the user with the ability to verify the firmware
+stored in the PMCS EEPROM primary regions against tne backup regions
+without the use of a file on the load media. The microcode in the primary
+and backup EEPROM regions is checked.
+
+Replace the Backup EEPROM Regions
+
+This section allows the user to copy the EEPROM primary regions into
+the backup regions. This provides the means to recover from an EEPROM
+data error.
+
+Restore Functional and Diagnostic Microcode
+
+This section allows the user to copy the EEPROM backup regions into the
+primary regions. This provides the means to recover from an EEPROM
+ata error.
+
+initialize DCB trom Keyboard
+
+This program section is used to initialize the DCB from operator keyboard
+input. The information initialized follows:
+
+© Module serial number
+
+¢ Module revision
+
+© Number of ERRORLOG entries
+
+¢ Number of EEPROM write cycles
+
+When selected for other than manufacturing use, this section gives
+
+the user the option to ciear the error history buffer. The error history
+buffer may contain valuable information for future diagnosis of the
+CIXCD. Because of this, the error history buffer should only be cleared if
+necessary.
+
+initialize OCB from a Bar Code Reader
+
+When selected, this program section is used to initialize the DCB from the
+bar code reader input. Refer to the previous section for details.
+5-22 Diagnostics
+
+Examine DCB Erroriog Header information (ERRORLOG)
+
+This program section allows the user to view the DCB and all error
+history header information for this CIXCD. When executed, the following
+information is displayed:
+
+¢ Current XMI node number
+
+e Current date and time
+
+e Date and time the EEPROM was last updated
+@ Module seria) number
+
+¢ Module revision
+
+e¢ Functional microcode revision
+
+e Diagnostic microcode revision
+
+e Functional microcode region checksum
+® Diagnostic microcode region checksum
+¢ Diagnostic contrel block checksum
+
+¢ Number of ERRORLOG entries
+
+¢ Number of EEPROM write cycles
+
+Examine DCB Errorieg Entry Information (EXAMLOG)
+
+This program section allows the user to view the DCB errorlog history
+information for this CIXCD.
+
+If there are any errorlog entries, the user is then given the option of
+viewing either an individual entry or all errorlog entries for this CIXCD
+error log. (Refer to Example 5-1.)
+
+NOTE
+
+There is a maximum of eight entries that can be viewed. Entries
+1-7 contain information about the first seven errors detected.
+Entry 8 contains information about the most recent error.
+
+Diagnostics 5-23
+
+When executed the following informatior is displayed:
+e Current XMI node number
+
+« Number of valid errorlog entries
+
+° Error log entry number
+
+e Failing test/subtest number
+
+e¢ Failing address
+
+e Expected data
+
+© Actual data
+
+¢ Date and time of error
+
+NOTE
+
+The failing test number listed in the entry refers to the diagnostic
+test number. Also, each section of EVGEA has an assigned number
+to indicate which section was under test at the time of the failure.
+The sections and their corresponding numbers are:
+
+° UPDATE: Test 12
+
+¢ VERIFY: Test 13
+
+e INIT_DCB: Test 14
+
+¢ BAR_DCBR: Test 15
+
+° ERRORLOG: Test 16
+e RESTORE: Test 17
+
+e REPLACE: Test 18
+
+° RVERIF™: Test 19
+
+e RBD: Test .“*
+
+° EXAMLOG: Test 25
+5-24 Diagnostics
+
+DS> START/SECTION=EXAM
+
+. Program: EVGEA CIXCD Functional Level 3 Diag , revision 2.0, 25 tests,
+at 14:23:26.74.
+Testing: _PABO
+
+CIXCD EEPROM examine ERRORLOG entry utility
+
+The current CIXCD XMI node aumber is 04
+
+Number of valid ERRORLOG entries = 05
+
+Examine error entry # (RETURN = All) [(00000000), 00000001-00000008(X))] 5
+Error Log entry 05:
+
+Failing Test Number- - - 8, Subtest 8
+
+Failing Address- - - - - 00000005
+
+Expected Data- - - -- - 00000000 900060000 00000034
+Actual Data- ------ 00000000 00000000 00000000
+
+Date and Time of Error - 28-MAR-1990 17:56:20.22
+
+. End of run, C errors detected, pass count is 1,
+time is 29-MAR-1990 07:43:06.12
+DS>
+
+Example 5-1 Sample Printout of Exam Section
+
+5.2.1.6 EEPROM Memory Map
+Figure 5—1 shows the iayout of the EEPROM.
+
+Diagnostics &-25
+
+EEPROM MAP
+179 06 85 0
+0000
+DIAGNOSTIC
+BACKUP
+MICROCODE
+OFFF
+4000
+DIAGNOSTIC FIRMWARE
+(xCDST}
+1FAF
+DIAGNOSTIC 1FBO
+CONTROL BLOCK iFFE
+2000
+FUNCTIONAL
+BACKUP
+MICROCODE
+2FFF
+3000
+FUNCTIONAL MICROCODE
+aFFF
+MA_M?'3 68
+
+i) Figure 5-1 EEPROM Memory Map
+
+5-26 Diagnostics
+
+§.2.1.7 EVGEA Error Messages
+
+When EVGEA detects an error, it prints an error message. Example 5-2
+shows the format.
+
+aeeeee CIXCD Functional Diag -- 2Z-EVGEA -- 1.0 serre8
+
+Pass 1, Tes: ., Suattes. 3, error 1, l6-MAY=1990 14:36:47,83
+Hard error while testing PABO: CIXCD Port Scar Shift Register Error
+Address Expected Received XOR
+90900S00 (x) FFFFFCOO (xX) FFFFFBOO (X) 06000100 (x)
+sence * Eng of Hard Error number i aeaenea
+
+Example 5-2 EVGEA Error Message
+
+§.2.2 Cli Functional Diagnostics — EVGAA, EVGAB
+
+These two diagnostics are the standard CI bus adapter diagnostics,
+upgraded to include the CIXCD.
+
+The tests that make up these diagnostics are:
+
+EVGAA:
+
+Test 1: Cluster Configuration
+
+Test 2: SETCKT Test with Various Masks and M_values
+Test 3: SETCKT Test for Each Valid Port
+
+Test 4: SETCKT Test for Invalid Port
+
+Test 5: REQID Test
+
+Test 6: REQID Test with 6 Packets of DGFQ
+
+Test 7: Datagram Discard Test
+
+Test 8: RESPONSE Queue Available Interrupt Test
+Test 9: Send Datagram -SNDDG- Test
+
+Test 10: SNDMSG Test with No Virtual Circuit Set
+Test 11: Send Message Test, Crossing Page Boundary
+Test 12: Message Length Test
+
+Test 18: Packet Size Violation Test
+
+Test 14: Send Loopback -SNDLB- Test
+
+Test 16: SNDLB Test, Full Buffer Path A
+
+Test 16: SNDLB Test, Full Buffer Path B
+
+Test 17: SNDLB Test, Both Paths
+EVGAB:
+
+Test 1: Send Data Test, with Offset Combinations
+Test 2: Request Data Test, with Offset Combinations
+Test 3: Invalidate Translation Cache Test
+
+Test 4: SNDMDAT Test, Enabled/Maintenance State
+‘fest 5: SNDMDAT Test, Enabled State
+
+Test 6: REQMDAT Test, Enabled/Maintenance State
+Test 7; REQMDAT Test, Enabled State
+
+Test 8: Send RESET Test, Enabled State
+
+Test 9: Queue Contention Test
+
+Test 10: Buffer Read Access Test
+
+Test 11: Puffer Write Access Test
+
+Test 12: Write to Global Buffer Test
+
+§.2.3 Cluster Functional Diagnostic — EVGAC
+
+EVGAC is a functional port-to-port exerciser, similar to EVXCI, but
+while EVXCI is a level-2 exerciser run under the VMS operating system,
+EVGAC is a level-3 standalone diagnostic run under VDS. The faults it
+detects are of a communication and data corruption type. It must be run
+
+5.2.3.1 Event Flags
+
+EVGAC uses the VDS event flags to determine how the tests should be
+run. There are four event flags.
+
+Diagnostics 5-27
+
+under VDS on an inactive CI cluster, and the adapter microcode must
+be on the same medium as the diagnostic. Also, it assumes that both
+EVGAA and EVGAB have run successfully.
+
+Event flag 1: Set causes the loading of microcode; clear prevents the
+loading. When set during CIXCD testing, it causes the CIXCD to
+set the NRST bit (bit <30>) of XBER, initiating a complete power-up
+
+reset.
+
+Event flag 2: Set displays the following (while clear does not display):
+
+— Cl configuration (test 1)
+
+— Total number of usable pages in memory
+
+~— Changes in virtual circuit state
+
+— Port to which traffic is being sent (tests 3:8)
+5-28 Diagnostics
+
+¢ Event flag 3: Set for displaying confirmation received (CNFREC) and
+data received (DATREC) packets; clear does not display.
+
+e Event flag 4: Set for displaying packets taken from the response
+queue which contain a nonzero error status; clear does not display.
+
+Note that the RUN ccmmand clears all event flags, as does the LOAD
+command. To use them, you must first load EVGAC, set the desired event
+flags, and then start the diagnostic.
+
+5.2.3.2 Event Tracing
+
+In EVGAC, the user is allowed to trace specific events and to
+enable/disable specific program routines. This is done through the use
+
+of the 32-bit program parameter register (only the lower 12 bits are used).
+Refer to Figure 5-2. EVGAC prompts the user for input into this register,
+with the default being all bits clear. If the operator flag is cleared, the
+diagnostic does not prompt for input and uses the register with all bits
+clear. If trace bits are set by the user (Table 5-6), the interrupt-driven
+print routines might interfere with other common print routines.
+
+31 12 11 10 09 08 07 08 65 08 03 02 01 00
+UNUSED
+NF SN
+NEAS
+Roe |
+oa
+NOCK
+NCFG
+Nvco
+COUNTERS
+FIC
+POC
+FOE
+RQA
+A_K1214_69
+
+Figure 5-2 Program Parameter Register
+Diagnostics 5-29
+
+Table 56 Trace Bit Field Definitions
+
+Bit
+
+Name
+
+Function
+
+<31:12>
+a
+
+<li>
+<10>
+<09>
+<08>
+<07>
+<06>
+
+<05>
+
+<04>
+<03>
+
+<02>
+
+<01>
+
+Unused
+NFSN
+
+NEAS
+
+RDP
+
+NVCD
+
+COUNTERS
+
+PIC
+
+PDC
+
+MFQE
+
+Unused.
+
+If set, this causes the FSN bit in the local
+adapter’s virtual circuit descriptor entry in the
+VCDT to clear.
+
+If set, this causes the EAS bit in the local
+adapter’s virtual circuit descriptor entry in the
+VCDT to clear.
+
+If set, this causes the RDP bit in the local
+adapter’s virtual circuit descriptor entry in the
+VCDT to set.
+
+If set, this causes the DQI bit in the local
+adapter’s virtual circuit descriptor entry in the
+VCDT to set.
+
+If set, this disables the data-checking routines.
+
+If set, this disables the running of the
+configuration routine at the beginning of
+each test. The exception to this is that the
+configuration routine will always be run in
+test 1.
+
+If clear, this allows the program to re-establish
+virtual circuits between the local and remote
+nodes when a virtual circuit is dropped. If
+set, will inhibit program re-establishment of
+virtual circuits for that test pass.
+
+(Specific to test 8) If set, this causes the
+program to read and display the counters of
+the local adapter.
+
+If set, this causes a message to be displayed
+when a port initialization complete interrupt
+occurs.
+
+If set, this causes a message to be displayed
+when a port disable complete interrupt occurs.
+
+If set, this causes a message to be displayed
+when a message free queue empty interrupt
+occurs.
+§-30 Diagnostics
+
+Table 5-6 (Coii.) Trace Bit Field Definitions
+
+Bit Name Function
+
+<00> RQA If set, this causes a message to be displayed
+when a response queue available interrupt
+occurs.
+
+5.2.3.3 Program Parameters
+
+The user has the ability to control the diagnostic by setting up the
+program’s parameters. These parameters can be defined in one of three
+ways:
+
+© Program default values
+® User entering the values of the console device at program prompts
+e Parameter file
+
+The function of each parameter and the default values are explained in
+Table 5-7.
+
+Table 5-7 EVGAC Program Parameters
+Parameter Default' Function
+
+minport CIXCD’s Cl The minimum port number to which the
+port number diagnostic sends test packets. The limit is
+the maximum cluster size found in the port
+parameter register (PPR).
+
+Range: 0 to PPR
+
+maxport CIXCD’s CI The maximum port number to which the
+port number diagnostic sends test packets. The limit is
+the maximum cluster size found in the PPR.
+
+Range: minport to PPR
+
+sanity 0 Sanity timer value, with limits of 0 to 99.
+
+maxcmd 47 The number of commands the program sends to
+each node per pass of the activity test (test 8)
+ranging from 0 through 400.
+
+AI default values are in decimal.
+
+Diagnostics 5-31
+
+Table 5-7 (Cont.) EVGAC Program Parameters
+
+Parameter Default’ Function
+
+dgfg 50 The number of datagram free queue entries,
+with limits from 0 to 2048.?
+
+msgfq 50 The initial number of message free queue
+
+entries, with limits from 0 to 2048. This can be
+considered dynamic; that is, when the program
+receives an MFQE interrupt from the CIXCD,
+it tries to allocate five queue entries to place
+onto the message free queue. If EVGAC is
+unsuccessful in allocating the buffers, it aborts.
+
+entrysize Internal The maximum datagram and message queue
+buffer size, which is used by EVGAC if it is less than
+length the internal buffer length found in the PPR. If
+
+it is greater than the internal buffer length, it
+defaults to the value in the PPR.
+
+nbuffmin 512 Minimum size of named buffers, with limits
+from 1 to 2147480000. This value can be
+dynamically cha if insufficient host
+memory is available.
+
+© nbuffmax 13739 Maximum size of named buffers, with limits
+from nbujffmin to 2147483647. This value can
+be dynamically changed, if insufficient host
+memory is available.
+
+pm PPR value Packet multiple. This value is used if it is
+less than or equal to the value calculated from
+the PPR. The value in the PPR is used if it is
+greater.
+
+TAI default values are in decimal.
+
+7If a less than acceptable amount of datagram free queues are created, it will, in effect,
+inhibit the port from receiving necessary packets from remote ports. Try increasing the
+number if tests are failing due to unreceipt of datagram type packets.
+
+JAny dynamic changes are displayed on the console.
+
+§.2.3.4 Support Files
+
+There are two support files that the user can set up to pass parameters
+to EVGAC: a parameter file (PARAMETER.PAR) and a pattern file
+(PATTERN.PTN). At runtime, the diagnostic allows the user to select
+whether to use either, both, or neither of these files. The diagnostic also
+offers the user the opportunity at this time to pass parameters directly
+from the console.
+
+5-32 Diagnostics
+
+If the VDS operator flag is clear, the parameter and pattern files are not
+used, no prompt is issued, and default values are used.
+
+PARAMETER.PAR, the Parameter File
+
+PARAMETER.PAR, created by the user and copied to the load media,
+allows the user to set program parameters by reading in a file, rather
+than having to input each value using the console device or using the
+program default values. It must be done exactly as described below.
+
+The perameter file is an ASCII file of eight characters per line with each
+line re presenting one parameter. Each line is read in by the program,
+and that hexadecimal value (remember that the defaults were listed in
+decimal!) is placed in the appropriate parameter location. The parameters
+need to be placed in exact order as deacribed in Table 5-8. Program
+default values are used if the values entered exceed the maximum values
+of the adapter specified in Table 5-7.
+
+Table 5-8 Parameter File Structure
+
+Line Parameter
+
+minport
+maxport
+
+sanity
+
+maxcmd
+
+megfq
+entrysize
+nbuffmin
+nbuffmax
+pm
+
+oer Da kb © NH
+g
+
+—
+i)
+
+If the parameter file c:..inot b2 accessed or the format of the file is
+incorrect, an error message is generated and the user is then prompted to
+either input the parameters or use default values. If the parameter file
+contains an invalid parameter, the user is prompted to either use default
+values or abort the program. Example 5-3 shows a sample parameter
+file.
+
+yr iN
+
+Diagnostics 5-33
+
+00000000
+00000010
+000900000
+0000005D
+00000064
+00000064
+Q000003F8
+00000200
+00007C1B
+00000000
+
+Example 5-3 Sample Parameter File
+
+PATTERN.PTN, tho Pattern File
+
+The pattern file (Example 5—4) allows the user to select the text to be
+used in all message, datagram, and named buffer transfers. It must be
+created by the user, in the format described below, and copied to the load
+media.
+
+line is read and stored in a data area. The pattern file can be any size
+greater than one 8-character line, up to 1024 bytes. If the program
+detects an end-of-file condition before the data area is complete, it closes
+the pattern file and fills the remainder of the data area with characters
+previously read. The size of the pattern data area to be filled is 1024
+bytes.
+
+2 The pattern file is an ASCII file of eight characters per line, where each
+
+If the pattern file cannot be accessed or the format of the file is incorrect,
+a message is generated and the program uses a default pattern.
+
+5-34 Diagnostics
+
+fd'yiisd
+20202026
+#3034383
+454$4S4$
+15:5 5 5
+6*6*6° 6%
+&767&767
+8*8*8*8*
+(9(9(9(9
+0)0)0)9)
+
+=stet¢=tet
+QqQQqQqQq
+wWwWwWwW
+EeEeEeEe
+rRrRrRrR
+TeTtTtTt
+yYyYyYyY
+Uululullu
+ilililil
+00000000
+pPpPpPpP
+((C( CCC
+J}})023))
+AaAaAaAa
+sSsS$sSsS
+DdDdDdDd
+fFEFIFIF
+GgGgGgGq
+hHhHhHhH
+JUIRTITA
+kKKkKKkKkKK
+LILILLLI
+
+wr wer ter wre
+
+NUNENTNG
+>< >< >< oe
+z2zZzZ22
+XxKXXXxXXx
+eCeCcCcC
+VvVvVvVv
+bBbBbBbB
+NnNnNnNn
+mMmMmMmM
+
+Example 5-4 Sample Pattern File
+Diagnostics 5-35
+
+5.2.3.5 Program Tests
+
+At the start of each test, a cluster configuration routine is displayed.
+The configuration routine first initializes the configuration table memory
+area. Then it sends a REQID datagram on both paths to each node on
+the CI bus, limited between the minimum and maximum port number
+parameters passed to the program. The program waits until it receives
+responses, error or nonerror, for the REQID packet it sent. On receipt of
+an IDREC packet, the configuration table is searched for an entry of the
+port identified in the packet. If no entry is found, an entry is created to
+include the data found in the IDREC packet. If the entry is found, the
+entry is updated using the contents of the IDREC packet.
+
+After sending and receiving the necessary REQID and IDREC packets,
+the cluster configuration routine sends a parameter request packet to
+each remote port requesting their datagram, message, DMA buffer sizes,
+and their virtual circuit descriptor (VCD) entry. The message, datagram,
+and DMA sizes are placed in the configuration entry for the remote port.
+
+It is possible that a datagram packet, such as these, could be lost. A count
+and wait loop is exercised as to not be caught in a timeless loop and to
+ensure that all remote ports have sufficient time to respond to the local
+port's requests.
+
+The above routine is always executed in test 1, but not necessarily in
+other tests. This is dependent on the CONFIG bit in the program
+parameter register. If set, the program allows the above routine to
+execute only once for each pass of the program. The configuration tabie is
+displayed to the console if event flag 2 is set.
+
+Before each test, excluding test 1 and test 2, the program checks the
+
+configuration entry for the node currently being tested. If the port did not
+
+return a parameter returned packet, the port is not tested. When a path
+
+is marked bad, no packets are sent to the port along that path. Message,
+
+datagram, and DMA sizes are compared against the local port’s values to
+
+restrict the packet and buffer sizes to the lesser of the two values between
+e nodes.
+
+The tests are:
+
+Test 1; Local Configuration Test
+Test 2: Local Adapter Test
+
+Subtest 1: Local adapter loopback
+Subtest 2: Local adapter datagram
+Subtest 3: Local adapter message
+
+Test 3: Datagram Test
+Test 4: Virtual Circuits Test
+5-36 Diagnostics
+
+Test &: Message Test
+
+Test 6: Multiple Message Test
+Test 7: Write and Read Buffer Test
+Test 8: Activity Test
+
+Example 5—5 shows a full listing of EVGAC tests and responses to these
+tests.
+
+DS> st/pass:1
+
+.. Program: EVGAC - Cl Functional Exerciser, revision 1.0, 6 tests
+at 11:42:21.26.
+Testing PABC
+
+Event Flag 1 Microcode Loading
+
+Event Fiag 2 Miscellaneous Status Messages
+Event Flag 3 Datrec and Cnfrec
+
+Event Flag 4 Display Bad Status Packets
+
+~*- Nfsn Neas Rdp Dqi -*- Ndck Ncfg Nvcd Cntr -*- PIC PDC MFQE RQA -*-
+
+Program Parameter Register. >» { (00000000), OOO0OO000-O0000FFF (xX) j
+Use the Pattern File? > !(No), Yes'
+
+Use the Parameter File? > [{No), Yes}
+
+Modify Parameters? > ‘(No!, Yes]
+
+Test 1; Local Configuration
+
+Test 2: Local Adapter Test
+
+Test 3: Datagram Test
+
+Test 4: Virtual Circuits Test
+
+Test 5: Message Test
+
+Test 6: Multiple Message Test
+
+Test 7: Write/Read Buffer Test
+
+Test 8: Activity Test
+
+sateesse = EVGAC - CI FUNCTIONAL EXERCISER - 1.: ‘“seesenes
+Pass J], test 8, subtest 0, error 6, 31-AUG-1989 11:46:59.31
+Soft error while testing PABO: Suffered Data Error.
+
+Port Numbers: 00000006
+Offset: OCCCOEOO
+Expected: 305A3159
+Received. AAAAAAAA
+
+weeetetes End of Soft error number 6 ‘**eterte
+
+.. Ha.t on error at PC O000A36B (X)
+DS> cont
+. Continuing from OOOCA36B
+
+.. End of run, O errors detected, pass count is 1,
+
+time is 31-MAR-1990 11:47:17.98
+cS>
+
+Example 5-§ EVGAC Full Listing
+
+6
+
+Functional Description
+
+This chapter provides a description of how the CIXCD port adapter
+
+works. It first gives an overview of the functions, and then describes each
+function in more detail.
+
+The sections include:
+
+Overview
+
+XMI corner
+
+XMI interface logic and data movers
+Port microprocessor
+
+CI control logic and packet memory
+CI corner
+
+6-1
+6-2 Functional Description
+
+6.1 Overview
+
+The CIXCD port is an intelligent controller that connects the high-speed
+Cl bus to the XMI bus. It implements the VAX-11 CI port architecture
+with its own integral microprocessor and EEPROM/RAM control store.
+The CIXCD processes commands found on the port queue block (PQB)
+and packets received from the CI bus. The CIXCD supports dual CI paths
+in resequencing dual path (RDP) operation. Refer to Figure 6-1 for a
+simplified CIXCD block diagram.
+
+XM cl
+LOGIC LOGIC
+AND AND poo CIPATHA
+
+DATA PACKET
+
+XM MMI MOVERS | MEMORY cl
+BUS CORNER CORNEA
+PORT
+MICROPROCESSOR pomee CIPATHB
+
+MR _KO784 89
+
+Figure 6-1 CixCD Simplified Block Diagram
+The CIXCD can be logically divided into five parts (Figure 6~2):
+
+° XMI corner — This logical partition contains the XMI specific
+XCLOCK and XLATCH chips that interface the CIXCD to the XMI
+backplane bus. It consists of seven XLATCH chips and one XCLOCK
+chip.
+
+e XMI logic and data movers — This partition consists of the XMOV
+gate array. The logic contained in this XMOV gate array controls
+and responds to the XMI corner. The XMI data path contains 64
+data and 2 parity bits, organized into two 32-bit registers when
+dealing with the port microprocessor. The interrupt logic, also in this
+section, supports one interrupt vector. Two 32-bit-wide data movers
+are capable of 40-Mbytes bandwidth combined. Once started hy the
+port microprocessor, the movers are free running. Each data mover
+transfers in a single direction. Mover A does XMI read transactions
+and mover B does XMI write transactions.
+Functional Description ©-3
+
+69 7/80% HR
+
+91001
+| unx f*
+< waTIOWNOD
+@Hivd 19
+| 91907
+HAO {
+LHtId
+30¥4u3,NI
+uiM 10
+91001 | |
+L unx To
+<— waTIOWLNOD
+W Hivd AGOWSN | bee
+{ | 91001
+yAOH IMOW
+Tr) iH
+AXYOW 3A
+W344 13NOvd
+
+3401S
+JOBLNOD
+Hivd OHLNOD Wu
+viva OUdIN
+1uOd 1WOd
+qHOLS
+dQOW OYKINOD
+woud3a
+3HOLS
+worl | “N
+el @Y3IAON -—>
+Po
+YNHO =
+= beach} Ent
+Meng: — WX @
+w”
+gj——-—1 WHIAOW /<t—]
+<>} JOV4H3LN! fae—sot V7
+ax
+AOWX
+
+E
+£
+o
+s
+a
+8
+mo
+Qa
+O
+Ea]
+oO
+t+]
+ob
+2
+=
+=
+i
+
+6-4 Functional Description
+
+e Port microprocessor — A custom designed microprocessor and
+microsequencer allow the execution of ALU operations every 64
+ns and next address calculations every 128 ns. Addressing for the
+microcode is 8K x 86. The port microprocessor implements a 32-
+bit-wide data path with internal parity and contains 32 GPRs and
+a 16-location microaddress stack, and has 8K x 33 of local storage
+available for use. This logical partition consists of the MCDP gate
+array, control store random access memory (CSRAM), control store
+electrically erasable and programmable read only memory (EEPROM),
+and the local store random access metuory (LSRAM).
+
+° Cli control logic ard packet memory — This partition consists
+of the MCWI gate array and its associated PB RAMs. The MCWI
+contains the logic that implements the CI protocol and controls the
+CI interface. PB RAM access requests from the CI wire, data movers,
+and port microprocessor are arbitrated and controlled by the buffer
+access control contained in the MCWI gate array.
+
+e CI corner — This pariition contains two independent interfaces to
+the CI wires. This logic performs Manchester encoding, clock from
+data separation, and byte framing and synciironization. This logical
+partition consists of two CIRT gate arrays, the header card, a 140-
+MHz oscillator, a hybrid receiver, a set of C] wire drivers, and four
+transformers.
+
+6.1.1 XM Responder
+
+The CIXCD responds to the following XMI transactions:
+e LW read (READ)
+
+e LW interlock read (IREAD)
+
+e LW unlock write mask (UWMASK)
+
+e LW write mask (WMASK)
+
+° Interrupt acknowledge (IDENT)
+
+Functional Description 6-5
+
+6.1.2 XMi Commander
+
+The CIXCD is capable of generating the following XMI transactions:
+e LW/QW/OW READ/IREAD
+
+e HW READ/READ MORE
+
+° LW/QW/OW WMASK/UWMASK
+
+e HW WMASK/WRITE MORE
+
+e Interrupt (INTR)
+
+e IDENT (for diagnostic purposes)
+
+© Implied vector interrupt (IVINTR) (host register writes to invalid
+address)
+
+6.2 XMi Corner
+
+The XMI corner is a 1.8 in x 5 in area on both sides of the module that
+provides all the components necessary to connect to the XMI bus. All
+components in the XMI corne: are surface-mounted. Seven XLATCH
+chips in the corner provide the data and control signal interface to the
+XMI bus, while a single XCLOCK chip provides the six-phase clocking
+system used by the CIXCD module.
+
+6.2.1 XCLOCK
+
+The XMI clock decoder chip, called the XCLOCK, is a CMOS integrated
+circuit that provides all required clock decoding for XMI nodes. It also
+drives and receives the XMI CNF lines and XMI DC LO L line. The
+following list summarizes the highlights of the XCLOCK chip:
+
+© Provides low-skew clock decoding of XMI backplane clocks.
+
+°¢ Single XCLOCK provides a complete family of clocks synchronous
+with the XMI bus. The XLATCH clocks and output enables are driven
+by a set of XCLOCK lines. This provides for consistent loading and
+consistent skew for bus timing calculation purposes. Another set of
+clocks are provided for use by the CIXCD sea of gates (SOG) arrays.
+
+¢ Provides CMOS clock levels that permit the use of high-performance
+clock input buffers on the SOG arrays.
+6-6 Functional Description
+
+6.2.2 XLATCH
+
+The XMI interface chip, called the XLATCH, is a CMOS integrated circuit
+that provides the primary interface to the XMI bus. The following list
+summarizes the highlights of the XLATCH chip:
+
+¢ Provides a high-performance interface to the XMI bus.
+e Seven chips provide a complete XMI interface.
+
+e Uses “reduced-swing” CMOS levels (voltage divider techniques)
+to reduce power consumption and peak currents, and improve
+propagation delay times.
+
+e Provides CMOS levels on the CIXCD side, permitting the use of
+high-performance CMOS input buffers in the interface gate arrays.
+
+6.3 XMI Interface Logic and Data Movers
+
+The XMOV array consists of the XMI interface logic and dual
+
+data movers. The interface contains the required XMI registers,
+
+XMI arbitration, protocol checking (XMI and port errors), and
+commander/responder sequencing. The data movers are two register files
+with state machine control that allows high-speed transfers of packets
+between the PB memory and the system memory. On memory reads,
+the 64-bit XMI data word is unpacked to two 32-bit words for the PB
+controller. On memory writes, a 64-bit XMI word is assembled from the
+two 32-bit PB memory words.
+
+6.3.1 XM interface Logic
+The XMI interface performs the following functions:
+
+¢ Monitors the XMI for transactions addressed to the port. Their
+occurrence is independent of activity in the port and is initiated by a
+host. The XMI interface will respond to the entire 512 Kbyte address
+block (node space) for the port. These addresses will be decoded and
+can point to registers maintained locally in the XMOV array (such as,
+XMI required registers) or registers maintained by the port processor
+(this includes local store access). In the latter case, the XMI interface
+notifies the port processor that a register read or write needs to
+be conipleted. The XMI interface treats all node space acceeses as
+longword operations; interlocked read accesses will be treated the
+same as ordinary reads.
+
+Functional Description 6-7
+
+° Initiates an XMI transaction as requested by either the port processor
+or one of the two data movers. The port processor can initiate
+READ, WMASK, IREAD, and UWMASK commands in lengths up
+to octawords, as well as INTR cycles. Mover B can initiate octaword
+WMASK, hexword WMASK (if enabled), and mover A can initiate
+hexword READ commands.
+
+e Generates interrupts as a result of detected errors or port processor
+requests and responds to IDENT with the appropriate vector
+information.
+
+6.3.2 Data Movers
+
+The CIXCD contains two data movers. One data mover reads host
+memory and writes the transmit PB (mover A). The other data mover
+goes in the opposite direction, emptying the receive packet buffer into
+host memory (mover B).
+
+The operation of the movers is under port microcontrol. When the port
+processor has determined that a packet is ready to be transferred from
+or to XMI memory, it initializes the appropriate mover with the packet's
+starting XMI physical memory address and the number of bytes to move.
+The mover is also loaded with the XMI address of the next page, so when
+a packet crosses a page boundary it may continue transferring to or from
+that address. Once started, the mover continues transferring a packet
+until completion, interrupting the port processor only to notify it that the
+next page register has been emptied, or that the transfer completed or
+aborted due to a fatal error. Each mover, as well as the port processor
+commander, uses separate XMI ID codes, thus enabling each to operate
+independently.
+
+6.4 Port Microprocessor
+
+The microcontro] and data path (MCDP) gate array contains a 32-bit
+microprocessor, custom designed for the CIXCD. The main parts of the
+microprocessor are:
+
+e Processor data path, which is centered on a 32-bit-wide arithmetic
+logic unit (ALU)
+
+e Port microcontrol (PMC) microsequencer, a custom designed
+microsequencer with a 4K x 172-bit microaddress space.
+6-8 Functional Description
+
+6.4.1 Processor Data Path
+
+The processor data path is designed to process data as necessary, with
+the main functionality provided by the 32-bit-wide ALU. There are two
+parallel paths in the ALU: one providing arithmetic functions and the
+other performing either Boolean operations or barrel shifts. The correct
+path for the required operation is selected just prior to ALU output. The
+output of the ALU is clocked into the result register and then is sent
+directly to the PORT IB, or it can be channeled back into the ALU using
+various paths for further manipulation.
+
+The data feeding into the ALU comes from one of three sources: its
+own output (from the result register), the PORT IB (either directly or
+buffered), or the microword literal field (also either directly or buffered).
+Part of the buffering available to the processor data path is the set of
+multiported GPRs (32 locations x 33 bits).
+
+6.4.2 Port Micrecontrol
+
+The PMC microsequencer uses a control store of 4K locations by 172 bits,
+producing a new microaddress and its resulting microword every 128 ns
+(two XCI cycles). However, the microwords are organized so there are two
+86-bit fields (first field and second field), which are read out of the control
+store in sequence every 64 ns. Since the bit definitions of both fields are
+identical (except for next address information), the MCDP can perform an
+ALU operation every 64 ns, while calculating next addresses at a rate of
+128 ns.
+
+The first field or the microword contains a NEXT_ADDRESS_FIELD
+(NAF) combined with branch/dispatch conditions to determine the next
+microaddress. In addition to normal sequencing, branches and interrupts
+are allowed, giving the PMC the ability to handle events asynchronously.
+There is a microaddress stack that is used to allow the normal thread to
+be picked up after the interrupts have been handled.
+
+Functional Description 6-9
+
+6.4.3 Control Store RAMs/EEPROMs
+
+The control store, which is external to the MCDP, consists of both
+EEPROMs (used for on-board storage of the microcode) and RAMs (which,
+at 25 ns, provide fast execution). At power-up, the EEPROM data is
+copied into the faster RAMs using the MCDP’s copy mode.
+
+The EEPROMs can have in-system field microcode updates using the
+special MCDP scan path. The upgrading of the EEPROMs is done under
+diagnostic control.
+
+The CS RAM microword fields are fed to the PMC across the PMCS
+natural bus, which is an 86-bit-wide bidirectional bus. The natural bus is
+also used during copy mode to load the RAMs with the EEPROM data and
+ren diagnostic control when the RAMs can be loaded or the EEPROMs
+updated.
+
+6.4.4 Local Store
+
+The local store RAMs are external to the MCDP gate array and are used
+for a virtual circuit descriptor table (VCDT), which is required by the CI
+
+bus. The local store is an 8K x 33-bit RAM and is also used for software-
+implemented registers. The processor accesses the local store data across
+the PORT IB and addresses it across the local store address lines.
+
+The port driver has access to local store when the port is in the unitialized
+state. Local store is mapped into the port’s XMI node space addresses.
+An XMI read or write request is all that is required to access local store.
+Local store address 0 corresponds to XMI node space address 2000, 1
+corresponds to 2004, up to IFFF corresponds to FFFC.
+
+6.5 CiControl Logic and Packet Memory
+
+The memory controller wire interface (MCWI) gate array controls all of
+the functions associated with the CI corner. This includes the CI interface
+protocol, CI arbitration, and reporting of CI corner transaction status to
+the port processor. It also controls the packet bnffer address and data
+lines and forms the data path between the PB and the CI bus. There are
+three functional blocks that make up the MCWI: the memory controller
+(CMEM), the CI wire interface (CWIN), and the CI controller (CIC).
+6-10 Functional Description
+
+6.5.1 Packet Butfer Memory Organization
+
+The MCWI has access to and control over the external 8K x 33-bit RAM
+that is used as a PB. It does this by providing both read and output
+enable controls to che PB to establish the direction of the transfer, as well
+as the address and data lines for reading and writing the memory.
+
+The MCWI maintains independent packet buffer address registers for
+each device or piece of logic that requires access to the PB. They are for
+
+th> port proceszor, mover A, mover B, zone 0, zone 1, Xmit path A, and
+Xmit path B.
+
+Address registers are automatically incremented after a PB access is
+made by the associated function. This allows multiple, simultaneous
+block transfers to and from the PB, with minimum processor overhead.
+Ail address registers consist of an 11-bit loadable counter (bits 0 through
+10), and two simple register bits (bits 11 and 12). This results in a wrap
+boundary of 2K longwords, with bits 11 and 12 defining which quadrant
+of the memory is being addressed. Refer to Figure 6-3.
+
+In this way, the starting address of any PB transaction defines which
+quadrant is being accessed, while subsequent accesses and resulting
+automatic increments follow a 2K ring buffer format.
+
+Burren MEMORY ADDR OTs ADDA BITS <12 11>
+0000 —
+
+2k LONGWORDS 00
+orf —————
+0800 <<
+
+2k LONGWORDS | 01
+OFFF
+1000 @~——
+
+24 LONGWORDS | 10
+V7FF
+1800 @
+
+2 LONGWORDS | an!
+1F FF ~
+
+MAR NG022 90
+
+Figure 6-3 Packet Buffer Format
+
+Functional Description 6-11
+
+6.5.2 Memory Controller
+
+The packet buffer memory is used as a temporary store for packets of
+data that have just been received from the CI bus or are about to be
+transmitted over the CI bus. Consequently, there is a requirement for
+the data movers, the Cl interface, and the port processor to have access
+to this memory at various times. The function of the memory controller
+is to supply the packet buffer memory with address and data direction
+information, and to establish a data path between the packet buffer
+memory and the appropriate functional block within the CIXCD. Data is
+transferred to and from the PB over the PB data bus with longword parity
+while the PB is addressed by the PB address lines.
+
+6.5.3 Ci Wire interface
+
+The purpose of this section of logic is to interface the CI controller to the
+packet buffer memory through CMEM. This involves the reformatting of
+data for transmission, from 32-bit longwords that are stored in the packet
+buffer memory to 8-bit bytes that are handled by the CI controller; and
+the reverse for receptions. Also during this process, the data must be
+transferred between two asynchronous clocks: the port side uses the XMI
+based 64-ns clock, while the CI controller side uses the 114-ns Xmit clock
+(XCLK). Sufficient buffering is built in to ensure an uninterrupted flow
+of data on or off the CI bus when allowing for delays caused by access
+availability of the PB and clock synchronization.
+
+CWIN also contains the logic that controls the organization of the packet
+buffer memory. The 32 Kbyte of packet buffer RAMs are divided into 16
+Kbyte for transmit and 16 Kbyte for receive, with no fixed size for a single
+entry.
+
+6.5.4 Ci Controller
+
+The port processor controls the Cl interface using register reads and
+writes. These transactions are conveyed to the MCWI across the PORT
+IB, and addressed by the literal address lines, with the direction indicated
+by the level of the signal MCDP_PROC_WRITE_H.
+
+The CI controller formats and controls the data that is passed during a
+transmit or receive transaction. In addition, the CIC stores the status
+information for these transactions.
+6-12 Functional Description
+
+The CIC contains a transmitter block, receiver block, and control block.
+The transmitter formats and checks the data packet as it is transmitted
+to the CI bus. The receiver checks and stores data as it is received
+from the CI bus. Both the transmitter and receiver function under the
+direction of the control block. The control is split up into three separate
+control units. The transmitter control unit is responsible for the control
+of the transmitter block as well as other aspects of a transmission, which
+include CI arbitration, timeouts, and status. The receiver contro] unit is
+responsible for the control of the receiver block. The command control
+unit combines with CWIN to interface to the port processor, receiving
+command information that is integrated into the control block.
+
+Status information for transmit and receive transactions are stored in the
+status register.
+
+There are two separate CIC functions implemented in the MCWI, one for
+each CI path.
+
+6.6 Ci Corner
+
+The CI corner of the CIXCD consists of two CIRT gate arrays, one header
+card containing a hybrid receiver chip, a pair of 10192 drivers, four
+transformers (two of which are on the header card), and a loopback
+multiplexer.
+
+This portion of the CIXCD provides the actual interface to the CI bus
+and is capable of servicing a dual-path CI system. This allows for the
+simultaneous use of both paths to transmit er receive independently of
+each other.
+
+Two of the primary fr-nctions carried out by the CI corner are:
+
+1. Transmit data from the MCWI gate array over the CI bus. The data
+is converted to ECL logic levels, serialized, Manchester encoded, and
+sent out over the CI bus.
+
+2. Receive data from the CI bus and pass it to the MCWI gate array.
+The CI interface detects the presence of traffic on the CI bus. If the
+CI interface is able to receive data, the MCWI gate array will enable
+the appropriate CI receive/transmit (CIRT) gate array to decode and
+deserialize the incoming data. The data is passed from the CIRT gate
+array to the MCWI gate array.
+
+Functional Description 6-13
+
+6.6.1 Receiver Hybrid
+
+On the header card, the low-level, high-speed CI signals are detected
+and received through a thick-film, chip-and-wire hybrid, containing four
+analog comparators that detect the CI signal and amplify it to nominal
+ECL levels. The carrier detect circuit monitors the signal level on the CI
+wire and asserts the appropriate carrier detect output when the CI signal
+amplitude exceeds a predetermined level. The receive circuit amplifies
+the CI signal and converts it to standard ECL levels.
+
+6.6.2 Ci Receive/Transmit Gate Array
+
+The CIRT gate array provides the CIXCD with the capability of servicing
+a CI path, with one transmit interface and one receive interface. The
+receive path is Manchester-encoded serial data, which is deserialized
+into byte-wide data. Odd parity is generated on the byte-wide receive
+data. The transmit path is nibble-wide data, which is serialized into
+Manchester-encoded serial data. Four data bits are transmitted to the CI
+every 57 ns, and eight data bits are received every 114 ns.
+
+The CIRT gate array synchronizes and locks the incoming receive data to
+the local 114-ns master-byte clock. The incoming Manchester-formatted
+CI receive data is decoded and deserialized in the CIRT gate array. The
+array supplies byte-wide parallel data with parity to the port interface.
+On a transmit, the data is serialized, Manchester-encoded, and sert
+
+out over the CI bus. The serializer inputs nibble-wide transmit data
+and shifts out serial data at 70 Mbits/s. The serial data is Manchester-
+encoded and driven out on either the CI path or the maintenance loop
+path as directed by the port interface.
+
+An internal maintenance loop mode is provided to allow a node to
+transmit a packet to itself. In the internal maintenance loop operation,
+the data from the transmit channel is looped back into the receive
+channel. Internal loopback forces the CIRT gate array two receive its
+own transmissions.
+A
+
+CIXCD Registers
+
+This appendix describes the CIXCD registers accessible from the console.
+
+31 2928 2423 2019 1615 14 13172 1110 09 08 07 00
+DEVICE REVISION DEVICE TYPE
+FIRMWARE HAROWARE
+MAJOR| MINOR MAJOA , MINOR |0)0;0 oftys 0;0 010;0;0/0;1; 011
+\ _/
+CPU DEVICE Vv
+
+MEMORY DEVICE | 1D
+
+BUS WINDOW (1/0)
+BUS WINDOW (MEMORY)
+
+0 DEVICE
+XCOMM REGISTER PRESENT
+mR KO7*3 90
+
+Figure A-1 XMI Device Register (XDEV) Offset = 00000
+
+A-2 CIXCD Registers
+
+3130 2926 27 26 24 23 22 21 20 19 18 17 16 15 14131211 1009 06 05 04 03 02 01 00
+) 0 ¢ 0 9 NODE !D 0
+
+EMP
+DKTO
+Enww
+CMDRID
+STF
+NSES
+
+TTO
+
+CNAK >
+
+REA
+
+Ase > CMDR ERRORS
+
+NAR
+_)
+RIDNAK
+WSE ASPDA ERRORS
+PE
+cc
+NWALT
+MISC ERRORS
+NAST
+ES
+
+MA _RO765_89
+
+Figure A~2.  XMI Bus Error Register (XBER) Offset = 00004
+
+CIXCD Registers A-3
+
+Bit Name Description
+
+<31> ES Error summary (RO:RO) — This bit represents the
+logical-OR of the error bits in this register. These
+bits are: CC, PE, WSE, RIDNAK, WDNAK, NRR,
+RSE, RER, CNAK, TTO, and NSES. When this bit
+is set, an XMI interrupt will be generated, using
+IVIR an INTDMR for IPL, destination mask, and
+vector if PMCSR_MIE is set.
+
+Miecelianeous Errors
+
+<30> NRST Node reset (WO:ROZ,DCLOC) — Writing a one
+to this location initiates a complete power-up
+reset (similar to what happens in response to the
+assertion and deassertion of XMI#DC#LO#L —
+see note below); the CIXCD performs self-test
+and asserts XMI BAD L until it is successfully
+completed. Just like during power-up reset, other
+nodes are precluded from accessing the CIXCD
+from the time NODE RESET has been set until
+it completes self-test (or the maximum self-test
+time is exceeded). In response to a real power-up
+sequence (caused by XMI DC LO L), the NRST bit
+wili be reset; following a NODE RESET sequence,
+it will remain set.
+
+NOTE
+
+During the time the CIXCD is responding
+
+to NODE RESET, the CIXCD will not access
+remote nodes on the XMI. In response to a
+real power-up sequence (caused by XMI DC
+LO L), this NRST bit will be reset. Following
+a NODE RESET sequence, NRST will remain
+set allowing the XMI procesegor to recognize
+that it should not attempt to go through the
+normal boot process.
+
+A-4 CIXCD Registers
+
+Description
+
+Node halt (R/W:ROZ,DCLOC) — Writing this
+bit forces the CIXCD to go into a “quiet state”
+while retaining as much state as possible. When
+this bit is set, CIXCD commander transacticns
+will be disabled, while responder transactions
+will complete normally. When this bit is set,
+RESPCSR_NHALT will also set.
+
+0
+
+Corrected confirmation (R/W1C:RO,DCLOC) —
+This bit is set when the node detects a single -bit
+CNF error (single-bit CNF errors are automatically
+corrected by the XCLOCK chip in the XMI cerner).
+When set, this bit sets XBER_ES.
+
+0
+
+Bit Name
+<29> NHALT
+<28> -
+
+<27> cc
+<26:24> -
+Responder Errors
+<23> PE
+<22> WSE
+<21> RIDNAK
+
+Parity error (R/W1C:RO,DCLOC) — When set,
+indicates that the CIXCD has detected a parity
+error on an XMI cycle. The cycle need not have
+been directed to the CIXCD. When set, this bit seta
+XBER_ES.
+
+Write sequence error (R/W1C:RO,DCLOC) —
+When set, indicates that the CIXCD aborted a
+write transaction due to a missing data cycle.
+When set, this bit sets XBER_ES.
+
+Read/IDENT data noack (R/W1C:RO,DCLOC)
+— When set, indicates that a read data cycle
+transmitted by the CIXCD has received a noack
+confirmation. When set, this bit sets XBER_ES.
+CIXCD Registers A-5
+
+Commander Errors
+<20> WDNAK
+<19> _
+
+<18> NRR
+<17> RSE
+<16> RER
+<15> CNAK
+<14> -
+
+Write data noack (R/W1C:RO,DCLOC) — When
+set, indicates that a write data cycle transmitted
+by the CIXCD has received repeated noack
+confirmations for the duratio. of the timeout
+period. Upon receipt of a noack confirmation
+
+code on a write data cycle, the CIXCD will retry
+the entire transaction until it either completes
+successfully or a TTO (transaction timeout —
+XBER bit 13) is encountered; in wich case this bit
+will also be set. When sei, this bit sets XBER_ES.
+
+0
+
+No read response (R/W1C:RO,DCLOC) — When
+set, indicates that a read or IDENT transaction
+initiated by the CIXCD failed to receive all of its
+requested data within the timeout period. If this
+bit is set, XBER_ES and XBER_TTO will also be
+
+get.
+
+Read sequence error (R/W1C:RO,DCLOC) — When
+set, indicates that a read transaction initiated by
+the CIXCD received its read data out of sequence.
+When set, this bit sets XBER_ES and the offending
+cammandaddress will be available in XFADR and
+
+Read error response (R/W1C:RO,DCLOC) — When
+set, indicates that the CIXCD has received a Read
+Error Response. When set, this bit sets XBER_
+ES and the offending command/address will be
+available in XFADR and XFAER.
+
+Command noack (R/W1C:RO,DCLOC) — When
+set, indicates that a command cycle transmitted
+by the CIXCD has received repeated noack
+confirmations for the entire duration of the timeout
+period. This can result frem a reference to a non-
+existent memory location or a command cycle
+parity error. The CIXCD will set this bit when
+
+it repeatedly receives a noack confirmation for a
+given command/address that has been retried for
+the timeout period. When set, this bit sets XBER_
+ES and XBER_TTO.
+
+0
+A-6 CIXCD Registers
+
+Bit Name Description
+
+<13> TTO Transaction timeout (R/W1C:RO,DCLOC) — When
+set, indicates that a transection initiated by the
+CIXCD has not completed within the timeout
+period. This bit may set in conjunction with
+XBER_NRR, XBER_WDNACK, or XBER_CNAK.
+If none of these bits is set, the CIXCD has either:
+
+e Failed to win bus arbitration within the
+timeout period
+
+e Attempted to execute an [read command, but
+XMI lockout remained asserted for the timeout
+period
+
+When set, this bit sets XBER_ES and the offending
+command/address will be available in XFADR and
+
+CIXCD Registers A-7
+
+Description
+
+Bit Name
+Node Specific Errors
+<12> NSES
+<ll> -
+
+<10> STF
+<09:06> NODEID
+<05:04> CMDRID
+<03> EHWW
+
+Node-specific error summary (RO:RO) — This bit is
+set when a node-specific error condition is detected.
+The CIXCD sets this bit when one Jf the following
+error bits is set in PMCSR: CPDED, CPERR,
+PRER, PWER, STUF, STOF, YRPE, XRPE, IBPE,
+CSPE, PRIBPE, MPPBPE, XMRGPE, MAPBPE,
+MBPBPE, CWXAPE, CWXBPE, MAIBE, MBIBE,
+CDIBE, ITIBE, RSIBE, MBPIE, MABPE, or
+MBBPE. The error bit in PMCSR must be cleared
+in order to clear NSES. When set, this bit sets
+XBER_ES.
+
+0
+
+Self-test fail (R/;W1C:STS,WO) — While set, this
+bit indicates that the CIXCD has not yet passed
+its self-test. The port processor must clear this bit
+when the CIXCD passes its self-test.
+
+Node ID <03:00> (RO:RO) — This field represents
+the CIXCD’s position in the XMI backplane and,
+therefore, the XMI node ID.
+
+Commander ID <01:00> (RO:R/W,DCLOC) —
+This field is used to log the commander ID of
+
+a failing transaction. When a CMDR, MOVA,
+MOVB, or INTR XMI fatal error occurs, it is the
+responsibility of the microcode to load the ccde of
+the failing commander in this field. The codes are
+as follows:
+
+0 = Port xmit mover (mover a)
+1 = Port rev mover (mover 5)
+2 = Microcode CMDR
+
+3 = INTR
+
+Enable hexword writes (R/W:R/W,DCLOC) — This
+bit is written by the host during initialization
+
+to enable the transmission of hexword writes
+(hexword write masked) by mover B. If this bit is
+clear, the maximum write data length will be an
+octaword.
+
+A-8 CIXCD Registers
+
+Bit Name Description
+
+<02> DXTO Disable XMI timeout (R/W:ROZ,DCLOC) — This
+bit is used to enable/disable the reporting of all
+XMI timeouts by the CIXCD. When this bit is set,
+the CIXCD’s internal timeout counter is disabled,
+preventing any TTO errors. If the CIXCD has a
+current outstanding XMI transaction when this
+bit transitions from 0 to 1 (the TTO counters are
+counting), the given timeout is disabled, and the
+CIXCD will retry the transaction indefinitely.
+If the CIXCD has a current outstanding XMI
+transaction when this bit transitions from 1 to 0
+(the TTO counters are not counting), the given
+timeouts will continue from where they were prior
+to DXTO being set.
+
+<01> EMP Enable more protocol (R/W:R/W,DCLOC) — When
+set, this bit enables XMOV’s data movers to
+generate read more and write more transactions.
+More is used only on hexword transfers.
+
+<00> ~ 0
+
+CIXCD Registers A-9
+
+31 30 29 28 00
+
+FLN FALLING ADORESS «28 06>
+
+ADDRE 6&< 39>
+
+wan Cas 89
+
+Figure A~3 Xi Failing Address Register LWO (XFADR) Offeet = 00006
+
+31 30 28 27 24 23 161514 12°11 98 0? 00
+
+° wIDOUT CraROUT 0 NIDIN CHARIN
+
+Bus vOut BUSVIN
+
+MA NOre 808
+
+Figure A-4 XMi Communications Register (XCOMM) Offset = 00010
+
+31 30 05 04 0302 0100
+ZERO
+SFTON EEPON
+meet
+EUCLO
+EEWART
+CTL
+
+WA ROE? BD
+
+Figure A-5 Port Scan Contro! Register (PSCR) Offset = 00014
+
+31 00
+
+DATA
+
+@AOAG'93 Oo
+
+Figure A-6 Port Scan Data Register (PSDR) Offset = 00018
+A-i0 CIXCD Registers
+
+31 30 28 28 27 26 25 26 23 22 21 20 1916 17 16 1§ 14 13 12 11 10 09 08 O7 06 05 04 03 C2 01 00
+
+) 0 0
+weePe | MIN
+MABPE MTO
+MBPIE MIE
+AS!BE CPDED
+ITIBE CPERR
+CDIBE PRER
+MBIBE PWER
+MAIBE STUF
+CWXBPE STOF
+CWKAPE YAPE
+MAPBPE KAPE
+MAPBPE 'BPE
+XMAGPE CSPE
+PRIBPE
+MPPBPE
+UA RO704 89
+
+Figure A~7 Port Maintenance Control/Status Register (PRICSR) Offset
+= 0001C
+
+Bit Name Description
+<31> ~ 0
+
+CIXCD Registers A~11
+
+Error Bits
+XMOV Parity Errors
+<30> MBBPE Mover B byte parity error (R/W1C:R/W,DCLOC)
+
+— This bit may be get by the microcode after
+receiving repeated mover B aborts with MVBCSR_
+MVBBPE as the error. This allows the microcode
+the option of retrying the packet before reporting
+the error to the XMI bus. The setting of this bit
+also sets XBER_NSES.
+
+<29> MABPE Mover A byte parity error (R/W1C:R/W,DCLOC)
+— This bit may be set by the microcode after
+receiving repeated mover A aborts with MVACSR_
+MVABPE as the error. This allows the microcode
+the option of retrying the packet before reporting
+the error to the XMi bus. The setting of this bit
+also sets XBER_NSES.
+
+<28> MBPIE MOVB detected PB_IB parity error on PB read
+(R/W1C:R/W,DCLOC) — This bit may be set by the
+microcode after receiving repeated mover B aborts
+with MVBCSR_MVBPBE as the error. This allows
+the microcode the option of retrying the packet
+before reporting the error to the XMI bus. The
+setting of this bit also sets XBER_NSES.
+
+<27> RSIBE RESP PB_IB parity error on reg write
+(R/W1C:R/W,DCLOC) — This bit, when set,
+indicates that a parity error was detected over
+the PB_OR_IB bus on a register write to the
+responder. The setting of this bit also sets XBER_
+NSES.
+
+<26> ITIBE INTR PB_IB parity error on reg write
+(R/W1C:R/W,DCLOC) — This bit, when set,
+indicates that a parity error was detected over
+the PB_OR_IB bus on a register write to the
+interrupt controller. The setting of this bit also
+sets XBER_NSES.
+
+A-12 CIXCD Registers
+
+Bit
+
+Name
+
+Description
+
+<25>
+
+<24>
+
+<23>
+
+CDIBE
+
+MBIBE
+
+MAIBE
+
+CMDR PB_IB parity error on reg write
+(R/W1C:R/W,DCLOC) — This bit, when set,
+indicates that a parity error was detected over
+the PB_OR_IB bus on a register write to the
+commander. The setting of this bit alsc sets
+XBER_NSES.
+
+MOVB PB_IB parity error on reg write
+(R/W1C:R/W,DCLOC) — This bit, when set,
+indicates that a parity error was detected over
+the PB_OR_IB bus on a register write to mover B.
+The setting of this bit also sets XBER_NSES.
+
+MOVA PB_IB parity error on reg write
+(R/W1C:R/W,DCLOC) — This bit, when set,
+indicates that a parity error was detected over
+the PB_OR_IB bus on a register write to mover A.
+The setting of this bit also sets XBER_NSES.
+
+CIXCD Registers A-13
+
+Bit
+
+Name
+
+Description
+
+MCWI Parity Errors
+
+<22>
+
+<21>
+
+<20:19>
+<18>
+
+<17>
+
+CWXBPE
+
+CWXAPE
+
+MBPBPE
+
+MAPBPE
+
+CWIN transmit path B parity error
+(R/W1C:R/W,DCLOC) — This bit is set by the
+microcode when the CI wire interface logic, during
+a transmit function on path B, detects bad parity
+from either the byte wide transmit data path
+leaving the MCWI to the CI corner logic or the
+conversion of longword PB data to byte-wide
+transmit data in the MCWI. The setting of this bit
+also sets XBER_NSES.
+
+CWIN transmit path A parity error
+(R/W1C:R/W,DCLOC) — This bit is set by the
+microcode when the CI wire interface logic, during
+a transmit function on path A, detects bad parity
+from either the byte-wide transmit data path
+leaving the MCWI to the CI corner logic or the
+conversion of longword PB data to byte-wide
+transmit data in the MCWI. The setting of this bit
+also sets XBER_NSES.
+
+0
+
+Mover B packet buffer read parity error
+(R/W1C:R/W,DCLOC) — The memory controller
+sets this bit to indicate that bad parity was
+detected on mover B PB read data received by
+the memory controller from the PB RAMs over the
+MCWI1_PB data bus (PB memory bus).
+
+Mover A packet buffer write parity error
+(R/W1C:R/W,DCLOC) — The memory controller
+sets this bit to indicate that bad parity was
+detected on mover A packet buffer write data
+received by the memory controller from the XMOV
+gate arrays over the PB_OR_IB data bus.
+A-14 CIXCD Registers
+
+Description
+
+XMOV register read parity error
+(R/W1C:R/W,DCLOC) — The memory controller
+sets this bit to indicate that bad parity was
+detected on XMOV register read data received by
+the memory controller from the XMOV gate array
+over the PB_OR_IB data bus. The destination
+
+of this XMOV register read data is the MCDP
+microcontrol and data path gate array.
+
+MCDP packet buffer read parity error
+(R/W1C:R/W,DCLOC) — The memory controller
+sets this bit to indicate that bad parity was
+detected on MCDP packet buffer read data
+received by the memory controller from the PB
+RAMs over the MCWI_PB date bus (PB memor;
+bus).
+
+PORT_IB receive parity error
+(R/W1C:R/W,DCLOC) — Tne memory controller
+sets this bit to indicate that bad parity was
+detected on data received by the memory controller
+from the MCDP gate array over the PORT IB.
+
+Bit Name
+<16> XMRGPE
+<15> MPPBPE
+<l4> PRIBPE
+MCDP Poavity Errors
+<13> CSPE
+<12> IBPE
+
+Control store parity error (R/W1C:R/W,DCLOC)
+— This Lit is set by the microcode when the port
+processor encounters a control store parity error.
+This bit can only be set if the microcode can
+recover enough to write this bit. This bit must
+be written by the port processor when the error
+occurs. The setting of this bit also sets XBER_
+NSES.
+
+Internal bus parity error (R‘W1C:R/W,DCLOC) —
+This bit 1s set when the port processor encounters
+an internal bus parity error. This bit can only be
+set if the microcode can recover enough to write
+this bit. This bit must be written by the port
+processor when the error occurs. The setting of
+this bit also sets XBER_NSES.
+
+CIXCD Registers A-15
+
+> Bit Name Description
+
+<ll> XRPE X register parity error (R/W1C:R/W,DCLOC) —
+This bit is set when the parity of the X register in
+the port processor data path is incorrect. This bit
+can only be set if the microcode can recover enough
+to write this bit. This bit must be written by the
+port processcr when the error occurs. The setting
+of this bit also sets XBER_NSES.
+
+<10> YRPE Y register parity error (R/W1C:R/W,DCLOC) —
+This bit is set when the parity of the Y register in
+the port processor data path is incorrect. This bit
+can only be set if the microcode can recover enough
+to write this bit. This bit must be written by the
+port processor when the error occurs. The setting
+of this bit also sets XBER_NSES.
+
+<09> STOF Microstack overflow (R/W1C:R/W,DCLOC) — This
+bit is set when the microstack is overflowed by
+too many pushes. This bit can only be set if the
+microcode can recover enough to write this bit.
+This bit must be written by the port processor
+when the error occurs. The setting of this bit also
+sets XBER_NSES.
+
+> <08> STUF Microstack underflow (R/W1C:R/W,DCLOC) —
+This bit is set when the microstack is underflowed
+by too many pops. This bit can only be set if the
+microcode can recover enough to write this bit.
+This bit must be written by the port processor
+when the error occurs. The setting of this bit also
+sets XBER_NSES.
+
+Port Errors
+
+<U/> PWER Port write error response (R/W1C:R/W,DCLOC) —
+This bit is set as a result of the microcode having
+set INTCTR_SWEI. INTCTR_SWEI is set by the
+microcode when it wishes to send a write error
+IVINTR, if the CIXCD is unable to complete a
+register write transaction to its node space but not
+to a valid register.
+
+A~16
+
+CIXCD Registers
+
+Bit
+
+Name
+
+Description
+
+<06>
+
+<05>
+
+<04>
+
+PRER
+
+CPERR
+
+CPDED
+
+Port read error response (R/W1C:R/W,DCLOC) —
+This bit is set as a result of the microcode having
+set RESPCSR_SNDRER. RESPCSR_SNDRER is
+set by the microcode when it wishes to send an
+RER response to a register read, if the read is
+within its node space but not to a valid register.
+Since the read error response caused a machine
+check, an interrupt is not generated.
+
+CP_ERROR_STATUS (R/W1C:RO,DCLOC) —
+This bit is set if the CP_ERROR_STATUS signal
+remains asserted for more than 32 cycles. CP_
+ERROR_STATUS is set when any of the bits in
+the MCDP internal conditions register are set.
+When one of these errors occurs, the microcode
+will trap and execute a port shutdown routine,
+which clears CP_ERROR_STATUS, if the failure
+was intermittent. If this bit is set, all other MCDP
+error bits in this register are not valid; this is the
+only indication that the port processor has had
+an unrecoverable failure. Scan data can provide
+additional data. The setting of this bit also sets
+XBER_NSES.
+
+CPU no response error (R/W1C:RO,DCLOC) —
+This bit is set if the port processor fails to respond
+to a responder interrupt within 512 cycles. The
+port processor is assumed to have failed. The
+setting of this bit also sets XBER_NSES.
+
+CIXCD Registers A-17
+
+Description
+
+Bit Name
+Control Bits
+
+<02> MIE
+<01> MTD
+<00> MIN
+
+Ma‘ntenance interrupt enable (R/W:RO,DCLOC) —
+This bit, when set, enables XMI interrupts.
+
+Maintenance/sanity timer disable
+(R/W:RO,DCLOC) — If set, the maintenance
+sanity/timer is set to the initial value and
+suspended. If clear, the timer functions normally.
+This bit resides as a flip-flop in XMOV hardware,
+which sets or clears when this bit is written. On
+PMCSR reads from the XMI bus, the state of this
+flip-flop is returned as MTD; on PMCSR writes
+from the XMI bus, the register write is sent to
+the port processor as 2 virtual write, and the local
+MTD flip-flop is updated as well.
+
+Maintenance init (WO:RO,DCLOC) — When set,
+clears all hardware state including errors and puts
+the port in the uninitialized state, without copying
+microcode from EEPROM to RAM or executing
+self-test
+
+A-18 CIXCD Registers
+
+3% 06 0? 00
+zERO POFLT
+
+@A Xores as
+
+Figure A-8 Port Diagnostic Control/Status Register (PDCSR) Otizet =
+00620
+
+31 30 11 10 08 08 07 06 05 04 03 02 01 00
+ZEAO Q
+
+NASPE UNIN
+
+MR_NO7OO 88
+
+Figure A-9 Port Status Register (PSR) Offset = 00024
+
+3" 28 27 26 25 1615 00
+
+cao 0 XM! ADDRESS «368 29> MASK «15 00>
+
+MAR NOTED 89
+
+Figure A-10 XMi Failing Address Register LW1 (XFAER) Ofiset =
+0002C
+CIXCD Registers A-19
+
+31 30 00
+
+U) PORT QUEUE BLOCK BASE ADDRESS <38 08>
+
+WR _Rere? Oo
+
+Figure A-11 Port Queue Block Base Register (POQBBR) Offset = 01000
+
+a1 1618 oo
+
+MISC ERROR CODE OSE ERROR CODE
+
+A MO?ts 89
+
+Figure A-12 Port Error Status Register (PESR) Offeet = 01008
+
+31 Ou
+
+FAILING ADORESS
+
+MA_N0700_66
+o Figure A-13 Port Falling Address Register (PFAR) Offeet = 0100C
+31 2928 1618 141312 1110 08 07 00
+C&2Zz PACKET BUFFER LENGTH 0 ALTDx | NODE ADDR «07 00>
+PPE ExTHOR
+EXxTATO DISARB
+UR _1G800 80
+
+Figure A-14 Port Parameter Register (PPR) Offest = 01010
+
+31 26 27 00
+
+PMFGP PMFGN
+
+MA XO80! 68
+
+Figure A-15 Port Serial Number Register (PSNR) Offeet = 01014
+
+A-20 CIXCD Registers
+
+31 1615 00
+
+ZERO INTDES
+
+wR MOBC2 69
+
+Figure A-16 Port interrupt Destination Register (PIDR) Offset = 01018
+
+31 20 19 16 15 n2 6100
+
+ZERO PIPL PIVEC Q
+
+@UR xOD6a 89
+
+Figure A-17 Port Interrupt Vector Register (PIVR) Offset = 01020
+
+31 00
+
+caos
+
+MA ROBOs 89
+
+Figure A-18 Port Command Queue 0 Controi Register (PCQOCR)
+Offset = 01028
+
+31 oo
+
+@R 10805 89
+
+Figure A-19 Port Command Queue 1 Control Register (PCQ1CR)
+Offset = 0102C
+
+31 00
+
+cQ2s
+
+@R Ko8G6 89
+
+Figure A-20 Port Command Queue 2 Control Register (PCQ2CR)
+Offset = 01030
+
+CIXCD Registers A-21
+
+31 00
+
+cQ3s
+
+UR _ROa0? 69
+
+Figure A-21 Port Command Queue 3 Control Register (PCQ3CR)
+Offeet = 01034
+
+31 00
+
+Figure A-22 Port Status Release Control Register (PS™CR) Offeet =
+01038
+
+31 00
+
+PEC
+
+GA X9600 00
+
+Figure A-23 Port Enable Control Register (PECR) Offeet = 0103C
+
+$1 00
+
+PoC
+
+A NOB+0 8@
+
+Figure 4-24 Port Disable Control Register (PDCR) Otfeet = 01040
+
+31 00
+
+PICS
+
+Figure A-25 Port initialize Control Register (PICR) Otfest = 01044
+A~22 CIXCD Registers
+
+3t 00
+
+Figure A~26 Port Datagram Free Queue Control Register (PDFQCR)
+Offset = 01048
+
+PMQE
+
+MA KO8'3 80
+
+Figure A~27 Port Message Free Queue Control Register (PMFOQCR)
+Offset = 0104C
+
+31 00
+
+PMTC
+Ficure A-28 Port Maintenance/Sanity Timer Control Register (PMTCR)
+Offset = 01050
+
+31 . 00
+
+PMTE
+
+BA _ Rees 48
+
+Figure A-29 Port Maintenance/Sanity Timer Expiration Control
+Register (PMTECR) Offset = 01054
+
+31 16 15 08 07 oo
+
+RESERVED SUB_NO <07 00> RASB <07 00>
+
+A 108'68 6
+
+Figure A-30 Port Parameter Extension Register (PPER) Offeet=01058
+
+EVGEA Sections
+
+oS>
+DS> start/sect {on=update
+
+es Program: EVGEA CIXCD Functional Level 3 Diag , revision 2.0, 25
+tests,
+
+at 14:04:25.68.
+Testing: PABO
+
+CIXCD EEPROM update utility
+The current CIXCD XMI node number is 0C
+input the CIXCD BINARY filename to use [default= CIXCD.BIN]:
+Loading Microcode fiie CIXCD.BIN
+RKoenenenoe---- start of Microcode file header text block -<----e-ce>
+Copyright (c) Digital Equipment Corporation 1989. All rights reserved.
+
+Diagnostic Firmware Revision 1.0 , Functional Firmware Revision 1.04
+
+C meee meme none nen end of Microcode file header text block «-----<--->
+
+Starting to write EEPROM Diagnostic BACKUP
+Starting to write EEPROM Diagnostic PRIMARY
+Starting to write EEPROM Functional BACKUP
+Starting to write EEPROM Functional PRIMARY
+Writting EEPROM has been completed
+
+Numper of EEPROM write cycles = 0001
+.. End of run, O errors detected, pass count is l,
+
+time is 27-MAR-1996 15:59:56.75
+Ds>
+
+Example B-1 UPDATE Section
+
+B-1
+B82 EVGEA Sections
+
+oS>
+uS> start /sect jon=veri fy
+os Programs EVCEA CIXCD Funct !onai steve. 3 Diag , revision 2.0, 25
+tests,
+at 14:06:42.,06.
+Testing: PASC
+C!ixXCD EEPROM verify utility
+
+The current CIXCD XM! node rumper .8 0C
+Input the CIXCD BINARY fi.ename to use ,aefauit~ CIXCD.BIN]:
+
+Microcode {i.e a.ready .caced in VAX ram memory
+
+Rem were e eee start of M:crccode fiie heaaer text Dlock -e-------->
+
+Copyright (c) Digital Equipment Corporation 1989, A.. rignts reserved,
+
+Diagnost.c Firmware Rev.s.cn 1.0, Functional Firmware Revision 1.04
+(ot tr err- ena cf YVicrocode f1.e reader text D.OCK eon re see=>
+
+Ver fyi'q FEPROM tas been completed
+
+~. End of run, 9 errors derected, pass court is i,
+time is 3C-MAR-2990 14:06:55,34
+DS>
+
+Example B-2 VERIFY Section, No Errore
+
+EVGEA Sections 6-3
+
+c5>
+DS> star: ‘sec: .on-ver: fy
+». Program: EVSIA CIKCD Funetiona: Leve: 3 Diag, revision 2.0, 25
+tess,
+at 14:09:4.,82.
+Test.ng. _PABC
+CIXCD EEPROM verify utlicty
+
+The current C:XCD XMI node number 1s 0C
+Input the CIXCD BINARY filename to use defauit= CIXCD.BIN): [RETURN
+
+Microcode fiie already ioadea in VAX rat memory
+
+EReceenenenese~ start of Microcode fi.e header tent block s<-s---<--->
+
+Copyright (c) Digital Equipment Corporation :989. All rights reserved.
+
+Diagnostic Firmware Revision :.¢ , Functional Firmware Revision 1.04
+Keene no~ wrcoees= ara of Microcode fi.e neaser text DIOCK s<--cerere>
+
+*eterces EVGEA CIMCD Functiona: ieve, 3 Diag - 1.0 eseersee
+rass i, test .3, suotest 0, error 6, 30-MAR@.990 .4:09:50.52
+Hard error whi:e ~esting PABC: EEPROM reg:on data did not VERIFY
+
+correctly
+
+Korea CS EEPROM = 9000100C 00000000 Co00cOO2
+Reading CS EEPROM = CCQ0CO00 910C0:10 26000000
+Verify ucoge file = 0000D000 01000:10 OoC0C002, Loc 1234
+
+eernnneaen Ena of Hara error number 6 eeehesees
+
+Trere were 1, EEPROM addresses in error
+
+cermpes.* of as: CS EEPROM xOR’d bits ‘i= error - 00.020 00000009 cCodclO?2
+Moduie f’w revision= = Do2
+
+Chip fau.t data o> 1:0 00 #93 OF OO GS 0S OF Cf
+Crip fault lis Send Oe Dt td 9
+Verifying EEFROM has been completea
+
++. Ena of run, i error detected, pass count is l,
+
+cime ig 3C-MAR~.990 14:19:01,594
+
+cS>
+
+Example 6-3 VERIFY Section, Errors
+B-4 EVGEA Sections
+
+DS>
+DS> start/section=rverify
+
+-. Program: EVGEA CIXCD Functional Level 3 Diag , revision 2.0, 25
+tests,
+at 14:23:08.47.
+Testing: _PABO
+
+CIXCD EEPROM Region-Verify EEPROM utility
+The current CIXCD XMI node number is OC
+
+Starting to verify EEPROM Diagnostic PRIMARY->BACKUP
+There were 0. Diagnostic region EEPROM locations different
+
+Starting to verify EEPROM Functional PRIMARY->BACKUP
+There were 0. Functional region EEPROM locations different
+
+Verifying EEPROM has been completed
+
+.. End of run, 0 errors detected, pass count is l,
+time is 30-MAR-1990 14:23:17.78
+
+DS> st /se=exam
+
+DSs>
+
+Example B-4 RVERIFY Section, No Errors
+
+EVGEA Sections 8-5
+
+DS>
+DS> start /section=rverify
+
+.. Program: EVGEA CIXCD Functional Level 3 Diag , revision 2.0, 25
+tests,
+
+at 14:19:01.83.
+Testing: PABO
+
+CIXCD EEPROM Region-Verify EEPROM utility
+The current CIXCD XMI node number is 0C
+
+Starting to verify EEPROM Diagnostic PRIMARY->BACKUP
+
+saktteah EVGEA CIXCD Functional Level 3 Diag - 1.0 **a*wane
+Pass 1, test 19, subtest 0, error 65535, 30-MAR~1990 14:19:05.86
+
+Hard error while testing PABO: EEPROM region data did not compare
+correctly
+
+Backup region = 0000C000 01000110 00000000, Address = 1234
+Primary region = 0000D000 01000110 0000C002, Address = 3234
+
+weneeette End of Hard error number 65535 *#xrrten
+
+There were 1. Diagnostic region EEPROM locations different
+
+Starting to verify EEPROM Functional PRIMARY->BACKUP
+There were 0. Functional region EEPROM locations different
+
+Verifying EEPROM has been completed
+
+-. End of run, 1 error detected, pass count is i,
+time is 30-MAR~1990 14:19:14.90
+DS>
+
+Example B-3 RVERIFY Section, Errors
+B-6 EVGEA Sections
+
+DS>
+DS> start/section=replace
+
+. Program: EVGEA CIXCD Functional Level 3 Diag , revision 2.0, 25
+tests,
+at 14:22:32.36.
+Testing: _PABO
+
+CcIXCD EEPROM replace EEPROM utility
+
+The current CIXCD XMI node number is OC
+
+Starting to write EEPROM Diagnostic BACKUP
+
+There were 1. Diagnostic region EEPROM locations written
+
+Starting to write EEPROM Functional BACKUP
+There were 0. Functional region EEPROM locations written
+
+Writting EEPROM has been completed
+
+. End of run, 0 errors detected, pass count is l,
+time is 30-MAR-1990 14:22:42.86
+DS>
+
+Example B-6 REPLACE Section
+
+EVGEA Sections B-7
+
+DS>
+DS> start/section=restore
+
+Program: EVGEA CIXCD Functional Level 3 Diag. revision 2.0, 25
+tests,
+
+at 14:25:43.24.
+Testing: _PABO
+
+CIXCD EEPROM restore EEPROM utility
+
+The current CIXCD XMI node number is 0C
+
+Starting to write EEPROM Diagnostic PRIMARY
+
+There were 0. Diagnostic region EEPROM locations written
+
+Starting to write EEPROM Functional PRIMARY
+There were 0. Functional region EEPROM locations written
+
+Writting EEPROM has been completed
+
+. End of run, 0 errors detected, pass count is l,
+time is 30-MAR-1990 14:25:53.74
+DS>
+
+Example B-7 RESTORE Section
+6-8 EVGEA Sections
+
+DS>
+DS> start /sectionserrorlog
+
+. Program: EVGEA CIXCD Functional Level 3 Diag , revision 2.0, 25
+tests,
+at 14:01:41.31.
+Testing: _PABO
+
+CIXCD EEPROM examine DCB-ERRORLOG utility
+The current CIXCD XMI node number is OC
+
+The current date and time is = 30-MAR-1990 14:01:43.84
+EEPROM UPDATE date and time is = 27=MAR-1990 15:59:56.75
+
+Values currently read from EEPROM
+Module Serial Number = AS00400190
+Module H/W revision- = E03
+
+Functional Microcode revision- - - - = 1.04
+
+This version of microcode supports 1K Packet buffer size
+Diagnostic Microcode revision- - = - = 1.0
+
+Functional Microcode region Checksum = E75B631B
+Diagnostic Microcode region Checksum = C2442F6B
+Diagnostic Control Block Checksum- - = 00000000
+
+Number of valid ERRORLOG entries = 08
+Number of EEPROM write cycles = 0C01
+
+. End of run, O errors detected, pass count is l,
+time is 30-MAR-1990 14:01:50.02
+DS>
+
+Example 6-8 ERRORLOG Section
+
+EVGEA Sections 8-9
+
+DSs>
+OS> START/SECTION<EXAM
+
+«+ Program: EVGEA CIXCD Functionai Level 3 Diag, revision 2.0, 25
+tests,
+at 14:17322,93.
+Testing: PABO
+
+CIXCD EEPROM examine ERRORLOG entry utility
+The current CixCd XMI node number is 0C
+Number of valid ERRORLOG entries = 08
+Examine error entry © (RETURN = Ail) ( (9000), 0001-0008(x)] 1 ERETURN]
+
+Error Log entry Ols
+Failing Test Number- - - 13, Subtest 0
+Failing Addressee - - = = 00001234
+Expected Data- - - = = = O000DCOC 01000110 dococboe2
+Astual Data= = © = + + = 0000C000 01000130 00000000
+Date and Time of Error ~- 30-MAR-1990 14:09:50.50
+
+ee Eng of fun, 0 errors detected, pass count is 1,
+time is 30-MAR=1990 14:17:34.14
+DS>
+
+Example 6-9 EXAMLOG Section
+C
+
+Cluster Upgrades
+
+C.1 CIXCD VAXcluster Minimum Revision Levels
+
+Table C-1 lists minimum revision levels.
+C-2 Cluster Upgrades
+
+Table C-1 Minimum Revision Leveis
+
+Environment
+1-16 Nodes
+Device (SC008) 1-32 Nodes (CISCE)
+VMS V5.4 V5.4
+CCD
+T2080 Rev E02 Rev E02
+CIXCD.BIN V1.0 V1.0
+HSc
+Link module LO100 rev E or 10118 rev B
+LO118 rev B
+CRONIC:!
+HSC50 V400 V400
+HSC40/70 V500 V500
+Cl7x0, CIBCI
+Link module L0100 rev E or 10118 rev B
+LO118 rev B
+C1780.BIN/L01012 Rev 8.7/L0101 rev K Rev 20.20/L0101-YA
+Rev 20.20/10101-YA
+CIBCA-A
+CIBCA.BIN® Rev 7.5 Rev 7.5
+CIBCA-B
+CIBCB.BIN‘ Rev 5.2 Rev 5.2
+
+'CRONIC and microcode revision levels can be examined using the SHOW CLUSTER utility
+with the ADD RP_REV command.
+
+2C1780.BIN is displayed as either 80007 or 200020, which equate to 8.7 and 20.20.
+3CIBCA.BIN is displayed as 70005, which equates to 7.5.
+‘{CIBCB.BIN is displayed as 40054002, which equates to 5.2.
+
+Ciuster Upgrades C-3
+
+C.2 Quiet Slot Time Settings
+
+A quiet slot time of seven (7-tick mode) does not ensure correct
+propogation time to avoid excessive collisions during arbitration. It is
+recommended that all nodes be set to have the quiet slot time set to 10
+(10-tick mode) regardless of the environment. Clusters must not have
+individual nodes running in mixed mode operation (that is, some 7-tick
+mode and others in 10-tick mode).
+
+Ten-tick mode is required in all clusters containing a CIXCD or otherwise
+having high-traffic applications.
+
+If a cluster is running with nodes operating in both 7-tick mode and
+10-tick mode, then all nodes must be changed to 10-tick mode. For the
+recommended procedure for upgrading a node from 7-tick mode to 10-tick
+mode, refer to the following steps:
+
+1. Examine all nodes before making any changes to the slot times.
+
+2. If changes are required, shut down ail nodes not currently in 10-tick
+mode before making any changes.
+
+3. Change all nodes currently in 7-tick mode to 10-tick mode using the
+following procedures:
+
+e CIXCD-AA, CIXCD-AB — Put a jumper (12-14314-01) into jumper
+position W30 (E15/45, refer to Section 3.5.5) of the slot in the
+XMI backplane containing the T2080 module. Ensure that W28
+(E13/43) and W29 (E14/44) do not have jumpers.
+
+e CIBCA-AA, CIBCA-BA — Put a jumper (12-14314-01) into jumper
+position E11/41 (refer to Figure 3-4) of the slot in the VAXBI
+backplane that contains the T1015/T1045 module. Ensure that
+E09/39 and E10/40 de not have jumpers.
+
+® (CI780, C1750, CIBCI, all HSCs — Change the required switch
+settings as follows:
+
+— For devices with L0100 modules: Place both elements of S3
+in the ON position. S3 is a two-segment DIP switch located
+adjacent to $1 and S2.
+
+NOTE
+All LO100 rev D modules must be replaced with either
+L0100 rev E or LO118 rev B modules.
+C-4 Cluster Upgrades
+
+— For devices with L0118 modulzs: Place switch elements 2
+and 3 in the off position ana element 4 in the on position.
+S3 is a four-segment DIP switch located adjacent to S1
+and S2. (Element 1 of SS must be turned on in VAXcluster
+configurations utilizing the CISCE star coupler expander, or it
+must be turned off in all other star coupler configurations.
+
+4. Reboot node after change is complet.
+
+index
+
+A
+
+Acceptance testing flow diagram,
+4-2
+Alter delta time, 3-20
+
+B
+
+Backplane jumpers
+alter delta time, 3-20
+boot time, 3-19
+CI node jumpers, 3~17
+cluster size, 3-21
+disable arbitration, 3-20
+extend ACK timeout, 3-22
+extend header, 3-20
+
+Boot time, 3-19
+
+G
+
+CIBCA removal, 3-4 to 3-8
+CI bulkhead cable, 1-8
+
+CI buikhead cable assembly, 1-8
+CI bus specifications, 1-5
+cIc, 6-11
+
+Cl controller, 6~11
+
+Cl corner, 6-12
+
+CI general specifications, 1-3
+Cl link, 6-4
+
+Cl logic, 6-4
+
+CI node address, 3-17
+CIRT, 6-13
+
+CI wire interface, 6-11
+CIXCD features, 1-3
+
+CIXCD header card, 1~7, 6-12
+CIXCD installation, 3-9 to 3-11
+CIXCD registers, A-1 to A-22
+CIXCD systems
+
+VAX 6000s, 2-2
+
+VAX 9000s, 2—4
+Cluster size, 3-21
+Cluster upgrades, C~1
+CMEM, 6-11
+Control store, 6-9
+CWIN, 6-11
+
+Data movers, 6-2, 6-7
+Decoding, 6-4
+Diagnostic programs, 4-2
+Disable arbitration, 3-20
+
+E
+EEPROM memory map, 5-24
+EEPROMs, 6-9
+EEPROM update/verification utility,
+5~19 to 5-24
+Electrical specifications, 1~4
+Encoding, 6—4
+Environmental specifications, 1-4
+Event flags
+EVGAC, 5-27
+EVGEA, 5-17
+EVGAA, 5-26
+EVGAB, 5-27
+EVGAC, 5-27 to 5-36
+EVGAC event flags, 5—27
+EVGAC program parameters, 5-30
+
+index 1
+2 index
+
+EVGAC support files, 5-31
+EVGEA, 5-15 to 5-26
+EVGEA error messages, 5-26
+EVGEA event flags, 5-17
+EVGEA section examples
+errorlog section, B-8
+examlog section, B-9
+replace section, B~6
+restore section, B~7
+rverify section, B—4, B-5
+update section, B-1
+verify section, B-2, B-3
+EVGEB, 5-19
+Extend ACK timeout, 3-22
+Extend header, 3-20
+
+F
+
+Features, 1-3
+Functional level testing, 4-9
+
+H
+Header card, 1-7, 6-12
+
+]
+
+Installation, 3-3, 3-9
+Inventory, 3-3
+
+J
+
+Jumpers, 3-16 to 3-22
+
+L
+
+Local store, 6~9
+Loopback connectors, 4—4, 5-8,
+5-19
+
+|
+
+Macrodiagnostics, 5-14
+Memory controller, 6-11
+Minimum revision levels, C-1
+Module description, 1-6
+
+Pp
+
+Packet buffer memory, 6-10
+Packet buffers, 6~4
+
+PMC, 6-8
+
+Port microcontrol, 6-8
+
+Port microprocessor, 6~4, 6-7
+Port processor, 6~7
+Processor data path, 6-8
+
+RBD commands, 5-9
+
+RBD parser, 5-9
+
+RBD printout, 5-12
+
+RBDs, 5-8
+
+RBD user interface, 5-9
+Registers, A-1 to A~22
+Repc‘r lee! testing, 4-7
+Revision levels, 3-2, C-1
+IROM-based diagnostics, 5-8
+
+§
+Self-test, 4-3, 5-2
+Specifications
+CI bus, 1-5
+CI general, 1-3
+electrical, 1-4
+environmental, 1—4
+XMI bus, 1-5
+Synchronization, 6—4
+System functional level testing,
+4-11
+System maintenance tools, 4~13
+
+T
+Testing
+functional ievel, 4-9
+repair level, 4-7
+system functional level, 4-11
+
+u
+Unpacking, 3-3
+Update/verification utility, 5-19 to
+5-24
+Updating microcode
+CIXCD, 5-20
+VAX 6000, 3-11
+
+Index 3
+
+Upgrades
+cluster, C-1
+
+Vv
+Valid XMI transactions, 6~4
+
+x
+
+XCDST tests, 5-3 to 5-7
+HCLOCK, 6-2, 6-5
+XLATCH, 6~2, 6-6
+
+XMI bus specifications, 1-5
+XMI corner, 6-5
+
+XMI interface logic, 6-6

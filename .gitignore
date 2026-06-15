@@ -1,0 +1,6 @@
+*.iso
+*.img
+*.dsk
+*.EXE
+*.exe
+build/

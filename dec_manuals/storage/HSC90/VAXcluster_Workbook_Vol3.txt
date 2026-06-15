@@ -1,0 +1,3587 @@
+Educational Services
+
+EY-9222E-SC-OOO 1
+
+VAXcluster Maintenance
+Student Workbook
+
+Volume 3
+
+The information in this document is subject to change without notice and should
+not be construed as a commitment by Digital Equipment Corporation. Digital
+Equipment Corporation assumes no responsibility for any errors that may appear
+in this document.
+The software described in this document is furnished under a license and may be
+used or copied only in accordance with the terms of such license.
+No responsibility is assumed for the use or reliability of software on equipment
+that is not supplied by Digital Equipment Corporation or its atIiliated companies.
+Copyright © 1988 by Digital Equipment Corporation
+All Rights Reserved.
+Printed in the U.S.A.
+The following are trademarks of Digital EqUipment Corporation:
+CI
+DEC
+DECnet
+DECsystem- 10
+DECSYSTEM-20
+HSC
+lAS
+
+J-ll
+
+LA12/50/70
+MASSBUS
+PDP
+POT
+RSTS
+RSX
+
+RX
+UNIBUS
+VAX
+VAXcluster
+VAXsim
+VMS
+
+mamDD!a
+
+CONTENTS
+Volume 3
+
+VAXel uster Types ................................. ~ . . . . . . . . . . . . .. 1-3
+VAXcluster Overview .......................................... 1-5
+The Homogeneous VAXcluster .................................. 1-6
+The Heterogeneous V AXcluster ................................. 1-7
+Homogeneous and Heterogeneous Clusters Combined ............ 1-8
+V AXcluster Configurations ..................................... 1-9
+The Quorum Scheme .......................................... 1-14
+Special Case for Quorum: Two- Node V AXcluster ............... 1-16
+System Booting Wi th a CI Port ................................... 2-3
+Overview ...................................................... 2-5
+Booting From a Local Disk ............ . . . . . . . . . . . . . . . . . . . . . . .. 2-6
+Booting From an HSC Disk .................................... 2-8
+Sample CIGEN .CMD .......................................... 2-12
+Sample DEFBOO.CMD ......................................... 2-13
+Node Shutdown in a Cluster .................................. 2-14
+Device Naming in a VAXcluster .................................. 3-3
+Disk and Tape Device N ames ~ ........ =
+3-5
+Dual-Pathed Device Names .................................... 3-6
+Local Disks in a Cluster ....................................... 3-8
+Mounting Disks in a Cluster ................................... 3-9
+Mounting Disks in a Command Procedure ...................... 3-11
+Volume Shadowing ............................................ 3-12
+Obtaining Status on Disks .................................... 3-14
+Obtaining Status on Local Disks .............................. 3-15
+Obtaining Status on HSe Disks ............................... 3-16
+0
+
+C
+
+C
+
+••
+
+e
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+••
+
+System Directory Structure .... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. 4-3
+Managing the Field Service Account ............................. 4-5
+System Directory Structure in a Cluster ........................ 4-6
+Directory Structure of a Shared System Disk ................... 4-7
+Logical Names and the Common System Disk Directory Structure 4-8
+Obtaining a Directory Listing ...... ~ . . . . . . . . . . . . . . . . . . . . . . . . .. 4-10
+
+III
+
+VMS Build in a Cluster .......................................... 5-3
+Building VMS on the First Node ............................... 5-5
+Building VMS on Additional Nodes ......................... . . .. 5-6
+Using AUTOGEN ............................................. 5-7
+VAXcluster SYSGEN Parameters ................
+5-8
+Location of Command Procedures ............................... 5-9
+Location of System Files ...................................... 5-10
+Location of Page and Swap Files .............................. 5-11
+Performance Considerations ................................... 5-12
+Disk Configurations ........................................... 5-13
+Revision Control .............................................. 5-15
+0
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+•
+
+••
+
+Maintenance Tools ................................................ 6-3
+VAXsim (VAX System Integrity Monitor) ....................... 6-5
+VAXsim Data Collection ....................................... 6-6
+VAXsim Overview ............................................. 6-7
+Analyze Utility ................................................ 6-8
+Monitor Cluster Utility ........................................ 6-9
+Show Cluster Utility .......................................... 6-10
+DECnet in a VAXcluster ...................................... 6-11
+
+iv
+
+V AXcluster TYPES
+
+V AXcluster Types
+Lesson Introduction
+This module discusses VAXcluster configurations. The two major types of
+V AXcluster configurations are Heterogeneous and Homogeneous.
+A H~~~g~~us V AXcluster is a collection orvAX systems that can share
+resources.
+A lIQID.9geneol,lS V AXcluster is a collection of V AX systems that have identical
+operating environments.
+
+Lesson Objectives
+1. Describe the characteristics of a Homogeneous V AXcluster.
+
+2. Describe the characteristics of a Heterogeneous V AXcluster.
+
+3. Define partitioning and describe how to avoid it.
+4. Define Quorum.
+
+Lesson Outline
+1.
+Ii.
+ill.
+
+V AXcluster Types
+Configurations
+Quorum
+
+1-3
+
+VAXcluster Types
+
+VAXel uster Types
+
+1-4
+
+V AXcluster Overview
+The operating environment of a VAXcluster can be three basic types:
+-
+
+Homogeneous
+
+-
+
+Heterogeneous
+
+-
+
+Amixture
+
+1-5
+
+VAXcluster Types
+
+The Homogeneous V AXcluster
+'. Homogeneous VAXclusters have the following characteristics:
+
+-•
+
+-
+
+Shared SYSUAF.,DAT provides identical accounts on all nodes.
+
+-
+
+Same logica~.names defiD:ed on all nodes.
+5 y s ,-(. ~ lu "l' c~ \ S
+Mass storage devices and queues are shared.
+
+-
+
+Users have the same data access from each processor (node).
+
+-
+
+Users can continue to work despite failure ofa node .
+
+Example:
+:...--"
+
+A university time-sharing system used for student and instructor
+programming. Users may login to any node and still access their data on a
+shared HSC50 disk. This configuration provides a highly available computer
+system; if a CPU is removed from service for maintenance, the users can
+switch to another.
+
+VAXcluster Types
+
+1-6
+
+The Heterogeneous V AXcluster
+•
+
+Heterogeneous VAXclusters have these characteristics:
+Each VAX processor presents a different operating environment to users.
+... Each node is autonomous, although data can be shared between them (not
+totally secure).
+-
+
+Can service specialized needs while allowing for sharing of data.
+
+- . Mass storage devices and queues may not be available from every node .
+•
+
+Example:
+A corporation's central computer system, where the accounting engineering,
+and manufacturing departments each have their own computer system, can
+access a shared database containing inventory information, product orders,
+and scheduling data.
+
+1-7
+
+VAXcluster Types
+
+Homogeneous and Heterogeneous Clusters Combined
+•
+
+A mixture of environments has these features:
+-
+
+Some resources (storage devices> are shared between all nodes while others
+are not.
+
+-
+
+Some nodes have identical environments while others have different
+environments.
+
+Example:
+A three-node cluster in which two nodes provide a homogeneous time-sharing
+environment and a third node performs batch processing.
+
+VAXcluster Types
+
+1-8
+
+V AXcluster Configurations
+•
+
+All clusters (whether homogeneous or heterogenous) share certain
+characteristics:
+-
+
+Each VAX has its own system root; that root could be on a local disk or a
+shared HSC disk.
+
+-
+
+Each node has a hardware node address set ipthe switches of the LINK
+board of the CI interface.
+
+-
+
+Each node has a software system ID set up under SYSGEN (or under
+SETSHO for an tiSC).
+
+-
+
+~ node has a 'node name set up under SYSGEN (or under SETSHO for
+
+an'HSC).
+- Each node has a DECnet node number and name (V AX systems only) that
+match the system ID and node name.
+
+- N.ame.s of devices reflect physical access paths.
+- ,N ames of dual-ported devices are based on allocation class numbers.
+
+1-9
+
+VAXcluster Types
+
+V AXcluster -Configurations (Cont.)
+
+$ The cluster shown on the opposite page has the following characteristics:
+-
+
+Each VAX has its own system disk.
+
+_. Both VAX systems share a dual-ported RM05.
+-
+
+Access to the RM05 is possible because of the CI Bus connecting the two
+nodes.
+.
+"T
+
+Each node has its own node number, node name, and allocation class
+number.
+
+V AXel uster Types
+
+1-10
+
+_ _ LOCAL
+SYSTEM
+DISK
+
+LOCAL
+
+---'SYSTEM
+DISK
+
+SCSNOOE ~ MOE
+ALLOCLASS z 2
+
+V AX
+
+C
+
+C
+
+I
+7 ~-----t
+
+I
+~---t
+
+X
+X
+
+7
+X
+X
+
+VAX
+
+SCSNODE = LARRY
+ALLOCLASS ='2
+
+Tif 15 cout"j)
+/VOle E /)
+/J/5/(
+
+1-11
+
+VAXcluster Types
+
+V AXcluster Configurations (Cont.)
+•
+
+The cluster shown on the opposite page has the following characteristics:
+-
+
+Multiple systems are booted from one HSC disk.
+
+-
+
+Two disks are dual-ported between two HSCs.
+
+-
+
+One disk is available to the cluster through the MSCP server, and is dualported between VAX nodes.
+
+-
+
+All systems can access any disk via the HSC or the MSCP server.
+
+-
+
+Terminals connected to a terminal server located on the ETHERNET allow
+users to switch between systems in case ofa node failure.
+
+V.A.. Xcl uster Types
+
+1-12
+
+TERMINAL
+SERVER
+ETHERNET
+
+OEUNA
+MOE
+
+LARRY
+ALLOCLASS
+== 1
+
+VAX
+
+---
+
+4
+
+DEUNA
+
+OEUNA
+
+VAX
+
+VAX
+
+CURl-Y
+ALLOCLASS
+
+-
+
+= ,
+
+$1$DUA3
+
+2
+
+CIBUS
+
+o
+FUZZY
+ALLOCA TE DISK =-..i
+
+HSCSO
+
+HSC50
+
+"BARE
+ALLOCATE DISK = 4
+
+-
+
+$4$DUAl
+-...
+
+1-13
+
+/
+
+~
+
+VAXe luste r Types
+
+The Quorum Scheme
+•
+
+The Connection Manager on each node of a cluster performs the following:
+-
+
+Determines what nodes are in the cluster.
+
+-
+
+Reconfigures the cluster as nodes join or leave it.
+
+-
+
+Provides coordination between nodes to ensure the integrity of shared
+resources.
+
+•
+
+Partitioning exists when nodes of a cluster divide into two or more groups,
+each unaware of the other's existence. This causes disk file corruption since
+there will not be coordination between all systems sharing the same
+resources.
+
+•
+
+The quorum feature prevents partitioning.
+
+•
+
+The quorum scheme:
+-
+
+Each VAX node contributes a fixed number of votes toward a quorum.
+
+-
+
+The Connection Manager dynamically computes CLUSTER VOTES as the
+sum of all the votes by all members.
+
+-
+
+Each VAX node specifies an initial quorum value.
+
+-
+
+As nodes joinlleave the cluster, the connection manager dynamically
+computes the cluster quorum to be the largest of the following:
+a. The current cluster quorum value.
+b. The value for quorum specified by each node.
+c. The value calculated from the formula:
+(total_votes + 2)/2
+
+V AXel uster Types
+
+1-14
+
+The Quorum Scheme (Cont.)
+•
+
+Partition Preven tion:
+-
+
+Ifmore than half the nodes form a functioning cluster, then the remaining
+nodes can never become a separate cluster.
+
+-
+
+If the current cluster quorum drops below quorum value, the cluster
+members suspend all process activity (cluster hangs).
+'
+
+*'
+-"
+
+Quorum value is never lowered by the Connection Manager; only the
+System Manager can do this unde~ vMS
+•
+
+The number of votes per node and quorum are determined by SYSGEN
+parameters VOTES and QUORUM.
+
+P {JriXES
+S !fOUl}) IfI1 ()E
+~
+-~---------------------~
+
+/J oTIc--
+
+Wt15
+
+VMS
+
+VLj.)(
+
+V'i.)(
+
+G\,' () rC Vtv1
+
+flY .,(IlL;:!Iln; J
+
+(7()/ltJ D ~~ f
+
+/
+
+1-15
+
+VAXcluster Types
+
+Special Case for Quorum: Two- Node V AXcluster
+•
+
+The quorum scheme has a problem in a two-node cluster configuration:
+-
+
+The computation of quorum results in (2 + 2)/2 = 2.
+
+-
+
+This means both nodes must be present to function.
+
+-
+
+The solution is to obtain another voting member.
+
+•
+
+The quorum disk solution -- A quorum disk may act as a virtual node in a
+cluster, adding votes to achieve quorum.
+
+•
+
+Conditions for using a quorum disk:
+-
+
+The name of the disk must be specified on all nodes and must be the same
+on all nodes.
+
+-
+
+The disk must be accessible by every node.
+
+-
+
+The disk must contain a valid format file named QUORUM.DAT in the
+Master File Directory.
+
+•
+
+The name of the quorum disk and the number of votes contributed toward
+quorum are specified by SYSGEN parameters DISK_QUORUM and
+QDSVOTES.
+
+•
+
+Therefore, a system booting into a cluster has three choices:
+
+•
+
+-
+
+Join an existing cluster.
+
+-
+
+Form a cluster where no cluster exists.
+
+-
+
+Hang until quorum is rea~hed.
+
+Note that computing quorum entails knowing how many members are in the
+cluster and how many votes each member contributes toward quorum. This is
+done by the Connection Manager.
+
+VAXcluster Types
+
+1-16
+
+fVeT£'
+
+lie Y .t9bPiAlGA- fS)v~JI(V~
+DiSk 1I()7£
+IlVtKe:..
+~o,et/fi1
+DIs/A(
+
+Hclds 1't>TE
+
+NOTe
+
+1 v"
+
+I)Lw/f r'$ TRY
+To 5£1 ~U()fl.U"l
+D/S/(~ VOlES TO
+/ L£S5
+
+Tc TItL-
+
+THI1AJ TilE
+
+I){} rES
+
+() r- THE
+
+5Fs IE f1.1 5
+
+A C.5'O BE'S f
+
+To
+
+~'\1f} k£ ~'I)o,e vlll\ t> 15 k 13£
+Tiff
+
+sYsTtO""fI1 Dr'S/-{ oR.. It
+
+V~L...·,sb
+(VoT
+
+\}?i2R...
+
+IlIAi rev £,LI cvLt~
+()JftN/ TO 13£ up UNucS-5
+{)I SK
+
+TO () Iff! b rr CJN LINE .
+
+~
+
+S Y'SG-E/lJ>
+
+S/fO(CL(.JSlEl<
+
+SHe.' /Sc.s-
+
+SYSTEM BOOTING WITH A CI PORT
+
+System Booting with a CI Port
+Lesson Introduction
+This module discusses the sequence of events while booting a VAX into a cluster and
+how it differs from booting outside of a cluster.
+The boot file cmoo can be modified and the new file saved as the default boot file.
+Shutting the system down and system time are also discussed.
+Lesson Objectives
+1. List the sequence of events during a system boot.
+2. Describe the changes that must be made to the boot file in order for the system
+to boot from a specific system root on an HSC-based disk.
+3. Shut down one or more nodes in a cluster without hanging the remaining
+systems in the cluster.
+Lesson Outline
+I.
+II.
+
+m.
+IV.
+
+Local Disk
+HSC Disk
+Shutdown
+Time
+
+2-3
+
+System Booting with a CI Port
+
+System Booting with a CI Port
+
+2-4
+
+Overview
+•
+
+•
+
+There are two ways to boot VAX wi thin cl uster:
+-
+
+Boot from an HSC disk
+
+-
+
+Boot from a local disk
+
+Both methods are discussed on the following pages.
+
+2-5
+
+System Booting with a CI Port
+
+Booting From a Local Disk
+•
+
+Before VMS is brought up, a linked chain of files are executed. Each link in
+the chain is described in the following sections.
+
+•
+
+CI Port initialization, when booting from a local disk, follows this sequence:
+
+1<rP°
+
+VMB.EXE (primary bootstrap)
+a. Loaded from console media. V NL i
+vtt1i~.cMJ~~
+
+~ dO:)! .
+i/ItX£'s
+~y5 Vi"~ ,
+.N Ul ~C-£ Il-)
+p(f''f r<- 0 tIL
+/'1t)«20' 7'56,1 'Zoo
+~L
+IZ"
+L,olt
+'-- -7 I
+' - ,~I_')
+
+b. Sizes'l ra and identifies adapters; if CI Port is found, it loads the CI
+microcode (CI780.BIN) from the console device into a nonpaged pool.
+c. Loads SYS~OOT from the system disk using a skeleton driver.
+~\'­
+
+\)\tt6ISc t T
+
+SYSBOOT
+a. Configures the processor by loading parameters unique to the
+processor.
+b. Divides system virtual address space into sections and defines the
+system page table.
+c. Loads and runs executive image SYS.EXE.
+SYS.EXE
+
+r;
+
+. ~{L~
+
+/.
+....v\ 0\ \1fj)'W""O....\~
+/
+S' ~llS ___
+r
+
+~1 ? ~ \
+,/ ~
+
+a. Includes SCS routines and CLUSTRLOA.EXE, which contains the
+Connection Manager.
+b. Transfers control to INIT.
+
+">
+
+IN1T
+
+- G\\: E.
+
+VftX tiM'S
+
+V X BANNer<
+
+I r a . Turns on memory management.
+b. Initializes nonpaged pool.
+-
+
+i~\TS
+
+fc~APTE«'S "'-cc
+
+c. Creates adapter control block for CI Port.
+d. Starts the scheduler.
+
+System Booting with a CI Port
+
+2-6
+
+Booting From a Local Disk (Cont.)
+The scheduler schedules the swapper process, which then creates the SYSINT
+process.
+SYSINIT.EXE
+P/2..t>MPT S FoR- TiM E
+a. The Connection Manager is initialized and attempts to join cluster.
+A,. rOJt; aVoRU~\ bLSk*.,
+b. The system disk is moun ted.
+
+c. Page file, swap file, and dump file are opened.
+d. STARTUP.COM is invoked.
+STARTUP.COM
+a. Start ERRFMT, OPCOM, CLUSTER_SERVER, JOB_CONTROL.
+b. SYSGEN run.
+
+Co,..;fJG-v(t£ i-MRbvJARfZ.
+
+....
+
+c. SYSTARTUP.COM invoked.
+SYSTARTUP.COM is a site-specific startup file.
+
+2-7
+
+System Booting with a CI Port
+
+Booting From an HSC Disk
+•
+
+Before VMS is brought up, a linked chain of files are executed. Each link in
+the chain is described in the following sections.
+
+•
+
+CI Port initialization, when booting from an HSC disk, follows this sequence:
+VMB.EXE (primary bootstrap)
+a. Loaded from console media.
+
+af'.,
+
+1V\ E.M C1t'('
+
+,
+
+b. Sizes
+and identifies adapters; if the CI Port is found, it loads the
+CI microcode (CI780.BIN) from the console device into physical
+memory.
+c. VMB contains a skeleton CI device driver that is used to load
+SYSBOOT. It loads microcode into the CI Port, establishes
+a virtual
+..
+~ircuit to HSC, establishes a connection to the disk server, and loads
+SYSBOOTfrom thedisk.«:. ONLiNE ON I-fsc -IJ bl<""f:( Pt'e.T L/?Hf
+~ ''- S t\ oVL.-b uMf t>/'J IJit
+~
+uSYSBOOT (secondary bootstrap)
+a. Configures processor by loading parameters unique to the processor.
+b. Loads port driver (PADRIVER) and disk class driver (DUDRIVER).
+c. Loads and runs executive image SYS.EXE.
+SYS.EXE
+a. Includes SCSLOA.EXE (SCS layer) and CLUSTRLOA.EXE
+(Connection Manager).
+h. Transfers ·control to !NIT.
+
+!NIT
+a. Turns on memory management.
+b. Initializes non paged pool.
+c. Creates adapter control block that describes the CI Port.
+
+System Booting with a CI Port
+
+2-8
+
+Booting From an HSC Disk (Cont.)
+d. In~ tializes PAD RIVER tel Port dri ver) and DUD RIVER (disk class 5f<£l.-t:Thv. M<IJ,:!
+drlver) for use.
+'----------L '- j) P--O rP'S b 151'- PCl RI (, 0-1{/
+I
+
+.
+
+.
+
+~Lock Manager is initialized.
+
+7 Ifi::-/v' C
+
+I1c:..-I+/1\)
+
+c' M ES
+
+~/ (¥L-N tZ.£AL
+
+D~(j £ R... C;-£T'5 G-C' /~t-'C--_,
+
+f. Starts the scheduler.
+
+The scheduler schedules swap per process, which then creates the SYSINIT
+process.
+SYSINIT.EXE
+a. The Connection Manager is initialized and attempts to join the cluster.
+f 11'0 t> Qu O~vM b. sIc
+b. The system disk is mounted.
+c. Page file, swap file, and dump file are opened.
+d. STARTUP.COM is invoked.
+STARTUP.COM
+a. Start ERRFMT, OPCOM, CLUSTER_S~RVER, JOB_CONTROL.
+h. System logical names are created.
+c. SYSGEN is run.
+d. SYSTARTUP.COM·is invoked.
+SYSTARTUP.COM is site-specific startup file.
+
+\ll.ivft . / a. Starts batch and print queues.
+\! . .
+
+q
+C~\\-e,c\ ." V ·
+
+\j S ./
+
+i)\~~~'
+
+(J)~
+b. Creates site-specific logical names.
+
+c. Mounts volumes other than system disk.
+d. Starts DECnet.
+
+2-9
+
+13 PC/( ~ /if
+
+System Booting with a CI Port
+
+Booting From an HSC Disk (Cont.)
+•
+
+If you are booting from a remote disk, the processor must be able to find that
+disk in order to load SYSBOOT.
+
+•
+
+The boot files on the console media are used to "point" the CPU to the
+appropriate disk.
+I~D\
+
+•
+
+~Al~
+t1 c. fI f r
+v
+
+'1(/
+
+""""-
+
+The most important file is called CIBOO.CMD.
+
+• Cc M ,....---"
+
+<6 Coo
+
+f1'''
+
+CBBefore running cmoo.CMD, registers R2 and R3 must be filled with valu~-~--.
+that tell VMB.F?XE where to find the system disk:
+. c.. of 1
+
+~c
+
+"'r:--- »)0 R2
+
+0304 :HSC'3 AND'4 (hex)
+t »>0 R3 1
+:disk #1
+(hex)
+1..___ ~ >)@CIBOO. CMD
+»)/(f) j ( 1'\/~~,i, ,-y'\-, 0
+\,...-- ....
+CIBOO.CMD
+
+rtfl~ vJltk /f% \
+
+CI PORT BOOT COMMAND FILE - CIBOO.CMD
+BOOT FROM CI
+
+-------..!...-:-=-, \ '1 ~
+
+DESIRED STATION ADDRESS OF REMOTE
+PORT IS SET IN REGISTER 2 AND THE
+DESIRED UNIT NUMBER IS SET IN REGISTER
+3 BEFORE EXECUTING THIS COMMAND FILE
+
+EXAMINE SP
+LOAD VMS.EXE/START;8
+START It
+
+System Booting with a CI Port
+
+I
+I
+
+OOO~i
+ND ~
+
+(>'1
+J\. G:--
+
+~/ !
+
+HALT
+UNJAM
+INIT
+DEPOSIT!I 11 20003800
+DEPOSIT RO 20
+DEPOSIT Rt E
+DEPOSIT R4 0
+DEPOSIT RS 4000
+DEPOSIT FP a
+START 20003000
+WAIT DONE
+
+4t
+
+V
+
+f
+
+~
+
+'V'
+
+0 \ AA,
+
+((2.
+
+HAL T PROCESSOR
+UNJAM SBI
+INIT PROCESSOR
+SET UP SCBB
+CI PORT OEVICE
+CI TRsE
+BOOT BLOCK LBN (UNUSED)
+SOFTWARE BOOT FLAGS
+SET NO MACHINE CHK EXPECT
+START ROM PROGRAM . - - - - - R()M 011.1 M~l1'1ol< ~I
+WAIT FOR COMPLETION
+,<set> - TiEsr-s '50Mt;,
+SHOW ADDR Of WORKING MEM.-X200
+LOAD PRIMARY BOOTSTRAP
+START IT
+
+2-10
+
+~
+
+;t,'lE~o~,/
+
+Booting From an HSC Disk (Cont.)
+
+• cmoo is normally copied to a disk using EXCHANGE, edited to contain the
+correct values in R2 and R3, and then copied back to the console as
+
+DEFBOO.CMD.
+•
+
+R3 needs to be further modified if volume shadowing is used.
+
+• R5 is used for software control to:
+Boot conversationally, into the Diagnostic Supervisor, or into VMS:
+
+=
+=
+
+R5 00004000 ;
+R5 00004001 ;
+R5 = 00004010;
+
+boot to VMS
+conversational boot
+boot into Diagnostic Supervisor
+
+Boot into root directory other than 0:
+
+=
+
+R5 10004000;
+R5 = 50004000 ;
+•
+
+boot from SYSI
+boot from SYS5
+
+cmoo.CMD is normally modified under EXCHANGE and renamed
+ClGEN.CMD (conversational boot) or-semeo~eMD (DiagnQstic8u~isor
+boot).
+* CoM
+
+fo /L
+
+"S {hl}- bovU rN G
+
+c-fr [) ffrzl<- br /
+
+2-11
+
+/tN
+
+v
+eS
+
+System Booting with a CI Port
+
+Samp~e CIGEN.CMD
+
+• Example CIGEN.CMD:
+CIGEN.CMD
+!
+
+/
+
+/
+
+j'
+
+~I PORT CONVERSATIONAL BOOT
+~!
+COMMAND FILE - CIGEN
+f
+BOOT FROM CI
+!
+
+]/l~
+
+'DESIRED STATION ADDRESS OF REMOTE
+
+. PORT IS SET IN REGISTER 2 AND THE
+'DESIRED UNIT NUMBER IS SET IN REGISTER
+3 BEFORE EXECUTING THIS COMMAND FILE
+!
+
+HALT
+UNJAM
+INIT
+DEPOSIT/I 11 Z0003800
+DEPOSIT RO ZO
+--"--9tP.QSIT Rt E
+
+DEPOSIT"R40--~~
+R54001
+~ / DEPOSIT FP 0
+START 20003000
+WAIT DONE
+~DEPOSIT
+
+EXAMINE SP
+LOAD VM8.EXE/START;8
+START (!
+
+System Booting with a CI Port
+
+!
+!
+
+HALT PROCESSOR
+UNJAM S8I
+INIT PROCESSOR
+SET UP SC88
+CI PORT DEVICE
+CI TRsE
+800T BLOCK LBN (UNUSED)
+SOFTWARE BOOT FLAGS
+SET NO MACHINE CHK EXPECT
+START ROM PROGRAM
+WAIT FOR COMPLETION
+SHOW ADDR OF WORKING MEM+'X200
+LOAD PRIMARY BOOTSTRAP
+START IT
+
+2-12
+
+Sample DEFBOO.CMD
+•
+
+The following is an example of booting a VAX-11/750 from a disk attached to
+an HSC.
+
+•
+
+Note that it is really an edited version ofCmOO.CMD.
+
+CI PORT BOOT COMMAND FILE - CIBOO.CMO
+BOOT FROM CI
+THE DESIRED STATION ADDRESS 0 REMOTE
+PORT IS SET IN REGISTER l AND THE
+DESIRED UNIT NUMBER IS SET IN REGISTER
+3 BEFORE EXECUTING THIS COMMAND FILE.
+DIG 0 20
+DIG 1 F3EOOO
+DIG 2 0100
+DIG 3 0
+DIG 4 0
+DIG 5 10000000
+DIG E 200
+LOAD VMB.EXE/START:lOO
+START 200
+
+CI PORT DEVICE
+CI TR=E
+HSC 1 OR 0
+DISK UNIT a
+BOOT BLOCK LBN (UNUSED)
+SOFTWARE BOOT FLAGS SYS 1
+ADDReSS OfWOAAlffG M£-MeRV +
+I
+I
+
+• 200-
+
+LOAD PRIMARY BOOTSTRAP
+START IT
+
+2-13
+
+System Booting with a eI Port
+
+•
+
+Shutting down a system removes votes from the cluster quorum.
+
+•
+
+If the total number of votes drops below the cluster quorum, the remaining
+nodes will hang.
+
+•
+
+During normal shut down of a node (SYS$SYSTEM:SHUTDOWN), the
+shutdown procedure has the following options:
+REMOVE_NODE: Removes node and recomputes the quorum value for the
+cluster using the votes available from all the nodes in the cluster including
+the node performing the shutdown.
+
+MuST B~
+
+t<. 110 ~iJ ~ CLUSTER_SHUTDOWN: All nodes will suspend activity and shut down
+~lt ~gether. after this option has been specified on each node.
+•
+
+If nodes crash or are removed from the system for an extended period of time,
+it may be necessary to lower the quorum in the remaining nodes:
+
+$ set cluster/quorum = n (new value for quorum)
+$ set cluster quorum
+(nodes compute new quorum)
+•
+
+The SET TIME command only affects the node on which it is entered (possible
+to have different times on different-nodes).
+
+System Booting with a CI Port
+
+2·14
+
+DEVICE NAMING IN A V AXcluster
+
+Device Naming in a VAXcluster
+Lesson Introduction
+This module discusses naming conventions in a VAXcluster. The name for a device
+in a cluster can be derived from either the node it is directly connected to or the
+Allocation Class of that node, if one is used.
+Lesson Objectives
+1. Describe the use of Allocation Class.
+2. List the steps required to serve a dual-ported disk to the cluster.
+3. Describe the installation and use of volume shadowing.
+4. Explain how to find information concerning mount disk volumes in a
+VAXcluster.
+Lesson Outline
+
+1.
+II.
+ill..
+IV.
+
+Introduction
+Dual-Pathed Devices
+Local Disks
+Volume Shadowing
+
+V.
+
+Status
+
+3-3
+
+Device Naming in a VAXcluster
+
+Device Naming in a VAXel uster
+
+3-4
+
+Disk and Tape Device Names
+•
+
+Disk or tape device names are of the form < node> $ < device>, where:
+-
+
+Node is the name of the node (HSC or VAX running MSCP server) to which
+the device is connected.
+JfSc.
+
+-
+
+Device is the physical device name.
+
+...
+
+•
+
+{\.~r.,~
+
+v..
+
+";!
+p
+
+/Ii~
+
+I)';
+
+"'Llfli
+
+~
+
+For example, a disk named HSC004$DU AI: is connected to HSC004 and is an
+RA81.
+
+• ; 4. eel/iee that is connected loeally (liot sel"Yed to the t:laster) 'Nill not be
+"fJF8Geded by the node Bame..
+
+/Jr I
+
+3-5
+
+7 R \.!,~
+
+Device Naming in a VAXcluster
+
+Dual-Pathed Device Names
+•
+
+A dual-ported device is accessible through more than one path.
+
+•
+
+N ames of devices must reflect physical access paths.
+
+•
+
+The name of a dual-ported device is based on an allocation class assigned to
+each node connected to that device:
+
+•
+
+-
+
+Allocation class is used to form a single name for a dual-ported device.
+
+-
+
+Allocation class is a number (0 to 255) given to a VAX by SYSGEN
+parameter ALLOCLASS, or SET ALLOCATE DISK on an HSC.
+
+-
+
+The allocation class number must be both non-zero and identical on both
+sides of the dual-ported device.
+
+Result is a device name of$ < class> $ <device >, where:
+-
+
+•
+
+Class is a number between 1 and 255.
+Device is the physical drive.
+
+For example, $1$dra3: would be an RM05 drive connected between two nodes
+wi th allocation class 1.
+
+Device Naming in a VAXcluster
+
+3-6
+
+VA)(t1 1'''' FI1t/
+
+$2..55" $Mvtto;
+
+I
+
+MFAO:
+
+(H SCOO3SMUAO:)
+
+VAXASORAO:
+(Sl SORAO:)
+
+HSC003
+S255S0UA1: ..--
+
+Vv' • rtf
+
+'~u"C';"-?55
+
+l.
+
+Sl SORA3:
+
+(HSCOO3S0UA 1:)
+(HSCOO4S0UA 1:) ~ (k', rlt-cl~;.r-
+
+/!-LCe c '-~s:::
+
+HSCOO4
+
+VAXBSORA1:
+(Sl SORA 1 :)
+
+VAXBSORA2:
+($1 SORA2:)
+MK\l85·1376
+
+Disk Device Names in a VAXcluster
+with Dual-Ported Disks
+
+3-7
+
+Device Naming in a VAXel uster
+
+Local Disks in a Cluster
+•
+~ t.\
+
+Local disks are not automatically cluster accessible.
+
+•
+
+The MSCP server must be called up and then the device "served" to the
+fDfZ- ~ cluster.
+-
+
+The following commands load the MSCP server:
+S RUN SYSSSYSTEM:SYSGEN
+MSCP
+EXIT
+
+-
+
+The following command will make a disk available cluster-wide:
+S SET DEVICE/SERVED LARRYSORA4:
+
+•
+
+If the disk is going to be dual-ported, this must be specified before the disk is
+mounted by the following DCL command:
+S SET DEVICE/DUAL_PORT SZSDRAO:
+
+-
+
+A MASSBUS disk may be used as either a system disk or a dual-ported
+disk, but not both. .
+
+-
+
+Note that the above command makes this disk available to all cluster
+nodes, not just the nodes physically connected to the disk.
+
+Device Naming in a VAXcluster
+
+3-8
+
+Mounting Disks in a Cluster
+•
+
+When mounting a disk, the following guidelines are useful:
+On the system serving the disk, type:
+S MOUNT/CLUSTER (device-name)
+
+-
+
+On a system not serving the device, type:
+S MOUNT/SYSTEM (device-name)
+
+•
+
+Sample commands for the disk configuration given on the following page:
+
+FOR SYSTEM MOE
+S SET NOOrf
+S RUN SYSSSYSTEM:SYGEN
+MSCP
+EXIT
+S SET DEVICEIOU-Al_PORT-EO/SERVEO SlSORAO
+S SET DEVICE/SERVED MOESOMAO
+S MQIINT/CllISIER/NOASSIST
+MOESOMAO
+SlS0RAO
+S MQIINtlClliSIEBlNOASSISI
+DUOSDUA3
+S ,MOIiNIlSYSIEMlMOASSlST
+S MOUNT/SYSTEM/NOASSIST
+S255S0UA2
+
+FOR SYSTEM LARRY
+S SET NOON
+S RUN SYSSSYSTEM:SYSGEN
+MSCP
+EXIT
+S SET OEVICE/OUAL_PORTEO/SERVEO SlS0RAO
+S MOUNT/CLUSTER/NOASSIST
+SlS0RAO
+S MOUNT/SYSTEM/NOASSIST
+DUOSOUA3
+S MOUNT/SYSTEM/NOASSIST
+S255S0UA2
+
+PROD_DISK
+DOC_DISK
+'AlRK3
+WRK4
+
+WRKDlS
+WRKD2S
+WRK03S
+WRK04S
+
+t
+
+i
+
+LABEL}
+
+L f§;C-/t'--
+
+J
+
+.~
+
+DOC_DISK
+WRK3
+WRK4
+
+WRK02S
+WRK03S
+WRK04S
+
+WRK3
+WRK4
+
+WRK03S
+WRK04S
+
+(\I i9(J1E5
+
+FOR SYSTEM CURLEY
+S SET NOON
+S MOUNT~M/NOASSIST
+S MOUNT/SYSTEM/NOASSIST
+
+DUOSOUA3
+S'255S0UAZ
+
+~-
+
+3-9
+
+Device Naming in a VAXcluster
+
+DMAO
+
+VAX
+MOE
+
+DUA3
+
+AC-l
+
+VAX
+LARRY
+
+DUA2
+
+AC z: 1
+
+VAX
+CURLY
+
+Device Naming in a VAXduster
+
+AC - AllocatIon Class
+
+3=10
+
+Mounting Disks in a Command Procedure
+• The command procedure below will automatically mount all the disks shown
+in the preceding illustration.
+• In a command file, always use the qualifier INOASSIST with the MOUNT
+command.
+• The qualifierlNOREBUILD should be used if you are not mounting the disk
+f~r the first time (not done in this procedure).
+(( N ~ (l.p-of2»)
+
+-.c.-,
+
+~_£X,r
+
+S SET NOON ___ fJO
+
+S ! Moe serves his local disks
+
+S IF FSGETSYI ("NODENAME") .• ES. "MOE" THEN GOTO NOT_MOE
+S RUN SYSSSYSTEM:SYSGEN
+MSCP
+EXIT
+S SET DEVICE/DUAL_PORTED/SERVED SlSDRAO
+S SET DEVICE/SERVED MOESDMAO
+S NOT_MOE: '
+S ! Larry serves his local disks
+S IF FSGETSYI{"&QOENAME") ~.NES. "LARRY" THEN GOTO NOT_LARRY
+S RUN SYSSSYSTEM:SYSGEN
+MSCP
+EXIT
+S SET OEVICE/DUAL_PORTEO/SERVED SlSDRAO
+S NOT _LARRY: ~-_ _ _- S ! Moe mounts his local disks for the rest of the cluster
+S IF FSGETSYI ("NODENAME") .EQS. "MOE" THEN MOUNT/CLUSTER/NOASSIST
+MOESDMAO
+PROD_DISK WRKD1S
+S ! Larry or Moe. but not both. mount the "dual ported disk
+S ! for the rest of the cluster
+S IF FSGETSYI ("NOOENAME"j .EQS. "CURLEY" THEN GOTO ~~~~:NEXT~
+S MOUNT/CLUSTER/NOASSIST
+SlSDRAO
+DOC_DISK W~
+S SKIP_NEXT: ~(-----_ _ _ _ _ _ _- - S !All nodes mount HSC disks
+S MOUNT/SYSTEM/NOASSIST
+DUDSDUA3
+WRK3
+WRKD3S
+S MOUNT/SYSTEM/NOASSIST
+S255SDUA2
+WRK4
+WRKD4S
+
+3-11
+
+Device Naming in a VAXc1uster
+
+V olume Shadowing
+•
+
+At host request, the HSC can "shadow" data by maintaining identical data on
+a set of disk drives during on-going I/O host operations.
+
+•
+
+Shadowing is a layered product used to ensure that cri tical data is not lost by
+duplicating this data on two or more compatible disk drives.
+
+• The HSC completely manages dislt shadowing internally.
+• The host declares a set of disk drives as a shadow set, and then the drives are
+treated as one "virtual unit" distinct from any physical unit.
+•
+
+Any disk within a shadow set:
+-
+
+Must be identical in geometry.
+
+tfsc
+
+Has to be mounted through the sam:JMP' A
+fit.
+B lJ r If1 us T t3 E. & tJ S e f'1'tR-IT T~ /<J;.((:vThe quorum disk cannot be shadowed.
+c
+~ STCJ~S
+f Ole.
+-
+
+•
+
+f~orc/J11'fr1J C£
+
+Device Naming in a VAXcluster
+
+3-12
+
+/
+~
+
+Volume Shadowing (Cont.)
+•
+
+Install key (use release notes with key)
+S 8SYSSUPOATE:VMSINSTAl
+
+•
+
+Enable shadowing in SYSGEN
+
+~
+
+VL\
+
+S MCR SYSGEN
+SYSGEN> SET VMS7 1
+SYSGEN> EXIT
+
+vr;
+
+u~ t:- fllf2-IU'1'~T€';;
+'-' 5HAbOtv lIVer
+
+S
+
+•
+
+Mount the members of the shadow set:
+
+lftl?{
+
+lo ~:c.a-l Y)~
+
+~~
+S MOUNT/SYSTEM SlSOUS12:/SHAOOW=(SlSOUA2,SlSOUA3) USEROISK USERSOISK
+
+•
+
+If the disk to be shadowed is a system boot device, you must also do the
+following:
+-
+
+After installing key, copy VMB.EXE from SYS$SYSTEM to CSA1: using
+exchange:
+~ To Gf£{ IU£W-- ~K£L, i!TOAJ
+b s h (Z.( tJ E. IC
+S EXCHANGE COpy SYSSSYSTEM:VMB.EXE CSAl:
+
+-
+
+(1
+<5#1'1
+b<:> tv t' E~v(LI9~/_
+\,;., /
+
+~ R3 in ~QO.GOM to reflect a shadow set:
+-,,,- H£x.. -- eN l LL-(OJl.tE ciur I'd- IN ()fv.,#,
+
+of
+b t.d>(C(vtf 1<
+
+DEPOSIT R3 800C0001
+
+'L..PhYSiCal Drive Number
+L.:Virtual Shadow Disk Number
+Informs VMB.EXE the system disk is a member of a
+shadow set
+-
+
+Modify SYS$MANAGER:SYSTARTUP.COM to mount additional
+members of the shadow set.
+S MOUNT/SYSTEM S1S0US12:/SHAOOW-(SlSOUA1:,SlSOUAO) VAXVMSRl4
+
+r::::.
+
+3-13
+
+~fZQ/ICL
+
+Device Naming in a VAXel uster
+
+!
+
+Obtaining Status on Disks
+• The following printout is the result of typing the DeL command:
+S SHOW DEVICE 0
+
+•
+
+The printout indicates:
+-
+
+Access path to a disk (dual-porting).
+
+-
+
+N umber of nodes that have a disk mounted.
+
+-
+
+Disks mounted on another node.
+
+-
+
+Disks mounted on this node.
+
+Device
+Name
+(MOTHER)
+SlSDMA2 :
+(MOTHER)
+S255"DJA4:
+(MUM)
+\
+S255SDUAO:
+(DUD)
+(DUD)
+~255S0UA1:
+255SDUA2:
+(MUM)
+
+) " SlSDMA1:
+
+Dev;ce
+Status
+Mounted alloc
+On1;ne
+Online
+Mounted
+Online
+Mounted
+
+Error
+Count
+0
+0
+0
+0
+0
+0
+
+Volume
+Label
+(remote mnt)
+
+Free
+Blocks
+10342
+
+Trans
+Count
+
+Mnt
+Cnt
+
+o
+
+1
+
+CLUSTERV4
+
+89752
+
+107
+
+2
+
+WORKl
+
+166041
+
+11
+
+.-/ r fY1C(2-t
+
+I e,f-~5
+
+r(IAN /
+
+t\Jo't:>i Hit?, Arr£-b
+'V ft l Vt:.- IV' ~ v
+~O if.
+
+Device Naming in a VAXeluster
+
+3-14
+
+Obtaining Status on Local Disks
+•
+
+The following printout is the result of typing the DeL command:
+S SHOW DEVICE/FULL SlSDBA1:
+
+•
+
+The printout indicates:
+-a,
+
+The device and its characteristics.
+
+I
+
+The device is served to cluster.
+Where the device is mounted.
+~1'l-<1
+
+~Lvvo
+
+((;
+
+~/
+
+Q/\
+
+Disk SlSDBA1: (STAR). device type RP06. is online. mounted, file-oriented
+device. shareable, served to cluster via MSCP Server. error logging is
+enabled.
+Error count
+Owner process
+Owner process 10
+Reference count
+Total blocks
+Total cylinders
+Allocation class
+
+o
+
+340670
+815
+
+Operations completed
+23129
+Owner UIe
+(1.1]
+Dev Prot
+S:RWED.O:RWED.G:RWED,W:RWED
+Oe-fault b-uffer size
+512
+22
+Sectors per track
+Tracks per cylinder
+19
+
+Volume label
+"STARSS21AUG"
+~uster sue
+1
+/ Free blocks
+186870
+~ EAtend quantity
+5
+Mount status
+System
+64
+EAtent cache size
+File 10 cache size
+64
+Quota cache size
+o
+
+Relative volume number
+o
+Transaction count
+93
+MaAimum files allowed
+85167
+Mount count
+6
+Cache name
+"_SlSDBA1:XQPCACHE"
+Maximum blocks in eAtent cache
+18687
+Blocks currently in extent cache 16496
+MaAimum buffers in FCP cache
+346
+
+00000000
+111
+
+Volume status: subject to mount verfication, file high-water
+marketing. write-through caching enabled.
+is also mounted on METERO. HELOS. GALAXY, DELPHI. CYPRUS.
+
+T1-11'5 HIt"5 NcT IfrttJG r 0 bo L{)17 f/ V'll\( Li-'S7£R/
+it p-£F£I2S
+
+ro
+
+~
+
+TO
+
+Flt,~~
+
+'1f-oF /3L~cJ<5 CL{)ST£J2£i:J TbG~r/lCR
+tJ/V 0 {5 /( _
+
+3-15
+
+Device Naming in a VAXcluster
+
+Obtaining Status on HSC Disks
+•
+
+The following printout is the result of typing the DeL command:
+S SHOW OEVICE/FULL S255S0UAO:
+
+•
+
+The printout indicates:
+Type of device.
+Host name.
+Host type.
+-
+
+The name of other systems that have the disk mounted.
+
+\Q~
+n7\ ~
+
+~t{t ~D1
+
+~fl,\
+
+V\ .
+
+sk S255SDUAO:
+
+(MUM), de.;c. typo RA81. 15 on11n., lIOunted,
+
+error logging enabled.
+
+Error count
+~
+Owner process
+\'\
+Owner process IO
+~ttowS {jeference count
+~
+Has t name
+\) U .
+A lternate host name
+Po\2'UVC:i'
+11 ocat ion cl ass
+
+ft
+
+0
+00000000
+121
+"MUM"
+
+"OUO"
+
+Operations completed
+29280
+Owner UIC
+[1,1]
+Dev Prot
+S:RWEO,O:RWEO,G:RWEO,W:RWEO
+Oefault buffer size
+512
+Host type, available
+HS50. yes
+Alternate host type. avail
+HS50. yes
+
+255
+
+Volume label
+"CLUSTERV4"
+Cluster size
+1
+Free blocks
+289699
+Extend quantity
+5
+Mount status
+Syst"
+File 10 cache size
+64
+Quota cache size
+o
+Write-thru caching enabled
+
+Relative volume no.
+o
+Transaction count
+116
+Maximum files allowed
+22Z768
+Mount count
+2
+Cacha nama
+"S255S0UAO:XQPCACHE"
+Extent cache size
+64
+
+Volume is subject to mount verification. file high-water mark;~g.
+Volume ;s also mounted on SUPER.
+
+Device Naming in a VAXcluster
+
+3-16
+
+SYSTEM DIRECTORY STRUCTURE
+
+System Directory Structure
+Lesson Introduction
+This module discusses the directory structure on the VAXcluster system disk. Each
+VAX has its own system root. There is also a common system root shared by all
+systems booting from this disk.
+Lesson Objectives
+1. Describe the use of the common system root and specific system roots.
+2. Identify system logical names.
+3. Define the use of search lists.
+4. Find the location of diagnostics on a cluster system disk.
+Lesson Outline
+1.
+
+II.
+ill.
+
+System Roots
+Logical Names
+Field Service Directory
+
+4-3
+
+System Directory Structure
+
+System Directory Structure
+
+4-4
+
+Managing the Field Service Account
+Knowledge of the directory structure is important when locating diagnostics:
+•
+
+Decide how many copies of the diagnostics you want in the cluster.
+
+•
+
+Decide if they should be located on a shared system disk or on a single disk
+that is available to the cluster but contains only diagnostics.
+
+•
+
+Use of the SET LOAD command may be required to locate the diagnostics.
+
+4-5
+
+System Directory Structure
+
+System Directory Structure in a Cluster
+•
+
+An individual system disk has one system root (SYSO) containing all system
+files.
+
+•
+
+A shared system disk has:
+-
+
+Multiple system roots (SYSO,SYSl,SYS2 ... SYSD).
+
+-
+
+Each root directory contains the normal system directories (SYSEXE,
+SYSMAINT, etc.) and a directory called SYSCOMMON.
+
+-
+
+A new directory V4COMMON also contains normal system directories
+<SYSEXE, SYSMGR, SYSMAINT, etc).
+
+-
+
+SYSCOMMON is a synonym directory to V4COMMON.
+
+•
+
+All files in V 4COMMON are the same files that are contained in the
+SYSCOMMON directory of each root.
+
+•
+
+Since V4COMMON and SYSCOMMON directories are synonymous, deleting
+a file from one directory causes it to be deleted from all the directories.
+
+•
+
+Each node, and only one node, boots from a top-level root directory (SYSn).
+
+•
+
+Each root is created during a VMS installation by executing a command file
+MAKEROOT.COM.
+
+System Directory Structure
+
+4-6
+
+V Lf. K
+t
+
+Directory Structure of a SharerlASystem Disk
+
+SYSO
+SYSCBI
+
+SYSCBI
+
+SYSERR
+
+SYSERR
+
+SYSEXE
+
+SYSEXE
+
+SYSEXE
+
+SYSHLP
+
+SYSHLP
+
+SYSHLP
+
+SYSLIB
+
+SYSLIB
+
+SYSLIB
+
+SYSMAINT
+
+SYSMAINT
+
+SYSMAINT I
+
+SYSMGR
+
+SYSMGR
+
+SYSMGR
+
+SYSMSG
+
+SYSMSG
+
+SYSMSG
+
+tSYSTEST
+
+rSYSTEST
+
+tSYSTEST
+
+SYSUPD
+
+[SYSUPO
+
+SYSUPO
+
+SYSCOMMON
+
+t
+
+SYSCOMMON.
+SYSMAINT and
+V4COMMON.SYSMAINT
+are synonym
+directories
+
+SYSCOMMON
+
++,
+
+SYSCOMMON and V 4COMMON
+are synonym directories
+MKVS4·2869
+
+\/5
+NO /0{l«.~ MIlf<I3- /<.CJor: C OM, (ftt)
+
+U~~ CL,u5l~R _ LOAJF!(5 I CO/bJ
+
+4-7
+
+System Directory Structure
+
+Logical Names and the Common System Disk Directory
+Structure
+•
+
+In an environment of clustered CPUs, logical names must support the
+differen t directory structure of a common system disk.
+
+•
+
+Logical names are created using the standard DCL ASSIGN and DEFINE
+commands.
+
+•
+
+Record Management Services (RMS) use logical names to implement search
+lists that look in more than one place for a file.
+
+•
+
+When searching for a file, the first translation is used, then the second, then
+the third, until the file is finally located.
+
+•
+
+The user controls the order of searching by using the DEFINE and ASSIGN
+commands to specify multiple translations of a single logical name.
+
+•
+
+The logical name SYS$SPECIFIC points to'the node-specific root:
+"SYSSSPECIFIC· 2 "HSC003S0UA1:[SYS1.]"
+
+•
+
+The logical name SYS$COMMON points to the common directory tree:
+"SYSSCOMMON"
+
+2
+
+"HSC003SDUA1:[SYS1.SYSCOMMQN.]"
+
+System Directory Structure
+
+4-8
+
+Logical Names and the Common System Disk Directory
+Structure (Cont.)
+•
+
+Some logical names point to two directories:
+"SYSSSYSTEM" s "SYSSSYSROOT:[SYSEXE]" which translates to both:
+"SYSSSYSDEVICE:[SYSO.SYSEXE]
+"SYSSSYSOEVICE:[SYSO.SYSCOMMON.SYSEXE]"
+
+•
+
+When VMS searches for a file, a search list is used to first look in the nodespecific root and then in the common root:
+"SYSSSYSROOT" = "$lSDUAO:[SYSJ.]" (LNMSSYSTEM_TABLE)
+s "SYSSCOMMON:"
+"SYSSCDMMON" = "SlSDUAO:[SYS3.SYSCOMMON.]" (LNMSSYSTEM_TABLE)
+
+•
+
+To rererto a single directory, use SYS$SPECIFIC or SYS$COMMON rather
+than SYS$SYSROOT.
+
+•
+
+Some logical names related to the directory structure:
+"SYSSLIBRARY" = "255SDUAO:[SYSO.SYSCOMMON.]"
+"SYSSMANAGER" = "SYSSSYSROOT:[SYSMGR]"
+"SYSSNODE".= "HARPO::"
+"SYSSLOGIN" s "SYSSSYSTEM:SYLOGIN"
+"SYSSSYSDEVICE" = "S255SDUAO:(SYSO.]"
+s "SYSSCOMMON:"
+"SYSSSYSTEM" = "SYSSSYSROOT:(SYSEXE]"
+"SYSUAF" s "SYSSCOMMON:(SYSEXE1SYSUAF.DAT"
+
+4-9
+
+System Directory Structure
+
+Obtaining a Directory Listing
+
+$ DIR SYSSSYSTEM
+
+Directory SYSSSYSROOT: [SYSEXE]
+
+[note 1]
+
+ACMSAAF.DAT;1
+DBMMON.LOG: 162
+SETPARAMS.DAT;3
+SYSUAF. LIS; 1
+
+ACMSPAR.ACM:9
+JBCSYSQUE.DAT;l
+SWAPFILE.SYS;1
+VAXVMSSYS.OLD;l
+
+ACMSAAU.LIS;3
+DBMMON. LOG: 161
+SORTED.DAT;Z
+TEST.OUT;3
+
+Total of 12 files.
+Directory SYSSCOMMON: [SYSEXE]
+
+[note Z]
+
+Z020Vl11.EXE;1
+ACC.EXE:l
+MSACC.EXE:4
+YEDRIVER.EXE;1
+YEDRIVER.EXE;l
+VEDRIVER.EXE:l
+
+. AA.; 1
+ACMS.MOB;4
+ACMSATLOG.EXE;4
+YIORIVER.EXE;l
+YIORIVER.EXE;1
+YIDRIVER.EXE;l
+
+A.MAR:l
+ACLEDT.EXE;l
+ACMSAOU.EXE:4
+YFDRIVER.EXE;1
+YFDRIVER.EXE:1
+YFDRIVER.EXE;l
+
+Total of 18 files.
+Grand total of 2 directories, 30 files.
+
+Note 1 = Files from the system specific root.
+Note 2 = Files from the common root.
+
+System Directory Structure
+
+4-10
+
+Obtaining a Directory Listing (Cont.)
+S OIR SYSSMAINiENANCE
+D;rectory SYSSSYSROOT: [SYSMAINT]
+
+[note 1]
+
+CONFIG. COM: 1
+DUCT_DIAG_UNSRT.TMP;2
+SHOW. LIS: 1
+
+DUCT_CURR_ACCT.TMP;l
+DUCT_DUCT. COM: 2
+
+Total of 5 files.
+Directory SYSSCOMMON: [SYSMAINT]
+
+(note 2]
+
+.;1 CI180.BIN;1
+CI180_V70.BIN; 1
+DIAG.COM;9
+DR750.0AT:l
+DUCT.EXE:2
+EBSAA.EXE:635
+ECKAM.HLP;5
+EDOAA2.HLP;6
+EDSAA.EXE;239
+ESCCA.EXE;l
+EVAAA.HLP:6
+EVCKF.HLP;15
+KA0021.PAT: 1
+KAINIT2.SYS:1
+MCCK01.COF_8600;1
+RELEASE_NOTES.DOC;1
+UOKX.BPN;4
+YPLOAO.COM;1
+
+CI780_V50.BIN:l
+CONSOL.SYS;30 CSBOOKA.SYS:2
+OIAG2.COM:30IAGBOOT.EXE;2
+OR780.0AT;10UBOOKA.SYS;1
+EBOAN.EXE:67 EBOAN.HLP:I0
+EBUCA.COM;2EBUCA.EXE:2
+ECKAX.EXE;4ECKAX.HLP;3
+EOOAA3.HLP;4 EOOAA4.HLP;4
+EEK6M.BPN:1EEK7M.BPN:l
+ESCCB.EXE;lESCCB.HLP;Z
+EVAAB.EXE;1EVAAB.HLP;1
+EVOAA.EXE;1EVOAA.HLP;1
+KA8BOO.SYS;1 KA8BOO2.SYS;1
+KKTMAO.PAK:l LOAOGS.COM;1
+MCC004.CDF_8600;1 MCF.BPN_8600;1
+RL02.COM_8600;23 RL02BUILD.CSH_8600;5
+UOKY.BPN;4 UEKM.BPN;3
+YOORIVER.EXE;9 YOLOAO.COM;l
+
+Total of 54 files.
+Grand total of 2 directories, 59 files.
+
+=
+
+Note 1 Files from the system specific root.
+Note 2 = Files from the common root.
+
+4-11
+
+System Directory Structure
+
+VMS BUILD IN A CLUSTER
+
+VMS Build in a Cluster
+Lesson Introduction
+
+This module discusses installing vMS on a Cluster Common Syste~ Disk. It also
+discusses how to access and modify the SYSGEN parameters that affect the VAX as
+a node in a cluster, placement of system files, and configuration suggestions.
+Installing VMS in a cluster environment is more complicated than a single system
+installation. Manual modification of SYSGEN parameters is required after the:} \J
+initial installation, as well as adding additional system roots.
+{; IV L ~
+
+4.'1-
+
+There are two different groups of parameters known as SCS and cluster. SCS
+parameters deal more with the actual CI-to-CI communications while the cluster
+parameters define items for the SYSAPs.
+In large clusters, there may be a nned to modify the placement of certain files in
+order to make disk 110 more efficient.
+
+Lesson 0 bjectives
+1" Describe how VMS is installed.
+2. Describe additional system roots.
+3. Describe the setting of particular SYSGEN parameters.
+4. List and describe the placement of Startup Command procedures.
+
+5. List and describe the placement of User Environment files.
+6. List and describe the placement of system files.
+7. List and define any configuration restrictions for building and maintaining a
+VAXcluster.
+
+5-3
+
+VMS Build in a Cluster
+
+Lesson Outline
+I.
+II.
+ill.
+IV.
+V.
+
+Installing VMS
+Adding Roots
+AUTOGEN
+Access
+Cluster
+
+VI.
+VII.
+
+SCS
+HSC Simi1ari ties
+
+Vill.
+IX.
+X.
+XI.
+XII.
+Xill.
+
+Command Procedures
+Environment Files
+System Files
+Performance Considerations
+Disk Configuration
+Revision Control
+
+VMS Build in a Cluster
+
+5-4
+
+Building VMS on the First Node
+•
+
+The following steps outline how to build VMS for a shared system disk.
+
+•
+
+Basicaliy, the first build is used to create all the roots for the other nodes; then
+each additional node is booted to a different root after changing each
+SCSSYSTEMID and SCSNODE parameter.
+Step 1.
+
+Install VMS from the standard distribution kit.
+
+Step 2.
+
+Answer "yes" to the question "Do you want to generate a cluster
+common disk?" and enter the SCSSYTEMID and SCSNODE
+parameters for the node you are on.
+
+Step 3.
+
+After the system shuts down, do a conversational boot (depositing
+the appropriate value in R2, R3, and R5).
+
+Step 4.
+
+Edit MODPARAMS.DAT to see if the appropriate values of
+SCSNODE and SCSSYSTEMID are there.
+
+Step 5.
+
+AUTOGEN the system.
+
+Step 6.
+
+After the system shuts down again, reboot.
+
+Step 7.
+
+Set yourdefaultatSYS$MANAGERand run MAKEROOT.COM cVS)
+for each additional CPU (node) in the cluster. 'I?CL,uSf£fi.- ~N{-IG
+MAKEROOT.COM will prompt you for the root name (SYSn), the
+SCS node name, and the SCS system ID.
+
+Step 8.
+Step 9.
+
+b-
+
+Shutdown VMS.
+
+5-5
+
+VMS Build in a Cluster
+
+V if
+
+Building VMS on Additional Nodes
+• This is a continuation of outlining a VMS build on a common system disk
+(previous page).
+•
+
+At this point, the first system boots to the SYSO directory of a common system
+disk and you have built roots for all the other nodes in your cluster on the
+same disk.
+
+•
+
+Also, you have edited cmoo.CMD for the first system and copied it back onto
+the console device as DEFBOO.CMD.
+
+•
+
+For each additional node in the cluster, perform the following steps.
+Step 1.
+
+Perform a conversational boot (remember to change the contents of
+R5 to reflect the different root through which you are booting).
+
+Step 2.
+
+Edit MODPARAMS.DAT to reflect the new values of
+SCSSYSTEMID, SCSNODE parameters.
+
+Step 3.
+
+AUTOGEN the system.
+
+Step 4.
+
+Shutdown VMS.
+
+Step 5.
+
+Go to the next node and repeat Steps 1 through 4.
+
+VMS Build in a Cluster
+
+5-6
+
+Using AUTOGEN
+•
+
+AUTOGEN is used to change cluster SYSGEN parameters (such as SCS node
+name and SCS system id) rather than making the changes under SYSGEN
+because:
+-
+
+You have a record of changes in MODPARAMS.DAT.
+
+-
+
+AUTOGEN reconfigures other parameters to reflect your changes.
+
+-
+
+Changes recorded in MODPARAMS are not lost during VMS updates.
+
+• To modify SYSGEN parameters:
+
+•
+
+-
+
+Edit SYS$SPECIFIC:[SYSEXE]MODPARAMS.DAT.
+
+-
+
+Execute SYS$UPDATE:AUTOGEN.COM.
+
+Sample of MODPARAMS.DAT:
+
+S SET OEF SYSSSYSPECIFIC:[SYSEXE]
+S EDIT MOOPARAMS.OAT
+
+Site specific AUTOGEN data file. In a VAXcluste~ whe~e
+a common system disk is being used. this file should
+reside
+SYSSSPECIFIC=(SYSEXE]. not a common system
+
+in
+
+directo~y.
+
+Add modification that you wish to make to AUTOGEN's
+hardware configuration data. system parameter calculations
+and page. swap. and dump file sizes:
+SCSSYSTEMIOsl060
+SCSNOOE=-ALFALF-EXIT
+
+!System IO for the CI
+!System node name for CI
+
+S @SYSSUPOATE:AUTOGEN SAVPARAMS REBOOT
+
+5-7
+
+VMS Build in a Cluster
+
+VAXcluster SYSGEN Parameters
+•
+
+For systems to boot properly into a V AXcluster, certain system parameters
+must be set on each cluster node using SYSGEN.
+
+• There are two categories of SYSGEN parameters:
+
+•
+
+1/<6
+
+-
+
+Cluster parameters.
+
+-
+
+SCS parameters.
+
+Cluster parameters affect the Connection Manager operation, the important
+
+\I ~nes being:
+
+NI'("'~~ T::" .f;";'fJ tyl~~
+
+l/J;J
+
+.....
+
+;Ak:c..l"~Tett. VAX CLUSTER - - - OJ
+~_
+1_
+QUORUM '= ICTAL.- Ci..V5 \/tT£'5 --t ZDISK_QUORUM
+QDSUOTES - # vOIlE!: FI>~ ¢volJ-f;'M blsl<
+ALLOCLASS
+VOTES
+
+~)(~u-;;Dw..-cTei
+
+/z..
+
+#C:J1dt'Rk
+
+•
+
+SCS parameters of importance are: C('I/IA ~s ;=~C ~t
+
+rDfijVI v Lit ~
+
+SCSSYSTEMID -.--------.
+SCSSYSTEMIDH
+SCSNODE
+
+~02</ Xlifl~Aj:NC>bC
+
+•
+
+SYSGEN can be entered on a conversational boot and VOTES changed before
+the node comes up into VMS.
+F(Z.o~ 5'15B
+
+•
+
+Equivalent parameters in an HSe changed using the SETSHO utility are:
+
+oc.T>
+
+ri$e S~5iJ)
+
+SETID ~
+fbI{
+SET ALLOCATE D\SK ~ Af.,L-occ.,1t55
+zv.-SETNAME
+
+VMS Build in a Cluster
+
+5-8
+
+Location of Command Procedures
+•
+
+In a cluster environment, the location of the following command procedures is
+
+important:
+
+Loads and configures node-specific
+drivers.
+
+SYCONFIG.COM
+
+Vi '7 SYSTARTUP.COM
+V5 ~ 5~'STARTvP_
+
+•
+
+Installs images, defines logicals, mounts
+disks, startsjob controller,and sets-up
+tenninallines for specific nodes.
+
+V5 Cbtrl
+(l
+
+SYSTARTUP_GOMMON.COM
+
+Located on the system common disk;
+contains condi tional code for node
+specific tasks (disk, mounts, queue
+control).
+
+SYSLOGIN .COM
+
+Defines symbols that will work
+throughout the cluster.
+
+Regardless of which command procedure is used during system startup, the
+rule to remember is this:
+-
+
+Ira command procedure is in SYS$COMMON, it must be able to run on
+any node,
+
+OR
+-
+
+If a commmand procedure is node-specific, it should not be placed in the
+SYSCOMMO~ directory, but in the SYS$SPECIFIC directory.
+
+5-9
+
+VMS Build in a Cluster
+
+Location of System Files
+• The following system files are important because they define the user
+environment on all nodes:
+SYSUAF.DAT
+
+Contains login information such as
+username, password, default directory,
+quotas, and privileges.
+
+NETUAF.DAT
+
+Contains proxy infonnation that
+indicates which remote node/user
+combinations are allowed to bypass
+network access control checks.
+
+VMS:MAIL.DAT
+
+Contains mail information such as
+forwarding address and persons name.
+Contains information about what the
+user is allowed to access.
+Contains information about the various
+queues in the cluster.
+
+JBCSYSQUE.DAT
+
+• These files are "high-usage" -- constant access to them involves a lot ofL'O
+activity.
+• The general rule is to take these files off the common system disk and put
+them onto a non-shared disk.
+
+VMS Build in a Cluster
+
+5-10
+
+Location of Page and Swap Files
+• The page and swap files are used by memory management:
+SWAPFILE.SYS
+
+Provides temporary disk storage for
+processes forced out of memory by a
+memory management operation.
+
+PAGEFILE.SYS
+
+Provides temporary disk storage for
+pages forced out of memory by a memory
+management operation.
+
+•
+
+Both swap and page files are used to save the working sets of processes that
+are not in the balance set.
+
+•
+
+These files are also considered "high-usage." A lot ofIlO activity is centered
+around them.
+
+•
+
+Generally, the files PAGEFILE.SYS and SWAPFILE.SYS are moved to a disk
+other than the shared system disk.
+
+Pv"f
+
+5-11
+
+VMS Build in a Cluster
+
+Performance Considerations
+•
+
+Disks are the primary performance bottleneck in a cluster because multiple
+nodes (CPUs) can make 110 requests to the same disk. 1M " M 1)( iE b GL;l-''5Tei
+AtVc.ftE'V!-
+
+•
+
+•
+
+•
+
+t5oITL~NECK Ie;.
+
+T1t£. bEt.:,v1l
+
+The more users who share a resource (such as a file), the more synchronization
+is needed.
+-
+
+A locking operation that requires communication between nodes takes two
+to nine times longer than a locking operation within one node.
+
+-
+
+If users on different nodes share files, it can take longer to lock files than if
+all users were on one node.
+
+Cluster-related software overhead (Lock Manager, Connection Manager, etc)
+requires more memory as more nodes are added.
+-
+
+Any VAXcluster requires a minimum of 4 Mb of memory on each node.
+
+-
+
+For each node added, an addition of 1/2 Mb of memory on all nodes is
+recommended.
+
+Synchronization (Lock Manager) overhead is only a fraction of total CPU time
+taken for an 110 operation -- the VAXcluster usually becomes 110 bound before
+locking overhead becomes significant.
+
+VMS Build in a Cluster
+
+5-12
+
+Disk Configurations
+•
+
+Since a VAXcluster performance is affected most by I/O operations, the
+following guidelines for disks are useful.
+
+•
+
+Multiple systems can share a common system disk, but the following issues
+should be considered:
+-
+
+A single common disk represents a single point of failure. J! N LES.$ ~IiA1>cW;Jv'G- I S U~.c-C;
+
+-
+
+Use of multiple common disks. 0 ~ L" 'f I F ~ ffltbDi}JIJJGIV
+
+<;:,' () S £.1)
+
+~
+
+a. Example 1
+
+Five VAX systems (quorum is three) -- since the cluster can function
+with a loss of up to two systems, configure it with three or more system
+disks, each dual-ported between two HSes:
+
+'.
+\
+\
+\
+
+\
+
+disk 1 for two systems
+disk 2 for two systems
+disk 3 for one system .
+
+I
+
+\
+
+\
+
+)
+
+b4 Example2
+
+Ten VAX systems (quorum is six) -- since the cluster can function with
+a loss of up to four systems, configure it with three or more system
+disks:
+disk 1 for four systems
+disk 2 for three systems
+disk 3 for three systems
+•
+
+Disk L'O performance has the following characteristics:
+-
+
+Most disks are specified for 30 to 35 L'Os per second.
+
+-
+
+Peak loads often tri pIe average load.
+
+-
+
+Average load per spindle over 30 minutes should not exceed 10 to 15 IJOs
+per second.
+U~~
+MONITDR D/"5/(
+
+-
+
+Move as much activity away from system disk as possible.
+
+5-13
+
+VMS Build in a Cluster
+
+Disk Configurations (Cont.)
+• A dual-ported MASSBUS disk cannot be used as·a system disk.
+•
+
+1(
+
+An RA disk can be dual-ported between an HSe and a~: or between
+two VAX nodes, but:
+
+-
+
+Automatic failover is not supported.
+
+-
+
+For proper failover, disk must be dismounted, port select switch from other
+port must be enabled, and then the disk remounted.
+
+--
+
+V5
+
+fit Ii- oU E r<.
+
+tv OU) SufPOr<-TE-l>
+
+i?J£-iw £EN 2- V,q-x !O D£-5 '
+rise.- y- V/tX
+
+STi U- IV C> --I
+
+VMS Build in a Cluster
+
+5-14
+
+1
+
+Revision Control
+•
+
+VAXclusters are created from many different hardware and software
+components.
+
+•
+
+Revision control is important throughout the cluster -- a single component
+that is not at the correct revision level may create problems for the entire
+cluster.
+
+•
+
+Some of the important elements include:
+-
+
+CI Port revisions (hardware and microcode).
+
+-
+
+CPU revisions (hardware and microcode).
+
+-
+
+Console floppy revisions (VMB, CI780.BIN).
+HSC revisions (hardware and software).
+
+•
+
+-
+
+VMS version.
+
+-
+
+Diagnostic version.
+
+Most reVision co-ntrol informati()n is available in the pink fiche.
+
+SH-O ltltJ ;7J} SC5
+&roo r< £, () S
+IN'}
+
+-
+
+f<. p- Ri= V
+
+liSe
+
+----------------------~~Q~---­
+
+ro f2- L tJ / () 0 -;:::::: 2- 2
+Lc3lr~
+
+5-15
+
+0
+
+25b
+
+VMS Build in a Cluster
+
+MAINTENANCE TOOLS
+
+Maintenance Tools
+Lesson Introduction
+This module discusses utilities that aid in troubleshooting ciuster probiems. Two of
+the tools discussed, VAXsim and DECnet, require a license.
+DECnet is useful in a cluster because of its ability to add communication power
+between nodes. DECnet is not required but is strongly recommended. From a
+troubleshooting point-of-view, DECnet is only used indirectly, however its absence
+becomes extremely obvious while using other tools.
+Lesson Objectives
+1. Describe the use of V AXsim, SHOW CLUSTER, MONITOR, and
+ANAL YZEIERROR_LOG.
+
+2. Explain how and why DECnet is used for troubleshooting.
+3. Identify problems in a clus.ter using the aforementioned tools~
+
+Lesson Outline
+
+1.
+ll.
+ill.
+IV.
+V.
+
+DECnet
+VAXsim
+ANAL YZEIERROR_LOG
+Monitor
+Show Cluster
+
+6-3
+
+Maintenance Tools
+
+Maintenance Tools
+
+6-4
+
+V AXsim (V AX System Integrity Monitor)
+•
+
+VAXsim is a layered product.
+
+•
+
+Provides a graphic display of hardware status within one node or across
+complete cluster.
+
+•
+
+Moni tors errors as they are logged.
+
+•
+
+Performs cursory analysis rather than in-depth analysis.
+
+•
+
+Does not replace ANAL YZEIERROR_LOG utility.
+
+•
+
+Provides quick indication of which option is failing, not necessarily an
+indication of what caused the problem.
+
+6-5
+
+Maintenance Tools
+
+V AXsim Data Collection
+•
+
+VAXsim Mailbox contains a current error log record (identical to what is in
+ERRLOG.SYS).
+
+•
+
+•
+
+VAXsim Monitor is a detached process that:
+-
+
+Attaches itself to the Mailbox.
+
+-
+
+Reads each Mailbox entry.
+
+-
+
+Filters out extraneous error log information.
+
+-
+
+Creates and maintains its own historical database in VAXsimDAT.DAT.
+
+VAXsim.EXE allows viewing of the database file.
+-
+
+Creates and maintains a display database in memory from single or
+multiple VAXsimDAT.DAT files.
+
+-
+
+Displays error rates and error logs.
+
+-
+
+Provides several display levels.
+
+Maintenance Tools
+
+6-6
+
+V AXsim Overview
+
+MEMORY
+ERROR_LOG
+BUFFERS
+
+ERRFMT
+PROCESS
+
+0---------,
+VAXsim MONITOR
+
+VAXsimOAT.OAT
+
+REPORT GENERATOR
+
+------~------~
+VAX SYSTEM
+INTEGRITY MONITOR
+
+(VAXsim.EXE)
+
+VIDEO DISPLAY
+REPORT
+MKV8500090
+
+6-7
+
+Maintenance Tools
+
+Analyze Utility
+•
+
+ANAL YZEIERROR_LOG formats the error log entries (from ERRLOG.SYS
+file) into a readable format.
+
+•
+
+Command options are used to narrow down the error log output to:
+
+•
+
+-
+
+A specific device.
+
+-
+
+A specific time.
+
+-
+
+A particular form.
+
+To obtain output related only to a specific device, use the /INCLUDE option:
+S ANAL/ERR/INCLUDE=DUA1:
+
+•
+
+To obtain output of only a particular type of error, use the /INCLUDE and
+/EXCLUDE options:
+S ANAL/ERR/INCLUDE=DUA1:/EXCLUDE=VOLUME_CHANGES
+
+•
+
+To obtain output relating to a particular time use the ISINCE and IBEFORE
+options:
+S ANAL/ERR/INCLUDE=PAAO/SINCE=14-JAN-1988/BEFORE=14-JAN-1988
+
+•
+
+=
+
+Use the /SUMMARY HISTORGRAM option for a quick view of the number
+of errors and the time of occurrence:
+S ANAL/ERR/INCLUDE=PAAO/SUM=HIST/NOFULL
+
+Maintenance Tools
+
+6-8
+
+Monitor Cluster Utility
+•
+
+Gathers data for up to sixteen nodes in a cluster.
+
+•
+
+Data items examined include:
+-
+
+Percent of CPU in use.
+
+-
+
+Percent of memory in use.
+
+-
+
+I/O operation rate.
+
+-
+
+Total ENQIDEQ rate.
+
+•
+
+Especially useful for moni toring and recording total disk acti vi ty.
+
+•
+
+Format of the output can be "tabular" or "bar-graph"
+
+•
+
+Uses DECnet to establish a monitor server process on each node from which it
+gathers data.
+
+6-9
+
+Maintenance Tools
+
+Show Cluster Utility
+•
+
+The SHOW CLUSTER command provides a view of the VAXcluster from a
+single node.
+
+•
+
+The SHOW CLUSTER command provides a view of the V AXcluster and then
+returns user to DCL prompt.
+
+•
+
+The SHOW CLUSTER/CONTINUOUS command displays data continuously
+and updates the display at specific intervals.
+
+•
+
+The ICONTINUOUS qualifier allows the user to enter a utility command that
+changes the contents of the display, allowing the user access to over 100 fields
+of data.
+
+•
+
+The SHOW CLUSTER report consists of three windows from which data is
+collected for all fields:
+SCSwindow
+
+Contains data collected from the System
+Communications Services database (SCS).
+
+CLUSTER window
+
+Contains data collected from the Connection
+Manager database.
+
+LOCAL_PORTS window
+
+Contains data collected from the CI Port
+database.
+
+Maintenance Tools
+
+6-10
+
+DECnet in a V AXcluster
+•
+
+DECnetshould be installed and running on every node in a VAXcluster.
+
+•
+
+No cluster component requires DECnet for communication, but DECnet
+provides many functions that can complement cluster operation and
+management:
+-
+
+Allows access to disks that are not available cluster-wide.
+
+-
+
+Allows logins on any cluster node from any terminal using the SET HOST
+command.
+
+-
+
+Allows distributed applications that require DECnet to work (V AXsim,
+MONITOR).
+
+-
+
+Allows VAXcluster nodes to be part of a larger network.
+
+• The DECnet class driver can operate over the CI Bus, but normally this is not
+done.
+
+•
+
+-
+
+The Ethernet path yields faster throughput and less overhead.
+
+-
+
+DUP must use CI since Ethernet does not attach to the HSC.
+
+DECnet account in UAF must match the DECnet account ofNCP.
+
+6-11
+
+Maintenance Tools
+
+

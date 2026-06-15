@@ -1,0 +1,2716 @@
+Am7990 Advanced
+Micro
+Local Area Network Controller for Ethernet (LANCE) Devices
+a
+DISTINCTIVE CHARACTERISTICS
+@ Compatible with Ethernet and IEEE 802.3 Network and packet error reporting
+1OBASE 5 Type A, and 10BASE 2 Type B, ™@ Back-to-back packet reception with as little as
+Cheapernet 4.1 sec interpacket gap time
+@ Easily interfaced with 80x86, 680x0, Am29000, Diagnostic Routines
+Z8000™, LSI-I™ microprocessors — InternaVexternat loop back
+@ On-board DMA and buffer management, 48 — CRC logic check
+byte FIFO — Time domain reflectometer
+@ 24-bit wide linear addressing (Bus Master
+Mode)
+a
+GENERAL DESCRIPTION
+The Am7990 Local Area Network Controller for Ethernet croprocessor, is intended to provide the user with a
+(LANCE) is a 48-pin VLSI device designed to greatly complete interface module for an Ethernet network. The
+simplify interfacing a microcomputer or minicomputer to Am7990 is designed using a scaled NMOS technology
+an IEEE 802.3/Ethernet Local Area Network. The and is compatible with a variety of microprocessors. On-
+LANCE, in conjunction with the Am7992B Serial Inter- board DMA, advanced buffer management, and exten-
+face Adapter (SIA), Am7996, Am7997 or Am79C98 sive error reporting and diagnostics facilitate design and
+Transceiver, and closely coupled local memory and mi- improve system performance.
+tel tii ae a cn nn
+BLOCK DIAGRAM
+DALI5:0 <_) Parallel \
+Bus 1
+dase | Interface DMA’ i
+Data | Microprogram
+Path ! Store
+J <—— »> Control |
+INTR |
+nee je Ey
+Interface ALE/AS
+as LANCE/
+cPU bTTCtS~ Ti
+DAS Control Z| LA
+DALO Bus RX
+all Interface : row
+BM BYTE Biztion S Retry Serial VO TCLK Amore
+BM /BUSAKO Detection Logic Interface CLSN
+READY TENA
+RESET RENA
+05698D-001A
+Publications 05698 Rev. D Amendment
+Issue Dale: January 1992 1-3
+
+zt AMD
+RELATED AMD PRODUCTS
+[ PartNo. | Description
+Am7992B Serial Interface Adaptor (SIA)
+Am7996 IEEE 802.3/Ethernet/Cheapernet Transceiver
+Am79C900 | Integrated Local Area Communications Controtler
+Am79C98 Twisted Pair Ethernet Transceiver
+Am79C980 | Integrated Multiport Repeater
+EE
+CONNECTION DIAGRAMS
+vssL] 1 ® 48 L]) vec
+DAL7L] 2 47 [J DALs
+DALe LJ 3 46 L] DALs
+pats L] 4 45 [J DALio E B
+2
+s
+DAL« Cf 5 44 [0 DAL 722688 7 EE
+paleL] 6 43) DaLi2 228EREeekee sR eles
+einleinialololaiolalisiolaioisialo
+DaleL] 7 42 [1 DALis
+DAL: L] 8 41 LI DALis ne [10 ° 60 FNC
+DALoL] 9 40 F.] DALis NC a 59 HI cs
+oat, C12 se [NC
+READ (J 10 39] Ate DALs C13 57} Nc
+INTRO 141 38] At7 Dat, C14 56 [J ADR
+DALs (15 58 1] READY
+DALIT] 12 37] Ais DALs C16 54 [7] RESET
+DALO LJ 13 36 L] A19 DAL, (17 53 [NC
+Daa Vss (18 52L]NC
+DAS 8s
+O14 35 [_J Azo Veo E119 5111] Veg
+BMo/BYTE (] 15 34 [LJ Aas DALs C20 50 [] TCLK
+DAL (Jo1 49 [7] TENA
+BM,/BUSAKO L] 16 331] Azz DAL Eloo ag] ROLK
+HOLD/BUSRO [J 17 321] Az3 DAL Ces 47] CLSN
+ALE/AS[] 18 31] RX OALy2 Chas 46 LI Tx
+—— ne Lj2s 45[] NC
+HLDA[L] 19 30 [LJ RENA nc E26 44] No
+cso 1x 27 28 29 30 31 32 33 34 35 36 37 38 39 4041 42.43
+20 29 OOOOODWIOOOOOD OOOO
+ADR] 21 28 |_] CLSN SSF TPIT ZIZ2FERSES
+READY [] 22 27] RCLK eee *
+RESET [] 23 26 [.] TENA 05698D-003A
+Vss LJ 24 25 L] TCLK
+05698D-002A
+Note:
+Pin 1 is marked for orientation.
+ee
+1-4 Am7990
+
+AMD Pa |
+meee
+TYPICAL ETHERNET/CHEAPERNET NODE
+
+TAP
+
+MAU hie
+\ 5\i
+ee a" '
+AUL | B | ¢|
+DJE Cable 1 } ;
+Am7996
+EWERNET ' ‘ | &] transceiver '
+1 ' ‘ t
+1 Local Local Am7990 Am7992B |1 ' ' | 4
+l CPU Memory LANCE SIA 1 1 '
+1 ' !
+1 4 ' ' |
+i 1 i} Power 1
+t Local Bus l t 1 Supply 1
+Tom rr ee em ee -- Ft
+'
+AUI - Attachment Unit Interface ET ioe
+OTE - Data Terminal Equipment 77 a
+MAU — Medium Attachment Unit ETHERNET
+DTE COAX
+CHEAPERNET ¥
+Prot rr ter rrr a ee
+i 4
+BI
+| Local Local Am7990 Am7992B Am7996 '
+' CPU Memory LANCE SIA E | 4 Transceiver 1 Rees.
+| 1
+1 '
+t 1
+1 i)
+1 Local Bus Supply 1
+een eee ee ee ee ee ee eet
+
+05698D-004A
+
+ee
+Am7990 1-5
+
+21 am
+ORDERING INFORMATION
+Standard Products
+AMD standard products are available in several packages and operating ranges. The order number (Valid Combi-
+nation) is formed by a combination of the following:
+AM7990 P ¢c B /80
+Le REVISION
+Revision of Die
+80 = Current Rev.
+OPTIONAL PROCESSING
+Biank = Standard Processing
+B = Burn-in
+TR = = Tape and Reel Packaging
+TEMPERATURE RANGE
+C = Commercial (0 to +70°C)
+PACKAGE TYPE
+P = 48-Pin Plastic DIP (PD 048)
+D = 48-Pin Sidebrazed Ceramic (SD 048)
+J = 68-Plastic Leaded Chip Carrier
+(PL 068)
+SPEED OPTION
+Not Applicable
+DEVICE NUMBER/DESCRIPTION
+Am7990
+Local Area Network Controller for Ethernet
+Valid Combinations Valid Combinations
+DC, DCB, The Valid Combinations table lists configura-
+AM7990 PC, PCB, 180 tions planned to be supported in volume for
+JC, ICTR this device. Consult the local AMD sales of-
+fice to confirm availability of specific valid
+combinations, to check on newly released
+combinations, and to obtain additional data
+on AMD's standard military grade products.
+1-6 Am7990
+
+amo aA
+PIN DESCRIPTION
+A16 - A23 BM: BM
+High Order Address Bus (Output Three State) LOW LOW Whole Word
+Additional address bits to access a 24-bit address.
+These lines are driven as a Bus Master only. LOW HIGH Upper Byte
+ADR HIGH LOW Lower Byte
+Register Address Port Select (Input) HIGH HIGH None
+When LANCE is slave, ADR indicates which of the two BYTE, BUSAKO — If CSRs (00) BCON = 1
+register ports is selected. ADR LOW selects register PIN 1 5 = BYTE (Output Three-state) (48-Pin DIPs
+data port; ADR HIGH selects register address port. ADR PIN 16 = BUSAKO (Output) aa Pin DIPS)
+must be valid throughout the data portion of the bus cy-
+cle and is only used by the LANCE when CS is LOW. Byte selection may also be done using the BYTE line
+ALE/AS and DALooline, latched during the address portion of the
+E/AS bus cycle. The LANCE drives BYTE only as a Bus Mas-
+Address Latch Enable (Output, Three-State) ter and ignores it when a Bus Slave selection is done
+Used to demultipiex the DAL lines and define the ad- (similar to BMo, BM1).
+dress portion of the bus cycle. This VO pin is program- Byte selection is done as outlined in the following table.
+mable through bit (01) of CSRs .
+BYTE DALoo
+As ALE (CSRs (01), ACON = 0), the signal transitions —
+froma HIGH to a LOW during the address portion of the LOW LOW Whole Word
+transfer and remains LOW during the data portion. ALE i
+can be used by a Slave device to control a latch on the LOW HIGH | Illegal Condition
+bus address lines. When ALE is HIGH, the latch is open, HIGH LOW Lower Byte
+and when ALE goes LOW, the latch Is closed.
+HIGH HIGH Upper Byte
+As AS (CSRs (01), ACON = 1), the signal pulses LOW , , , ;
+during the address portion of the bus transaction. The BUSAKO is a bus request daisy chain output. Ifthe chip
+LOW-to-HIGH transition of AS can be used by a Slave ig_not_requesting the bus and it receives HLDA,
+device to strobe the address into a register. BUSAKOwill be driven LOW. If the LANCE is requesting
+. —_. the bus when it receives HLDA, BUSAKO wiil remain
+The LANCE drives the ALE/AS line only as a Bus HIGH.
+Master.
+BMo/BYTE, BM./BUSAKO eye Swapping siewi th ,
+Inorder to be compatible with the variety of 16-bit micro-
+(Output, Three-state) processors available to the designer, the LANCE may
+The two pins are programmable through bit (00) of CSR3 be programmed to swap the position of the upper and
+— = lower order bytes on data involved in transfers with the
+BMo, BM: — If CSRs (00) BCON = 0 internal FIFO.
+PIN 15 = BMo (Output Three-state) (48-Pin DIPs) an .
+_ Bh. Pi Byte swapping is done when BSWP. = 1. The mostsig-
+PIN 16 = BM: (Output Three-state) (48-Pin DIPs) nificant byte of the word in this case will appear on DAL
+Mo, BM: (Byte Mask). This indicates the byte(s) on the lines 7-0 andthe least significant byte on DAL lines 15-8.
+DAL are to be read or written during this bus transaction. When BYTE = H (indicating a byte transfer) the table in-
+The LANCE drives these lines only as a Bus Master. It’ —_icates on which part of the 16-bit data bus the actual
+ignores the Byte Mask lines when it is a Bus Slave and data will appear.
+assumes word transfers.
+. . . Whenever byte swap is activated, the only data that Is
+Byte selection using Byte Mask is done as described by swapped is data traveling to and from the FIFO.
+the following table.
+a
+Am7990 1-7
+
+Pa] AMD
+Mode Bits DAS
+BSWP = 0 Data Strobe (Input/Output, Three-State)
+
+Signal Line | and BCON=1 | and BCON =1 Defines the data portion of the bus transaction. DAS is
+BYTE = Land Word Word high during the address portion of a bus transaction and
+DALoo = L low during the data portion. The LOW-to-HIGH transi-
+
+— tion can be used by a Slave device to strobe bus data
+BYTE =Land into a register. DAS is driven only as a Bus Master.
+DALoo = H HULDA
+BYTE =Hand] Upper Byte Bus Hold Acknowledge (input)
+DALoo = H Aresponse to HOLD. When HLDA is LOW in response
+BYTE =H and Lower Byte Upper Byte to the chip's assertion of HOLD, the chip is the Bus
+= Master.
+DALoo = L
+During bus master operation the LANCE waits for HLDA
+CLSN to be deasserted ‘HIGH’ before reasserting HOLD
+‘LOW’. This insures proper bus handshake under all
+Collision (Input) situations.
+A logical input that indicates that a collision is occurring PSTN WY ol tcl cY =a
+on the channel. HOLD/BUSRQ
+cs Bus Hold Request (Output, Open Drain)
+Asserted by the LANCE when it requires access to
+Chip Select (Input) memory. HOLD is held LOW for the entire ensuing bus
+Indicates, when asserted, that the LANCE is the slave _—transaction. The function of this pin is programmed
+device of the data transfer. CS must be valid throughout through bit (00) of CSRs. Bit (00) of CSRs is cleared
+the data portion of the bus cycle. CS must not be as- when RESET is asserted.
+serted when HLDA is LOW
+When CSR: (00) BCON =0
+DALoo — DALs PIN 17 = HOLD (Output Open Drain and input sense}
+= i
+Data/Address Lines (Input/Output, Three-State) ain Dips) " pu )
+The time multiplexed Address/Data bus. During the ad-
+dress portion of a memory transfer, DALoo-DALiscon- When CSRs (00) BCON = 1 ,
+tains the lower 16 bits of the memory address. The up- PIN 17 = BUSRO (I/O Sense, Open Drain) (48-Pin DIPs)
+er 8 bits of address are contained in Ais — Az: a
+P 6 8 If the LANCE wants to use the bus, it looks at HOLD/
+During the data portion of a memory transfer, DALoo ~ BUSRQ: if it is HIGH the LANCE can pull it LOW andre-
+DALiscontains the read or write data, dependingonthe questthe bus. Ifitis already LOW, the LANCE waits torit
+type of transfer. to go inactive-HIGH before requesting the bus.
+The LANCE drives these lines as aBusMasterandasa  INTR
+Bus Slave. Interrupt (Output, Open Drain)
+DALI An attention signal that indicates, when active, that one
+Data/Address Line In (Output, Three-Stat: or more of the following CSRo status flags is set: BABL,
+ata/Address Line In (Output, Three-State)_— MERA, MISS. RINT, ENT or IDON. INTHis enabled by
+An external bus transceiver control line. DALI is as- bit 06 of CSRO (INEA = 1). INTR remains asserted until
+serted when the LANCE feads from the DAL lines. It will the source of Interrupt is removed.
+be LOW during the data portion of a READ transfer and
+remain HIGH for the entire transfer if itis a WRITE. DALI RCLK
+is driven only when LANCE is a Bus Master. Receive Clock (Input)
+DALO A 10 MHz square wave synchronized to the Receive
+Data/Address Line Out (Output, Three-State) data and only active while receiving an Input Bit Stream.
+An external bus transceiver control line. eas. as- READ
+serted when the LANCE drives the DAL lines. DALO will .
+be LOW only during the address portion if the transfer is (Input/Output, Three State) |
+a READ. It willbe LOW for the entire transfer if the tans- Indicates the type of operation to be performed in the
+fer is a WRITE. DALO is driven only when LANCE is a current bus cycle. This signals an output when the
+Bus Master. LANCE is a Bus Master.
+1:8 Am7990
+
+AMD Pa
+High - Data is taken off the DAL by the LANCE. RX
+Low — Data is placed on the DAL by the LANCE. Receive (Input)
+The signal is an input when the LANCE is a Bus Slave. Receive Input Bit Stream.
+High — Data is placed on the DAL by the LANCE. TCLK
+Low — Data is taken off the DAL by the LANCE. Transmit Clock (Input)
+—— 10 MHz clock.
+READY TENA
+(Input/Output, Open Drain)
+When the LANCE is a Bus Master, READY is an asyn- Transmit Enable (Output) ;
+chronous acknowledgment from the bus memory that it Transmit Output Bit Stream enable. When asserted, it
+will accept data in a WRITE cycle or that it has put data enables valid transmit output (TX).
+on the DAL tines ina READ cycle. ™
+Asa Bus Slave, the LANCE asserts READY when it has Transmit
+put data on the DAL lines during a READ cycle or is ans ; (Output)
+about to take data off the DAL lines during awrite cycle. Transmit Output Bit Stream.
+READY is a response to DAS and will return High after
+DAS has gone High. READY is an input when the Vee
+LANCE is a Bus Master and an output when the LANCE Power supply pin +5 voit +5%
+is a Bus Slave. Itis recommended that a 0.1 uF and a 10 uF decoupling
+RENA capacitors be used between Vcc and Vss.
+Receive Enable (input) Vss
+A logical input that indicates the presence of carrier on
+the channel. Ground
+RESET Pin 1 and 24 (48-Pin DIPs) should be connected to-
+gether externally, as close to the chip as possible.
+Reset (Input)
+Bus Request Signal. Causes the LANCE to cease op-
+eration, clear its internal logic, force all three-state
+buffers to the high impedance state, and enter an idle
+state with the stop bit of CSRo set. It is recommended
+that a 3.3 kQ pullup resistor be connected to this pin.
+OS
+Am7990 1-9
+
+Pa | AMD
+FUNCTIONAL DESCRIPTION
+The parallel interface of the Local Area Network Control- dressing in one of two ways: a Byte/Word contro! signal
+jer for Ethernet (LANCE) has been designed to be compatible with the 8086 and Z8000 or an Upper Data
+“friendly” or easy to interface to a variety of popular Strobe and Lower Data Strobe signal compatible with
+16-bit microprocessors. These microprocessors include microprocessors such as the 68000. A programmable
+the Z8000, Am29000, 80x86, 680x0 and LSI-11. The polarity on the Address Strobe signal eliminates the
+LANCE has a 24-bit wide linear address space when itis need for external logic. The LANCE interfaces with both
+in the Bus Master Mode, allowing it to DMA directly into mutkiplexed and demultiplexed data busses and fea-
+the entire address space of the above microprocessors. tures control signals for address/data bus transceivers.
+A programmable mode of operation allows byte ad-
+Data and Address
+Address Bits
+Bits0-15 16-23 Control
+_ lel> -
+Buffer
+DALo- DALisK > >»
+me “|
+DALo - DALis
+Buffer
+md ) | ALE
+oa ADR
+os
+DALo - DALis A1é - Az3 Control 05698D-005A
+Figure 1-1. LANCE/CPU interfacing — Multiplexed Bus
+SSeS
+1-10 Am7990
+
+AMD Pa |
+ft Data/Address
+Bits 0-15
+Ao-A15
+a AE
+Address
+gt tr | CT Bits 16-23
+LANCE
+ts
+|__| Decode
+05698D-006A
+Figure 1-2. LANCE/CPU Interfacing—Demultiplexed Bus
+ea
+During initialization, the CPU loads the starting address Addressing
+of the initialization block into two internal control regis- . A y mati
+i Packets can be received using 3 different destination
+ters. The LANCE has four internal controt and status addressing schemes: physical, logical and promiscu-
+registers (CSRo, 1, 2.3) which are used for various func- ous.
+tions, such as the loading of the initialization block ad- .
+dress, different programming modes and status condi- The first type is a full comparison of the 48-bit destina-
+tions. The host processor communicates with the tion address in the packet with the node address that
+LANCE during the initialization phase, for demand was programmed into the LANCE during an initialization
+Pp A
+transmission, and periodically to read the status bits fol- cycle. There are two types of logical address. One is
+lowing interrupts. All other transfers to and from the group type mask where the 48-bit address in the packet
+memory are automatically handled as DMA. is put through a hash filter to map the 48-bit physical ad-
+. dresses into 1 of 64 logical groups. If any of these 64
+Interrupts to the microprocessor are generated by the groups have been preselected as the logical address,
+LANCE upon: 1) completion of its initialization routine, then the 48-bit address is stored in main memory. At this
+2) the reception of a packet, 3) the transmission ofa time, a look up is performed by the host computer com-
+packet, 4) transmitter timeout error, 5) a missed packet paring the 48-bit incoming address with the pre-stored
+and 6) memory error. 48-bit logical address. This mode can be useful if send-
+The cause of the interrupt is ascertained by reading Lawrie ot ea fhe sonvers oral printer
+CSRo. Bit (06) of CSRo, (INEA), enables or disables in- servers). Additional details on logical addressing canbe
+terrupts to the microprocessor. Insystems where Polling fgiind inthe INITIALIZATION section under “Logical Ad-
+is used in place of interrupts, bit (07) of CSRo, (INTR), dress Filter”. The second logical address is a broadcast
+indicates an interrupt condition. address where all nodes on the network receive the
+The basic operation of the LANCE consists of two dis- packer. The last receive, mode ot operation is ihe so
+tinct modes: transmit and receive. inthe transmit mode, cal promiscuous mode” in which a node will accept
+the LANCE chip directly accesses data (in a transmit all packets on the coax regardless of their destination
+buffer) in memory. It prefaces the data with a preamble, address.
+sync pattern, and calculates and appends a 32-bit CRC. woe
+On transmission, the first byte of data loads into the Collision Detection and Implementation
+48-byte FIFO. The LANCE then begins to transmit pre- The Ethernet CSMA/CD network access algorithm is
+amble while simultaneously loading the rest of the implemented completely within the LANCE. In addition
+packet into FIFO for transmission. to listening for aclear coax before transmitting, Ethernet
+Inthe receive mode, packets are sent via the Am7992B handles collisions in a predetermined way. Should two
+SIA to the LANCE. The packets are loaded into the transmitters attempt to seize the coax at the same time,
+48-byte FIFO tor preparation of automatic downloading they will collide and the data on the coax will be garbled.
+into buffer memory. A CRC is calculated and compared The transmitting nodes listen while they transmit, detect
+ate checksum doesn't agree with the packet , a
+CRC, an error bit is set. that all nodes have recognized the collision. The trans-
+NN
+Am7990 1-14
+
+ZU amo
+mitting nodes then delay a random amount of time ac- Packet-related errors:
+cording to the Ethernet “truncated binary backoff” algo-
+rithm in order that the colliding nodes don't try to m cRC
+repeatedly access the network at the same time. Up to — Invalid data
+16 attempts to access the network are made by the lm Framing
+LANCE before reporting back an error due to excessive .
+collisions. ~ Packet did not end on a byte boundary
+. @ Overtlow/Underflow
+Error Reporting and Diagnostics — Indicates abnormal latency in servicing
+Extensive error reporting is provided by the LANCE. a DMA request
+Error conditions reported relate either to the network as @ Buffer
+a whole or to data packets. Network-related errors are
+recorded as flags in the CSRs and are examined by the ~ Insufficient buffer space available
+CPU following interrupt. Packet-related errors are writ- The LANCE performs several diagnostic routines which
+ten into descriptor entries corresponding to the packet. enhance the reliability and integrity of the system. These
+System errors include: include a CRC logic check and two loop back modes (in-
+ternal/external). Errors may be introduced into the sys-
+@ Babbling Transmitter tem to check error detection logic. A Time Domain
+— Transmitter attempting to transmit more Reflectometer is incorporated into the LANCE to aid
+system designers locate faults in the Ethernet cabie.
+than 1518 data bytes. - : "
+Shorts and opens manifest themselves in reflections
+@ Collision which are sensed by the TDR.
+- Collision detection circuitry nonfunctional
+™@ Missed Packet
+— Insufficient buffer space
+@ Memory timeout
+— Memory response failure
+ea
+1-12 Am7390
+
+AMD Pa |
+a
+oo
+Transmit Descriptor for 1st Data Butter Transmit
+Transmit Descriptor for 2nd Data Butter Descriptor
+Transmit Descriptor for 3rd Data Buffer Ring
+(4 words
+per entry)
+Transmit Descriptor for Nth Data Buffer
+Receive Descriptor for 1st Data Buffer
+Receive Descriptor for 2nd Data Buffer Receive
+A i Descriptor
+Receive Descriptor for 3rd Data Buffer Ring
+(4 words
+per entry)
+Receive Descriptor for Nth Data Buffer
+Transmit Data Buffer #1
+be
+Transmit Data Butter #2 ,
+SS Transmit
+Transmit Data Buffer #3 Data
+Pr Buffers
+rr
+Transmit Data Buffer #N
+poor
+Receive Data Buffer #1
+bee
+Receive Data Buffer #2 .
+boa Receive
+Receive Data Buffer #3 Data
+a a EE Buffers
+rr
+Receive Data Buffer #N 05698D-007A
+Figure 2-1. LANCE/Processor Memory Interface
+js ea
+Am7990 1-13
+
+ZU ano
+LANCE CSR Registers Receive Descriptor Rings Receive Butfer
+SN Data
+os Address of Receive Buifer 1 Packet
+o Packet
+Block oq .
+Physical Address :
+Logical Address Filter 0 ee ee Be
+ae
+Pointer to Receive Rings JN "
+Number of Receive Entries (N)
+Transmit Descriptor Rings Transmit Buffer
+Number of Transmit Entries (M) a py} Data
+Vn Packet
+{Butter 1 Byte Count
+Buffer 1 Error Status wae
+se 2
+a ee
+se Data
+Md Packet
+oe) es | M
+ae | en
+05698D-008A
+Figure 2-2. LANCE Memory Management
+Buffer Management facing schemes. For example, ACON is used to Be
+Akey feature of the LANCE anditson-boardDMAchan- _—-9amthe polarity ofthe Address Strobe signal (ALE/AS).
+nel is the flexibility and speed of communication BCON is used for programming the pins, for handling
+between the LANCE and the host microprocessor _gither the BYTE/WORS method for addressing word or-
+through common memory locations. The basic organi- ganized, byte addressable memories where the BYTE
+zation of the buffer management is a circular queue of —_ signal is decoded along with the least significant ad-
+tasks in memory called descriptor rings as shown in —_gregs bit to determine upper or lower byte, or an explicit
+ares a & oe There are separate cescriptor marie scheme in which two signals labeled as BYTE MASK
+lescribe transmit and receive operations. Up to BM. BM) indi i js
+tasks may be queued up on a descriptor ring awaiting Ng eae ui indicate wrich byte is aceressed. wren
+execution by the LANCE. Each entry in a descriptor ring ‘i e scheme Is c rosen, the BM 1 pin can be use
+holds a pointer to a data memory buffer and an entry for lor performing the function BUSAKO.
+the length of the data buffer. Data buffers can be BCON is also used to program pins for different DMA
+chained or cascaded to handle a long packet in multiple modes. In a daisy chain DMA scheme, 3 signals are
+data buffer areas. The LANCE searches the descriptor used (BUSRO, HLDA, BUSAKO). in systems using a
+tings in a “lookahead” manner to determine the next — DMA controller for arbitration, only HOLD and HLDA are
+empty buffer in order to chain buffers together or to han- used.
+dle back-to-back packets. As each buffer is filled, the
+“own” bit is reset, allowing the host processor to process LANCE in Bus Slave Mode
+the data in the buffer.
+The LANCE enters the Bus Slave Mode whenever CS
+LANCE Interface becomes active. This mode must be entered whenever
+CSR bits such as ACON, BCON and BSWP are used for writing or reading the four status control registers
+Programming the pin functions used for different inter- (CSRo, CSR:, CSR2, and CSRs) and the Register
+1-14 Am73990
+
+amo &t
+nn TTT
+Address Pointer (RAP). RAP and CSRo may be read or CS, READ, DAS, ADR and DAL <15:00> must remain
+written to at anytime, but the LANCE must be stopped stable throughout the write cycle. Refer to Figure 4.
+(by setting the stop bit in CSRo) for CSR:, CSRz, and Note:
+
+CSRs access. Timing parameter 62 does not apply in a slave write cy-
+cle that sets the STOP bit in CSRo. Setting this bit gener-
+Read Sequence (Slave Mode) ates a LANCE reset, which causes all bus control output
+At the beginning of a read cycle, CS, READ, and DAS signa's (including READY) to start {gating about 100
+are asserted. ADR also must be vatid at this time. ((f nsec. after READY goes active. If DAS and CS are held
+ADRis a1”, the contents of RAP are placedonthe DAL —_active for more than 400 nsec. after READY start to float,
+lines. Otherwise the contents of the CSR register ad- the LANCE can start a second slave cycle. DAS andGS
+dressed by RAP are placed on the DAL lines.) After the should be deasserted within 400 nsec. after READY
+data onthe DAL lines become valid, the LANCE asserts starts to float to prevent this second slave cycle from
+READY. CS, READ, DAS, and ADR must remain stable happening.
+throughout the cycle. Refer to Figure 3.
+LANCE in Bus Master Mode
+Write Sequence (Slave Mode) All data transfers from the LANCE in the bus Master
+This cycle is similar to the read cycle, except that duri mode are timed by ALE, DAS, and READY. The auto-
+this cycle READ ig not * eoned (READ A LOW) Th matic adjustment of the LANCE cycle by the READY sig-
+: i i i ine nal allows synchronization with variable cycle time
+DAL buffers are tristated which configures these lines as i"
+; ri BEARY andi memory due either to memory refresh or to dual port ac-
+inputs. The assertion of READY by LANCE indicates to B 1 oa 1600 ns in length and
+the memory device that the data on the DAL lines have een us cycles an toons incr ° ti ns in length an
+been stored by LANCE in its appropriate CSR register. Ca" De increased in ns increments.
+een eee eee
+G)>-@9)-89 ) G?)
+“Ef
+Note 1
+oS @@O @
+AS | / —t+>
+7 WN
+VAVAVAVAVAVAVAVAN, VYVYVVVVY
+ead KX) XX
+READY 62)
+(OUTPUT <n
+trom LANCE) LN
+@) 0.D
+aVAVAVAVAVAVAY, VYYY
+cs ROY YY
+ee FO
+VYVYVVVVY YVYVYVV
+ADR XXXXXKXKA
+L@- @——|
+Note:
+1. There are two types of delays which depend on which internal register is accessed.
+Type 1 refers to access of CSRo, CSRs and RAP.
+Type 2 refers to access of CSR1 and CSR2 which are longer than Type 1 delay. 05698D-009A,
+Figure 3. Bus Slave Read Timing
+Ss un
+Am7990 1-15
+
+ZU ano
+Read Sequence (Master Mode) valid data. ee then latches memory data onthe
+i . . rising edge of . which in turn ends the memory cycle
+The read cycle is begun by valid addresses being placed Y Ref 7 _
+on DALeo - DAL sand Ate Az. The BYTE MASK sig. 20d READY retums HIGH. Refer to Figure 5-1.
+nals are asserted to indicate a word, upper byte or lower The bus transceiver controls, DALI and DALO, are used
+byte reno rererene. READ indicates the type of cy- to control the bus transceivers. DALI directs data toward
+cle. ALE or AS are pulsed, and the trailing edge of either the LANCE, and DALO directs data or addresses away
+canbe usedtolatch addresses. DALoo—DALisgointoa ‘fromthe LANCE. During a read cycle, DALO goes inac-
+3-state mode, and DAS falls LOW to signal the begin- tive before DALI becomes active to avoid “spiking” of the
+ning of the memory access. The memory responds by _—bus transceivers.
+placing READY LOW to indicate that the DAL lines have
+RS
+Xe wnrcorra KX
+DALo — DALis (XX ADDR 08: WRITE DATA j RXXKA
+ai
+VVYVYVYVVYVVv_Y \ | f WAVAVAVAS
+read XXX KAMA KXKXX
+ra meant
+OUTPUT
+from LANCE) _
+69 0.D
+_ So Le
+AYA WV
+VYVYYVYVVWVYWVY_Vv VYVYVVVYV/
+a .00,0,0500,0,0,0,0,0, 000505005
+(056980-010A
+Figure 4. Bus Slave Write Timing
+Write Sequence (Master Mode) to data after either ALE or AS goes inactive. After data is
+, a es lid on the bus, DAS goes active. Data to memory is
+The write cycle is similar to the read cycle except that the hal Li * - 5 7
+DALoo - DALis lines change trom containing addresses eld valid after DAS goes inactive. Reter to Figure 5-2.
+1-16 Am7990
+
+AMD ot
+Dono we low low Mts | T |
+0 100 200 300 400 500 600
+@
+@ @ @
+AUDA / {,
+a > ae
+ase Aa XX |] aerss. ome
+2
+-—o— a
+@) ‘= 6)
+@
+Pe EAD) IX vesress| PRXXKKXM Ove [| _KXXKXE
+mer Ze
+(pe) rt © @)
+.@» lo
+READ
+(READ)
+05698D-011A
+Figure 5-1. Bus Master Read Timing (Single DMA Cycle)
+Am7990 1-17
+
+cl AMD
+a
+| Th | Te | T3 | Te Y Ts | Te |
+0 100 200 300 400 500 600
+@
+FOLD : O.D.
+@ @ a)
+ALDA /_ ~
+a
+ar Sea
+er 1
+7 aE
+o—] ——
+_ ee ae
+“a _,
+@ © © _
+cm +a
+@) @
+“O74. (O_o.
+- A\ t+ —O—>
+wa 5
+05698D-01 2A,
+Figure 5-2. Bus Master Write Timing (Single DMA Cycle)
+4-18 Am7990
+
+AMD re |
+NN
+HOLD
+0.D.
+ALDA Lo
+Master
+Drivers
+reser re a 2
+Note: 05698D-013A
+1. RESET is an asynchronous input to the LANCE and is not part of the Bus Acquisition timing. When RESET is asserted, the
+LANCE becomes a Bus Slave.
+Figure 6. Bus Acquisition Timing
+I
+Differences Between Ethernet Versions 1 and 2 Differences Between IEEE 802.3 and Ethernet
+a. Version 2 specifies that the collision detect of the 2 IEEE 802.3 specifies a 2-byte length field rather
+transceiver must be activated during the than a type field. The length field (802.3) describes
+interpacket gap time. the actual amount of data in the frame.
+. a b. |EEE 802.3 allows the use of a PAD field inthe data
+b. Version 2 specities some network management section of a frame, while Ethernet specifies the
+functions, such as repeang the occurrence of minimum packet size at 64 bytes. The use of a PAD
+collisions, retries and deferrals. allows the user to send and receive packets which
+c. Version 2 specifies that when transmission is have less than 46 bytes of data.
+terminated, the differential transmit lines are driven A list of signifcant differences between Ethernet and
+to 0 vott differentially (half step). IEEE 802.3 at the physical layer include the following:
+End of Transmission State | Half Step Full Step (Rev 1) or
+Half Step (Rev 2)
+Common Mode Voltage t55V 0-+5V
+Common Mode Current Less than1 mA | 1.6 mA+40%
+Receivet, Collisions
+Input Threshold +160 mV +175 mV
+Fault Protection 16V OV
+—
+Am7990 1-19
+
+21 ano
+PROGRAMMING
+This section defines the Control and Status Registers 2. The LANCE loads itself with the information
+and the memory data structures required to program the contained within the initialization block.
+m7990 (LANCE). 3. The LANCE accesses the descriptor rings for
+Programming the Am7990 (LANCE) Packet handling.
+The Am7990 (LANCE) is designed to operate in an envi- Control and Status Registers
+ronment that includes close coupling with local memory There are four Control and Status Registers (CSRs) on
+and microprocessor (HOST). The Am7990 LANCE is the chip. The CSRs are accessed through two bus
+programmed by a combination of registers and data addressable ports, an address port (RAP) and a data
+structures resident within the LANCE and memory reg- port (RDP).
+isters. There are four Control and Status Registers
+(CSRs) within the LANCE which are programmed by the Accessing the Control and Status Registers
+HOST device. Once enabled, the LANCE has the ability , ; .
+to access memory locations to acquire additional oper- The CSRs are read (or written) in a two step operation.
+ating parameters The address of the CSR to be accessed is written into
+. the RAP during a bus slave transaction. During a subse-
+The Am7990 has the ability to do independent buffer quent bus slave transaction, the data being read from
+management as well as transfer data packets to and (or written into) the RDP is read from (or written into) the
+from the Ethernet. There are three memory structures CSR selected in the RAP.
+accessed by the Chip: Once written, the address in RAP remains unchanged
+1. Initialization Block - 12 words in contiguous until rewritten.
+memory starting on a word boundary. It also eg r
+contains the operating parameters necessary for qe distinguish the data pon from the address port, a dis-
+device operation. The initialization block is "te /0 pin's provided.
+comprised of: ADRVOPin Port
+Mode of Operation L Register Data Port (RDP)
+@ Physical Address H Register Address Port (RAP)
+@ Logical Address Mask
+@ Location to Receive and Transmit Descriptor Register Data Port (RDP)
+Rings 15 0
+™ Number of Entries in Receive and Transmit CSR DATA
+Descriptor Rings
+2. Receive and Transmit Descriptor Rings — Two ring 05698D-0148
+structures, one each for incoming and outgoing Bit Name Description
+packets. Each entry in the rings is 4 words long and > OOOO
+each entry must start on a quadword boundary. The 15:00 CSR Data Writing data into ROP writes the
+Descriptor Rings are comprised of: Cala Re we esr selecied A
+. Reading the data from the
+™@ The address of a data buffer RDP reads the data from the
+@ = The length of that data buffer CSR selected in RAP. CSR:,
+@ Status information associated with the buffer CSRez and CSRs are accessible
+3. Data Buffers - Contiguous portions of memory only when the STOP bit of CSRo
+reserved for packet buffering. Data buffers may is set.
+begin on arbitrary byte boundaries. If the STOP bit is not set while at-
+In general, the programming sequence of the LANCE tempting to access CSR, CSR2
+may be summarized as: or CSRs, the LANCE will return
+READY, but a READ operation
+1. Program the LANCE’s CSRs by a host device to will return undefined data.
+locate an initialization block in memory. The byte WRITE operation is ignored.
+control, byte address, and address latch enable
+modes are also defined here.
+a
+1-20 Am7990
+
+AMD zl
+
+Register Address Port (RAP) Bit Name Description
+es (4 BABL BABBLE is a tranemmterumeout
+error. It indicates that the trans-
+$$ mitter has been on the channel
+L— csr 1:0 longer than the time required to
+RES send the maximum length
+
+05698D-015A packet.
+
+BABL is a flag which indicates
+
+Bit Name Description excessive length in the transmit
+
+TTT buffer. It will be set after 1519
+
+15:02 RES Reserved. Read as zeroes. Write data bytes have been transmit-
+
+as zeroes. ted; the LANCE will continue to
+
+01:00 CSR(1:0) CSR address select. READ/ transmit until the whole packet is
+
+WRITE. Selects the CSR to be transmitted or until there is a fail-
+
+accessed through the RDP. RAP ure before the whole packet is
+
+is cleared by Bus RESET. transmitted. When BABL error
+
+CSR(1:0) occurs, an interrupt will be gener-
+GSR ated if INEA = 1.
+
+00 CSRo BABL is READ/CLEAR ONLY
+
+01 CSR: and is set by the LANCE, and
+
+10 CSRez cleared by writing a “1” into the
+
+| CSRs bit. Writing a“0" has no effect. Itis
+
+cleared by RESET or by setting
+
+Control and Status Register Definition the STOP bit.
+
+13 CERR COLLISION ERROR indicates
+
+Control and Status Register 0 (CSRo) that the collision input to the
+
+15 0 LANCE failed to activate within
+2s after a LANCE-initiated
+transmission was completed.
+The collision after transmission is
+
+—RR INIT a transceiver test feature. This
+
+function is also known as heart-
+
+BABL STRT beat or SQE (Signal Quality Er-
+
+CERR STOP ror) test.
+
+MISS TDMD CERR is READ/CLEAR ONLY
+
+MERR: TXON and is set by the LANCE and
+cleared by writing a “1” into the
+
+RINT RXON bit. Writing a“0" has no effect. Itis
+
+TINT NEA cleared by RESET or by setting
+
+{DON INTR the STOP bit. CERR error will not
+
+The LANCE updates CSRo by logical rad an interruptto occur (INTR
+“ORing” the previous and present ne .
+
+value of CSRo 12 MISS MISSED PACKET is set when
+
+the receiver loses a packet be-
+
+05698D-016A cause it does not own any re-
+
+ceive buffer, indicating loss of
+
+Bit Name Description data.
+
+15 ERR ERROR summary is set by the FIFO lovertion. is nol reported
+‘ORing” of BABL, CERR, MISS entry in which to write status
+and MERR. ERR remains set as , —
+long as any of the error flags are When MISS is set, an interrupt
+true. will be generated if INEA = 1.
+ERR is read only; writing it has no MISS is READ/CLEAR ONLY,
+effect. It is cleared by Bus and is set by the LANCE and
+RESET, setting the STOP bit, or cleared by writing a “1” into the
+clearing the individual error flags. bit. Writing a0” has no effect. Itis
+
+cleared by RESET or by setting
+the STOP bit.
+
+a
+
+Am7990 1-21
+
+Taw
+
+Bit Name Description Bit Name Description
+
+a eee ee Oe eee
+
+an] MERR MEMORY ERROR is set when IDON is READ/CLEAR ONLY,
+the LANCE is the Bus Master and and is set by the LANCE and
+has not received READY within cleared by writing a “1” into the
+25.6 us after asserting the ad- bit. Writing a “0” has no effect. Itis
+dress on the DAL lines. cleared by RESET or by setting
+When a Memory Error is de- the STOP bit.
+tected, the receiver and transmit- 07 INTR INTERRUPT FLAG is set by the
+ter are turned off (CSRo, TXON = “ORing” of BABL, MISS, MERR,
+0, RXON = 0) and an interrupt is RINT, TINT and IDON. If INEA =
+generated if INEA = 1. 1 and INTR = 1, the INTR pin will
+MERR is READ/CLEAR ONLY, be LOW. _
+and is set by the LANCE and INTR is READ ONLY; writing this
+cleared by writing a “1” into the bit has no effect. INTR is cleared
+bit. Writing a “0” has no effect. Itis by RESET, by setting the STOP
+cleared by RESET or by setting bit, or by clearing the condition
+the STOP bit. causing the interrupt.
+
+10 RINT RECEIVER INTERRUPT is set 06 INEA INTERRUPT ENABLE allows
+when the LANCE updates an en- the INTR pin to be driven LOW
+try in the Receive Descriptor when the Interrupt Flag is set. If
+Ring for the last buffer received INEA = 1 and INTR = 1, the INTR
+or reception is stopped due to a pin will be Low. If INEA = 0, the
+failure. INTR pin will be HIGH, regard-
+When RINT is set, an interrupt is less of the state of the Interrupt
+generated if INEA = 1. Flag. :
+
+RINT is READ/CLEAR ONLY, INEA is READ/WRITE and
+and is set by the LANCE and cleared by RESET or by setting
+cleared by writing a “1” into the the STOP bit.
+
+bit. Writing a “0” _has no effect. It INEA cannot be set while STOP
+is cleared by RESET or by setting bit is set. INEA can be set in par-
+the STOP bit. allel or after INIT and/or STRT bit
+
+09 TINT TRANSMITTER INTERRUPT is are set.
+set when the LANCE updates an 06 RXON RECEIVER ON indicates that the
+entry in the transmit descriptor receiver is enabled. RXON is set
+ring for the last buffer sent or when STRT is set if DRX = 0 in
+transmission is stopped due to a the MODE register in the initiali-
+failure. Zation block and the initialization
+When TINT i , an int i block has been read by the
+generated itINEA at. erupts LANCE by setting the INIT bit.
+TINT is READ/CLEAR ONLY RXON is cleared when IDON is
+and is set by the LANCE and set from setting the INIT bit and
+cleared by writing a “1” into the aaenans Wee MERE) hes oc
+bit. Writing a“0" has no effect. tis curred. RXON is READ ONLY:
+cleared by RESET or by setting writing this bit has_no_etfect.
+
+- _ RXON is cleared by RESET or by
+
+08 IDON INITIALIZATION. DONE _ indi- setting the STOP bit.
+cates that the LANCE has com- 4 TXON TRANSMITTER ON indicates
+pleted the initialization procedure that the transmitter is enabled
+started by setting the INIT bit. TXON is set when STRT is set if
+When IDON is set, the LANCE DTX =O in the MODE re voter i
+has read the Initialization Block the initialization block ort the
+frommemory and storedthe new INIT bit has been set. TXON is
+p 7 ; cleared when IDON is set and
+When IDON is set, an interrupt is DTX =1 inthe MODE register, or
+generated if INEA = 1. an error, such as MERR, UFLO
+
+or BUFF, has occurred during
+transmission.
+ee
+
+1-22 Am7990
+
+AMD Pas |
+Bit Name Description Bit Name Description
+TXON is READ ONLY; writing STRT is READ/WRITE and is set
+this bit has_no effect. TXON is with one only. Writing a “0” into
+cleared by RESET or by setting this bit has_no_ effect. STRT is
+the STOP bit. cleared by RESET or by setting
+03 TDMD — TRANSMIT DEMAND, when set, the STOP bit.
+causes the LANCE to access the 00 INIT INITIALIZE, when set, causes
+Transmit Descriptor Ring without the LANCE to begin the initializa-
+waiting for the polltime interval to tion procedure and access the In-
+elapse. TDMD need not be set to itialization Block. The STOP bit
+transmit a packet; it merely has- must be set prior to setting the
+tens the LANCE’s response to a INIT bit. Setting INIT clears the
+Transmit Descriptor Ring entry STOP bit.
+insertion by the host. INIT is READ/WRITE WITH “1”
+TDOMD is WRITE WITH ONE ONLY. Writing a “0” into this bit
+ONLY and is cleared by the has no effect. INIT is cleared by
+microcode after it is used. It may RESET or by setting the STOP
+read as a “1” for a short time after bit.
+it is written because the . . ee i
+microcode may have been busy Since the setting of status bits in
+when TDMD_was set. It is also CSRo is independent of the tim-
+cleared by RESET or by setting ing of the slave read cycle, it is
+the STOP bit. Writing a “0” in this possible for external events to
+bit has no effect. cause some of the bits to change
+02 STOP STOP disables the LANCE trom mre male ot a read cycle. in
+all external activity when set and BERR. MISS. IDON and INTR
+clears the internal togic. Setting bit nchange di ring ar dcy-
+STOP is the equivalent of assert- its can change during a read cy
+ing RESET. The LANCE remains cle, while MERR, RINT and TINT
+inactive and STOP remains set can not. This is not a problem if
+until the STRT or INIT bit is set. If CSRo is read only within the first
+STRT, INIT and STOP are all set few instructions of an interrupt
+together, STOP will override the service routine since the events
+other bits and only STOP will be that cause these bits to change
+set. are widely spaced a jime relative
+. to the time required to execute
+STOP is READ/WRITE WITH i i
+ONE ONLY and set by RESET. Processor instructions.
+Writing a“0" to this bithas noef- Control and Status Register 1 (CSR:)
+fect. STOP is cleared by setting Re apywRITE: Accessible only when the STOP
+either INIT or STRT. CSR:, ,
+bit of CSRo is a ONE and RAP =
+CSRez, and CSRs must be re- 01. Content of CSR: i t
+loaded when the STOP bitis set. _ 0 , ft "OSH STOP bi
+01 STRT START enables the LANCE to oes io orm "
+send and receive packets, per- .
+form direct memory access, and 15 10
+do buffer management. The
+STOP bit must be set prior to set-
+ting the STRT bit. Setting STRT YS ,
+clears the STOP bit. IADR ‘0
+(45:01)
+05698D-017A
+Am7990 1-23
+
+Tia
+Bit Name Description Bit Name Description
+—_— a
+15:01 IADR The low order 15 bits of the 15:03 RES Reserved. Read as zeroes. Write
+address of the first word (lowest as zeroes.
+address) in the Initialization 2 BSWP BYTE SWAP allows the chip to
+Block. operate in systems that consider
+00 Must be zero. bits (15:08) of data to be pointed
+at an even address and bits
+Control and Status Register 2 (CSR2) (07:00) to be pointed at an odd
+READMRITE: Accessible only when the STOP : address.
+bit of CSRo is a ONE and RAP = When BSWwP = 1, the LANCE will
+10. Content of CSRz is not pre- swap the high and iow bytes on
+served after CSR’s STOP bit is DMA data transfers between the
+set to one. FIFO and bus memory. Only data
+8 from FIFO transfers is swapped;
+15 2 0 the Initialization Block data and
+NOT swapped.
+I ( BSWP. is READ/WRITE and
+L_ JAD (23:16) cleared by RESET or by setting
+RES the STOP bit in CSRo.
+05698D-018A 01 ACON ALE CONTROL defines the as-
+sertive state of ALE when the
+Bit Name _ Description LANCE is a Bus Master. ACON is
+RIT! i
+15:08 RES Reserved. Read as zeroes. Write peo by cing Weare’ oy
+as zeroes. a
+07:00 IADR _The high order 8 bits of the ad bitin CSRo,
+: ie high order 's of the ad-
+dress of the first word (lowest ad- ACON ALE
+dress) in the initialization Block. 0 Asserted HIGH
+Control and Status Register 3 (CSRa3) 1 Asserted LOW
+initi ‘ When ALE is programmed to be asserted LOW, a nega-
+CSRs allows redefinition of the Bus Master interface. tive going pulse of less than 10 ns. duration can ocour at
+READMWRITE: Accessible only when the STOP —_— the end of a bus master cycle just after HOLD is
+bit of CSRois ONE and RAP = 11. deasserted.
+CSRs is cleared by RESET or by 9 BCON BYTE CONTROL redefines the
+setting the STOP bit in CSRo. Byte Mask and Hold VO pins.
+15 3.2 10 BCON is READ/WRITE and
+cleared by RESET or by setting
+the STOP bit in CSRo.
+BCON BCON Pin16 Pin15 Piniz
+ACON 0 BM, BM. HOLD
+BSWP. 1 BUSAKO BYTE BUSRQ
+RES All data transfers from the LANCE in the Bus Master
+05698D-019A mode are in words. However, the LANCE can handle
+odd address boundaries and/or packets with an odd
+number of bytes.
+ee,
+1-24 Am73990
+
+AMD rs |
+Initialization Bit Name Description
+Initlalization Block 06 INTL INTERNAL LOOPBACK is used
+Chip initialization includes the reading of the initializa- with the onl Bit to determine
+tion block in memory to obtain the operating parame- Internal loopback allows the chip
+ters. The foilowing is a definition of the Initialization to receive its own transmitted
+. packet. Since this represents full
+The initialization Block is read by the LANCE when the duplex operation, the packet size
+INIT bit in CSRois set. The INIT bit should be set before is limited to 8-32 bytes. Internal
+or concurrent with the STRT bit to insure proper pa- loopback in the LANCE is opera-
+rameter initialization and chip operation. After the tionat when the packets are ad-
+LANCE has read the Initialization Block, IDON is set in dressed to the node itself.
+CSRo and an interrupt is generated if INEA = 1. The Lance will not receive any
+packets externally when it is in in-
+Higher Address TLEN-TDR (23:16) tADR +22 ternal loopback mode.
+TDRA (15:00) IADR +20 EXTERNAL LOOPBACK ailows
+RLEN-RDRA (23:16) IADR +18 the LANCE to transmit a packet
+, through the SIA transceiver ca-
+RDRA (15:00) IADR +16 ble out to the Ethernet coax. It is
+LADRF (63:48) IADR +14 used to determine the operability
+LADRF (47:32) IADR +12 of all circuitry and connections
+. between the LANCE and the co-
+LADAF (31:16) IADR +10 axial cable. Multicast addressing
+LADRF (15:00) IADR +08 in external loopback is valid only
+PADR (47:32) IADR +06 when DTCR = 1 (user needs to
+PADR (31:16) IADR +04 append the 4 bytes CRC).
+: In external loopback, the LANCE
+PADR (15:00) IADR +02 also receives packets from other
+Base Address of Block MODE IADR +00 nodes. The FIFO READ/WRITE
+Mod pointers may misalign in the
+le LANCE under heavy traffic. The
+The Mode Register allows alteration of the LANCE's op- packet could then be corrupted or
+erating parameters. Normal operation is with the Mode not received. Therefore, the ex-
+Register clear. ternal loopback execution may
+need to be repeated. See specific
+1544 765 43 21 0 discussion under “Loopback” in
+later section.
+4 INTL is only valid if LOOP = 1;
+DRX otherwise, it is ignored.
+DTX LOOP INTL LOOPBACK
+LOOP 0 x No loopback,
+DTCR normal
+COLL 1 0 External
+DATY 1 1 Internal
+INTL 05 DRTY DISABLE RETRY. When
+DRTY = 1, the LANCE will at-
+RES tempt only one transmission of a
+PROM packet. If there is a collision on
+05698D-020A the first transmission attempt, a
+Retry Error (RTRY) will be re-
+Bit Name Description ported in Transmit Message
+15 PROM PROMISCUOUS mode. When Descriptor 3 (TMDs).
+PROM = 1, all incoming packets
+are accepted.
+14:07 RES RESERVED. Read as zeroes.
+Write as zeroes.
+Am7990 1-25
+
+ZU amo
+Bit Name Description Bit Name Description .
+04 COLL FORCE COLLISION. This bit al- In loopback mode, transmit data
+lows the collision logic to be chaining is not possible. Receive
+tested. The LANCE mustbe in in- data chaining is possible if re-
+eral eoptack ree for noes cave butlers are 2 iytes fongto
+0 be valid. = 1, acollision allow time for lookahead.
+will be forced during the subse- gy DTX DISABLE THE TRANSMITTER
+quent transmission attempt. This causes the LANCE to not access
+wermete me tota transmission the Transmitter Descriptor Ring,
+. ry 7 and therefore, no transmissions
+Ported in TMDs. are attempted. DTX = 1 will clear
+03 DTCR DISABLE TRANSMIT CRC. the TXON bit in CSRo when in-
+When DTCR = 0, the transmitter itialization is complete.
+will generate and appenda CRC gg DRX DISABLE THE RECEIVER
+wre ame CRO oe. wren causes the LANCE to reject all in-
+cated tothe receiver and no CRC the BO sete cocrynor Ae.
+s generated ane sent with the DRX = 1 will clearthe RXON bit in
+bah | e rock DTCR o will the CSRo when initialization is
+uring loopback, = 0 wi complete.
+cause a CRC to be generated on a7 P 10
+the transmitted packet, but no
+CRC check will be done by the
+receiver since the CRC logic is
+shared and cannot generate and SS“ 0
+check CRC at the same time. UH 7
+The generated CRC will be writ- Ana
+ten into memory with the data 024
+and can be checked by the Rost_ 47.99 ADR PHYSICAL ADDRESS is the
+if DTCR- 1 during loopback, the yoaue die the LANCE, PADR
+= ; assigned to the .
+host software must append a (0) ONet be zero.
+CRC value to the transmit data. .
+The receiver will check the CRC Logical Address Filter
+on the received data and report 63 0
+02 LOOP LOOPBACK allows the LANCE
+to operate in full duplex mode for 05698D-022A
+test purposes. The packet size is cas
+limited to 8-32 bytes.The re- Bit Name Description
+ceived packet can be up to 36 = g3.99 + LADRF ~The 64-bit mask used by the
+bytes (32 + 4 bytes CRC) when LANCE t logical
+DTGR = 0. During loopback, the “a fo accept logical
+runt packet filter is disabled be- addresses.
+cause the maximum packet is The purpose of logical (or group or multicast) addresses
+forced to be smaller than the is to allow a group of nodes in a network to receive the
+minimum size Ethernet packet same message. Each node can maintain a list of multi-
+64 bytes). cast addresses that it will respond to. The logical ad-
+LOOP = 1 allows simultaneous dress fitter mechanism in the LANCE is a hardware aide
+transmission and reception for a that reduces the average amount of host computer time
+message constrained to fit within required to determine whether or not an incoming
+the FIFO. The LANCE waits until packet with a multicast destination address should be
+the entire message is in the FIFO accepted.
+betore seria beiasiieead be- The logical address filter hardware is an implementation
+fis the Aro romp oat oh vais of a hash code searching technique commonly used by
+bein m fied M “ing the 'S software programmers. If the multicast bit of the desti-
+ceived m aus ' i" ath FILO nation address of an incoming packet is set, the hard-
+to tromon Roe ot " - mtr Ware Maps this address into one of 64 categories which
+rec option has ceased egin unt correspond to 64 bits in the Logical Address Filter Reg-
+re
+1-26 Am7990
+
+AMD Pa |
+ister. The hardware then accepts or rejects the packet The Broadcast address does not go through the Logical
+depending on the state of the bit in the Logical Address Address Filter and is always enabled. If the Logical Ad-
+Fitter Register which corresponds to the selected cate- dress Filter is loaded with all zeroes, all incoming logical
+gory. For example, if the address maps into category 24, addresses except broadcast will be rejected. The multi-
+and bit 24 of the logical address filter register is set, the cast addressing in external loopback is operational only
+packet is accepted. when DTCR in the mode register is set to 1.
+
+Anode canbe made a member of several groups by set-
+ting the appropriate bits in the logical address filter 32 Bit Resultant CRC
+register. 31 26 0
+Destination
+The details of the hardware mapping algorithm are as Address Y |
+follows: 47 10 | CRC} Logical Address
+If the first bit of an incoming address is a “1” [PADR (0) al 63 (Filter og
+=1], the address is deemed logical and is passed
+through the logical address filter. ae |
+Enable 64
+The logical address fitter is a 64-bit mask composed of
+four sixteen-bit registers, LADRF (63:00) in the initiali-
+zation block, that is used to accept incoming Logical Ad- MUX
+dresses. The incoming address is sent through the CRC Match*
+Circuit. After all 48 bits of the address have gone through iS)
+the CRC circuit, the high order 6 bits of the resultant Select]
+CRC (32-bit CRC) are strobed into a register. This regis-
+ter is used to select one of the 64-bit positions in the “Match - 1, the packet is accepted
+Logical Address Filter. If the selected fitter bit is a“1", the Match - 0, the packet is rejected 05698D-023A
+address is accepted and the packet will be put in mem-
+ory. The logical address filter only assures that there is a Figure 7. Logical Address Filter Operation
+possibility that the incoming logical address belongs to
+the node. To determine if it belongs to the node, the in- Receive Descriptor Ring Pointer
+coming logical address that is stored in main memory is 312928 2423 320
+compared by software to the list of logicat addresses to
+be accepted by this node. .
+The task of mapping a logical address to one of 64-bit ——E———— _—__—
+positions requires a simple computer program (see Ap- lL pes 000 ‘(Quadword
+pendix A) which uses the same CRC algorithm (used in Boundary)’
+LANCE and defined per Ethernet) to calculate the RLEN
+HASH (see Figure 7). RORA (23:03)
+05698D-024A
+
+Driver software that manages a list of multicast ad-
+dresses can work as follows. First the multicast address Bit Name Description
+list and the logical address filter must be initialized. OT
+Some sort of management function such as the driver. 31:29» RLEN ~—- RECEIVE RING LENGTH is the
+initialization routine passes to the driver a list of ad- number of entries in the receive
+dresses. For each address in the list the driver uses a ring expressed as a power of two.
+subroutine similar to the one listed in the appendix to set RLEN Number
+the appropriate bit in a software copy of the logical ad- of Entries
+dress filter register. When the complete list of addresses 0 1
+has been processed, the register is loaded. 1 2
+Later, when a packet is received, the driver first looks at 2 4
+the Individual/Group bit of the destination address of the 3 8
+packet to find out whether or not this is a multicast ad- 4 16
+dress. If it is, the driver must search the multicast ad- 5 32
+dress list to see if this address is in the list. If it is not in 6 64
+the list, the packet is discarded. 7 128
+The Broadcast address, which consists of allonesisa 28:24 RES RESERVED. Read as zeroes.
+special multicast address. Packets addressed to the Write as zeroes.
+broadcast address must be received by ail nodes. Since 23:03 RDRA RECEIVE DESCRIPTOR RING
+broadcast packets are usually more common than other ADDRESS is the base address
+multicast packets, the broadcast address should be the (lowest address) of the Receive
+first address in the multicast address list. Descriptor Ring.
+
+Am7990 1-27
+
+Tia
+Bit Name Description The location of the descriptor rings and their length are
+Te found in the initialization block, accessed during the in-
+02:00 MUST BE ZEROES. These bits itialization procedure by the LANCE. Writing a “ONE”
+are RDRA (02:00) and must be —_ into the STRT bit of CSRo will cause the LANCE to start
+zeroes because the Receive accessing the descriptor rings and enable it to send and
+Rings are aligned on quadword receive packets.
+boundaries.
+The LANCE communicates with a HOST device through
+Transmit Descriptor Ring Pointer the ring structures in memory. Each entry in the ring is
+312928 24 23 320 either owned by the LANCE or the HOST. There is an
+ownership bit (OWN) in the message descriptor entry.
+Mutual exclusion is accomplished by a protocol which
+LA K y) states that each device can only relinquish ownership of
+4 the descriptor entry to the other device; it can never take
+L— Res 000 souacwore ownership, and no device can change the state of any
+TLEN field in any entry after it has relinquished ownership.
+TDRA (23:03)
+05698D-025A Descriptor Ring
+Each descriptor in a ring in memory is a 4-word entry.
+Bi Name Description The following is the format of the receive and the trans-
+31:29 TLEN TRANSMIT RING LENGTH is —‘™it descriptors.
+the number of entries in the
+Transmit Ring expressed as a Receive Message Descriptor Entry
+wer of two.
+po Number Receive Message Descriptor 0 (RMDo)
+TLEN of Entries 15 0
+0 > LADR
+1
+2 4 05698D-026A
+3 2 Bit Name _ Description
+2 15:00 LADR The LOW ORDER 16 address
+7 128 bits of the buffer pointed to by this
+descriptor. LADR is written by the
+28:24 RES RESERVED. Read as zeroes. host and is not changed by the
+Write as zeroes. LANCE.
+23:03 TDRA TRANSMIT DESCRIPTOR .
+RING ADDRESS is the base ad- Receive Message Descriptor 1 (RMD:;)
+dress (lowest address) of the 15 87 t)
+Transmit Descriptor Ring.
+02:00 MUST BE ZEROES. These bits
+are TDRA (02:00) and must be UY
+zeroes because the Transmit -———— HADR
+Rings are aligned on quadword ENP
+boundaries.
+STP
+Buffer Management RUFF
+Buffer Management is accomplished through message
+descriptors organized in ring structures in memory. cRC
+Each message descriptor entry is tour words long.
+There are two rings allocated for the device: a Receive OFLO
+ring and a Transmit ring. The device is capable of polling FRAM
+each ring for buffers to either empty or fill with packets to
+or from the channel. The device is also capable of enter- ERR
+ing status information in the descriptor entry. LANCE wi
+polling is limited to looking one ahead of the descriptor OWN
+entry the LANCE is currently working with. 05698D-027A
+ES
+1-28 Am7990
+
+AMD Pa |
+Bit Name Description Bit Name Description
+15 OWN This bit indicates that the de- lf a Buffer Error occurs, an Over-
+scriptor entry is owned by the flow Error may also occur inter-
+host (OWN = 0) or by the LANCE nally in the FIFO, but will not be
+(OWN = 1). The LANCE clears reported in the descriptor status
+the OWN bit after filling the buffer entry unless both BUFF and
+pointed to by the descriptor entry. OFLO errors occur at the same
+The host sets the OWN bit after time.
+emptying the buffer. Once the gg STP START OF PACKET indicates
+LANCE or host has relinquished that this is the first buffer used by
+ownership of a buffer, it must not the LANCE for this packet. It is
+change any field inthe four words used for data chaining buffers.
+oaty omense the descriptor og ENP END OF PACKET indicates that
+. this is the last buffer use: the
+14 ERR ERROR summary is the OR of LANCE for this packet. It is ‘sed
+FRAM, OFLO, CRC or BUFF. for data chaining buffers. If both
+13 FRAM FRAMING ERROR _ indicates STP and ENP are set, the packet
+that the incoming packet con- fits into one buffer and there is no
+tained a non-integer multiple of data chaining.
+eight bits and there was a CRC = q7:09 += HADR ~— The HIGH ORDER 8 address
+error. if there was not a CRC er- bits of the buffer pointed to by this
+ror on the incoming packet. then descriptor. This field is written by
+FRAM will not be set even ifthere the host and unchanged by the
+was a non-integer multiple of LANCE.
+eight bits in the packet. FRAM is
+not valid in internal loopback Receive Message Descriptor 2 (RMD2)
+mode. FRAM is valid only when
+ENP is set and OFLO is not. 18 tau 6
+12 OFLO = OVERFLOW error indicates that ne
+the receiver has lost all or part of
+the incoming packet due to anin- LU ———_§_.—_——"
+ability to store the packet in a CU Bent
+memory buffer before the inter-
+nal FIFO overflowed. OFLO is Must be Ones
+valid only when ENP is not set. 56980-0280
+"1 CRC CRC indicates that the receiver
+has detected a CRC error on the Bit Name Description
+incoming packet. CRC is valid T_T
+only when ENP is set and OFLO 16:12 MUST BE ONES. This field is
+is not. written by the host and is not
+10 BUFF  BUFFERERROA Is set any time changed by the LANCE.
+the LANCE does not own the 11:00 CNT BUFFER BYTE COUNT is the
+next buffer while data chaining a length of the buffer pointed to by
+received packet. This can occur this descriptor, expressed as a
+in either of two ways: 1) the OWN two's complement number. This
+bit of the next buffer is zero, or 2) field is written by the host and is
+FIFO overtlow occurred before not changed by the LANCE. Mini-
+the LANCE received the next mum buffer size is 64 bytes for
+STATUS. the first buffer of packet.
+a
+Am7990 1-29
+
+ZU ano
+Receive Message Descriptor 3 (RMDs) Bit Name Description
+15 124 5 15 OWN This bit indicates that the de-
+host (OWN = O) orby the LANCE
+\ DV" (OWN = 1). The host sets the
+OWN bit after filling the buffer
+MCNT pointed to by this descriptor. The
+LANCE clears the OWN bit after
+RES transmitting the contents of the
+. 0569BD-029A buffer. Neither the host nor the
+Bit Name Description LANCE may alter a descriptor
+fier it has relinquished
+15:12 RES RESERVED. Read as zeroes. Saerchip ee “ounaeis
+Write as zeroes.
+A 14 ERR ERROR summary is the “OR” of
+11:00 MCNT MESSAGE BYTE COUNT is the LCOL, LCAR, UFLO or RTRY.
+length in bytes of the received . ,
+message. MCNT is valid only 13 RES RESERVED bit. The LANCE will
+when ERR is clear and ENP is write this bit with a “0”.
+set. MCNT is written by the chip 12 MORE MORE indicates that more than
+and cleared by the host. one retry was needed to transmit
+Transmit Message Descriptor Entry a packet.
+9 P 1" ONE ONE indicates that exactly one
+Transmit Message Descriptor 0 (TMD.) retry was needed to transmit a
+0 packet. The ONE flag is not valid
+15 when LCOL is set.
+7 LANCE had to defer while trying
+08698-0304 to transmit a packet. This condi-
+‘a tion occurs if the channel is busy
+Bit Name Description when the LANCE js ready to
+15:00 LADR The LOW ORDER 16 address transmit.
+bits of the buffer pointed to by this 09 STP. START OF PACKET indicates
+descriptor. LADR is written by the that this is the first buffer to be
+host and is not changed by the used by the LANCE for this pack-
+LANCE. et. It is used for data chaining
+. . buffers. STP is set by the host
+Transmit Message Descriptor 1 (TMD;) and ig not changed by the
+15 87 0 LANCE. The STP bit must be set
+in the first buffer of the packet, or
+the LANCE will skip over this de-
+& ) scriptor and poll the next descrip-
+HADR tor(s) until the OWN and STP bits
+are set.
+ENP 08 ENP END OF PACKET indicates that
+STP this is the last buffer to be used by
+the LANCE for this packet. It is
+DEF used for data chaining buffers. If
+both STP and ENP are set, the
+ONE packet fits into one buffer and
+MORE there is no data chaining. ENP is
+set by the host and is not
+RES changed by the LANCE.
+ERR
+OWN
+05698D-031A
+1-30 Am7990
+
+AMD Pa |
+
+Bit Name Description Bit Name Description .
+
+07:00 HADR The HIGH ORDER 8 address 15 BUFF BUFFER ERROR is set by the
+bits of the buffer pointed to by this LANCE during transmission
+descriptor. This field is written by when the LANCE does not find
+the host and is not changed by the ENP flag in the current buffer
+the LANCE. and does not own the next buffer.
+
+. This can occur in either of two
+Transmit Message Descriptor 2 (TMDz) ways: either the OWN bit of the
+15 1214 0 next butfer is zero, or FIFO un-
+derflow occurred before the
+STATUS signal. BUFF is set by
+UY" the LANCE and cleared by the
+Lo Bent host. BUFF error will turn off the
+
+transmitter (CSRo, TXON = 0).
+ONES If a Buffer Error occurs, an Un-
+05698D-032A derflow Error will also occur.
+BUFF error is not valid when
+
+Bit Name Description LCOL or RTRY error is set during
+
+was TX data chaining.
+
+18:12 INES M ones. This field is set
+
+5 oO wus oe and is et changed By 14 UFLO  UNDERFLOW ERROR _ indi-
+the LANCE. cates that the transmitter has
+
+11:00 BCNT BUFFER BYTE COUNT is the eee eae OO inde
+usable length in bytes of the cates that the FIFO has emptied
+buffer pointed to by this descrip- before the end of the packet was
+tor expressed as a negative two's reached.
+complement number. This is the - nee
+number of bytes from this buffer Upon UFLO error, transmitter is
+that will be transmitted by the turned off (CSRo, TXON = 0).
+LANCE. This field is written by = 13 RES RESERVED bit. The LANCE will
+the host and is not changed by write this bit with a “0.”
+re tat has 10 beat east 10012 LCOL LATE COLLISION indicates that
+bytes minimum when data a collision has occurred after the
+chaining and 64 byte (DTCR = 1) slot time of the channel has
+
+|. NCE does not
+or 60 bytes (DGTR = 0) when not elapsed. The LAN
+ani try on late collisions.
+data chaining. retry
+
+11 LCAR LOSS OF CARRIER is set when
+Transmit Message Descriptor 3 (TMDs) the carrier input (RENA) to the
+15 109 0 LANCE goes false during a
+LANCE-initiated transmission.
+The LANCE does not retry upon
+loss of carrier. It will continue to
+rr re transmit the whole packet until
+———— TOR done. LCAR is not valid in IN-
+
+RTRY TERNAL LOOPBACK MODE.
+10 RTRY RETRY ERROR indicates that
+LCAR the transmitter has failed in 16 at-
+LOOL tempts to successfully transmit a
+message due to repeated colli-
+RES sions onthe medium. If DRTY =1
+in the MODE register, RTRY will
+UFLO set after 1 failed transmission
+
+BUFE attempt.
+05698D-033A
+
+ee
+Am7390 1-31
+
+Pa | AMD
+Bit Name Description LANCE does a lookahead again to check if it owns the
+-_-__ Oe .0-—0 next (3rd) buffer. This activity goes on until the last
+09:00 ‘TDR TIME DOMAIN REFLEC- transmit DTE indicates the end of the packet (TMD:,
+TOMETRY retlects the state of ENP = 1). Once the last part of the packet has been
+an internal LANCE counter that transmitted out from the FIFO to the cable, the LANCE
+Passion ee the onaurence of q _ Willupdate the status in TMD:, TMDs (TMDs is updated
+collision. This value is useful in only when there is an error) and will relinquish the last
+determining the approximate dis- buffer to the CPU. The LANCE tries to own the next
+tance to a cable fault. The TDR buffer (first buffer of the next packet), immediately after
+value is written by the LANCE it relinquishes the jast buffer of the current packet. This
+and is valid only if RTRY is set. guarantees the back-to-back transmission of the pack-
+ets. If the LANCE does not own the next buffer, it then
+Ring Access Mechanism in the LANCE polls the T; ring every 1.6 ms.
+Once the LANCE is initialized through the initialization When an error occurs before all of the buffers get trans-
+block and started, the CPU and the LANCE communi- ited, the status, TMDs,, is updated in the current DTE,
+cate via transmit and receive rings, for packet transmis- a . a ,
+sion and reception. own bit is cleared in TMD;, and TINT bit is set in CSRo
+which causes an interrupt if INEA = 1. The LANCE will
+There are 2 sets of RAM locations (four 16-bit register then skip over the rest of the descriptors for this packet
+Per set, corresponding to the 4 entries in each descrip- (clears the OWN bit and sets the TINT bit in CSRo) until it
+tor) in the LANCE. The first set points to the current —_finds a buffer with both the STP and OWN bit being set
+buffer, and they are the working registers which are (this indicates the first buffer for the next packet).
+used for transferring the data for the packet. The second ; .
+set contains the pointers to the next buffer in the ring When the transmit buffers are not data chained (current
+which the LANCE obtained from the lookahead — descriptor's ENP = 1), the LANCE will not perform any
+operation. lookahead operation. It will transmit the current buffer,
+. | update the TMDs if any error, andthen update the status
+There are three types of "ng access inthe LANCE. The and clear the OWN bit in TMD; . The LANCE will then
+irst type is when the LANCE polls the rings to own a ° iately check the next descriptorin the ringt it
+buffer. The second type is when the buffers are data. —_Mediately check the next descriptor inthe rngto see!
+chained. The LANCE does a lookahead operation be- it owns it. If it does, the LANCE will also read the rest of
+tween the time that it is transferring data to/from the _‘the entries from the descriptor table. If the LANCE does
+FIFO: this lookahead is done only once. The third type is not own it, it will poll the ring once every 1.6 ms until it
+when the LANCE tries to own the next descriptor in the owns it. User may set the TDMD bit in CSRo when it has
+ring when it clears the OWN bit for the current buffer. relinquished a buffer to the LANCE. This will force the
+LANCE to check the OWN bit at this buffer without wait-
+Transmit Ring Buffer Management ing for the polling time to elapse.
+When there is no Ethernet activity, the LANCE will auto- Receive Ring Buffer Management
+matically poll the transmit ring in fhe memory once it has Receive Ring access is similar to the transmit ring ac:
+Started (CSRo, STRT " 1). This polling occurs every cess. Once the receiver is enabled, the LANCE will ai-
+1.6 ms, (CSRo TDMD bit = 0) and consists of reading the ways try to have a receive buffer available, should there
+status word of the transmit Ring, TMD,, until the LANCE be apacket addressed to this node for reception. There-
+owns the descriptor. The LANCE will read TMDo and fore, when the LANCE is idle, it will poll the receive ring
+TMDe to get the rest of the buffer address andthe buffer entry, once every 1.6 ms, until it owns the current
+byte count when it owns the descriptor. Each of these receive DTE. Once the LANCE owns the buffer, it will
+memory reads is done separately with a new arbitration read RMDo and RMDz to get the rest of buffer address
+cycle for each transter. and buffer byte count. When a packet arrives from the
+. . cable, after the Address Recognition Logic accepts the
+If the transmit buffers are data chained (current butfer packet, the LANCE will immediately pol the pepise
+ENP “o) the nce look ahead tothe next descrip Ring once for a buffer. ff it still does not own the buffer, it
+the MHIP (exe peur 84) the LANCE A on ine wilt set the MISS error in CSRo and will not poll the re-
+lookahead only once. If it does not own the next transmit ceive ring until the packel ends.
+Descriptor Table Entry (DTE) (2nd Tx ring for this pack- Assuming the LANCE owns a receive buffer when the
+et) it will transmit the current buffer and update the packet arrives, it will perform a lookahead operation on .
+status of current Ring with the BUFF and UFLO error the next DTE between periods when it is dumping the re-
+bits set. If the LANCE owns the 2nd DTE, it will also read ceived data from the FIFO to the first receive buffer in
+the buffer address and the buffer byte count of this entry. case the current buffer requires data chaining. When the
+Once the LANCE has finished emptying the current LANCE owns the buffer, the lookahead operation con-
+buen clears he a eon tnis butter, ana imme sists of three separate single word DMA reads: RMD;,
+ately starts loading the rom the next (2nd) buffer.
+Between DMA bursts, starting trom the an ution the RMDo. and RMD, When the LANCE does not own the
+1-32 Am7990
+
+AMD a
+next buffer, the lookahead operation consists of only LANCE DMA Transfer (Bus Master Mode)
+one single DMA read, RMD:. Either lookahead opera- There are two types of DMA Transfers with the LANCE:
+tion is done only once. Following the lookahead
+operation, whether LANCE owns the next buffer or not, — Burst mode DMA
+the LANCE will transfer the data from FIFO to the first - Single word DMA
+receive buffer for this packet in burst mode (8 word
+transfer per one DMA cycle arbitration). Burst Mode DMA
+Ifthe packet being received requires data chaining, and Burst DMA is used for Transmission or Reception of the
+the LANCE doesnot own the 2nd DTE, the LANCE will Packets, (Read/Write from/to Memory).
+update the current buffer status, RMD1, with the BUFF The Burst Transfers are 8 consecutive word reads
+and/or OFLO error bits set. If the LANCE does own the (transmit) or writes (receive) that are done in a single
+next buffer (2nd DTE) from previous lookahead, the bus arbitration cycle. In other words, once the LANCE
+LANCE will relinquish the current buffer and start filling receives the bus acknowledge, (ALDA = LOW), it willdo
+up the 2nd buffer for this packet. Between the time that 8 word transfers (8 DMA cycle, min. at 600 ns per cycle)
+the LANCE is transferring data from the FIFO to 2nd without releasing the bus request signal (HOLD =
+buffer, it does a lookahead operation again to see if it LOW). If there are more than 16 bytes empty in the
+owns the next (3rd) buffer. If the LANCE does own the FIFO, in transmit mode, or at least 16 bytes of data, in
+third DTE, it will also read RMDo, and RMDz to get the the FIFO in receive mode, when the LANCE releases
+rest of buffer pointer address and buffer byte count. the bus (HOLD deasserted), the LANCE will request the
+. -_ . . . bus again within 700 ns. (HOLD dwelltime). Burst DMAs
+This activity continues on until the LANCE recognizes —_are always 8 cycle transfers unless there are fewer than
+the end of the packet (cable is idle); it then updates the 8 words left to be transferred in to/from the SILO.
+current buffer status with the end of packet bit (ENP) set.
+The LANCE will also update the message byte count Single Word DMA Transfer
+(RMDz ) with the total number of bytes received for this The LANCE initiates single word DMA transfers to ac-
+packet in the current buffer (the last buffer for this cess the transmit, receive tings or initialization block.
+packet). The LANCE will not initiate any burst DMA transfer be-
+tween the time that it gets to own the descriptor, and ac-
+1 cessing the descriptor entries in the ring (an average of
+> 3-4 separate DMA cycles for a multibuffer packet) or
+LN reading the initialization block.
+N
+107 Boa 4 Ne Bus Latency Requirements
+If the time between HOLD and HLDA is such that three
+ee) CF ; 8 | consecutive single word DMA transfers can take more
+\ 5 than 33.5 psec., under certain rather unusual conditions
+7 é wre receiver can lock an? and siop receiving ) Backets.
+is problem occurs if during the time that the is
+putea i) polling a descriptor ring, a packet addressed to this node
+acket (05698D-034A arrives and causes the FIFO to overtlow before the poll-
+ing is complete.
+Figure 8-1. Data Chaining (Transmit) if the system design can not guarantee a short enough
+bus latency, the problem can be solved by either exter-
+tance - 2 opu 1 2 Lance _ nal hardware or software. Forthe hardware solution, an
+0 3 cru external circuit could interrupt the processor if fewer
+Zw (ages 3 a ay than 3 DMA transfers occur within 47 psec. after the
+RENA signal goes active. This interrupt would signal
+127 pS 4 the software to reset the LANCE by setting the STOP bit
+\* in CSRo.
+Cy, , 127 4 For a software solution a timer interrupt can cause the
+5 software to reset the LANCE after no packets have been
+7 4 5 received for a certain period of time. The length of this
+Transmit Receive time period can vary with the amount of traffic on the net-
+05698D-035A work. When traffic is heavy, the timeout delay should be
+Notes: short. When traffic is light, the timeout delay can be
+1. W,X, Y, Zare the packets queued for transmission. made longer.
+2. A,B,C, D are the packets received by the LANCE.
+Figure 8-2. Buffer Management Descriptor Rings
+ev
+Am7990 1-33
+
+El avo
+FIFO Operation RECEPTION - BYTE WRITE TO EVEN MEMORY
+The FIFO provides temporary buffer storage for data be- ADDRESS
+ing transferred between the parallei bus I/O pins and BSWP=0: DAL <07:00> gets FIFO BYTEn
+serial bus 1/O pins. The capacity of the FIFO is 48 bytes. DAL <15:08> —don't care
+Transmit BSWP=1: DAL <15:08> gets FIFO BYTEn
+Data is loaded into the FIFO under internal DAL <07:00>—don't care
+microprogram control. FIFO has to have more than 16 RECEPTION — BYTE WRITE TO ODD MEMORY
+bytes empty before the LANCE requests the bus (OLD ADDRESS
+is asserted). The LANCE will start sending the preamble BSWP=0: DAL <07:00>  —don'tcare
+(if the line is idle) as soon as the first byte is loaded to the .
+FIFO from memory. Should transmitter be required to DAL <15:08> gets FIFO BYTE n
+back off, there could be up to 32 bytes of data in the BSWP=1: DAL <15:08> = — don’t care
+FIFO ready for transmission. Reception has priority over DAL <07:00> gets FIFO BYTE n
+transmission during the time that the transmitter is back-
+ing off. The LANCE Recovery and Reinitialization
+The transmitter and receiver section of the LANCE are
+Receive turned on via the initialization block (MODE REG: DRX,
+Data is loaded into the FIFO from the serial input shift DTX bits). The state of the transmitter and the receiver
+register during reception. Data leaves the FIFO under are monitored through the CSRo register (RXON, TXON
+microprogram control. The LANCE microcode will wait bits). The LANCE must be reinitialize if the transmitter
+until there are at least 16 bytes of data in the FIFO before and/or the receiver has not been turned on during the
+initiating a DMA burst transfer. Preamble (including the original initialization, and later it is desired to have them
+synch) is not loaded into the FIFO. turned on. Another reason why it may be desirable to re-
+initialize the LANCE, to turn the transmitter and/or re-
+FIFO - Memory Byte Alignment ceiver back on again, is when either section shuts off be-
+Memory buffers may begin and end on arbitrary byte cause of an error (MERR, UFLO, TX BUFF error). Care
+boundaries. Parallel data is byte aligned between the must be taken when the LANCE is reinitialized. The user
+FIFO and DAL lines (DALo-DALis). Byte alignment can Sa eee aie ciation Tiusis necessary since
+pe reversed by setting the Byte Swap (BSWP) bit in the transmit and receive descriptor pointers are reset to
+3: the beginning of the ring upon initialization.
+Tee NESS. READ FROM EVEN To reinitialize the LANCE, the user must stop the
+. ; LANCE by setting the stop bit in CSRo prior to
+BSWP=0: FIFOBYTEn — gets DAL <07:00> reinitialization (setting INIT bit in CSRo). The user needs
+FIFO BYTE n + 1 gets DAL <15:08> to reprogram CSRs because its content gets cleared
+BSWP=1: FIFOBYTEn — gets DAL <15:08> when the stop bit gets set (soft reset). CSRs reprogram-
+FIFO BYTE n+ 1 gets DAL <07:00> ming is not needed when default values BCON, ACON,
+TRANSMISSION - BYTE READ FROM EVEN and BSWP are used. CSR; and CSR2 must be reloaded
+MEMORY ADDRESS after the STOP bit is set.
+BSWP=0: FIFOBYTEn gets DAL <07:00> it is recommended that the LANCE not be re-started,
+BSWP=1: FIFOBYTEn gets DAL <15:08> once it has been stopped (STOP = 1 in CSRo), by simply
+TRANSMISSION - BYTE READ FROM ODD setting the STRT bit in CSRo. Re-starting the LANCE by
+MEMORY ADDRESS setting the STRT bit puts the LANCE in operation in ac-
+. ; cordance with the parameters set up in the mode regis-
+BSWP=0: FIFO BYTE n gets DAL <15:08> ter. However, contents of the descriptor pointers in the
+BSWP=1: FIFOBYTEn — gets DAL <07:00> LANCE are not guaranteed upon re-start.
+RECEPTION — WORD WRITE TO EVEN MEMORY .
+ADDRESS Frame Formatting
+BSWP=0: DAL <07:00> gets FIFO BYTE n The LANCE performs the encapsulation/decapsulation
+BSWP=1: DAL <15:08> gets FIFO BYTE n+1 neon of the data link layer (2nd layer of ISO model) as
+1-34 Am7990
+
+i
+Transmit will defer to the packet (it will not receive it). If this condi-
+In transmit mode, the user must supply the destination tion occurs following a transmit, the LANCE will start to
+aie eeoe ‘audress. and Type Field (or Length 0Kforthe synch bits (01 +) and about 600 ns (8 bit ime)
+Field) as a part of data in transmit data buffer memory. after the 4.1 ys window has elapsed. Therefore, the
+The LANCE will append the preamble, synch, and CRC packet may be received correctly if at least 8 bits of the
+(FCS) to the frame as is shown in Figures 9-1 and 9-2. preamble are left following the 4.1 us window, or the re-
+ceived packet may contain CRC error (not enough pre-
+Receive amble bits left, LANCE may be locking to the synch bits
+. . in the middle of data), or the received packet may be dis-
+In receive mode, the LANCE strips off the preamble and carded because of the runt packet filter (some data is
+synch bits and transfers the rest of the frame, including lost during the 4.1 ys window).
+the CRC bytes (4 bytes), to the memory. The LANCE will
+discard packets with less than 64 bytes (runt packet) If RENA is asserted after the 4.1 ys window, the LANCE
+and will reuse the receive buffer for the next packet. This will treat this as the start of a new packet. It will start to
+is the only case where the packet is discarded. A runt look for the synch bits (011) 8-bit time after RENA be-
+packet is normally the result of a collision. comes active. Whenever the LANCE is about to transmit
+and is waiting for the interpacket delay to elapse, it will
+begin transmission immediately after the interpacket
+delay interval, independent of the state of RENA. How-
+sara] S| |e om [res ever, RENA must be asserted during the time that TENA
+is high. The LCAR (loss of carrier) error bit is otherwise
+62 2 6 6 2 46-1500 4 set in TMDs, after the packet has been transmitted.
+Bits Bits Bytes Bytes B8ytes Bytes Byles
+05698D-036A Collision Detection and Collision JAM
+Figure 9-1. Ethernet Frame Format Collisions are detected by monitoring the CLSN pin. If
+“= CLSN becomes asserted during a frame transmission,
+Preamble SFD | Dest. | Source uc | TENA will remain asserted for at least 32 (but not more
+Data than 40) additional bit times (including CLSN synchroni-
+_ zation). This additional transmission after collision is re-
+Bn pis B yes Byres Bytes “wee Bytes ferred to as COLLISION JAM. If collision occurs during
+the transmission of the preamble, the LANCE continues
+056980-037A to. send the preamble, and sends the JAM pattern follow-
+ing the preamble. If collision occurs after the preamble,
+Figure 9-2. {EEE 802.3 MAC Frame Format the LANCE will send the JAM pattern following the
+transmission of the current byte. The JAM pattern is any
+Framing Error (Dribbling Bits) pattern except the CRC bytes.
+The LANCE can handle up to 7 dribbling bits when a re- .
+ceived packet terminates: the input to the LANCE, Receive Based Collision
+RCLK, stops following the deassertion of RENA. During If CLSN becomes asserted during the reception of a
+the reception, the CRC is generated on every serial bit packet, this reception is immediately terminated. De-
+(including the dribbling bits) coming from the cable, and pending on the timing of COLLISION DETECTION, the
+it gets stored internally on byte boundary. The framing following will occur. A collision that occurs within 6 byte
+error is reported to the user as follows: times (4.8 1s) will result in the packet being rejected be-
+. Pan , a cause of an address mismatch with the FIFO write point-
+~ Ithe number of the dribbling bits are 1 to 7 bits er being reset. A collision that occurs within 64 byte
+and there is no CRC error, then there is no times (51.2 ys) will result in the packet being rejected
+Framing error (FRAM = 0). since it is a runt packet. A collision that occurs after
+— Ifthe number of the dribbling bits are less than 8 64 byte times (late collision) will result in a truncated
+and there is a CRC error, then there is also a packet being written to the memory butter with the CRC
+. Framing error (FRAM = 1). error bit most likely being set in the Status Word of the
+— Ifthe number of the dribbling bits = 0, then there Receive Rina. Late collision erroris not recognizedin re
+is no Framing error. There may or may not be a
+CRC error. Transmit Based Collision
+Interpacket Gap Time (IPG) Whena transmission attempt has been terminated due
+The interpacket gap time for back-to-back transmission Sabytetimes) the c ty ic einattempt He " sy te more
+is 9.6 to 10.6 microseconds, including synchronization. times. The LANCE does not try to reread the descriptor
+The interpacket delay interval begins immediately after ? , a
+the negation of the RENA signal. During the first 4.1 us Mtrles from the Tx ring upon each collision. The de-
+of the IPG, RENA activity is masked off internally inthe Scfiptor entries for the current butter are internally
+LANCE. if RENA is asserted and remains asserted dur- saved. The scheduling of the retransmissions is deter-
+ing the first 4.1 j1s of IPG following a receive, the LANCE mined by acontroiled randomized process called ‘trun-
+I
+Am7990 1-35
+
+zl AMD
+cated binary exponential backoff.” Upon the negation of 2. RECEPTION~MODE <02> LOOP =0. The LANCE
+the COLLISION JAM interval, the LANCE calculates a performs a check on the input bit stream from the
+delay before retransmitting. The delay is an integral mul- first bit following the Start bit to the last bit in the
+tiple of the SLOT TIME. The SLOT TIME is 512 bit times. frame. The LANCE continually samples the state of
+The number of SLOT TIMES to delay before the nth the CRC check on framed byte boundaries, and,
+retransmission is chosen asa uniformly distributed ran- when the incoming bit stream stops, the last sample
+dom integer in the range: 0< r< 2“ where k = min (n, 10). determines the state of the CRC error. Framing
+ifall 16 attempts fail, the LANCE sets the RTRY bit inthe error (FRAM) is not reported if there is no CRC
+current Transmit Message Descriptor 3, TMDs, in mem- error.
+ory, gives up ownership (sets the own bit to zero) forthis 3. LOOPBACK ~ MODE <02> LOOP =1, MODE <03>
+packet, and processes the next packet in transmit ring DTRC = 0. The LANCE generates and appends the
+for transmission. If there is a late collision (collision oc- CRC value to the outgoing bit stream as in
+curring after 64 byte times), the LANCE will not transmit Transmission but does not perform the CRC check
+again; it will terminate the transmission, note the LCOL of the incoming bit stream.
+error in TMDs, and transmit the next packet in the ring. 4. LOOPBACK — MODE <02> LOOP = 1 MODE <03>
+Collision — Microcode Interaction DTRC = 1. LANCE performs the CRC check on the
+The microprogram uses the time provided by COLL! incoming bit stream as in Reception, but does not
+le microprogram U: vi y 7 nerate or nd the CRC value to the outgoi
+SION JAM, INTERPACKET DELAY, and the backoff in- a stream during na the CRE valu outgoing
+terval to restore the address and byte counts internally .
+and starts loading the FIFO in anticipation of retransmis- Loopback
+sion. It is important that LANCE be ready to transmit Th : ji
+oe e normal operation of the LANCE is as a half-duplex
+wren ine backoff interval elapses to utilize the channel device. However, to provide an on-line operational test
+Properly. of the LANCE, a pseudo-full duplex mode is provided. In
+this mode simultaneous transmission and reception of a
+Time Domain Reflectometry | loopback packet are enabled with the following con-
+The LANCE contains a time domain refiectometry straints:
+counter. The TDR counter is ten bits wide. It counts at a
+10MHz rate. It is cleared by the microprogram and 1. The packet length must be no longer than 32 bytes,
+counts upon the assertion of RENA during transmission. and no shorter than eight bytes, exclusive of the
+Counting ceases if CLSN becomes true, or RENA goes CRC.
+inactive. The counter does not wrap around; once all ‘ ei in until the F!
+ONEs are reached in the counter, that value is held until 2. Serial (ransmission does not beat until the FIFO
+cleared. The value in the TDR is written into memory fol- i : put Ps :
+lowing the transmission of the packet. TDR is usedto 3. Moving the input packet from the FIFO to the
+determine the location of suspected cable faults. memory does not begin unti! the serial input bit
+stream terminates.
+Heartbeat ; ; ; 4. CRC may be generated and appended to the output
+During the interpacket gap time following the negation of serial bit stream or may be checked on the input
+TENA, the CLSN input is asserted by some transceivers serial bit stream, but not both in the same
+as a self-test. If the CLSN input is not asserted within transaction.
+2 us following the completion of transmission, then the .
+LANCE will set the CERR bit in CSRo. CERR errorwill IN, internal: loopback, the packets should be
+not cause an interrupt to occur (INTR = 0). addressed to the node itsell.
+6. In external loopback, multicast addressing can be
+Cyclic Redundancy Check (CRC) used only when DTCR = 1 is inthe mode register. In
+The LANCE utilizes the 32-bit CRC function used in the this case, the user needs to append the CRC bytes.
+Autodin-l network. Refer to the Ethernet specification Loopback is controlled by bits <06, 03, 02> INTL, DTCR,
+(section 6.2.4 Frame Check Sequence Field and Ap- and LOOP of the MODE register.
+pendix C; CRC Implementation) for more detail. The
+LANCE requirements for the CRC logic are the External Loopback Test Procedure
+following: Ifthe LANCE performs an external loopback test ina live
+1, TRANSMISSION — MODE <02> LOOP = 0, MODE network in which packets can be sent to the LANCE dur-
+<03> DTCR = 0. The LANCE calculates the CRC ing the loopback test, a failure can be reported when in
+fromthe first bit following the Start bit to the last bit of ener nacre te trig nas. roe a proadeeet ere 3
+thea ta ae een ate vere appended arrives after the LANCE has started to load the FIFO for
+1-36 Am7990
+
+AMD Ps
+loopback transmission but before the LANCE has Therefore to eliminate false errors, the external loop-
+started to transmit. When this happens, the data in the back routine should run the test a predetermined num-
+FIFO can become corrupted such that the data transmit- ber of times (20 to 30 times are more than enough) or
+ted are not the same as the data in the transmit buffer. until the test passes or until an unambiguous error
+Asa result CRC, OFLO, UFLO, RTRY, or LCAR errors (BABL, CERR, MISS, MERR, FRAM, BUFF, or LCOL)
+can be reported when there is nothing wrong with the occurs.
+system.
+
+External Loopback
+Test
+Ambiguous
+No Error ERROR Error
+2
+Unambiguous
+Error <> NO
+YES
+05698D-038A
+N = Max. number of times to repeat the test.
+Figure 9. External Loopback Test Flow Chart
+ee
+Am7990 1-37
+
+Zl ano
+Serlal Transmission 1. There is at least one byte of data to be
+Serial transmission consists of sending an unbroken bit transmitted in the FIFO.
+stream from the Tx output pin consisting of: 2. The interpacket delay has elapsed.
+1. Preamble/Start bit: 62 alternating ONES and 3. The backoff interval has elapsed, if a
+ZEROES terminating with the synch in two ONEs. retransmission.
+The last ONE is the Start bit. Serial Reception :
+2. Data: The serialized byte stream from the FIFO Serial reception consists of receiving an unbroken bit
+Shifted out with LSB first. stream on the Rx input pin consisting of:
+3. CRC: The inverted 32-bit polynomial calculated . .
+from the Data, address, and type field. CRC is not 1. Preamble/Start bit: Two ONES occurring a
+transmitted if: minimum of 8 bit times after the assertion of
+oT _ 1 the Data field is t ted fi RENA. The last ONE is the Start bit.
+saan anes suuncaled'°" 2. Destination Address: The 48 bits (6 bytes)
+y reason. ,
+i, CLSN b ted any time duri following the Start bit.
+. rin
+" hanemission asseried any lime during 3. Data: The serialized byte stream following the
+ce . . Destination Address. The last 4 complete bytes of
+ili, MODE <03> DTCR = 1 ina normal or loopback data are the CRC. The Destination Address and
+transmission mode. the Data are framed into bytes and enter the
+The Transmission is indicated at the output pin by the FIFO. Source Address and Type field are part of
+assertion of TENA with the first bit of the preamble and the data which are transparent to the LANCE.
+the negation of TENA after the last transmitted bit. Reception is indicated at the input pin by the assertion of
+The LANCE starts transmitting the preamble when the RENA and the presence of clock on RCLK while TENA
+following are satisfied: is inactive. The LANCE does not not sample the re-
+ceived data until about 800 ns AFTER RENA goes high.
+1-38 Am7990
+
+AMD a
+APPENDIX A
+8086 computer program example to generate the hash filter, for multicast addressing in the LANCE.
+6 ; SUBROUTINE TO SET A BIT IN THE HASH FILTER FROM A
+7 : GIVEN ETHERNET LOGICAL ADDRESS.
+8 ; ON ENTRY SI POINTS TO THE LOGICAL ADDRESS WITH LSB FIRST
+9 ; DI POINTS TO THE HASH FILTER WITH LSB FIRST
+10 ; ON RETURN SI POINTS TO THE BYTE AFTER THE LOGICAL ADDRESS
+"1 ; ALL OTHER REGISTERS ARE UNMODIFIED
+12 ;
+13 PUBLIC SETHASH
+14 ASSUME CS:CSE61
+15 ; .
+16 =1DB6 POLYL EOU 1DB6H ;CRC POLYNOMINAL TERMS
+17 = 04C1 POLYH EQU 04C1H
+18 3
+19 0000 CSE61 SEGMENT PUBLIC ‘CODE’
+20 ;
+24 0000 SETHASH PROC NEAR
+22 000050 PUSH AX {SAVE ALL REGISTERS
+23 000153 PUSH BX
+24 000251 PUSH = CX
+25 000352 PUSH DX
+26 000455 PUSH BP
+27 ;
+28 ©0005 B8 FFFF MOV AX,OFFFFH —;AX,DX =CRC ACCUMULATOR
+29 0008 BA FFFF MOV DX,OFFFFH :PRESET CRC ACCUMULATOR TO ALL 1’S
+30 000B BS 03 MOV CH,3 ;CH =WORD COUNTER
+31 3
+32 00D 8B 2C SETH10: MOV BP{S1] ;GET A WORD OF ADDRESS
+33 QOOF 83 C6 02 ADD $1,2 ;POINT TO NEXT ADDRESS
+34 0012 B1 10 MOV CL,16 ;CL=BIT COUNTER
+35 ;
+36 00148BDA SETH20: MOV BX,DX ;GET HIGH WORD OF CRC
+37 ©0016 D1 C3 ROL BX,1 :PUT CRC31 TO LSB
+38 001833DD XOR BX,BP ;COMBINE CRC31 WITH INCOMING BIT
+39 001AD1E0 SAL AX1 ;LEFT SHIFT CRC ACCUMULATOR
+40 0010 D1 D2 RCL DX,1
+41 001E 81 E3 0001 AND BX,0001H ;BX=CONTROL BIT
+42 0022 7407 JZ SETH30 ;DO NOT XOR IF CONTROL BIT = 0
+43 3
+44 ; PERFORM XOR OPERATION WHEN CONTROL BIT= 1
+45 :
+46 002435 1D 86 XOR AX,POLYL
+47° 0027 81 F204C1 XOR OX,POLYH
+48 }
+49 002B 0B C3 SETH30: OR AX,BX ;PUT CONTROL BIT IN CRCO
+50 002DD1CD ROR BP,1 ;ROTATE ADDRESS WORD
+eT
+Am7990 1-39
+
+Thaw
+APPENDIX A (Continued)
+51  002F FE C9 DEC CL ;DECREMENT BIT COUNTER
+52 003175 E1 JNZ SETH20
+53 0033 FECD DEC CH ;DECREMENT WORD COUNTER
+54 0035 75 D6 JNZ SETH10
+- 55 ; FORMATION OF CRC COMPLETE, AL CONTAINS THE REVERSED HASH
+56 ; CODE
+58 0037 B9 000A MOV CX,10
+49 003AD0 EO SETH40: SAL AL! ;REVERSE THE ORDER OF BITS IN AL
+60 003C D0 DC RCR AH,1 AND PUT IT IN AH
+61 003E E2FA LOOP SETH40
+62
+63 : AH NOW CONTAINS THE HASH CODE
+64 ;
+65 0040 8A DC Mov BL,AH BL = HASH CODE, BH IS ALREADY ZERO
+66 0042 B1 03 MOV CL,3 ;DIVIDE HASH CODE BY 8
+67 0044D2 EB SHR BL,CL ;TO GET TO THE CORRECT BYTE
+68 0046 BO 01 MOV AL,O1H ;PRESET FILTER BIT
+69 0048 80 E45 07 AND AH,7H EXTRACT BIT COUNT
+70 004B 8ACC MOV CL\AH
+71 004D D2 Eo SHL AL,CL ;SHIFT BIT TO CORRECT POSITION
+72 004F 08 01 OR [DI+ BX],AL  ;SET IN HASH FILTER
+73 00515D PoP BP
+74 00525A POP DX
+75 0053 59 PoP cx
+76 00545B POP BX
+77 0055 58 Pop AX
+78 0056 C3 RET
+79 ;
+80 0057 SETHASH ENDP
+81 :
+82 0057 CSEG1 ENDS
+83 ;
+84 END
+Program example in BASIC to generate the hash filter, for multicast addressing, in the LANCE.
+100 REM
+110 REM PROGRAM TO GENERATE A HASH NUMBER GIVEN AN ETHERNET ADDRESS
+120 REM
+130 DEFINT A-Z
+140 DIM A(47): REM ETHERNET ADDRESS. 48 BITS.
+150 OIM A$(6): REM INPUT FROM KEYBOARD.
+160 DIM C(32): REM CRC REGISTER-32 BITS
+470 PRINT “ENTER ETHERNET ADDRESS AS 6 HEXADECIMAL NUMBERS SEPARATED ”
+180 PRINT “BY BLANKS. EACH NUMBER REPRESENTS ONE BYTE. THE LEAST ”
+190 PRINT “SIGNIFICANT BIT OF THE FIRST BYTE IS THE FIRST BIT TRANSMITTED.”
+200 PRINT’
+1-40 Am7990
+
+eo
+APPENDIX A (Continued)
+210 PRINT “ENTER ETHERNET ADDRESS";
+220 INPUT A$(0), A$(1), AS(2), A$(3), A$(4), AS(5)
+240 REM
+250 REMUNPACK ETHERNET ADDRESS INTO ADDRESS ARRAY
+260 REM
+270 M=0 .
+280 FOR1=0T0 47: A(l) = 0: NEXTI
+
+290 FORI=0TOS
+
+300 IF LEN(A$(I)) = 1 THEN AS{(I) = "0" + A$(I)
+
+310 A$(I) = UCASES(AS(1))
+
+320 FORN=27T0O1STEP-1
+
+330 Y$ = MID$(AS(I), N, 1)
+
+340 IF Y$ =“0" THEN 510
+
+350. IF Y$ ="1” THEN A(M) = 1: GOTO 510
+
+360 IF Y$ = "2" THEN A(M+ 1) = 1: GOTO 510
+
+370 IF Y$ =“3" THEN A(M+ 1) = 1: A(M) = 1: GOTO 510
+
+380 IF Y$ ="4" THEN A(M + 2) = 1: GOTO 510
+
+390 IF Y$ = "5" THEN A(M + 2) = 1: A(M) = 1: GOTO 510
+
+400 IF Y$ = “6” THEN A(M + 2) = 1: A(M+ 1) = 1: GOTO 510
+
+410 IF Y$ = "7" THEN A(M + 2) = 1: A(M+ 1) = 4: A(M) = 1: GOTO 510
+420 A(M+3)=1
+
+430 IF Y$ ="8" THEN 510
+
+440 IF Y$ = "9" THEN A(M) = 1: GOTO 510
+
+450 IF Y$ =“A" THEN A(M + 1) = 1: GOTO 510
+
+460 IF Y$ ="B” THEN A(M+ 1) = 1: A(M) = 1: GOTO 510
+
+470 IF Y$ = “C” THEN A(M + 2) = 1: GOTO 510
+
+480 IF Y$ ="D" THEN A(M + 2) = 1: A(M) = 1: GOTO 510
+
+490 IF Y$ = “E” THEN A(M + 2) = 1: A(M+ 1) = 1: GOTO 510
+
+500 IF Y$ =“F” THEN A(M + 2) = 1: A(M+ 1) = 1: A(M) = 1
+
+510 M=M+4
+
+520 NEXTN
+
+530 NEXT!
+
+540 REM
+
+550 REM PERFORM CRC ALGORITHM ON ARRAY A(0-47)
+
+560 REM
+
+570 FOR1=07T031:C(l) = 1: NEXT!
+
+580 FORN=0TO 47
+
+590 REM SHIFT CRC REGISTER BY 1
+
+600 FOR1|=32 TO1 STEP -1: C(l) = C(-1): NEXT!
+
+610 C(0)=0
+
+620 T= C(32) XOR A(N): REM T = CONTROL BIT
+
+630 iF T = 0 THEN 700: REM JUMP IF CONTROL BIT=0
+
+640 C(1) = C(1) XOR 1: C(2) = C(2) XOR 1: C(4) = C(4) XOR 1
+
+650 C(5) = C(5) XOR 1: C(7) = C(7) XOR 1: C(8) = C(8) XOR 1
+
+660. C(10) = C(10} XOR 1: C(11) = C(11) XOR 1: C(12) = C(12) XOR 1
+Fe eR eee ees © © <= |_r _ <—«“«
+
+Am7990 1-41
+
+ct AMD
+eee
+APPENDIX A (Continued)
+670 C(16) = (16) XOR 1: C(22) = C(22) XOR 1: C(23) = C(23) XOR 1
+680 (26) = C(26) XOR 1
+690 (0) =1
+700 NEXTN
+710 REM
+720. REM CRC COMPUTATION COMPLETE, EXTRACT HASH NUMBER FROM C(0) TO C(5)
+730 REM
+740 HH=32°C(0)+16"C(1)+8"C(2)+4*C(3)+2°C(4)+C(5)
+750 PRINT “THE HASH NUMBER FOR”;
+760 PRINT A$(0); *”; AS(1); "”; AS(2); “"; A$(3);""; AG(4); ""; AS(S);
+770 PRINT “IS”; HH
+780 GOTO 210
+Program example in C to generate the hash filter, for multicast addressing, in the LANCE.
+Prieto ereannnenaneneneecenanecgeneanananreeqneneateneannenes
+* hash.c Rev 0.1
+* Generate a logical address fitter value from a list of
+* Ethernet multicast addresses.
+* Input:
+* User is prompted to enter an Ethernet address in
+* Ethernet hex format: First octet entered is the first
+* octet to appear on the line. LSB of most
+. significant octet is the first bit on the line.
+* Octets are separated by blanks.
+* After results are printed, user is prompted for
+* another address.
+* — (Note that the first octet transmitted is stored in
+* the LANCE as the least significant byte of the Physical
+* Address Register.)
+* Output:
+* After each address is entered, the program prints the
+* hash code for the last address and the cumulative
+* address filter function. The filter function is
+* printed as 8 hex bytes, least signiticant byte first.
+stheneansenseaveeneasneasanenenseniaenenaannsnntenenunnennaseatey
+#include <stdio.h>
+void updateCRC (int bit);
+int adr[6}, / Ethernet address */
+ladrf[8], / Logical address filter */
+CRC[33], /”* CRC register, 1 word/bit + extra control bit */
+poly!] = ? CRC polynomial. poly[n] = coefficient of
+the x**n term of the CRC generator polynomial. */
+{1,1,1,0, 1,1,0,1,
+1,0,1,1, 1,0,0,0,
+1,0,0,0, 0,0,1,1,
+0,0,1,0, 0,0,0,0
+}
+Ss  SSSSSSSSSSFFSSSSSSSSSFSSe
+1-42 Am7990
+
+eo
+void main()
+{
+int k,i, byte; /* temporary array indices */
+inthashcode; 7" the object of this program */
+char buf[80];, f holds input characters */
+for (i=0;i<8;i++) ladri[i] = 0; /* clear log. adr. filter */
+printt ("Enter Ethernet addresses as 6 octets separated by blanks.\n”);
+printf ("Each octet is one or two hex characters. The first octet \n");
+printf ("entered is the first octet to be transmitted. The LSB of \n”);
+printt ("the first octet is the first bit transmitted. Atter each \n");
+printf ("address is entered, the Logical Address Filter contents \n");
+printf ("are displayed, least significant byte first, with the \n”);
+printf ("appropriate bits set for all addresses entered so far.\n”);
+printf (” To exit press the <Enter> key.\n\n");
+while (1)
+{
+loop:
+printf ("\nEnter address: ”);
+P tf 1st character = CR, quit, otherwise read address. */
+gets (buf);
+if ( buf[0] == ‘\0’) break;
+if (sscant (buf, "%x %x %x %x %x %x",
+&adr[0], &adr[1], &adr[2],&adr{3},&adr[4},aadr(5})
+l= 6)
+{ printt
+(Address must contain 6 octets separated by blanks.\n");
+goto loop;
+}
+it ((adr[O} & 1) == 0)
+{ printf ("First octet of multicast address ”);
+printf ("must be an odd number.\n”);
+goto loop;
+}
+I" Initialize CRC */
+for (i=0; i<32; i++) CRC[i] = 1;
+1 Process each bit of the address in the order of transmission."/
+for (byte=0; byte<6; byte++)
+for (i=0; i<8; i++)
+updateCRC ((adr[byte] >> i) & 1);
+/* The hash code is the 6 least significant bits of the CRC
+in reverse order: CRC{[0] = hash[5], CRC[1] = hash[4], etc.
+/
+hashcode = 0;
+for (i=0; i<6; i++) hashcode = (hashcode << 1) + CRC[i};
+I Bits 3-5 of hashcode point to byte in address filter.
+Bits 0-2 point to bit within that byte. */
+i
+Am7990 1-43
+
+zl AMD
+SSeS
+byte = hashcode >> 3;
+ladri[byte] |= (1 << (hashcode & 7));
+printf ("hashcode = %d (decimal) ladrf{0:63] = ”, hashcode);
+for (i=0; i<8; i++)
+printf ("%02X ", ladrf{i));
+printf (” (LSB first)\n”);
+}
+}
+void updateCRC (int bit)
+{
+int j;
+/* shift CRC and control bit (CRC[32]) */
+for (j=32; j>0; j—) CRC[j] = CRC[j-1];
+CRCI0] = 0:
+/* If bit XOR (control bit) = 1, set CRC = CRC XOR polynomial. */
+if (bit * CRC[32])
+for (j=0; j<32; j++) CRC[j *= poly[j);
+}
+ee
+1-44 Am7990
+
+AMD P|
+The table “Mapping of Logical Address to Fitter Mask” table also shows that bit 15 is located in bit 7 of byte 1 of
+canbe used to find a multicast address that maps into a the Logical Address Filter Register.
+CEE ese ino bit Foe ieee nat Addressesinthis table are shown inthe standard Ether-
+has bit 15 set in its logical address filter register will re ‘Met format. The leftmost byte is the first byte to appear
+ceive all packets addressed to BB 00 00 00 00 00. The onthe network with the least significant bit appearing
+TT
+Mapping of Logical Address to Filter Mask
+Pos | Pos | Bit Address Accepted Pos | Pos | Bit Address Accepted
+t) ° C) 85 00 00 00 00 00 4 ° 32 21 00 00 00 00 00
+0 1 1 AS 00 00 00 00 00 4 1 33 01 00 00 00 00 00
+0 2 2 E5 00 00 00 00 00 4 2 34 41 00 00 00 00 00
+te) 3 3 C5 00 00 00 00 00 4 3 35 71 00 00 00 00 00
+0 4 4 45 00 00 00 00 00 4 4 36 E1 00 00 00 00 00
+0 5 5 65 00 00 00 00 00 4 5 37 C1 00 00 00 00 00
+t) 6 6 25 00 00 00 00 00 4 6 38 81 00 00 00 00 00
+0 Z Z 05 00 00 00 00 00 4 Z 39 A100 00 00 00 00
+1 0 8 2B 00 00 00 00 00 5 0) 40 8F 00 00 00 00 00 ;
+1 1 9 0B 00 00 00 00 00 5 1 a BF 00 00 00 00 00
+1 2 10 4B 00 00 00 00 00 5 2 42 EF 00 00 00 00 00
+1 3 1" 6B 00 00 00 00 00 5 3 43 CF 00 00 00 00 00
+1 4 12 EB 00 00 00 00 00 5 4 44 4F 00 00 00 00 00
+1 5 13 CB 00 00 00 00 00 5 5 45 6F 00 00 00 00 00
+1 6 14 8B 00 00 00 00 00 5 6 46 2F 00 00 00 00 00
+1 Zz 15 BB 00 00 00 00 00 5 Zz 47 OF 00 00 00 00 00
+O) 16 C7 00 00 00 60 00 6 0 48 63 00 00 00 00 00
+1 17 E7 00 00 00 00 00 6 1 49 43 00 00 00 00 00
+2 18 A7 00 00 00 00 00 6 2 50 03 00 00 00 00 00
+3 19 87 00 00 00 00 00 6 3 51 23 00 00 00 00 00
+4 20 07 00 00 00 00 00 6 4 52 A300 00 00 00 00
+5 2t 27 00 00 00 00 00 6 5 53 83 00 00 00 00 00
+6 22 67 00 00 00 00 00 6 6 54 C3 00 00 00 00 00
+Zz 23 47 0000 00 00 00 6 7 55 E3 00 00 00 0000
+3 0 24 69 00 00 0 00 00 7 ty) 56 CD00 00 00 00 00
+3 1 25 49 00 00 00 00 00 7 1 57 ED 00 00 00 00 00
+3 2 26 09 00 00 00 00 00 7 2 58 AD00 00 00 00 00
+3 3 27 29 00 00 00 00 00 7 3 59 8D 00 00 00 00 00
+3 4 28 AQ 00 00 00 00 00 7 4 60 0D 00 00 00 00 00
+3 5 29 89 00 00 00 00 00 7 5 61 2D 00 00 00 00 00
+3 6 30 C9 00 00 00 00 00 7 6 62 6D ©0000 00 00 00
+3 7 31 E9 00 00 00 00 00 7 7 63 4D_00 00 00 00 00
+SN
+&m7990 1-45
+
+Pa | AMD
+ABSOLUTE MAXIMUM RATINGS OPERATING RANGES
+Storage Temperature -65°C to +150°C Commercial (C) Devices
+Ambient Temperature with Temperature (Ta) 0 to +70°C
+Power Applied -25 to +125°C Supply Vol Vv 475
+Supply Voltages to Ground Potential upply Voltage (Vcc) +4.75 V0 +5.25V
+Continuous -0.3Vt0o+7V Vss ov
+Commercial Power Dissipation 150
+Operating ranges define those limits between which the func-
+
+Stresses above those listed under Absolute Maximum Rat- tionality of the device is guaranteed.
+ings may cause permanent device failure. Functionality at or
+above these limits is not implied. Exposure to Absolute Maxi-
+mum Ratings for extended periods may affect device reliabil-
+ity. Programming conditions may differ.
+DC CHARACTERISTICS over operating ranges unless otherwise specified
+
+Parameter [___Commercial__|
+
+Symbol! _| Parameter Description Test Conditions { Min. | Typ. | Max. |
+InputLOW Votage (ExceptAX Tek) | ||| ow |v
+InputHIGH Voltage (ExceptAx Tok) | | TT
+[vu input Low vonage (Ax,ToLK) | —SsSs—CS Sid Sidr |
+
+Vo Output LOW Voltage COM‘'L lot = 3.2 MA Vv
+MIL lo. = 1.6 mA
+Vou Output HIGH Voltage COM’L lon = -0.4 mA 2.4 v
+MIL lon = -0.2 mA
+
+Input Leakage Vwzoaviovec [| | +10 | ua |
+Power Supply Gurren es
+“lec is measured while running a functional pattern with spec. value lok and lo load applied.
+CAPACITANCE® (Ta= 25°C; Vcc = 0)
+
+Parameter
+
+Symbol | Parameter Description Test Conditions Typ.
+Input Capacitance [e=amuz || 0
+Output Capacitance Fe 1 MHz a ee ee
+F = 1 MHz a ee
+*Parameters are not tested.
+1-46 Am7990
+
+: AMD Pa |
+SWITCHING CHARACTERISTICS over COMMERCIAL operating ranges unless otherwise
+specified
+
+Parameter Test
+Symbol | Parameter Description Conditions Typ.
+TCLK Period es ee ee
+[2] tra | ToL Low Time ns
+tTEP TENA Propagation Deiay After the
+Rising Edge of TCLK Ci = 50 pF 70
+7 tTEH TENA Hold Time After the Rising
+Edge of TCLK Ci = 50 pF
+tTDP TX Data Propagation Delay After the
+Rising Edge of TCLK Ci = 50 pF 70
+tTDH TX Data Hold Time After the Rising
+Edge of TCLK Ci = 50 pF 5
+ROLK Peed wre) [es | iY ee
+[ie [thor | Ax Data Fa Tine woes ||
+17 RX Data Hold Time (RCLK to RX
+Data Change)
+tRDS. RX Data Setup Time (RX Data Stable
+to the Rising Edge of RCLK)
+21 1DOFF Bus Master Driver Disable After Rising
+Edge of HOLD 50
+Bus Master Driver Disable After Falling
+Edge of HLDA 2trct + 50
+23 Delay to Falling Edge of HLDA from
+Falling Edge of HOLD (Bus Master)
+Address Setup Time to the Falling
+Edge of ALE 75
+27 Address Hold Time After the Rising
+Edge of DAS
+Address Setup Time to the Falling
+Edge of ALE 75
+tAH Address Hold Time After the Falling
+Edge of ALE 35
+TRDAS Data Setup Time to the Rising Edge
+of DAS (Bus Master Read)
+LE
+Am7990 1-47
+
+ZI amo
+SWITCHING CHARACTERISTICS (Continued)
+Parameter Test
+Symbol |Parameter Description Conditions Typ.
+3t Data Hold Time After the Rising Edge
+lof DAS (Bus Master Read)
+Data Setup Time to the Falling Edge
+lof DAS (Bus Master Write) 10
+33 twos Data Setup Time to the Rising Edge
+lof DAS (Bus Master Write)
+34 tWDH Data Hold Time After the Rising Edge
+lot DAS (Bus Master Write)
+35 tsDo1 Data Driver Delay After the Falling (CRS 0, 3, RAP) 4ttct
+Edge of DAS (Bus Slave Read)
+36 Data Driver Delay After the Falling (CSR 1, 2) 12trct
+Edge ot DAS (Bus Slave Read)
+37 tSROH Data Hold Time After the Rising
+Edge of DAS (Bus Slave Read)
+38 tSWDH Data Hold Time After the Rising
+Edge of DAS (Bus Slave Write)
+Data Setup Time to the Falling Edge
+lof DAS (Bus Slave Write)
+[ao [aw [ace wien GH re
+{DALE Delay from Rising Edge of DAS to the
+Rising Edge of ALE 70
+43 tADAS. Delay from the Falling Edge of ALE
+to the Falling Edge of DAS
+{RIDE Delay from the Rising of DALO to the
+Falling Edge of DAS (Bus Master Read)
+tADYS Delay from the Falling Edge of READY
+ito the Rising Edge of DAS 75
+tROIF Delay from the Rising Edge of DALO to
+ithe Falling Edge of ati {Bus Master Read)
+47 IDALT Setup Time to the Rising Edge of
+IDAS (Bus Master)
+IDALI Hold Time After the Rising Edge of
+IDAS (Bus Master Read)
+Delay from the are Edge of DALI to the
+Falling Edge of (Bus Master Read)
+50 IDALO and READ Setup Time to the Falling
+Edge of ALE (Bus Master Write and Read) 110
+51 IDALO Hold Time After the Falling Edge of
+ALE (Bus Master Read) 35
+twos! Delay from the Rising Edge of DAS to the
+Rising Edge of DALO (Bus Master Write) 35
+tesH ICS Hold Time After the Rising Edge of DAS
+(Bus Slave)
+54 tess |CS Setup Time to the Falling Edge of DAS
+(Bus Slave)
+1-48 Am7990
+
+AMD ra |
+RN
+SWITCHING CHARACTERISTICS (Continued)
+
+Parameter Test
+Symbol {Parameter Description Conditions Typ.
+tSAH ADR Hold Time After the Rising Edge of DAS
+(Bus Slave)
+Bus Slave’
+57 taRYD Delay trom the Falling Edge of ALE to the
+Falling Edge of FEABY to insure a
+Minimum Bus Cycle Time (600 ns
+Data Setup Time to the Falling Edge of
+IREADY (Bus Slave Read) 75
+tRDYH READY Hold Time After the Rising Edge of
+IDAS (Bus Master)
+READY Driver Turn On After the Falling Edge [CSR 0, 3, RAP) || | oT |
+lof DAS (Bus Slave Notes 4, 6) 6tTCT
+[READY Driver Turn On After the Falling Edge | (CSR 1, 2)
+lof DAS (Bus Slave) (Note 6) 14tTcT
+62 tsRYH READY Hold Time After the Rising Edge
+lot DAS (Bus Slave) 35
+63 tSRH READ Hold Time After the Rising Edge of
+DAS (Bus Slave)
+isRS IREAD Setup Time to the Falling Edge of
+IDAS (Bus Slave)
+[es [tom [TCUKRising Edge to Hold LOW or HighDDely| TT | 88s
+66 | tcav _ |TOLK to Address Valid a es
+[er [toca [rok Rising Edge to Contr signal Actve | | | | 78 | s_ |
+Fee | tcae —[TOLK Fating Eag0 to ALE LOW ee
+[60 | too. |foLKFaling Edge to DASFalingedge | | ST To |_|
+| 70 | tcs [Ready Setup Time to TCLK [oesy [oo [| ns |
+[71 | toon [FOLK Rising Edge to DAS HIGH ee ee ee
+[ 72 | tics |HLDA Setup to TCLK a ee ee ee
+73 tRENH IRENA Hold Time After the Rising Edge ot
+CLK
+74 tcsr ICS recovery time between deassertion
+lof CS or HOLD and assertion of CS troT+60
+
+Notes:
+
+1. Not shown in the timing diagrams, specifies the minimum bus cycle for a single DMA transfer. Tested by functiona! data
+pattern.
+
+2. Applicable parameters associated with Receive circuit are tested at tact (RCLK Period) = 100 ns, trct = 100 ns (TCLK
+Period); RCLK and TCLK LOW/HIGH times tested at Min/Max. and Max./Min. specifications.
+
+3, Not tested.
+
+4, CRSO write access time (tsRo1) when STOP bit is set can be as long as 12tTcT.
+
+5. The READY Setup time before negation of DAS is a function of the synchronization time of READY. The synchronization must
+occur within 100 ns. Therefore, the setup time is 100 ns plus any accumulated propagation delays. Ready slips occur on 100
+ns increments. It is guaranteed that no wait states will be added by the LANCE if either parameter #57 or #70 is met. Parame-
+ter #70 is intended for systems in which TCLK is synchronized with the processor bus interface. Parameter #57 is intended
+for asynchronous systems.
+
+6. Parameter is for design reference only. Functional testing uses typical value + 1 Trcr.
+
+oe
+Am7990 1-49
+
+| to.
+Sense Point VTHRESHOLO
+| CL
+| lou
+05698D-039B.
+A. Normal & Three-State Outputs
+Veo :
+Ry
+Device Pin
+i) Cu
+05698D-040A
+B. Open-Drain Outputs (INTR, HOLD/BUSRQ, READY)
+TEST OUTPUT LOADS
+Pinwane =i Teatcrout | Rea) | CLF
+All Outputs and l/O Pins except
+eS
+1-50 Am7990
+
+AMD al
+KEY TO SWITCHING WAVEFORMS
+WAVEFORM INPUTS OUTPUTS
+Must Be Wiil Be
+Steady Steady
+May Will Be
+Change Changing
+from H to L from H to L
+May Will Be
+Change Changing
+from L to H trom L to H
+Don't Care; Changing,
+Any Change State
+Permitted Unknown
+Does Not Center
+Apply Line is High-
+Impedance
+“Off” State
+: KS000010
+an
+SWITCHING WAVEFORMS (Note 1)
+Serial Link Timing (Collision) 05698D-041A
+eS
+05698D-042A.
+Serial Link Timing (Receive)
+oe
+Am7990 1-51
+
+1 awo
+lc
+SWITCHING WAVEFORMS
+TCLK 4 LY
+unm O—- Oak ©
+* ee a GD
+TENA ( G4
+05698D-043A
+*During transmit, RENA input must be asserted (HIGH) and remain active-HIGH before TENA goes inactive (LOW). If
+RENA is deasserted before TENA is deasserted, LCAR will be reported in TMDs after the transmission is completed
+by the LANCE.
+Note:
+Please refer to Figures 3 to 6 for additional waveform diagrams.
+Serial Link Timing (Transmit)
+iY
+1-52 Am7990
+
+to
+SWITCHING WAVEFORMS
+I ; ab, 8
+7 aoatiae
+SENT hi
+e i OF
+2— ie z » | ole) i
+= ee ed a re
+eo LI | apts
+: 4 | f ls i
+oa * 5 oes % :
+; a | oi © || §
+=
+ge 2 © © i
+aca din ya
+— 9 7 e"@
+r E E zs B 3 © = =
+=
+Am7990 1-53
+
+ZU amp
+SWITCHING WAVEFORMS
+* 8 SCRE
+— 8 eT ;
+e z :
+a— 8 5 § @ | @ al @)
+a Se ae
+—& el See RS .
+cor BU le ail! 3
+—8 Bo gs t
+eo: ESS ES a
+toi é ‘ie
+e a | 2 _® jy F
+. é ®@| |8/@ %
+g z
+= 5 LS a
+— : Om 1.
+e TY VS
+—& ‘nn ol Se en
+z —é& . se : Sy Vy ZB
+4. Hy
+Ji" ® ;
+'
+x or WwW “Gg co bo ea
+<3 Zz =
+1-54 Am7990
+
+ADV MICRO (TELECOM) S9E D MB 0257527 0032119 033 MAND]
+SECTIONS T- 90-20 zi
+Physical Dimensions
+CD 020
+20-Pin Ceramic DIP
+935,
+975, | -080
+280
+310
+3 i
+hast .005
+‘065 BSC MIN
+290
+018 320
+060 008
+140 ° 008
+.200 —t x O12
+j 150
+@ MIN
+P a 08 $100)
+022 07553B-001
+CD3024
+24-Pin (Slim) Ceramic DIP
+1.235
+[re
+net 2 MAX
+i
+310
+050 100 oa
+065 BSC MIN
+TOP VIEW
+-290
+320
+008
+060 150
+cd a MIN
+r rl 15 Le .400 _, setsoe
+022
+SIDE VIEW END VIEW
+5-3
+
+- ADV MICRO (TELECOM) S9E D MM 0257527 0032120 655 MMANDS
+- Plano , Physical Dimensions
+poo S
+20-Pin Plastic DIP .
+i
+ae ee
+045 090 .005
+.065, 110 MIN.
+TOP VIEW -309
+325
+908
+-060
+18 tt ee
+oe an DR a
+022 -430 1218/91 cde
+SIDE VIEW END VIEW
+- PDo4s ;
+48-Pin Plastic DIP : : .
+2.390
+a |
+JCI aL
+045 110 005
+085 MIN.
+140 580
+225 2015 620
+ooo PO
+ceeeeeeeeeuses''s'yypy'yyyigit its .908
+IYI & a
+yt. :
+125 O14
+-160 023. .
+06566C
+a4
+
+ADV MICRO (TELECOM) S9E D W@@ 0257527 0032121 791 BANDS
+Physical Dimensions AMD Pa |
+PD3024
+24-Pin (Slim) Plastic DIP
+
+1.150
+240
+me
+a
+065 710 .005
+065 110 MIN
+-300 :
+015 +325
+140 | 960 008
+T el 01 ; 339
+125 022 ve 07089F-001
+160 BC 4
+12/6/90 od
+PL 020
+20-Pin Plastic Leaded Chip Carrier
+.020
+041 .
+Se] LE tee
+one 013
+385 351 +032 021
+009
+350 015 090
+356 120 069700
+: 165 BV AFL O20
+388 “180 Ved2cdc
+TOP VIEW SIDE VIEW
+5-5
+
+ADV MICRO (TELECOM) SSE D MM O0e5752? 0032122 b28 MBANDZ
+Zl avo Physical Dimensions
+PL 028 .
+28-Pin Plastic Leaded Chip Carrier . -
+.020
+04 050 MIN
+Senor HS ‘oss | eo] | S28
+A a
+By ae |
+032 013
+485 .450 : a £21 59 390
+495 456 7 ‘ REF “250 .
+. q !
+q v
+ae ee 009
+450 015 .090
+456 }120ce7otr
+488 . 168. T2304 ede
+TOP VIEW SIDE VIEW
+: PL 068
+68-Pin Plastic Leaded Chip Carrier :
+042 050 .020
+048 REF MIN
+. 025
+042 aaeR
+n° SE, WO PS
+d h =
+q i fp
+c i —P
+985 C1 i iP
+395 qd H =
+2 HY oss bP
+: HE ‘a3 =
+i a FF 800 .890
+a i [=P REF .930
+q O - PP
+950 4 O _—P
+56 O me
+q O LP
+: il F fea F021
+0 a . =,
+————— >
+007
+: 950 ir
+ee 013 -090 06753K
+oes gs, | 180 BVa
+‘$08 180 9/9/91 cdc
+5-6 .
+
+ADV MICRO (TELECOM) S9E D WM 025752? 0032123 Sb4Y MAMDS
+Physical Dimensions amp of
+PL 084 a
+84-Pin Plastic Leaded Chip Carrier
+
+042 020
+
+048 REF 042 MIN
+
+056 025,
+[" >| —| 045
+
+TO, =
+
+q 1] Lr
+
+q H —_
+
+q A =
+
+q i fr
+
+i Hy 032 Ex
+
+i t ec
+
+1,185 1.150 i H — 1.000 1,090
+Ti95 i156 i sb REF 1-730
+
+q i —
+
+q i —-
+
+q B —P
+
+i i eS
+
+q p =
+
+i i =
+
+C D Fr 4.013
+
+: i Srp
+
+G =
+1150 013 090
+1188 iam 130 099808
+1.185 “165 BY
+1195 1 are ede
+
+5-7
+
+ADV MICRO (TELECOM) S9E D MM 025752? 0032124 4TO MAMDS
+au AMD - Physical Dimensions
+SD 048 . L
+48-Pin Sidebrazed Ceramic DIP :
+2.430 008
+: MAX
+57
+pL |B |
+well hos | sos_. ||.
+045 BSC
+.060 00s
+; MIN g99
+620
+100 I "
+LTT ‘Conk met
+MIN
+r ol ois
+125 015 ‘060 |_g—__ 875
+160 022 MAX
+: . 07644c.
+AW 25
+8/14/91 cdc
+ad 143878
+
